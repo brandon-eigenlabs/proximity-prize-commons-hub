@@ -1306,5 +1306,73 @@
     "archive": "arXiv",
     "archive_location": "1905.02270",
     "type": "paper-conference"
+  },
+  {
+    "id": "GXY18",
+    "title": "Subspace designs based on algebraic function fields",
+    "author": [
+      {
+        "given": "Venkatesan",
+        "family": "Guruswami"
+      },
+      {
+        "given": "Chaoping",
+        "family": "Xing"
+      },
+      {
+        "given": "Chen",
+        "family": "Yuan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1090/tran/7369",
+    "container-title": "Transactions of the American Mathematical Society",
+    "volume": "370",
+    "issue": "12",
+    "page": "8757-8775",
+    "DOI": "10.1090/tran/7369",
+    "archive": "arXiv",
+    "archive_location": "1704.05992",
+    "type": "article-journal"
+  },
+  {
+    "id": "ALR18",
+    "title": "Generalized Gabidulin codes over fields of any characteristic",
+    "author": [
+      {
+        "given": "Daniel",
+        "family": "Augot"
+      },
+      {
+        "given": "Pierre",
+        "family": "Loidreau"
+      },
+      {
+        "given": "Gwezheneg",
+        "family": "Robert"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1007/s10623-017-0425-6",
+    "container-title": "Designs, Codes and Cryptography",
+    "volume": "86",
+    "issue": "8",
+    "page": "1807-1848",
+    "DOI": "10.1007/s10623-017-0425-6",
+    "archive": "arXiv",
+    "archive_location": "1703.09125",
+    "type": "article-journal"
   }
 ]

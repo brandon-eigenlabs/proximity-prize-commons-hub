@@ -48,4 +48,4 @@ Compare two binary planes in field extensions of degrees four and five. Test the
 
 ## Related concepts
 
-[Which way does a rank bound go?](rank.md) · [Interpolation and local rank](interpolation.md) · [What transfers to this instance?](scope.md)
+[Which way does a rank bound go?](rank.md) · [Interpolation and local rank](interpolation.md) · [What transfers to this instance?](scope.md) · [Rank over a fixed field](fixed-field.md)

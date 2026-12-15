@@ -33,6 +33,8 @@ relations:
 - rel: motivates
   target: leads/degree-support.md
 - rel: motivates
+  target: leads/fixed-rank.md
+- rel: motivates
   target: leads/folded.md
 - rel: motivates
   target: leads/joint-caps.md
@@ -107,7 +109,8 @@ Try to identify the largest loss in the rank inequality at the first failing hei
 - [How many triples survive both degree tests?](../leads/joint-caps.md)
 - [How much do two excluded regions overlap?](../leads/two-boxes.md)
 - [How many independent products can two planes give?](../leads/product-rank.md)
+- [Which field does an orbit test see?](../leads/fixed-rank.md)
 
 ## Related concepts
 
-[Multiplicity and common factors](multiplicity.md) · [Covering the overhead intervals](heights.md) · [Projection, slopes and seed degrees](geometry.md) · [Bounding the doubled list](lists.md) · [Footprints and high-order zeros](footprint.md) · [Polynomial translation in interpolation](shift.md) · [Mixed volume and coordinate boundaries](mixed.md) · [Which way does a rank bound go?](rank.md) · [What is the rank of a product of two spaces?](product-spaces.md) · [What survives division by a graph?](residuals.md) · [Directional derivatives and rank](directions.md)
+[Multiplicity and common factors](multiplicity.md) · [Covering the overhead intervals](heights.md) · [Projection, slopes and seed degrees](geometry.md) · [Bounding the doubled list](lists.md) · [Footprints and high-order zeros](footprint.md) · [Polynomial translation in interpolation](shift.md) · [Mixed volume and coordinate boundaries](mixed.md) · [Which way does a rank bound go?](rank.md) · [What is the rank of a product of two spaces?](product-spaces.md) · [What survives division by a graph?](residuals.md) · [Directional derivatives and rank](directions.md) · [Rank over a fixed field](fixed-field.md)

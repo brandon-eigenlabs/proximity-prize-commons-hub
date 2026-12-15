@@ -10,6 +10,7 @@ cites:
 - LO08
 submissions:
 - 3e5312a2-8066-449b-8f84-e982aba4a916
+- 77f6590e-28a6-480e-b540-bccd544cf54a
 - 78870eea-f2c7-46bf-990f-c2d7c9d44bfc
 - a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a
 - c749f0dd-e9f6-4c22-922f-825cca413a4b
@@ -139,6 +140,7 @@ Prove that the restriction kernel is divisible by the primitive graph and that t
 - [Interpolation by local contact blocks](../submissions/3e5312a2.md) · GordoAR · 69.45 bits · accepted
 - [Hasse derivatives and intersection length](../submissions/78870eea.md) · GordoAR · 69.50 bits · accepted
 - [One four-jet source and a mixed-volume estimate](../submissions/c749f0dd.md) · tianhanz · 69.80 bits · accepted
+- [Common-divisor tests on the two seed coordinates](../submissions/77f6590e.md) · RKursatV · failed · 69.81 claimed
 - [Why misses keep their full multiplicity](../submissions/a8a6ea55.md) · gunjoh001 · validating · 69.86 claimed
 
 ## Concepts

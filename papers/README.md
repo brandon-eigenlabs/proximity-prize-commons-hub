@@ -50,6 +50,13 @@ Start with the protected [Lean target](benchmark.md) and the [reduction](ABF26.m
 | [GK16](GK16.md) | 2016 | Explicit subspace designs<br/>Venkatesan Guruswami, Swastik Kopparty | Evaluating at a progression of multiples of the variable gives a determinant test that can work when ordinary derivatives fail. |
 | [FG15](FG15.md) | 2015 | Dimension Expanders via Rank Condensers<br/>Michael A. Forbes, Venkatesan Guruswami | The degree of a determinant limits how many nonzero seeds lose rank. Extra output rows can improve the estimate when the evaluation windows are spaced appropriately. |
 
+## Automorphisms and independence
+
+| Key | Year | Reference | Use |
+| --- | --- | --- | --- |
+| [GXY18](GXY18.md) | 2018 | Subspace designs based on algebraic function fields<br/>Venkatesan Guruswami, Chaoping Xing, Chen Yuan | An orbit determinant detects dependence over the fixed field. The authors give additional hypotheses under which independence over the constants survives the larger field of scalars. |
+| [ALR18](ALR18.md) | 2018 | Generalized Gabidulin codes over fields of any characteristic<br/>Daniel Augot, Pierre Loidreau, Gwezheneg Robert | The paper compares ranks of a coordinate matrix and a matrix of conjugates. The equality condition specifies exactly how the choice of automorphism affects a proposed independence test. |
+
 ## Line restrictions and Hasse derivatives
 
 | Key | Year | Reference | Use |
