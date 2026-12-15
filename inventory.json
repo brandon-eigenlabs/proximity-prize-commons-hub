@@ -1,13 +1,13 @@
 {
   "collection": "e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934bba79bb6d0a8c6",
-  "tag": "v0.5.0",
-  "snapshot": "2026-12-15T11:47:00Z",
+  "tag": "v0.6.0",
+  "snapshot": "2026-12-15T12:38:00Z",
   "files": [
     {
       "path": "README.md",
       "role": "guide",
       "media_type": "text/markdown",
-      "content": "sha256:eef073b93e5ef696dfd721a9d031bb5080597d5b9a6ad065cdcaed1133413305",
+      "content": "sha256:750bfd77d0b595b94ba0f6a9f354629741f3c8fa47ac1860ff5d6b7ff4eddcb5",
       "title": "Proximity Prize · Soundness"
     },
     {
@@ -21,7 +21,7 @@
       "path": "concepts/README.md",
       "role": "index",
       "media_type": "text/markdown",
-      "content": "sha256:7bb59a3c90e1986a91ecd341a779c9c9376425ca5575f856489f7ba60256232d",
+      "content": "sha256:9bbe5a38938a080a844a83bd6f714a64012d41bb50588a8364ede55c8ba78dd0",
       "title": "Concepts"
     },
     {
@@ -49,7 +49,7 @@
       "path": "concepts/footprint.md",
       "role": "concept",
       "media_type": "text/markdown",
-      "content": "sha256:608c86235774e5ac01385d59a00c82fd0404cfebb56f4dfd283e3d9e607b0181",
+      "content": "sha256:9676911dda3fd8f3fe90d712b0baea109f8383ec2b0b243abe21e2c0b3c46045",
       "title": "Footprints and high-order zeros"
     },
     {
@@ -77,7 +77,7 @@
       "path": "concepts/interpolation.md",
       "role": "concept",
       "media_type": "text/markdown",
-      "content": "sha256:4ee5868decd9c16c1bd9c05c4e9ee178909349670fd45249060d5de96c9094d0",
+      "content": "sha256:1183da459fdf23cf6063b399001aec56b9f27743cc08dd30823f26ac9d285d2b",
       "title": "Interpolation and local rank"
     },
     {
@@ -105,7 +105,7 @@
       "path": "concepts/multiplicity.md",
       "role": "concept",
       "media_type": "text/markdown",
-      "content": "sha256:fbd87291a2a739e677e974acad3aae73334b11c47fcd1c99ddcda6c22c806d0f",
+      "content": "sha256:624a45a42f099b9880b0842bcc5f202cb27e95f89fe4b676d5ad365d892265bc",
       "title": "Multiplicity and common factors"
     },
     {
@@ -114,6 +114,13 @@
       "media_type": "text/markdown",
       "content": "sha256:efdd6dd830f4ff3732d5dc70197a4be12a748c9ddcf5501954f4015377c3d8cd",
       "title": "The KoalaBear instance"
+    },
+    {
+      "path": "concepts/rank.md",
+      "role": "concept",
+      "media_type": "text/markdown",
+      "content": "sha256:b4ed4bd8b7521efda1f7dcd08e255306be4cd76678074c105e484a932828b8c1",
+      "title": "Which way does a rank bound go?"
     },
     {
       "path": "concepts/replay.md",
@@ -133,7 +140,7 @@
       "path": "concepts/scope.md",
       "role": "concept",
       "media_type": "text/markdown",
-      "content": "sha256:11cce2bc6340ce9434591001337319b3f95f23d3c49f43421b6125474c8dff7c",
+      "content": "sha256:6b2a417c81ba0501ae63f75ac08f227d1aab82cb891097721c908237fbabd765",
       "title": "What transfers to this instance?"
     },
     {
@@ -168,28 +175,28 @@
       "path": "data/bibliography.bib",
       "role": "bibliography",
       "media_type": "application/x-bibtex",
-      "content": "sha256:c316a9eaba01c7033e83f18cf85d1e8ad5cba773d697859d18d0fbc01ce8e763",
+      "content": "sha256:32794a3ffb7b1950c36e44ddb1f692ed22e6c888839b3f1be020e1a0e02efe44",
       "title": "BibTeX references"
     },
     {
       "path": "data/bibliography.csl.json",
       "role": "bibliography",
       "media_type": "application/json",
-      "content": "sha256:36356f53ec3c50c07f56076e73194e618e07c710ef61442743afe0d3289683a5",
+      "content": "sha256:91fa8f6b1af6c5ca9ea436b3f60a098e7010d623eac1f6967484c24782f78f17",
       "title": "CSL-JSON references"
     },
     {
       "path": "data/graph.jsonld",
       "role": "semantic-graph",
       "media_type": "application/ld+json",
-      "content": "sha256:c6bb17cb545301e47c860e47590f325b2ea4fe188de3dfb6745806ef2378fed5",
+      "content": "sha256:c0a39302923acfdb500b409918d1f9942cebd05b89a5619e71cc9d62731ed1d3",
       "title": "Concepts, works, proof notes and their evidence"
     },
     {
       "path": "data/literature.json",
       "role": "bibliography",
       "media_type": "application/json",
-      "content": "sha256:99b279388b5cea6f4eeebd593e97155f64b5151374d51549ca4d788138feea83",
+      "content": "sha256:de18607aabb550a88e76f5c2ad27052ad4b8b6a76cb446bebb68f0c865254694",
       "title": "Reading records and source locations"
     },
     {
@@ -217,7 +224,7 @@
       "path": "leads/README.md",
       "role": "index",
       "media_type": "text/markdown",
-      "content": "sha256:64c5fa9bfa95bad8346a366f989e6f7328d44acae5f7a3fc8b7ac6b9e06cd85b",
+      "content": "sha256:9e1653ffcee1c5ecc7c6386571ab42f0522868412344c7d8941a22406950a406",
       "title": "Research questions"
     },
     {
@@ -240,6 +247,13 @@
       "media_type": "text/markdown",
       "content": "sha256:23f4970ac8104014beeaec91cfe484fe59c8418e93a0c6c9f75afb5ab51c7af8",
       "title": "How many double zeros fit in nine points?"
+    },
+    {
+      "path": "leads/folded.md",
+      "role": "question",
+      "media_type": "text/markdown",
+      "content": "sha256:0aa558a275af34a5b5c4b5d16f38484decbfd17c892a51c522cf4ce12e5b9d81",
+      "title": "Which seeds lose rank?"
     },
     {
       "path": "leads/integer-budget.md",
@@ -280,7 +294,7 @@
       "path": "methods.md",
       "role": "guide",
       "media_type": "text/markdown",
-      "content": "sha256:35715986ba3cf3567bee34573f37b8040885e8866d9ea3d96f8ac62cdc2f381c",
+      "content": "sha256:8386306caa95f83ba7c7ede66a2b415346754e717f1103771004667a13ac2a35",
       "title": "How this edition was checked"
     },
     {
@@ -317,6 +331,13 @@
       "media_type": "text/markdown",
       "content": "sha256:883dea167ed55d11291c31f4d63720c1e3c85d594ff83e52837560f9d5764d6e",
       "title": "Proximity Gaps for Reed-Solomon Codes"
+    },
+    {
+      "path": "papers/BD10.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:6980100a49b8e4f458b426f5365c46e0ed0afa0d6b67de4818727eeeeeda6069",
+      "title": "Wronskians and Linear Independence"
     },
     {
       "path": "papers/BKS18.md",
@@ -375,6 +396,13 @@
       "title": "Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs"
     },
     {
+      "path": "papers/FG15.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:3ed04276c9483bf405436dce679b042f1684f74c310f1f2fc70629e046a68c49",
+      "title": "Dimension Expanders via Rank Condensers"
+    },
+    {
       "path": "papers/GG25.md",
       "role": "source-note",
       "media_type": "text/markdown",
@@ -387,6 +415,13 @@
       "media_type": "text/markdown",
       "content": "sha256:0a17c04d07704ecae511c93f0d1395edf81e369ad6a4288e4bfecf7572ff8f68",
       "title": "List Decoding Tensor Products and Interleaved Codes"
+    },
+    {
+      "path": "papers/GK16.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:f82c089849626d3fac5458568f89fa7b7934524323536a2d936c8755f1e0f31f",
+      "title": "Explicit subspace designs"
     },
     {
       "path": "papers/GKL24.md",
@@ -483,7 +518,7 @@
       "path": "papers/README.md",
       "role": "index",
       "media_type": "text/markdown",
-      "content": "sha256:a5867171a4e952bc716b6e0113d907e68c9386e3a47a289de7b7c32609407357",
+      "content": "sha256:8153a8f0ccc0961faf1e71b5b02b7738691c1052bf4be6e9bdbc5fd61483e909",
       "title": "Annotated bibliography"
     },
     {
@@ -532,7 +567,7 @@
       "path": "results.md",
       "role": "guide",
       "media_type": "text/markdown",
-      "content": "sha256:69754471337380d55e4463711af01a8d69332e5b5e859e02ed25aa66eee4d515",
+      "content": "sha256:0707f4fbfcf4ee7daa493f147b1a61882298d90b9f23577533dd5ed0657adc12",
       "title": "Accepted lower-track records"
     },
     {
@@ -567,7 +602,7 @@
       "path": "submissions/3e5312a2.md",
       "role": "submission-note",
       "media_type": "text/markdown",
-      "content": "sha256:f0e837a1be8e7e11226c7aa73350de7d8ce8b4b682b02222f0ed8fc1c976291e",
+      "content": "sha256:50dc89e17305d78ddd4370b438b418ae605a67147d230548bb74a7781a6c2a01",
       "title": "Interpolation by local contact blocks"
     },
     {
@@ -630,7 +665,7 @@
       "path": "submissions/78870eea.md",
       "role": "submission-note",
       "media_type": "text/markdown",
-      "content": "sha256:5ff38f0301aab7beb6329b6cfb0acc14c40485f6dec2ca6854147b75570ecf8f",
+      "content": "sha256:2ab6a42fa7315cee5353bcff52147ea005b58031323c21e227f55c28fbe56b20",
       "title": "Hasse derivatives and intersection length"
     },
     {
@@ -686,7 +721,7 @@
       "path": "submissions/c749f0dd.md",
       "role": "submission-note",
       "media_type": "text/markdown",
-      "content": "sha256:a34ce7c9dc525c13ff364769b21ae9cf397f5ac9f83f1c37598a5f204a057ad2",
+      "content": "sha256:7fe58ff2996ae80fa302ed7f04e63da47167858cf9f1732b3ef19fd464e5ed23",
       "title": "One four-jet source and a mixed-volume estimate"
     },
     {

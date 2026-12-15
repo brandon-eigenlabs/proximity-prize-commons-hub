@@ -40,7 +40,8 @@ Try to identify the largest loss in the rank inequality at the first failing hei
 
 - [Charge attainable degrees together](../leads/degree-support.md)
 - [What does a change of coordinates cost?](../leads/shift.md)
+- [Which seeds lose rank?](../leads/folded.md)
 
 ## Related concepts
 
-[Multiplicity and common factors](multiplicity.md) · [Covering the overhead intervals](heights.md) · [Projection, slopes and seed degrees](geometry.md) · [Bounding the doubled list](lists.md) · [Footprints and high-order zeros](footprint.md) · [Polynomial translation in interpolation](shift.md) · [Mixed volume and coordinate boundaries](mixed.md)
+[Multiplicity and common factors](multiplicity.md) · [Covering the overhead intervals](heights.md) · [Projection, slopes and seed degrees](geometry.md) · [Bounding the doubled list](lists.md) · [Footprints and high-order zeros](footprint.md) · [Polynomial translation in interpolation](shift.md) · [Mixed volume and coordinate boundaries](mixed.md) · [Which way does a rank bound go?](rank.md)

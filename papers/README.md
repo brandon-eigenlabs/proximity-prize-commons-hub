@@ -41,6 +41,14 @@ Start with the protected [Lean target](benchmark.md) and the [reduction](ABF26.m
 | [Cho26](Cho26.md) | 2026 | Shortening Bounds for Reed-Solomon MCA<br/>Przemek Chojecki | The sparse-versus-far split suggests supporting separate exceptional-set bounds before taking the larger one. |
 | [Jer26](Jer26.md) | 2026 | Algorithmic List Decoding at Capacity and Optimal Proximity Gaps for Reed–Solomon Codes<br/>Fernando Granha Jeronimo | The decomposition motivates tracking regular and singular components separately and controlling fibers of the parameter projection. |
 
+## Rank and derivative tests
+
+| Key | Year | Reference | Use |
+| --- | --- | --- | --- |
+| [BD10](BD10.md) | 2010 | Wronskians and Linear Independence<br/>Alin Bostan, Philippe Dumas | A determinant built from derivatives can vanish even when the columns are independent over the base field. The example on page 2 is a short test for this failure. |
+| [GK16](GK16.md) | 2016 | Explicit subspace designs<br/>Venkatesan Guruswami, Swastik Kopparty | Evaluating at a progression of multiples of the variable gives a determinant test that can work when ordinary derivatives fail. |
+| [FG15](FG15.md) | 2015 | Dimension Expanders via Rank Condensers<br/>Michael A. Forbes, Venkatesan Guruswami | The degree of a determinant limits how many nonzero seeds lose rank. Extra output rows can improve the estimate when the evaluation windows are spaced appropriately. |
+
 ## Sparse intersections and mixed volume
 
 | Key | Year | Reference | Use |

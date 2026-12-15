@@ -42,4 +42,4 @@ At each layer check the residual coefficient box, the drop in local order and th
 
 ## Related concepts
 
-[Interpolation and local rank](interpolation.md) · [Projection, slopes and seed degrees](geometry.md) · [Covering the overhead intervals](heights.md) · [Footprints and high-order zeros](footprint.md) · [Polynomial translation in interpolation](shift.md)
+[Interpolation and local rank](interpolation.md) · [Projection, slopes and seed degrees](geometry.md) · [Covering the overhead intervals](heights.md) · [Footprints and high-order zeros](footprint.md) · [Polynomial translation in interpolation](shift.md) · [Which way does a rank bound go?](rank.md)

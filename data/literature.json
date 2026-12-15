@@ -1451,6 +1451,151 @@
       "checked_version": "arXiv:0709.3306v2",
       "pdf_sha256": "d7f4618d353f15131ae91a1f31be447173ea5aaded9c7a1ef34154090bd135d1",
       "version_note": "Bibliographic details refer to the published article. Numbering and PDF page links follow the archived text consulted."
+    },
+    {
+      "id": "BD10",
+      "title": "Wronskians and Linear Independence",
+      "authors": [
+        "Alin Bostan",
+        "Philippe Dumas"
+      ],
+      "venue": "The American Mathematical Monthly 117(8), 722–727",
+      "year": 2010,
+      "urls": [
+        "https://doi.org/10.4169/000298910X515785",
+        "https://arxiv.org/abs/1301.6598",
+        "https://arxiv.org/pdf/1301.6598"
+      ],
+      "identifiers": {
+        "doi": "10.4169/000298910X515785",
+        "arxiv": "1301.6598"
+      },
+      "concepts": [
+        "Wronskian",
+        "formal power series",
+        "Vandermonde determinant",
+        "characteristic"
+      ],
+      "status": "Journal article",
+      "citations": [
+        {
+          "location": "Theorem 2",
+          "summary": "The criterion is stated for formal power series and rational functions in characteristic zero.",
+          "url": "https://arxiv.org/pdf/1301.6598#page=2"
+        },
+        {
+          "location": "Positive characteristic after Theorem 2",
+          "summary": "The pair 1 and Xᵖ explains why the field of constants matters.",
+          "url": "https://arxiv.org/pdf/1301.6598#page=2"
+        },
+        {
+          "location": "Lemma 1",
+          "summary": "For monomials the determinant factors through a Vandermonde product of the exponents. Distinct integer exponents can coincide in the field.",
+          "url": "https://arxiv.org/pdf/1301.6598#page=2"
+        }
+      ],
+      "relevance": "A determinant built from derivatives can vanish even when the columns are independent over the base field. The example on page 2 is a short test for this failure.",
+      "limits": "The formal power series criterion in Theorem 2 assumes characteristic zero. For rational functions in characteristic p, every function of Xᵖ is constant for ordinary differentiation.",
+      "lead": "Compute the first two derivative rows of 1 and Xᵖ. Which coefficient of the translated polynomial (X + T)ᵖ detects the missing direction?",
+      "checked_version": "arXiv:1301.6598v1",
+      "pdf_sha256": "186e02a1292740242fdbbc20b22f226989eba3043096edb1759b4c4398d96bc7",
+      "version_note": "Bibliographic details refer to the published article. Numbering and PDF page links follow the archived text consulted."
+    },
+    {
+      "id": "GK16",
+      "title": "Explicit subspace designs",
+      "authors": [
+        "Venkatesan Guruswami",
+        "Swastik Kopparty"
+      ],
+      "venue": "Combinatorica 36(2), 161–185",
+      "year": 2016,
+      "urls": [
+        "https://doi.org/10.1007/s00493-014-3169-1",
+        "https://www.math.utoronto.ca/swastik/subspace-designs.pdf"
+      ],
+      "identifiers": {
+        "doi": "10.1007/s00493-014-3169-1"
+      },
+      "concepts": [
+        "Wronskian",
+        "subspace design",
+        "rank",
+        "finite fields"
+      ],
+      "status": "Journal article",
+      "citations": [
+        {
+          "location": "Lemma 10",
+          "summary": "The ordinary derivative version uses polynomials of degree below m with m below the field characteristic.",
+          "url": "https://www.math.utoronto.ca/swastik/subspace-designs.pdf#page=7"
+        },
+        {
+          "location": "Lemma 12",
+          "summary": "For the folded test, m is below the size of the finite field and the multiplier generates its multiplicative group.",
+          "url": "https://www.math.utoronto.ca/swastik/subspace-designs.pdf#page=8"
+        },
+        {
+          "location": "Appendix A",
+          "summary": "The proof of the folded criterion uses the effect of multiplicative shifts on polynomial coefficients.",
+          "url": "https://www.math.utoronto.ca/swastik/subspace-designs.pdf#page=18"
+        }
+      ],
+      "relevance": "Evaluating at a progression of multiples of the variable gives a determinant test that can work when ordinary derivatives fail.",
+      "limits": "The two criteria have different size hypotheses. Keep the polynomials formal. Even when the determinant polynomial is nonzero, a selected scalar can be a root.",
+      "lead": "Use two rows at X and γX. Try the same columns first with a generator of the multiplicative group and then with a multiplier of order two.",
+      "checked_version": "March 2013 author manuscript",
+      "pdf_sha256": "86df20e46f421f3d5a3c55c915e3713858cf3988b6a021b83b27533a01d49a5c",
+      "version_note": "Bibliographic details refer to the published article. Numbering and PDF page links follow the archived text consulted."
+    },
+    {
+      "id": "FG15",
+      "title": "Dimension Expanders via Rank Condensers",
+      "authors": [
+        "Michael A. Forbes",
+        "Venkatesan Guruswami"
+      ],
+      "venue": "APPROX/RANDOM 2015, LIPIcs 40, 800–814",
+      "year": 2015,
+      "urls": [
+        "https://doi.org/10.4230/LIPIcs.APPROX-RANDOM.2015.800",
+        "https://arxiv.org/abs/1411.7455",
+        "https://arxiv.org/pdf/1411.7455"
+      ],
+      "identifiers": {
+        "doi": "10.4230/LIPIcs.APPROX-RANDOM.2015.800",
+        "arxiv": "1411.7455"
+      },
+      "concepts": [
+        "rank condenser",
+        "Wronskian",
+        "specialization",
+        "subspace design"
+      ],
+      "status": "Conference paper",
+      "citations": [
+        {
+          "location": "Construction 2.7",
+          "summary": "The linear map evaluates polynomials at successive multiples of a seed, with a multiplier of large multiplicative order.",
+          "url": "https://arxiv.org/pdf/1411.7455#page=7"
+        },
+        {
+          "location": "Proposition 6.2 and Corollary 6.3",
+          "summary": "After removing the power of the variable, the determinant has degree at most r(n − r). For r rows this bounds the number of exceptional nonzero seeds.",
+          "url": "https://arxiv.org/pdf/1411.7455#page=14"
+        },
+        {
+          "location": "Theorem 2.8 and Corollary 6.4",
+          "summary": "Multiplicity controls the total deficiency. For the stated finite-field construction with t rows the loss bound is r(n − r)/(t − r + 1).",
+          "url": "https://arxiv.org/pdf/1411.7455#page=15"
+        }
+      ],
+      "relevance": "The degree of a determinant limits how many nonzero seeds lose rank. Extra output rows can improve the estimate when the evaluation windows are spaced appropriately.",
+      "limits": "These bounds control the rank lost by a given full-rank input. To save interpolation conditions, identify the original linear map and prove a bound on its image dimension or exhibit a kernel.",
+      "lead": "For two columns with coefficients in three rows, compare the count of exceptional nonzero seeds with the upper bound 2(3 − 2). Count lost dimensions as well as bad seeds.",
+      "checked_version": "arXiv:1411.7455v1",
+      "pdf_sha256": "210a98c2c07b3b996bcf60907dabda2c6e8f2a82406b765df178eb1a4b025e94",
+      "version_note": "Bibliographic details refer to the published article. Numbering and PDF page links follow the archived text consulted."
     }
   ],
   "leads": [
@@ -1545,6 +1690,17 @@
       ],
       "summary": "Multiplication by a monomial leaves the zero set unchanged where every coordinate is invertible. An affine count may change. Find the lost point and work out exactly which assumption removed it.",
       "next_step": "Over the field of seven elements take f = X²Y − 1 and g = XY² − 1. Compare the systems (f, g) and (Xf, Yg), first with both coordinates nonzero and then on the entire plane."
+    },
+    {
+      "id": "folded",
+      "status": "Worked calculation and transfer question",
+      "sources": [
+        "BD10",
+        "GK16",
+        "FG15"
+      ],
+      "summary": "A folded determinant can show independence over a rational function field. The interpolation proof needs a count of conditions across all nodes. Find where the direction of the inequality changes.",
+      "next_step": "Work over the field of seven elements. Evaluate 1 and X² + 2X at α, 3α and 9α. Which nonzero seeds lose rank with two rows? Does the third row recover it?"
     }
   ]
 }

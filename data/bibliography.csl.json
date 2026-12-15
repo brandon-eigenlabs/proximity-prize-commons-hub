@@ -911,5 +911,93 @@
     "archive": "arXiv",
     "archive_location": "0709.3306",
     "type": "article-journal"
+  },
+  {
+    "id": "BD10",
+    "title": "Wronskians and Linear Independence",
+    "author": [
+      {
+        "given": "Alin",
+        "family": "Bostan"
+      },
+      {
+        "given": "Philippe",
+        "family": "Dumas"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.4169/000298910X515785",
+    "container-title": "The American Mathematical Monthly",
+    "volume": "117",
+    "issue": "8",
+    "page": "722-727",
+    "DOI": "10.4169/000298910X515785",
+    "archive": "arXiv",
+    "archive_location": "1301.6598",
+    "type": "article-journal"
+  },
+  {
+    "id": "GK16",
+    "title": "Explicit subspace designs",
+    "author": [
+      {
+        "given": "Venkatesan",
+        "family": "Guruswami"
+      },
+      {
+        "given": "Swastik",
+        "family": "Kopparty"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1007/s00493-014-3169-1",
+    "container-title": "Combinatorica",
+    "volume": "36",
+    "issue": "2",
+    "page": "161-185",
+    "DOI": "10.1007/s00493-014-3169-1",
+    "type": "article-journal"
+  },
+  {
+    "id": "FG15",
+    "title": "Dimension Expanders via Rank Condensers",
+    "author": [
+      {
+        "given": "Michael A.",
+        "family": "Forbes"
+      },
+      {
+        "given": "Venkatesan",
+        "family": "Guruswami"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.4230/LIPIcs.APPROX-RANDOM.2015.800",
+    "volume": "40",
+    "page": "800-814",
+    "collection-title": "Leibniz International Proceedings in Informatics",
+    "container-title": "APPROX/RANDOM 2015",
+    "DOI": "10.4230/LIPIcs.APPROX-RANDOM.2015.800",
+    "archive": "arXiv",
+    "archive_location": "1411.7455",
+    "type": "paper-conference"
   }
 ]

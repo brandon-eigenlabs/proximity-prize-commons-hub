@@ -2,7 +2,7 @@
 
 A reading guide to the **KoalaBear lower track**. Follow a proof from the protocol statement to a specific Lean line, compare the published radii or find a research question with a concrete first test.
 
-**v0.5.0** · Snapshot at 2026-12-15 11:47 UTC · 29 papers · 4 primary references · 18 concepts · 26 proof notes · 124 accepted records
+**v0.6.0** · Snapshot at 2026-12-15 12:38 UTC · 32 papers · 4 primary references · 19 concepts · 26 proof notes · 124 accepted records
 
 The highest accepted result in this snapshot is **69.80 bits** at `305/969`, with **179,633 agreements**. [Open the source](https://github.com/proximity-prize/proximity-prize/tree/abfd53ebf9d686e3ec83832a383f3244ceb4244a/ProximityPrize/SubmissionLower) · [Check the live leaderboard](https://better.codes/)
 
@@ -18,6 +18,8 @@ The highest accepted result in this snapshot is **69.80 bits** at `305/969`, wit
 | Inspect the evidence | [Accepted results](results.md) · [arithmetic and sources](methods.md) · [all concepts](concepts/README.md) · [research questions](leads/README.md) |
 
 ## In this edition
+
+[Which seeds lose rank?](leads/folded.md) counts every two-dimensional subspace of the quadratics over the field of seven elements. With two evaluations, 15 of the 57 planes lose a dimension at two seeds. With three evaluations, all 57 keep their rank. The [rank guide](concepts/rank.md) connects the example to [GordoAR’s interpolation proof](submissions/3e5312a2.md).
 
 The [mixed-volume example](leads/boundary.md) counts three solutions on the torus and a fourth on the coordinate axes. Compare it with [tianhanz’s four-jet proof](submissions/c749f0dd.md) to see where the domain and the assignment of labels matter.
 
@@ -35,6 +37,6 @@ The exact fraction matters. Moving anywhere inside the 179,643-agreement cell st
 
 [BibTeX](data/bibliography.bib) · [CSL-JSON](data/bibliography.csl.json) · [Reading notes](data/literature.json) · [Proof notes](data/submissions.json) · [Results CSV](data/accepted.csv) · [JSON-LD graph](data/graph.jsonld)
 
-[Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.5.0) · [Research Commons repository](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub) · [Report a correction](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new)
+[Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.6.0) · [Research Commons repository](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub) · [Report a correction](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new)
 
 This independent reading guide uses AI-assisted curation. It carries no endorsement from the competition or the authors of the linked works. Cite the original proofs and papers for their results.
