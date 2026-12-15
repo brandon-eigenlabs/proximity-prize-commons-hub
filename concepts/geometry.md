@@ -45,7 +45,8 @@ Compare bounds computed on the full projection with the sum after splitting. Acc
 ## Research questions
 
 - [Charge attainable degrees together](../leads/degree-support.md)
+- [How many double zeros fit in nine points?](../leads/fibre-count.md)
 
 ## Related concepts
 
-[Multiplicity and common factors](multiplicity.md) · [Covering the overhead intervals](heights.md) · [Interpolation and local rank](interpolation.md)
+[Multiplicity and common factors](multiplicity.md) · [Covering the overhead intervals](heights.md) · [Interpolation and local rank](interpolation.md) · [Footprints and high-order zeros](footprint.md)

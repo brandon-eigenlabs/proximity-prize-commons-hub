@@ -18,6 +18,7 @@ Try to identify the largest loss in the rank inequality at the first failing hei
 - [DKT26](../papers/DKT26.md) · Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs
 - [Jer26](../papers/Jer26.md) · Algorithmic List Decoding at Capacity and Optimal Proximity Gaps for Reed–Solomon Codes
 - [BCIKS20](../papers/BCIKS20.md) · Proximity Gaps for Reed-Solomon Codes
+- [GT17](../papers/GT17.md) · More results on the number of zeros of multiplicity at least r
 
 ## Competition examples
 
@@ -40,4 +41,4 @@ Try to identify the largest loss in the rank inequality at the first failing hei
 
 ## Related concepts
 
-[Multiplicity and common factors](multiplicity.md) · [Covering the overhead intervals](heights.md) · [Projection, slopes and seed degrees](geometry.md) · [Bounding the doubled list](lists.md)
+[Multiplicity and common factors](multiplicity.md) · [Covering the overhead intervals](heights.md) · [Projection, slopes and seed degrees](geometry.md) · [Bounding the doubled list](lists.md) · [Footprints and high-order zeros](footprint.md)

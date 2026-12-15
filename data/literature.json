@@ -1067,6 +1067,199 @@
       "limits": "The lower track samples one scalar and requires the same witnessing set. Neither the second challenge nor the one-coordinate loss is available there.",
       "pdf_sha256": "67d1ee2caf6dbd8080e65ad095c7602ae55830e1a861ccdc50e7c83e29ed3a1b",
       "lead": "Look for elimination or incidence steps that survive specialization to one seed, and reprove them for that specialization."
+    },
+    {
+      "id": "DG25-IRS",
+      "title": "Proximity Gaps in Interleaved Codes",
+      "authors": [
+        "Benjamin E. Diamond",
+        "Angus Gruen"
+      ],
+      "venue": "IACR Communications in Cryptology 1(4)",
+      "year": 2025,
+      "urls": [
+        "https://doi.org/10.62056/a0ljbkrz",
+        "https://eprint.iacr.org/2024/1351",
+        "https://opencryptology.org/2024/1351/versions/20260428T172000Z.pdf"
+      ],
+      "identifiers": {
+        "doi": "10.62056/a0ljbkrz",
+        "eprint": "2024/1351"
+      },
+      "concepts": [
+        "affine lines",
+        "interleaving",
+        "unique decoding",
+        "false witnesses"
+      ],
+      "status": "Journal article",
+      "citations": [
+        {
+          "location": "Definition 2.1",
+          "summary": "A false witness is a line parameter giving a close combination when the two input words lack a common agreement set. The error probability is normalized by field size.",
+          "url": "https://opencryptology.org/2024/1351/versions/20260428T172000Z.pdf#page=5"
+        },
+        {
+          "location": "Theorem 3.1",
+          "summary": "Interleaving preserves the affine-line bound at integer radius e within half the minimum distance rounded down from (d−1)/2, provided the false-witness count is at least e+1.",
+          "url": "https://opencryptology.org/2024/1351/versions/20260428T172000Z.pdf#page=6"
+        },
+        {
+          "location": "Corollary 3.7",
+          "summary": "The Reed–Solomon tensor statement inherits the unique-decoding restriction and uses the block length as its count parameter.",
+          "url": "https://opencryptology.org/2024/1351/versions/20260428T172000Z.pdf#page=9"
+        }
+      ],
+      "relevance": "Gives a clean line-to-interleaving transfer and makes its decoding-radius hypothesis explicit.",
+      "limits": "The fixed [262144, 131072] Reed–Solomon code has distance 131073. Theorem 3.1 stops at 65536 errors. A 69.80-bit claim has to tolerate at least 82511 errors, so this theorem alone cannot justify the target transfer.",
+      "lead": "Trace where uniqueness forces row decoders to match. For larger radii, try to replace just that step with control of the number of competing rows.",
+      "checked_version": "20260428T172000Z",
+      "pdf_sha256": "1ccca8e1268d60a01737a5ceec038a8e6010a8cf07ed41cd57c51196abfe30ee",
+      "version_note": "Bibliographic details refer to the published article. Numbering and PDF page links follow the archived text consulted."
+    },
+    {
+      "id": "DKSS13",
+      "title": "Extensions to the Method of Multiplicities, with Applications to Kakeya Sets and Mergers",
+      "authors": [
+        "Zeev Dvir",
+        "Swastik Kopparty",
+        "Shubhangi Saraf",
+        "Madhu Sudan"
+      ],
+      "venue": "SIAM Journal on Computing 42(6), 2305–2328",
+      "year": 2013,
+      "urls": [
+        "https://doi.org/10.1137/100783704",
+        "https://arxiv.org/abs/0901.2529",
+        "https://arxiv.org/pdf/0901.2529"
+      ],
+      "identifiers": {
+        "doi": "10.1137/100783704",
+        "arxiv": "0901.2529"
+      },
+      "concepts": [
+        "Hasse derivatives",
+        "multiplicity",
+        "restriction to curves",
+        "polynomial method"
+      ],
+      "status": "Journal article",
+      "citations": [
+        {
+          "location": "Lemma 5",
+          "summary": "Differentiating in the Hasse sense decreases a known multiplicity lower bound by at most the total derivative order.",
+          "url": "https://arxiv.org/pdf/0901.2529#page=8"
+        },
+        {
+          "location": "Proposition 6 and Corollary 7",
+          "summary": "Composition transports multiplicity with a factor from the local vanishing of the inner map. The next page specializes to a line.",
+          "url": "https://arxiv.org/pdf/0901.2529#page=8"
+        },
+        {
+          "location": "Lemma 8",
+          "summary": "On a product of n copies of a finite set, total multiplicity is at most the total degree times the set size to the power n−1.",
+          "url": "https://arxiv.org/pdf/0901.2529#page=9"
+        }
+      ],
+      "relevance": "Separates contact lost to differentiation from contact retained on a parametrized curve.",
+      "limits": "The grid sum assumes a nonzero polynomial. After restricting to a curve, a polynomial may vanish identically. In that case the univariate root count gives no useful bound.",
+      "lead": "For a proposed cut, record the derivative order, order of the parametrization at the point and degree after substitution. Check nonvanishing independently.",
+      "checked_version": "0901.2529v2",
+      "pdf_sha256": "ab1f8fe04a64eec182b64ebdfa2c451eb2838a02787c31b4633b9e8fc7ad33fc",
+      "version_note": "Bibliographic details refer to the published article. Numbering and PDF page links follow the archived text consulted."
+    },
+    {
+      "id": "GT17",
+      "title": "More results on the number of zeros of multiplicity at least r",
+      "authors": [
+        "Olav Geil",
+        "Casper Thomsen"
+      ],
+      "venue": "Discrete Mathematics 340(5), 1028–1038",
+      "year": 2017,
+      "urls": [
+        "https://doi.org/10.1016/j.disc.2017.01.004",
+        "https://arxiv.org/abs/1410.7084",
+        "https://arxiv.org/pdf/1410.7084"
+      ],
+      "identifiers": {
+        "doi": "10.1016/j.disc.2017.01.004",
+        "arxiv": "1410.7084"
+      },
+      "concepts": [
+        "leading monomial",
+        "lexicographic order",
+        "high-multiplicity zeros",
+        "grids"
+      ],
+      "status": "Journal article",
+      "citations": [
+        {
+          "location": "Theorem 4 and Corollary 5",
+          "summary": "The lexicographic leading exponents give an upper bound on total multiplicity with a separate weight for each coordinate. Dividing by the requested order bounds the number of high-contact points.",
+          "url": "https://arxiv.org/pdf/1410.7084#page=3"
+        },
+        {
+          "location": "Theorem 9",
+          "summary": "A recursive bound for the number of points of order at least r improves or matches the single sum estimate, and never exceeds the grid size.",
+          "url": "https://arxiv.org/pdf/1410.7084#page=5"
+        }
+      ],
+      "relevance": "Counts the points actually reaching a multiplicity threshold by assigning the leading coefficient’s degree across fibres.",
+      "limits": "The recursion uses a Cartesian product and a particular lexicographic order. A graphed set of exceptional slopes may have very unequal fibre sizes. The additional closed forms impose further hypotheses.",
+      "lead": "Start on a 3 × 3 grid with leading monomial x²y² and threshold two. Compare the single sum estimate with a row-by-row allocation of leading-coefficient zeros.",
+      "checked_version": "1410.7084v2",
+      "pdf_sha256": "07d6270b881e9f3293373eae0146431243ad54fa46f4173324881240ec35242d",
+      "version_note": "Bibliographic details refer to the published article. Numbering and PDF page links follow the archived text consulted."
+    },
+    {
+      "id": "GMP19",
+      "title": "Bounding the Number of Common Zeros of Multivariate Polynomials and Their Consecutive Derivatives",
+      "authors": [
+        "Olav Geil",
+        "Umberto Martínez-Peñas"
+      ],
+      "venue": "Combinatorics, Probability and Computing 28(2), 253–279",
+      "year": 2019,
+      "urls": [
+        "https://doi.org/10.1017/S0963548318000342",
+        "https://arxiv.org/abs/1707.01354",
+        "https://arxiv.org/pdf/1707.01354"
+      ],
+      "identifiers": {
+        "doi": "10.1017/S0963548318000342",
+        "arxiv": "1707.01354"
+      },
+      "concepts": [
+        "footprint bound",
+        "downward-closed sets",
+        "Hasse derivatives",
+        "Hermite interpolation"
+      ],
+      "status": "Journal article",
+      "citations": [
+        {
+          "location": "Theorem 1",
+          "summary": "The number of common grid zeros satisfying all selected derivative conditions, multiplied by the size of the derivative set, is bounded by the footprint of an enlarged ideal.",
+          "url": "https://arxiv.org/pdf/1707.01354#page=5"
+        },
+        {
+          "location": "Corollaries 2 to 4",
+          "summary": "Total-order, coordinatewise and weighted multiplicity constraints fit the same framework.",
+          "url": "https://arxiv.org/pdf/1707.01354#page=7"
+        },
+        {
+          "location": "Theorem 3",
+          "summary": "A leading monomial in the allowed region guarantees a nonvanishing selected derivative somewhere on the grid.",
+          "url": "https://arxiv.org/pdf/1707.01354#page=12"
+        }
+      ],
+      "relevance": "Translates a finite set of derivative constraints on a grid into a count of monomials outside a leading ideal.",
+      "limits": "The derivative orders must form a finite decreasing set. Arbitrary sparse samples or a support that changes by point require an additional reduction.",
+      "lead": "Write down the lower set of derivative orders. List the leading monomials of the grid constraints and of each valid extra relation. Count the union of excluded multiples only once.",
+      "checked_version": "1707.01354v1",
+      "pdf_sha256": "f77f1781f710119add4e737e4399919908dadb517e7b100a8a186e7b91401a3e",
+      "version_note": "Bibliographic details refer to the published article. Numbering and PDF page links follow the archived text consulted."
     }
   ],
   "leads": [
@@ -1129,6 +1322,17 @@
       ],
       "summary": "Random-domain guarantees, varying-prime counterexamples, changes in challenge distribution and implications for general codes answer different questions.",
       "next_step": "Before using a source, fix the evaluation domain, challenge field, dimensional convention, agreement-set quantifiers and direction of the desired estimate."
+    },
+    {
+      "id": "fibre-count",
+      "status": "Worked control and research question",
+      "sources": [
+        "GT17",
+        "GMP19",
+        "DKSS13"
+      ],
+      "summary": "A total multiplicity bound counts contact wherever it occurs. If only points above a threshold matter, a row with one very high contact can absorb a large part of the total. Track which rows can contain many qualifying points.",
+      "next_step": "On the grid {0, 1, 2}² over the field with five elements, bound the number of double zeros of a polynomial with lexicographic leading monomial x²y², with x first. Can six points qualify?"
     }
   ]
 }

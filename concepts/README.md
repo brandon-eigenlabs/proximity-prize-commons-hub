@@ -29,6 +29,7 @@ Pick the question closest to the proof obligation. Each page gives a diagnostic,
 | --- | --- |
 | [Interpolation and local rank](interpolation.md) | How does a surplus of coefficients constrain the list? |
 | [Multiplicity and common factors](multiplicity.md) | When do two equations give independent cuts? |
+| [Footprints and high-order zeros](footprint.md) | Can two polynomials with the same degree give different counts? |
 | [Projection, slopes and seed degrees](geometry.md) | What information can be lost when projecting a surface? |
 | [Covering the overhead intervals](heights.md) | Which endpoint actually controls the proof? |
 | [Shortening and restricted challenges](shortening.md) | Can a small residual case return to a known regime? |

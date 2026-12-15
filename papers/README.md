@@ -21,6 +21,7 @@ Start with the protected [Lean target](benchmark.md) and the [reduction](ABF26.m
 | --- | --- | --- | --- |
 | [ABF26](ABF26.md) | 2026 | Open Problems in List Decoding and Correlated Agreement<br/>Gal Arnon, Dan Boneh, Giacomo Fenzi | The central reference for interpreting the challenge. Lemma 6.10 is the reduction-side certificate used in Lean. |
 | [Jo26-IRS](Jo26-IRS.md) | 2026 | Interleaving Stability for Mutual Correlated Agreement and Curve Decodability<br/>Sunghyeon Jo | Supports applying scalar MCA estimates directly to the benchmark without multiplying the error by eight. |
+| [DG25-IRS](DG25-IRS.md) | 2025 | Proximity Gaps in Interleaved Codes<br/>Benjamin E. Diamond, Angus Gruen | Gives a clean line-to-interleaving transfer and makes its decoding-radius hypothesis explicit. |
 | [GGR11](GGR11.md) | 2011 | List Decoding Tensor Products and Interleaved Codes<br/>Parikshit Gopalan, Venkatesan Guruswami, Prasad Raghavendra | This transfer also applies outside the usual pairwise Johnson proof when an explicit scalar list bound is already known. |
 | [ACFY25](ACFY25.md) | 2025 | WHIR: Reed–Solomon Proximity Testing with Super-Fast Verification<br/>Gal Arnon, Alessandro Chiesa, Giacomo Fenzi, Eylon Yogev | Supplies a paper counterpart of the width-independent list control in ArkLib. Width sixteen is the relevant input. |
 | [BCIKS20](BCIKS20.md) | 2023 | Proximity Gaps for Reed-Solomon Codes<br/>Eli Ben-Sasson, Dan Carmon, Yuval Ishai, Swastik Kopparty, Shubhangi Saraf | Sets the classical affine-line comparison and the interpolation approach for correlated agreement. |
@@ -37,6 +38,14 @@ Start with the protected [Lean target](benchmark.md) and the [reduction](ABF26.m
 | [Jo26-shortening](Jo26-shortening.md) | 2026 | Reed–Solomon Mutual Correlated Agreement Beyond the Johnson Radius<br/>Sunghyeon Jo | Provides a finite comparison bound for residual branches where shortening to the Johnson regime costs very few coordinates. |
 | [Cho26](Cho26.md) | 2026 | Shortening Bounds for Reed-Solomon MCA<br/>Przemek Chojecki | The sparse-versus-far split suggests supporting separate exceptional-set bounds before taking the larger one. |
 | [Jer26](Jer26.md) | 2026 | Algorithmic List Decoding at Capacity and Optimal Proximity Gaps for Reed–Solomon Codes<br/>Fernando Granha Jeronimo | The decomposition motivates tracking regular and singular components separately and controlling fibers of the parameter projection. |
+
+## Grids, multiplicities and footprints
+
+| Key | Year | Reference | Use |
+| --- | --- | --- | --- |
+| [DKSS13](DKSS13.md) | 2013 | Extensions to the Method of Multiplicities, with Applications to Kakeya Sets and Mergers<br/>Zeev Dvir, Swastik Kopparty, Shubhangi Saraf, Madhu Sudan | Separates contact lost to differentiation from contact retained on a parametrized curve. |
+| [GT17](GT17.md) | 2017 | More results on the number of zeros of multiplicity at least r<br/>Olav Geil, Casper Thomsen | Counts the points actually reaching a multiplicity threshold by assigning the leading coefficient’s degree across fibres. |
+| [GMP19](GMP19.md) | 2019 | Bounding the Number of Common Zeros of Multivariate Polynomials and Their Consecutive Derivatives<br/>Olav Geil, Umberto Martínez-Peñas | Translates a finite set of derivative constraints on a grid into a count of monomials outside a leading ideal. |
 
 ## Other codes, generators and domains
 

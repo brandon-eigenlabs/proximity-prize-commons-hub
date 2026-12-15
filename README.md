@@ -2,7 +2,7 @@
 
 A reading guide to the **KoalaBear lower track**. Follow a proof from the protocol statement to a specific Lean line, compare the published radii or find a research question with a concrete first test.
 
-**v0.2.0** · Snapshot at 2026-12-15 09:07 UTC · 21 papers · 4 primary references · 15 concepts · 24 proof notes · 124 accepted records
+**v0.3.0** · Snapshot at 2026-12-15 09:32 UTC · 25 papers · 4 primary references · 16 concepts · 24 proof notes · 124 accepted records
 
 The highest accepted result in this snapshot is **69.80 bits** at `305/969`, with **179,633 agreements**. [Open the source](https://github.com/proximity-prize/proximity-prize/tree/abfd53ebf9d686e3ec83832a383f3244ceb4244a/ProximityPrize/SubmissionLower) · [Check the live leaderboard](https://better.codes/)
 
@@ -13,6 +13,7 @@ The highest accepted result in this snapshot is **69.80 bits** at `305/969`, wit
 | Understand the claim | [What the certificate proves](concepts/contract.md) → [the fixed instance](concepts/profile.md) → [one budget for two errors](concepts/budget.md) |
 | Read an accepted proof | [69.79 worked example](worked.md) → [height intervals](concepts/heights.md) → [proof notes](submissions/README.md) |
 | Find a useful theorem | [Annotated bibliography](papers/README.md) → [interleaving](concepts/interleaving.md) → [scope checks](concepts/scope.md) |
+| Try a small calculation | [Double zeros on a 3 × 3 grid](leads/fibre-count.md) → [footprints](concepts/footprint.md) → [local rank](concepts/interpolation.md) |
 | Explore a better bound | [Centibit thresholds](targets.md) → [joint degrees](leads/degree-support.md) → [why direct shortening is expensive](leads/shortening.md) |
 | Inspect the evidence | [Accepted results](results.md) · [arithmetic and sources](methods.md) · [all concepts](concepts/README.md) · [research questions](leads/README.md) |
 
@@ -26,6 +27,6 @@ The exact fraction matters. Moving anywhere inside the 179,643-agreement cell st
 
 [BibTeX](data/bibliography.bib) · [CSL-JSON](data/bibliography.csl.json) · [Reading notes](data/literature.json) · [Proof notes](data/submissions.json) · [Results CSV](data/accepted.csv) · [JSON-LD graph](data/graph.jsonld)
 
-[Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.2.0) · [Research Commons repository](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub) · [Report a correction](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new)
+[Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.3.0) · [Research Commons repository](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub) · [Report a correction](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new)
 
 This independent reading guide uses AI-assisted curation. It carries no endorsement from the competition or the authors of the linked works. Cite the original proofs and papers for their results.
