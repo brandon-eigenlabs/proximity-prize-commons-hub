@@ -12,9 +12,11 @@ The [69.79 proof](https://github.com/brandon-eigenlabs/proximity-prize-commons-h
 
 ### Current snapshot
 
+The [new three-point calculation](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/leads/shift.md) shows how a change of coordinates can cost one dimension. [Query the graph](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/queries.md) to find proof notes by paper and validation status.
+
 Try the [nine-point example](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/leads/fibre-count.md) to see how counting one row at a time changes a multiplicity estimate from six to five. A short Python check covers every six-point subset.
 
-**[v0.3.0](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.3.0)** · 2026-12-15 09:32 UTC · 29 references · 24 annotated submissions · 124 accepted results
+**[v0.4.0](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.4.0)** · 2026-12-15 10:35 UTC · 31 references · 25 annotated submissions · 124 accepted results
 
 The highest accepted result in this snapshot is [69.80 bits](https://github.com/proximity-prize/proximity-prize/tree/abfd53ebf9d686e3ec83832a383f3244ceb4244a/ProximityPrize/SubmissionLower) at `305/969`. Its promotion status was `queued`. [Live standings](https://better.codes/) and [methods](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/methods.md) explain which dates and statuses to compare. Unaccepted submissions are research leads only.
 
@@ -24,6 +26,7 @@ The highest accepted result in this snapshot is [69.80 bits](https://github.com/
 
 | Store | Wiki | Members | Research Commons edition ID |
 | --- | --- | --- | --- |
+| [v0.4.0](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/v0.4.0) | [Read](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.4.0) | 100 | `2ad6a61cf3e82c33b3d24f8833ce2d1271c4478f07ef2945ab9ee81aa4f8e04d` |
 | [v0.3.0](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/v0.3.0) | [Read](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.3.0) | 94 | `2d9ce3748f8ed12d5eeb5b1111ec2a4c4c75cb95744416bcdd6f99bed6a19079` |
 | [v0.2.0](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/v0.2.0) | [Read](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.2.0) | 88 | `1182be26e81ced3ef5fb946fffea30be516262e2663098adb3699825b720ebe3` |
 | [v0.1.0](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/v0.1.0) | [Read](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.1.0) | 70 | `5c8c42ea227c65512550d1453206a1fc5315a63d49c22b194ca10214f821ddf8` |
@@ -35,31 +38,31 @@ The stable collection ID is `e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934b
 These commands use the [Research Commons CLI](https://github.com/research-common/research-commons/tree/60eab7694d0139f4589a48de874fce1e8c75d974) at version 1.0.0-rc.1. Reading requires no signing key. Run in a fresh directory.
 
 ```sh
-git clone --branch v0.3.0 --single-branch https://github.com/brandon-eigenlabs/proximity-prize-commons-hub.git proximity-prize-commons-hub
+git clone --branch v0.4.0 --single-branch https://github.com/brandon-eigenlabs/proximity-prize-commons-hub.git proximity-prize-commons-hub
 cd proximity-prize-commons-hub
 commons hub check
 commons show e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934bba79bb6d0a8c6
-commons show 2d9ce3748f8ed12d5eeb5b1111ec2a4c4c75cb95744416bcdd6f99bed6a19079
-commons verify 943d295330816fb5391b71374ff238956f174471c629cc2a60b2c0e22da35fa1
-commons verify sha256:081deb7f34e9ead2247173a030da0920f244743a503f463e387678411b1e4c01
+commons show 2ad6a61cf3e82c33b3d24f8833ce2d1271c4478f07ef2945ab9ee81aa4f8e04d
+commons verify d0ed9bdec23dd74a1f31d5a4c3266ddcab6e6fca643b6ddb91ce4ffb46abe262
+commons verify sha256:9e7fa83ea0c530f9e3e843b10a106b2c137521459bb702197e5602f91526f36a
 ```
 
 For example, to check the reading copy against the signed digests, use the commands below from inside the checkout. They read the tagged Git tree and hash each file without executing its contents.
 
 ```sh
-git fetch origin refs/tags/wiki-v0.3.0:refs/tags/wiki-v0.3.0
+git fetch origin refs/tags/wiki-v0.4.0:refs/tags/wiki-v0.4.0
 python3 - <<'PY'
 import hashlib, json, pathlib, subprocess
-inventory = pathlib.Path("blobs/sha256/081deb7f34e9ead2247173a030da0920f244743a503f463e387678411b1e4c01").read_bytes()
+inventory = pathlib.Path("blobs/sha256/9e7fa83ea0c530f9e3e843b10a106b2c137521459bb702197e5602f91526f36a").read_bytes()
 def read(path):
-    return subprocess.check_output(["git", "show", "wiki-v0.3.0:" + path])
+    return subprocess.check_output(["git", "show", "wiki-v0.4.0:" + path])
 if read("inventory.json") != inventory:
     raise SystemExit("Inventory mismatch")
 for item in json.loads(inventory)["files"]:
     digest = "sha256:" + hashlib.sha256(read(item["path"])).hexdigest()
     if digest != item["content"]:
         raise SystemExit(item["path"])
-print("Verified all 94 reading files")
+print("Verified all 100 reading files")
 PY
 ```
 
