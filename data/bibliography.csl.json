@@ -855,5 +855,61 @@
     "archive": "arXiv",
     "archive_location": "1301.6236",
     "type": "article-journal"
+  },
+  {
+    "id": "Roj99",
+    "title": "Toric intersection theory for affine root counting",
+    "author": [
+      {
+        "given": "J. Maurice",
+        "family": "Rojas"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1016/S0022-4049(98)00023-1",
+    "container-title": "Journal of Pure and Applied Algebra",
+    "volume": "136",
+    "issue": "1",
+    "page": "67-100",
+    "DOI": "10.1016/S0022-4049(98)00023-1",
+    "archive": "arXiv",
+    "archive_location": "math/9606215",
+    "type": "article-journal"
+  },
+  {
+    "id": "PS08",
+    "title": "A refinement of the Bernštein–Kušnirenko estimate",
+    "author": [
+      {
+        "given": "Patrice",
+        "family": "Philippon"
+      },
+      {
+        "given": "Martín",
+        "family": "Sombra"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1016/j.aim.2008.03.019",
+    "container-title": "Advances in Mathematics",
+    "volume": "218",
+    "issue": "5",
+    "page": "1370-1418",
+    "DOI": "10.1016/j.aim.2008.03.019",
+    "archive": "arXiv",
+    "archive_location": "0709.3306",
+    "type": "article-journal"
   }
 ]

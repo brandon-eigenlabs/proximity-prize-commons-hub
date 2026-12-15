@@ -700,6 +700,34 @@
     "test": "Check equivalence of the optimized graph predicate before benchmarking. Retain declarations that affect elaboration through attributes even if their names are absent from the final statement."
   },
   {
+    "id": "080a4c38-8d64-4eee-bebb-7e271db33e91",
+    "author": "terrapinelf",
+    "title": "What changed in the 69.81 replay?",
+    "revision": "460e665e2eb1d96f774c9447a3ecc23d9d7b5fed",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/Jet4_Step3Descent.lean",
+      "ProximityPrize/SubmissionLower/Jet4_Subcase2bCase2a.lean"
+    ],
+    "concepts": [
+      "kernel replay",
+      "dependency closure",
+      "height intervals"
+    ],
+    "description": "terrapinelf credits [Mahmoud514’s earlier proof](61206c71.md) for the mathematics. The submitted theorem still uses 283/899, requires 179,623 agreements and splits the first two height ranges at 2,380 and 2,491.\n\nA comparison of the public Git trees found exactly the same 645 Lean paths and two text files under SubmissionLower. Of the 647 blobs, 448 have the same ID, including Solution.lean, radius.txt and score.txt. Every changed file became smaller. The total falls from 46,248,502 to 44,716,106 bytes. The largest decrease, 312,734 bytes, occurs in Jet4_Step3Descent.lean.\n\nThe author describes removing unused theorems and diagnostic commands. The file comparison establishes the size change. Checking which declarations the candidate depends on and how much time a fresh replay saves requires a separate run.",
+    "leads": "Compare the exported dependency closures and the fresh build, replay and comparator times. Use identical toolchains and resource limits, with the same initial cache state. A smaller source tree alone gives no guarantee about wall time.",
+    "status": "validating",
+    "date": "2026-12-15",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/460e665e2eb1d96f774c9447a3ecc23d9d7b5fed/ProximityPrize/SubmissionLower",
+    "claimedCentiBits": 6981,
+    "related": [
+      "61206c71-82cd-45b9-92da-808fe3282bc1",
+      "77f6590e-28a6-480e-b540-bccd544cf54a",
+      "18a870ff-52b7-4710-90d0-b71f040bb425",
+      "582e3790-36db-40df-8926-8dc9a00e9558"
+    ]
+  },
+  {
     "id": "582e3790-36db-40df-8926-8dc9a00e9558",
     "author": "Mahmoud514",
     "title": "Quadratic maxima and scheduling large imports",

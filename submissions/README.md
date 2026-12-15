@@ -31,6 +31,7 @@ Start with the [69.79 proof](be03bbed.md), or use the [worked example](../worked
 | 2026-12-15 | RKursatV | 69.82 | [Frontier comparisons and early termination](c76a4242.md) |
 | 2026-12-15 | gunjoh001 | 69.83 | [Two restrictions on exceptional factors](6cba90ab.md) |
 | 2026-12-15 | Mahmoud514 | 69.82 | [Quadratic maxima and scheduling large imports](582e3790.md) |
+| 2026-12-15 | terrapinelf | 69.81 | [What changed in the 69.81 replay?](080a4c38.md) |
 
 ## Failed submissions
 

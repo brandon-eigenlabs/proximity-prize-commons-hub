@@ -48,7 +48,8 @@ Compare bounds computed on the full projection with the sum after splitting. Acc
 - [Charge attainable degrees together](../leads/degree-support.md)
 - [How many double zeros fit in nine points?](../leads/fibre-count.md)
 - [What does a change of coordinates cost?](../leads/shift.md)
+- [When is a torus count enough?](../leads/boundary.md)
 
 ## Related concepts
 
-[Multiplicity and common factors](multiplicity.md) · [Covering the overhead intervals](heights.md) · [Interpolation and local rank](interpolation.md) · [Footprints and high-order zeros](footprint.md) · [Polynomial translation in interpolation](shift.md)
+[Multiplicity and common factors](multiplicity.md) · [Covering the overhead intervals](heights.md) · [Interpolation and local rank](interpolation.md) · [Footprints and high-order zeros](footprint.md) · [Polynomial translation in interpolation](shift.md) · [Mixed volume and coordinate boundaries](mixed.md)

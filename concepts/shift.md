@@ -31,4 +31,4 @@ Expand two successive powers of Z + R. Check the largest possible X exponent in 
 
 ## Related concepts
 
-[Multiplicity and common factors](multiplicity.md) · [Interpolation and local rank](interpolation.md) · [Projection, slopes and seed degrees](geometry.md)
+[Multiplicity and common factors](multiplicity.md) · [Interpolation and local rank](interpolation.md) · [Projection, slopes and seed degrees](geometry.md) · [Mixed volume and coordinate boundaries](mixed.md)

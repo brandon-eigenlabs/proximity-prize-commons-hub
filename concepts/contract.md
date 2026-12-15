@@ -27,6 +27,7 @@ Open the target at ProtocolClaim. When comparing two results, write down which o
 ## Competition examples
 
 - [Extending the transition with a fixed low-height endpoint](../submissions/be03bbed.md) · Meganpark980320 · 69.79 bits · accepted
+- [What changed in the 69.81 replay?](../submissions/080a4c38.md) · terrapinelf · validating · 69.81 claimed
 
 ## Research questions
 

@@ -41,6 +41,13 @@ Start with the protected [Lean target](benchmark.md) and the [reduction](ABF26.m
 | [Cho26](Cho26.md) | 2026 | Shortening Bounds for Reed-Solomon MCA<br/>Przemek Chojecki | The sparse-versus-far split suggests supporting separate exceptional-set bounds before taking the larger one. |
 | [Jer26](Jer26.md) | 2026 | Algorithmic List Decoding at Capacity and Optimal Proximity Gaps for Reed–Solomon Codes<br/>Fernando Granha Jeronimo | The decomposition motivates tracking regular and singular components separately and controlling fibers of the parameter projection. |
 
+## Sparse intersections and mixed volume
+
+| Key | Year | Reference | Use |
+| --- | --- | --- | --- |
+| [Roj99](Roj99.md) | 1999 | Toric intersection theory for affine root counting<br/>J. Maurice Rojas | A sparse system can have isolated solutions where a coordinate vanishes. Its exponent sets help count roots on the different coordinate strata. |
+| [PS08](PS08.md) | 2008 | A refinement of the Bernštein–Kušnirenko estimate<br/>Patrice Philippon, Martín Sombra | When coefficients depend on one parameter, their vanishing orders can refine a bound obtained from exponent sets alone. |
+
 ## Grids, multiplicities and footprints
 
 | Key | Year | Reference | Use |

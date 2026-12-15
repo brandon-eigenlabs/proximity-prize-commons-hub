@@ -16,7 +16,7 @@ Trace which factor products can simultaneously approach both bounds. For each ad
 
 ## Concepts
 
-[Covering the overhead intervals](../concepts/heights.md) · [Multiplicity and common factors](../concepts/multiplicity.md) · [Interpolation and local rank](../concepts/interpolation.md) · [Projection, slopes and seed degrees](../concepts/geometry.md) · [Polynomial translation in interpolation](../concepts/shift.md)
+[Covering the overhead intervals](../concepts/heights.md) · [Multiplicity and common factors](../concepts/multiplicity.md) · [Interpolation and local rank](../concepts/interpolation.md) · [Projection, slopes and seed degrees](../concepts/geometry.md) · [Polynomial translation in interpolation](../concepts/shift.md) · [Mixed volume and coordinate boundaries](../concepts/mixed.md)
 
 ## Related proofs and attempts
 
@@ -33,12 +33,15 @@ Trace which factor products can simultaneously approach both bounds. For each ad
 - [Jer26](../papers/Jer26.md) · Algorithmic List Decoding at Capacity and Optimal Proximity Gaps for Reed–Solomon Codes
 - [KMV11](../papers/KMV11.md) · The Re-Encoding Transformation in Algebraic List-Decoding of Reed–Solomon Codes
 - [NZ14](../papers/NZ14.md) · Multi-trial Guruswami–Sudan decoding for generalised Reed–Solomon codes
+- [Roj99](../papers/Roj99.md) · Toric intersection theory for affine root counting
+- [PS08](../papers/PS08.md) · A refinement of the Bernštein–Kušnirenko estimate
 
 ## Research questions
 
 - [Charge attainable degrees together](../leads/degree-support.md)
 - [How many double zeros fit in nine points?](../leads/fibre-count.md)
 - [What does a change of coordinates cost?](../leads/shift.md)
+- [When is a torus count enough?](../leads/boundary.md)
 
 ## Read the source
 

@@ -1354,6 +1354,103 @@
       "checked_version": "arXiv:1301.6236v2",
       "pdf_sha256": "632c84183efe8d53bce83b398f63dc426ac40dce97c520226a0d9a0231fa7577",
       "version_note": "Bibliographic details refer to the published article. Numbering and PDF page links follow the archived text consulted."
+    },
+    {
+      "id": "Roj99",
+      "title": "Toric intersection theory for affine root counting",
+      "authors": [
+        "J. Maurice Rojas"
+      ],
+      "venue": "Journal of Pure and Applied Algebra 136(1), 67–100",
+      "year": 1999,
+      "urls": [
+        "https://doi.org/10.1016/S0022-4049(98)00023-1",
+        "https://arxiv.org/abs/math/9606215",
+        "https://arxiv.org/pdf/math/9606215"
+      ],
+      "identifiers": {
+        "doi": "10.1016/S0022-4049(98)00023-1",
+        "arxiv": "math/9606215"
+      },
+      "concepts": [
+        "mixed volume",
+        "Newton polytopes",
+        "coordinate strata",
+        "root counting"
+      ],
+      "status": "Journal article",
+      "citations": [
+        {
+          "location": "Setting and Main Result",
+          "summary": "The coefficient field is algebraically closed and can have positive characteristic. The root count keeps track of the allowed coordinate strata.",
+          "url": "https://arxiv.org/pdf/math/9606215#page=2"
+        },
+        {
+          "location": "Main Theorem 1, Definition 4 and Affine Point Theorem II",
+          "summary": "Coordinate restrictions and conditions on the supports determine when an affine count can be obtained from mixed volumes.",
+          "url": "https://arxiv.org/pdf/math/9606215#page=3"
+        },
+        {
+          "location": "Section 3.1",
+          "summary": "The comparison with degree estimates illustrates how the support of a polynomial system changes the numerical bound.",
+          "url": "https://arxiv.org/pdf/math/9606215#page=5"
+        }
+      ],
+      "relevance": "A sparse system can have isolated solutions where a coordinate vanishes. Its exponent sets help count roots on the different coordinate strata.",
+      "limits": "Read the definitions of nice and cornered before using the affine formula. A torus count can overlook an entire coordinate stratum. The generic number is an upper bound under the stated hypotheses and equality needs a separate argument.",
+      "lead": "Factor out the largest common monomial in each equation. List every coordinate stratum on which that operation might change the zero set. Compute those cases in the original equations.",
+      "checked_version": "arXiv:math/9606215v1",
+      "pdf_sha256": "ea8e362cbd4c66b630da76fb16392ffc2fefc2ba6658592619569c4e5aa7c083",
+      "version_note": "Bibliographic details refer to the published article. Numbering and PDF page links follow the archived text consulted."
+    },
+    {
+      "id": "PS08",
+      "title": "A refinement of the Bernštein–Kušnirenko estimate",
+      "authors": [
+        "Patrice Philippon",
+        "Martín Sombra"
+      ],
+      "venue": "Advances in Mathematics 218(5), 1370–1418",
+      "year": 2008,
+      "urls": [
+        "https://doi.org/10.1016/j.aim.2008.03.019",
+        "https://arxiv.org/abs/0709.3306",
+        "https://arxiv.org/pdf/0709.3306"
+      ],
+      "identifiers": {
+        "doi": "10.1016/j.aim.2008.03.019",
+        "arxiv": "0709.3306"
+      },
+      "concepts": [
+        "mixed volume",
+        "mixed integrals",
+        "valuation",
+        "coefficient divisibility"
+      ],
+      "status": "Journal article",
+      "citations": [
+        {
+          "location": "Introduction",
+          "summary": "The mixed-volume bound applies to isolated roots in a torus over an algebraically closed field.",
+          "url": "https://arxiv.org/pdf/0709.3306#page=1"
+        },
+        {
+          "location": "Roof functions and mixed integrals",
+          "summary": "The valuations of the coefficients define concave functions over the projected Newton polytopes.",
+          "url": "https://arxiv.org/pdf/0709.3306#page=2"
+        },
+        {
+          "location": "Theorem 1.2 and Corollary 1.3",
+          "summary": "A sum of mixed integrals gives an upper bound. A single concave majorant suffices for the stated unmixed estimate.",
+          "url": "https://arxiv.org/pdf/0709.3306#page=3"
+        }
+      ],
+      "relevance": "When coefficients depend on one parameter, their vanishing orders can refine a bound obtained from exponent sets alone.",
+      "limits": "Theorem 1.2 assumes primitivity in the parameter and counts isolated points with multiplicities. The Laurent coordinates are invertible. A common coefficient factor or a zero Laurent coordinate must be handled separately.",
+      "lead": "Keep a table of parameter valuations alongside the monomial support. Check whether the lower coefficient orders are forced by the construction or just an accident of one sample.",
+      "checked_version": "arXiv:0709.3306v2",
+      "pdf_sha256": "d7f4618d353f15131ae91a1f31be447173ea5aaded9c7a1ef34154090bd135d1",
+      "version_note": "Bibliographic details refer to the published article. Numbering and PDF page links follow the archived text consulted."
     }
   ],
   "leads": [
@@ -1438,6 +1535,16 @@
       ],
       "summary": "Moving points onto an axis makes their contact conditions independent by coefficient. The allowed monomials can change under the same substitution. This example isolates the cost of that change.",
       "next_step": "Over the field of five elements, impose double zeros at (0, 0), (1, 1) and (2, 4) on a polynomial A(X) + B(X)Y. Fix deg B ≤ 3. How does the dimension change when the cap on deg A drops from 5 to 4?"
+    },
+    {
+      "id": "boundary",
+      "status": "Worked example and transfer question",
+      "sources": [
+        "Roj99",
+        "PS08"
+      ],
+      "summary": "Multiplication by a monomial leaves the zero set unchanged where every coordinate is invertible. An affine count may change. Find the lost point and work out exactly which assumption removed it.",
+      "next_step": "Over the field of seven elements take f = X²Y − 1 and g = XY² − 1. Compare the systems (f, g) and (Xf, Yg), first with both coordinates nonzero and then on the entire plane."
     }
   ]
 }

@@ -2,11 +2,11 @@
 
 # How this edition was checked
 
-This edition covers `irs-reduction-threshold-lower` only. It is a curated snapshot at 2026-12-15 10:35 UTC. The [competition](https://better.codes/) is the authority on status. The [protected Lean target](https://github.com/proximity-prize/proximity-prize/blob/8c47b284a04af36952bd7e4cdd90063ee1e0a503/ProximityPrize/Benchmark/TargetLower.lean#L27-L56) defines the claim. A submission can be accepted without becoming the promoted checkout.
+This edition covers `irs-reduction-threshold-lower` only. It is a curated snapshot at 2026-12-15 11:47 UTC. The [competition](https://better.codes/) is the authority on status. The [protected Lean target](https://github.com/proximity-prize/proximity-prize/blob/8c47b284a04af36952bd7e4cdd90063ee1e0a503/ProximityPrize/Benchmark/TargetLower.lean#L27-L56) defines the claim. A submission can be accepted without becoming the promoted checkout.
 
 ## Results
 
-The competition listing contained 626 entries. The [accepted series](results.md) preserves every accepted record in that snapshot. For each, the public source revision supplied `score.txt` and `radius.txt`. The official score in centibits matched the integer in the source. These checks used exact arithmetic with n = 262,144.
+The competition listing contained 627 entries. The [accepted series](results.md) preserves every accepted record in that snapshot. For each, the public source revision supplied `score.txt` and `radius.txt`. The official score in centibits matched the integer in the source. These checks used exact arithmetic with n = 262,144.
 
 1. Parse P/Q with positive denominator. Check 0 < P·n < 131,073·Q.
 2. Calculate A = n − floor(n·P/Q). This is the ceiling of the agreement fraction times n.
@@ -17,7 +17,7 @@ The checks above do not replay the Lean proofs. [Reading a verification result](
 
 ## Literature
 
-Locations were checked against the linked primary documents and pinned Lean declarations. The PDF links identify the text used for theorem numbering. Mirror timestamps distinguish archive snapshots and need not equal the authors’ revision dates. Status describes what the source proves or states. It does not indicate independent reproduction of a paper or a new verification run of the benchmark. The bibliography contains 76 location-specific reading notes. Metadata and original summaries link out to the works. Rights in the papers, code and other source materials remain with their respective authors.
+Locations were checked against the linked primary documents and pinned Lean declarations. The PDF links identify the text used for theorem numbering. Mirror timestamps distinguish archive snapshots and need not equal the authors’ revision dates. Status describes what the source proves or states. It does not indicate independent reproduction of a paper or a new verification run of the benchmark. The bibliography contains 82 location-specific reading notes. Metadata and original summaries link out to the works. Rights in the papers, code and other source materials remain with their respective authors.
 
 ## Semantic links
 
@@ -27,4 +27,4 @@ The [graph](data/graph.jsonld) has a local JSON-LD context. Follow `skos:related
 
 This reading branch uses descriptive filenames. The companion [Research Commons](https://github.com/research-common/research-commons/tree/next) collection has resource ID `e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934bba79bb6d0a8c6`. Its signed inventory maps filenames to SHA-256 digests. Signatures attest to the curated content under one dedicated key. They do not certify institutional identity, correctness of a proof, independent reproduction or priority.
 
-For a stable citation, identify `wiki-v0.4.0` and link to a page in that tag. For a correction, include the page, the source location and the replacement claim in [an issue](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new).
+For a stable citation, identify `wiki-v0.5.0` and link to a page in that tag. For a correction, include the page, the source location and the replacement claim in [an issue](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new).

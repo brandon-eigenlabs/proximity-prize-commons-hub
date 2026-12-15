@@ -1,13 +1,13 @@
 {
   "collection": "e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934bba79bb6d0a8c6",
-  "tag": "v0.4.0",
-  "snapshot": "2026-12-15T10:35:00Z",
+  "tag": "v0.5.0",
+  "snapshot": "2026-12-15T11:47:00Z",
   "files": [
     {
       "path": "README.md",
       "role": "guide",
       "media_type": "text/markdown",
-      "content": "sha256:30cd50b61c8571ef64b8ac4ff1430b243903fd2d96846a493be3cbb1567f28f5",
+      "content": "sha256:eef073b93e5ef696dfd721a9d031bb5080597d5b9a6ad065cdcaed1133413305",
       "title": "Proximity Prize · Soundness"
     },
     {
@@ -21,7 +21,7 @@
       "path": "concepts/README.md",
       "role": "index",
       "media_type": "text/markdown",
-      "content": "sha256:9a5f3121def820c00b7bb5fe1846d938b13d89d399a4ab20c801271e2aa5c5f4",
+      "content": "sha256:7bb59a3c90e1986a91ecd341a779c9c9376425ca5575f856489f7ba60256232d",
       "title": "Concepts"
     },
     {
@@ -42,28 +42,28 @@
       "path": "concepts/contract.md",
       "role": "concept",
       "media_type": "text/markdown",
-      "content": "sha256:f65aa92f9bef3f8c80198ed2ae75e5df4a73a724e578a772f34842da8bd363c1",
+      "content": "sha256:5d43ea98ef5461c209048c7a14c17385aef02f0868ac8c7ba65c941ea088af6b",
       "title": "What the certificate proves"
     },
     {
       "path": "concepts/footprint.md",
       "role": "concept",
       "media_type": "text/markdown",
-      "content": "sha256:af5635353a8856c3421a1fa281a0d9be6692ed93e4f795964d10eaebe4fede2e",
+      "content": "sha256:608c86235774e5ac01385d59a00c82fd0404cfebb56f4dfd283e3d9e607b0181",
       "title": "Footprints and high-order zeros"
     },
     {
       "path": "concepts/geometry.md",
       "role": "concept",
       "media_type": "text/markdown",
-      "content": "sha256:2d372ed87dbf353becc3ed4137ec2eda9ab7257041e76244fca6bcf86aa0c35f",
+      "content": "sha256:4043e2741e57167506b07674daa58336d34c278f890a59e3cdafe5bf3c2688d1",
       "title": "Projection, slopes and seed degrees"
     },
     {
       "path": "concepts/heights.md",
       "role": "concept",
       "media_type": "text/markdown",
-      "content": "sha256:3b88d8c6295e869327725c4b7dc7448d317f92dc6ab6c2f46b72d278d4b01eac",
+      "content": "sha256:c70c76261561a064915d690685ecc53e5a016de2adbeaf08132a38025b857024",
       "title": "Covering the overhead intervals"
     },
     {
@@ -77,7 +77,7 @@
       "path": "concepts/interpolation.md",
       "role": "concept",
       "media_type": "text/markdown",
-      "content": "sha256:8804f3c97d810d323f9cd22559087c4ddd7542658122ff3ae5b91b49d458d7b4",
+      "content": "sha256:4ee5868decd9c16c1bd9c05c4e9ee178909349670fd45249060d5de96c9094d0",
       "title": "Interpolation and local rank"
     },
     {
@@ -93,6 +93,13 @@
       "media_type": "text/markdown",
       "content": "sha256:cecf0dcd25e89e07dfd4c27d806708f185759bcfc59696faa99d6d0d32e14b17",
       "title": "Bounding the doubled list"
+    },
+    {
+      "path": "concepts/mixed.md",
+      "role": "concept",
+      "media_type": "text/markdown",
+      "content": "sha256:59491fad5eaaf93a731f04dfcacb7262e51b1bd6397b8ecb84070632936b607a",
+      "title": "Mixed volume and coordinate boundaries"
     },
     {
       "path": "concepts/multiplicity.md",
@@ -112,7 +119,7 @@
       "path": "concepts/replay.md",
       "role": "concept",
       "media_type": "text/markdown",
-      "content": "sha256:a8ea6388ca2b400ef7792da9203b015bac575927de3bcf8fd70e9d482e66c4ed",
+      "content": "sha256:d31cd586543fe4d714c6b8178f04a5dee1b1fafff2c0df895503779609408a81",
       "title": "Reading a verification result"
     },
     {
@@ -133,7 +140,7 @@
       "path": "concepts/shift.md",
       "role": "concept",
       "media_type": "text/markdown",
-      "content": "sha256:e0996a28e5abdaf80f86b5e47a5e9394a497d9ac38f62f1ba179c9bfb3b4f212",
+      "content": "sha256:e593d7c12f4083cd40d3b5ae7409128ba1152f53bd78b33e3a58aae279c16451",
       "title": "Polynomial translation in interpolation"
     },
     {
@@ -161,35 +168,35 @@
       "path": "data/bibliography.bib",
       "role": "bibliography",
       "media_type": "application/x-bibtex",
-      "content": "sha256:74b86dc22b7334013134c1d03b9eb5b2c80005480d391d52d692e2229f2f576f",
+      "content": "sha256:c316a9eaba01c7033e83f18cf85d1e8ad5cba773d697859d18d0fbc01ce8e763",
       "title": "BibTeX references"
     },
     {
       "path": "data/bibliography.csl.json",
       "role": "bibliography",
       "media_type": "application/json",
-      "content": "sha256:62deabd6433eab910bd36fdf1a3adf1cc59d4388c50ac2ed360a97075ac48ef5",
+      "content": "sha256:36356f53ec3c50c07f56076e73194e618e07c710ef61442743afe0d3289683a5",
       "title": "CSL-JSON references"
     },
     {
       "path": "data/graph.jsonld",
       "role": "semantic-graph",
       "media_type": "application/ld+json",
-      "content": "sha256:f7c3e2e01c4e6130c0dccd55eee687d631b89256cc6240745c226688ed42a747",
+      "content": "sha256:c6bb17cb545301e47c860e47590f325b2ea4fe188de3dfb6745806ef2378fed5",
       "title": "Concepts, works, proof notes and their evidence"
     },
     {
       "path": "data/literature.json",
       "role": "bibliography",
       "media_type": "application/json",
-      "content": "sha256:e353d5876d36bbad7d5c79c3906b3de320c55443c4a1b00f0548ee35b605d121",
+      "content": "sha256:99b279388b5cea6f4eeebd593e97155f64b5151374d51549ca4d788138feea83",
       "title": "Reading records and source locations"
     },
     {
       "path": "data/submissions.json",
       "role": "dataset",
       "media_type": "application/json",
-      "content": "sha256:f9ce5275646aa3c56aad4553030cf03fb9f51db19ca3ace30914eda13a5f5019",
+      "content": "sha256:296ba2b4444d7b4d34b3a3b86fdd8adc412cf678cd8145543d6d7a47fd5687e5",
       "title": "Selected submissions and comparisons"
     },
     {
@@ -200,11 +207,25 @@
       "title": "Arithmetic requirements by centibit"
     },
     {
+      "path": "feedback/README.md",
+      "role": "guide",
+      "media_type": "text/markdown",
+      "content": "sha256:117b475630a53250c3cb56b5128ef1a6f6f3fbbd3e85e22d61ff60f6fec77329",
+      "title": "Research Commons field notes"
+    },
+    {
       "path": "leads/README.md",
       "role": "index",
       "media_type": "text/markdown",
-      "content": "sha256:3fff30ff4a0e81965c673246404aaf2a92528a05625bc4045f85862b5cbeb72e",
+      "content": "sha256:64c5fa9bfa95bad8346a366f989e6f7328d44acae5f7a3fc8b7ac6b9e06cd85b",
       "title": "Research questions"
+    },
+    {
+      "path": "leads/boundary.md",
+      "role": "question",
+      "media_type": "text/markdown",
+      "content": "sha256:d6f9b5ec76a1e7f643eb45b49bd63ce7a7e7982e332b5c0dd2d24dcbde858308",
+      "title": "When is a torus count enough?"
     },
     {
       "path": "leads/degree-support.md",
@@ -259,7 +280,7 @@
       "path": "methods.md",
       "role": "guide",
       "media_type": "text/markdown",
-      "content": "sha256:6884f63a2f62a32862d2c9690739a173d2c94675f7d2cdd21a1b0c323083fdf3",
+      "content": "sha256:35715986ba3cf3567bee34573f37b8040885e8866d9ea3d96f8ac62cdc2f381c",
       "title": "How this edition was checked"
     },
     {
@@ -452,11 +473,25 @@
       "title": "Multi-trial Guruswami–Sudan decoding for generalised Reed–Solomon codes"
     },
     {
+      "path": "papers/PS08.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:a9ce56ce447a6bc16ca37547d247dbed32bbb1b24c60ae2760df4be08e9f7ce8",
+      "title": "A refinement of the Bernštein–Kušnirenko estimate"
+    },
+    {
       "path": "papers/README.md",
       "role": "index",
       "media_type": "text/markdown",
-      "content": "sha256:d582d3e3611a414ebe402ff7cd01d45571f389997b0e56542104e829fcac06a5",
+      "content": "sha256:a5867171a4e952bc716b6e0113d907e68c9386e3a47a289de7b7c32609407357",
       "title": "Annotated bibliography"
+    },
+    {
+      "path": "papers/Roj99.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:950a296d1ec4ab52bade7ba824ededde1a55afb7277a0f5e11ae214d706540d1",
+      "title": "Toric intersection theory for affine root counting"
     },
     {
       "path": "papers/ark-irs.md",
@@ -497,14 +532,21 @@
       "path": "results.md",
       "role": "guide",
       "media_type": "text/markdown",
-      "content": "sha256:f3a8544c18200ed76b30178c76cc1bf97a5c8724f8db4dece79faefe42fc9006",
+      "content": "sha256:69754471337380d55e4463711af01a8d69332e5b5e859e02ed25aa66eee4d515",
       "title": "Accepted lower-track records"
+    },
+    {
+      "path": "submissions/080a4c38.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:5416382f731cec9d3bdc129dbbe84e4a6a5aeff4349737937176d903606cf5b3",
+      "title": "What changed in the 69.81 replay?"
     },
     {
       "path": "submissions/18a870ff.md",
       "role": "submission-note",
       "media_type": "text/markdown",
-      "content": "sha256:3a323327b55f13a3f1907d0c0cd2ba435546e3acb28c93f96683d29f83578c3f",
+      "content": "sha256:aced35f593c9647878897ec1408020358bb477f987277dea24cd3799ec26931a",
       "title": "Reusing a four-jet descent across a new window boundary"
     },
     {
@@ -546,7 +588,7 @@
       "path": "submissions/582e3790.md",
       "role": "submission-note",
       "media_type": "text/markdown",
-      "content": "sha256:59568a31bb7aed04e440bbad3a6801ab2276b7eafe44fddf26ff5986f047cf1c",
+      "content": "sha256:13f1d79215b09f41c3922792d068b643871bbacc3ca5fa0703fbcf9331bac80c",
       "title": "Quadratic maxima and scheduling large imports"
     },
     {
@@ -560,7 +602,7 @@
       "path": "submissions/61206c71.md",
       "role": "submission-note",
       "media_type": "text/markdown",
-      "content": "sha256:d6ee7041dd161a8188828ff79f379dd9c12aacad212424b57830c953598790ba",
+      "content": "sha256:31aafcb8a0dc1c34e95a35269895e0c036d155bcaab61bd2b7f625e59402c6cb",
       "title": "Joining the seed argument to a height-2,380 cutoff"
     },
     {
@@ -574,21 +616,21 @@
       "path": "submissions/6cba90ab.md",
       "role": "submission-note",
       "media_type": "text/markdown",
-      "content": "sha256:6c74606453c5f12acb6b997cd0dff8229c9ffba180a661409bc69b93977dcdb3",
+      "content": "sha256:79fcf30a587df7e9d0869313b2ac23beae7a3333f4d7f7e36be6697abcbcbdb2",
       "title": "Two restrictions on exceptional factors"
     },
     {
       "path": "submissions/77f6590e.md",
       "role": "submission-note",
       "media_type": "text/markdown",
-      "content": "sha256:a3cccaf276874c37535f995779a06448939d0db1e8c0441ead54723758f33699",
+      "content": "sha256:9037e5a352f0adc1f3d4a8107aafcf9ac0c8eedea3bca1e2e29c293c1b52b285",
       "title": "Common-divisor tests on the two seed coordinates"
     },
     {
       "path": "submissions/78870eea.md",
       "role": "submission-note",
       "media_type": "text/markdown",
-      "content": "sha256:dec172316d437dd416494263c03e78a0fa908b9df4f7536e3e73490927021e63",
+      "content": "sha256:5ff38f0301aab7beb6329b6cfb0acc14c40485f6dec2ca6854147b75570ecf8f",
       "title": "Hasse derivatives and intersection length"
     },
     {
@@ -609,7 +651,7 @@
       "path": "submissions/README.md",
       "role": "index",
       "media_type": "text/markdown",
-      "content": "sha256:9e8ab6e557c5c4e9c8924b6b2f8df7e5e537ceac155cc877bf268342d92eb380",
+      "content": "sha256:b3427bfee475f49e1e86a6a0db6fa418bac28c852533b945f94fd58ac93737ed",
       "title": "Proof notes from the competition"
     },
     {
@@ -644,7 +686,7 @@
       "path": "submissions/c749f0dd.md",
       "role": "submission-note",
       "media_type": "text/markdown",
-      "content": "sha256:942e0abcb340eeb93155bd5bdfc6e7b96d53018037970852f0980c9c0269f705",
+      "content": "sha256:a34ce7c9dc525c13ff364769b21ae9cf397f5ac9f83f1c37598a5f204a057ad2",
       "title": "One four-jet source and a mixed-volume estimate"
     },
     {
@@ -679,7 +721,7 @@
       "path": "submissions/efc37876.md",
       "role": "submission-note",
       "media_type": "text/markdown",
-      "content": "sha256:63b765de9304a6ba0190934bc7c7578f4a8fc1f66c3eea9e0061014aad23be62",
+      "content": "sha256:13b0940600330aa5bc306d11b334baaa87bf15b4c56c61c5b2ca37bc9df9e4e7",
       "title": "Two auxiliary interpolation spaces at different seed degrees"
     },
     {

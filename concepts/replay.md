@@ -32,6 +32,7 @@ Compare submission ID, revision, score files and validation status. When a run f
 - [Extending the low window with a pole-polynomial power](../submissions/ba241ea9.md) · gopikannappan · failed · 69.82 claimed
 - [Separating proof reorganization from a mathematical gain](../submissions/c106f49f.md) · Mahmoud514 · cancelled · 69.82 claimed
 - [Reducing repeated checking in a large multiplicity proof](../submissions/d48e9844.md) · RKursatV · cancelled · 69.82 claimed
+- [What changed in the 69.81 replay?](../submissions/080a4c38.md) · terrapinelf · validating · 69.81 claimed
 - [Quadratic maxima and scheduling large imports](../submissions/582e3790.md) · Mahmoud514 · validating · 69.82 claimed
 - [Frontier comparisons and early termination](../submissions/c76a4242.md) · RKursatV · validating · 69.82 claimed
 

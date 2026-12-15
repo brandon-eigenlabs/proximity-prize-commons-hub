@@ -2,7 +2,7 @@
 
 A reading guide to the **KoalaBear lower track**. Follow a proof from the protocol statement to a specific Lean line, compare the published radii or find a research question with a concrete first test.
 
-**v0.4.0** · Snapshot at 2026-12-15 10:35 UTC · 27 papers · 4 primary references · 17 concepts · 25 proof notes · 124 accepted records
+**v0.5.0** · Snapshot at 2026-12-15 11:47 UTC · 29 papers · 4 primary references · 18 concepts · 26 proof notes · 124 accepted records
 
 The highest accepted result in this snapshot is **69.80 bits** at `305/969`, with **179,633 agreements**. [Open the source](https://github.com/proximity-prize/proximity-prize/tree/abfd53ebf9d686e3ec83832a383f3244ceb4244a/ProximityPrize/SubmissionLower) · [Check the live leaderboard](https://better.codes/)
 
@@ -19,7 +19,11 @@ The highest accepted result in this snapshot is **69.80 bits** at `305/969`, wit
 
 ## In this edition
 
-What happens to a double zero when you move a curve onto an axis? Work through [three points over the field of five elements](leads/shift.md), then compare the coefficient bounds with [gunjoh001’s joint degree and jet-index argument](submissions/6cba90ab.md). [Run a query](queries.md) to find other proof notes related to the same papers and check their status.
+The [mixed-volume example](leads/boundary.md) counts three solutions on the torus and a fourth on the coordinate axes. Compare it with [tianhanz’s four-jet proof](submissions/c749f0dd.md) to see where the domain and the assignment of labels matter.
+
+A [new 69.81 proposal](submissions/080a4c38.md) keeps the same theorem entry point while shortening 199 Lean files. The note separates what a Git comparison establishes from what still needs a replay.
+
+[Run a query](queries.md) to find proof notes by reference and status. [Research Commons field notes](feedback/README.md) track the two reports behind the publication workflow.
 
 ## What changed at 69.80?
 
@@ -31,6 +35,6 @@ The exact fraction matters. Moving anywhere inside the 179,643-agreement cell st
 
 [BibTeX](data/bibliography.bib) · [CSL-JSON](data/bibliography.csl.json) · [Reading notes](data/literature.json) · [Proof notes](data/submissions.json) · [Results CSV](data/accepted.csv) · [JSON-LD graph](data/graph.jsonld)
 
-[Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.4.0) · [Research Commons repository](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub) · [Report a correction](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new)
+[Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.5.0) · [Research Commons repository](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub) · [Report a correction](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new)
 
 This independent reading guide uses AI-assisted curation. It carries no endorsement from the competition or the authors of the linked works. Cite the original proofs and papers for their results.
