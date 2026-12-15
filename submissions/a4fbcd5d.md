@@ -1,3 +1,30 @@
+---
+id: a4fbcd5d
+title: Height boundaries hidden by historical module names
+role: submission-note
+status: verified
+licence: NOASSERTION
+cites:
+- DKT26
+- Jer26
+- benchmark
+submissions:
+- 18a870ff-52b7-4710-90d0-b71f040bb425
+- 3ce55748-4ef8-495d-9ea9-4e0a0a980b3e
+- d3c18418-814b-493e-ad03-baf29dad2120
+relations:
+- rel: motivates
+  target: leads/degree-support.md
+- rel: cites
+  target: papers/DKT26.md
+- rel: cites
+  target: papers/Jer26.md
+- rel: cites
+  target: papers/benchmark.md
+- rel: implements
+  target: overview/00-contract-and-thresholds.md
+---
+
 [Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # Height boundaries hidden by historical module names

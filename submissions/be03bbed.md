@@ -1,3 +1,28 @@
+---
+id: be03bbed
+title: Extending the transition with a fixed low-height endpoint
+role: submission-note
+status: verified
+licence: NOASSERTION
+cites:
+- ABF26
+- ark-irs
+- benchmark
+submissions:
+- 6230653b-cf38-4380-8daf-b2e7c9b81b8f
+relations:
+- rel: motivates
+  target: leads/integer-budget.md
+- rel: cites
+  target: papers/ABF26.md
+- rel: cites
+  target: papers/ark-irs.md
+- rel: cites
+  target: papers/benchmark.md
+- rel: implements
+  target: overview/00-contract-and-thresholds.md
+---
+
 [Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # Extending the transition with a fixed low-height endpoint

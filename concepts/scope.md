@@ -1,3 +1,43 @@
+---
+id: scope
+title: What transfers to this instance?
+role: concept
+status: verified
+licence: NOASSERTION
+cites:
+- ABF26
+- BCGM25
+- CWYZ26
+- DG25
+- GG25
+- GKL24
+- KKH26
+- Man26
+- prize
+submissions: []
+relations:
+- rel: motivates
+  target: leads/scoping.md
+- rel: cites
+  target: papers/ABF26.md
+- rel: cites
+  target: papers/BCGM25.md
+- rel: cites
+  target: papers/CWYZ26.md
+- rel: cites
+  target: papers/DG25.md
+- rel: cites
+  target: papers/GG25.md
+- rel: cites
+  target: papers/GKL24.md
+- rel: cites
+  target: papers/KKH26.md
+- rel: cites
+  target: papers/Man26.md
+- rel: cites
+  target: papers/prize.md
+---
+
 [Home](../README.md) · [Concepts](README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # What transfers to this instance?

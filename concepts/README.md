@@ -34,6 +34,7 @@ Pick the question closest to the proof obligation. Each page gives a diagnostic,
 | [Polynomial translation in interpolation](shift.md) | When does moving points onto an axis simplify a contact condition? |
 | [Projection, slopes and seed degrees](geometry.md) | What information can be lost when projecting a surface? |
 | [Mixed volume and coordinate boundaries](mixed.md) | Which solutions can disappear after a division? |
+| [How many roots does a resultant count?](resultant.md) | What can be read from a singular Sylvester matrix? |
 | [Covering the overhead intervals](heights.md) | Which endpoint actually controls the proof? |
 | [Shortening and restricted challenges](shortening.md) | Can a small residual case return to a known regime? |
 

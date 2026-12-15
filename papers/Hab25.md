@@ -1,3 +1,16 @@
+---
+id: Hab25
+title: A note on mutual correlated agreement for Reed-Solomon codes
+role: paper-note
+status: verified
+licence: NOASSERTION
+cites: []
+submissions: []
+relations:
+- rel: motivates
+  target: concepts/agreement.md
+---
+
 [Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # A note on mutual correlated agreement for Reed-Solomon codes

@@ -1,3 +1,29 @@
+---
+id: scoping
+title: Test a transfer against the fixed profile
+role: lead
+status: proof-obligation
+licence: NOASSERTION
+cites:
+- CS25
+- CWYZ26
+- GG25
+- KKH26
+- Man26
+submissions: []
+relations:
+- rel: cites
+  target: papers/CS25.md
+- rel: cites
+  target: papers/CWYZ26.md
+- rel: cites
+  target: papers/GG25.md
+- rel: cites
+  target: papers/KKH26.md
+- rel: cites
+  target: papers/Man26.md
+---
+
 [Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](README.md) · [Methods](../methods.md)
 
 # Test a transfer against the fixed profile
@@ -13,6 +39,12 @@ Before using a source, fix the evaluation domain, challenge field, dimensional c
 ## What the numbers or hypotheses say
 
 Try a negative result first. If its field size varies with the block length, make a table of its hypotheses next to [the fixed profile](../concepts/profile.md). A counterexample to a general conjecture does not supply a bad word on this domain. The same test applies to a positive theorem that changes the distribution of evaluation points.
+
+## What a proof needs
+
+Match every quantifier in the source to the formal benchmark at the finite parameters.
+
+**When to stop.** Stop on an unsupported field, domain, rate, asymptotic constant, or implication in the wrong direction.
 
 ## Source trail
 

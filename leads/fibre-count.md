@@ -1,3 +1,34 @@
+---
+id: fibre-count
+title: How many double zeros fit in nine points?
+role: lead
+status: active-lead
+licence: NOASSERTION
+cites:
+- DKSS13
+- GMP19
+- GT17
+submissions:
+- 225ab0c1-2fe6-4e2c-8a7e-679c99255b1e
+- 597caa19-0eab-456f-ace9-7b86d53d06c5
+- 5b6723c7-88c1-4778-9a21-06d1214ccc01
+- 6cba90ab-6219-4de3-80af-2e03c43cd7a6
+- 77f6590e-28a6-480e-b540-bccd544cf54a
+- 78870eea-f2c7-46bf-990f-c2d7c9d44bfc
+- 7c653bba-3e00-45cc-b35b-879422265b70
+- c749f0dd-e9f6-4c22-922f-825cca413a4b
+- d48e9844-0958-4985-b7df-d5e0adb8992b
+- ea8ee432-4524-45f7-b282-d931cf514264
+- efc37876-0811-4612-a92e-0e61e7988f02
+relations:
+- rel: cites
+  target: papers/DKSS13.md
+- rel: cites
+  target: papers/GMP19.md
+- rel: cites
+  target: papers/GT17.md
+---
+
 [Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](README.md) · [Methods](../methods.md)
 
 # How many double zeros fit in nine points?
@@ -76,6 +107,12 @@ assert sum(x*y == 0 for x,y in grid) == 5
 ```
 
 </details>
+
+## What a proof needs
+
+Carry the fibre hypothesis through specialization and prove that each charged point satisfies the local threshold.
+
+**When to stop.** Discard the saving if concentrating all the contact on one fibre is admissible and recovers the original bound.
 
 ## Source trail
 

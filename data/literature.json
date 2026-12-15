@@ -1702,6 +1702,53 @@
       "checked_version": "arXiv:1706.02114v2, 1 August 2017",
       "pdf_sha256": "a1d8ca2ff7dfcbcbbbdf22a284de3371f1969f967532874c379a55ba05bb8f56",
       "version_note": "Bibliographic details refer to the published article. Numbering and PDF page links follow the archived text consulted."
+    },
+    {
+      "id": "LN25",
+      "title": "The Smith form of Sylvester and Bézout matrices for zero-dimensional ideals",
+      "authors": [
+        "Etna Lindy",
+        "Vanni Noferini"
+      ],
+      "venue": "arXiv preprint 2512.08550, version 2",
+      "year": 2025,
+      "urls": [
+        "https://arxiv.org/abs/2512.08550v2",
+        "https://arxiv.org/pdf/2512.08550v2"
+      ],
+      "identifiers": {
+        "arxiv": "2512.08550"
+      },
+      "concepts": [
+        "elimination",
+        "resultant",
+        "Smith form",
+        "local multiplicity"
+      ],
+      "status": "Preprint",
+      "citations": [
+        {
+          "location": "Theorem 4.3",
+          "summary": "With coprime leading coefficients, the nontrivial invariant factors of the Sylvester matrix describe the quotient as a module over the parameter ring.",
+          "url": "https://arxiv.org/pdf/2512.08550v2#page=13"
+        },
+        {
+          "location": "Theorem 4.10",
+          "summary": "Over the algebraic closure and under the leading-coefficient hypothesis, local indices at the finite common roots recover the partial multiplicities of a fibre.",
+          "url": "https://arxiv.org/pdf/2512.08550v2#page=15"
+        },
+        {
+          "location": "Theorem 4.18",
+          "summary": "A shared zero of the leading coefficients can put an intersection at infinity. Its local indices also enter the parameter multiplicities.",
+          "url": "https://arxiv.org/pdf/2512.08550v2#page=19"
+        }
+      ],
+      "relevance": "The Smith form separates the number of independent conditions lost in a fibre from the total intersection multiplicity. This distinction matters when a projection can merge several marked points.",
+      "limits": "First establish a zero-dimensional intersection and specify the projection. A shared component needs separate treatment. Local point counts use the algebraic closure, and a label can have more than one representative.",
+      "lead": "Compare three systems over the field of seven elements with the same determinant order and different numbers of finite roots.",
+      "pdf_sha256": "8424230359a4ef34c59acb213df565b5c1c1cfda8cab87ae2466d552eef98233",
+      "checked_version": "arXiv:2512.08550v2, 16 December 2025",
+      "version_note": "The linked statements use PDF page numbers in version 2."
     }
   ],
   "leads": [
@@ -1828,6 +1875,16 @@
       ],
       "summary": "Two independent cubics have at most 13 common zeros on a 5 by 6 grid. Inclusion and exclusion make the overlap visible. A similar issue arises when two restrictions eliminate possible quotient shapes.",
       "next_step": "Check 45 leading-term pairs. Then identify which restrictions on a quotient can hold at the same time."
+    },
+    {
+      "id": "determinant-order",
+      "sources": [
+        "LN25",
+        "PS08"
+      ],
+      "status": "Checked examples and an open counting question",
+      "summary": "Two common roots, one double contact and one intersection at infinity can each contribute two to a resultant order. Which of these contributions can correspond to a marked finite point?",
+      "next_step": "Fix the projection and compare determinant order, matrix nullity and the number of finite common roots. Test the implied map from the objects being counted to the roots."
     }
   ]
 }

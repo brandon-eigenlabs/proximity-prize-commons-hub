@@ -1,3 +1,25 @@
+---
+id: folded
+title: Which seeds lose rank?
+role: lead
+status: active-lead
+licence: NOASSERTION
+cites:
+- BD10
+- FG15
+- GK16
+submissions:
+- 3e5312a2-8066-449b-8f84-e982aba4a916
+- c749f0dd-e9f6-4c22-922f-825cca413a4b
+relations:
+- rel: cites
+  target: papers/BD10.md
+- rel: cites
+  target: papers/FG15.md
+- rel: cites
+  target: papers/GK16.md
+---
+
 [Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](README.md) · [Methods](../methods.md)
 
 # Which seeds lose rank?
@@ -77,6 +99,12 @@ assert [a for a in range(7) if rank_loss(lambda x: 1, g, a, 2)] == [0, 3]
 To test a proposed saving, write down the map before adding or removing rows. Exhibit independent kernel vectors, including any dependence on the seed. Then sum the resulting bounds over exactly the nodes used in the proof. A rank drop at one seed, or a rank-preserving map on an unrelated space, leaves that sum open.
 
 The computation here is an illustration over seven elements. It establishes no improvement to a certified prize score.
+
+## What a proof needs
+
+Charge exceptional zeros of the determinant, then exhibit independent linear forms across retained node blocks.
+
+**When to stop.** A nonvanishing minor over a rational function field alone cannot close the rank estimate. Stop if the remaining rank falls below the required threshold.
 
 ## Source trail
 

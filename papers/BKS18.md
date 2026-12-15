@@ -1,3 +1,16 @@
+---
+id: BKS18
+title: Worst-Case to Average Case Reductions for the Distance to a Code
+role: paper-note
+status: verified
+licence: NOASSERTION
+cites: []
+submissions: []
+relations:
+- rel: motivates
+  target: concepts/agreement.md
+---
+
 [Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # Worst-Case to Average Case Reductions for the Distance to a Code

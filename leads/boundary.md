@@ -1,3 +1,24 @@
+---
+id: boundary
+title: When is a torus count enough?
+role: lead
+status: active-lead
+licence: NOASSERTION
+cites:
+- PS08
+- Roj99
+submissions:
+- 6cba90ab-6219-4de3-80af-2e03c43cd7a6
+- 78870eea-f2c7-46bf-990f-c2d7c9d44bfc
+- c749f0dd-e9f6-4c22-922f-825cca413a4b
+- efc37876-0811-4612-a92e-0e61e7988f02
+relations:
+- rel: cites
+  target: papers/PS08.md
+- rel: cites
+  target: papers/Roj99.md
+---
+
 [Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](README.md) · [Methods](../methods.md)
 
 # When is a torus count enough?
@@ -61,6 +82,12 @@ assert all((3*x*x*y*y) % 7 for x, y in plain)
 ```
 
 </details>
+
+## What a proof needs
+
+List the strata on the axes, charge each solution to one stratum, then compare the combined bound to the affine estimate.
+
+**When to stop.** Reject any count that misses an axial solution, double counts an exceptional curve or cannot save a unit after the boundary cost.
 
 ## Source trail
 

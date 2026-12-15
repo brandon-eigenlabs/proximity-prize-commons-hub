@@ -1,3 +1,16 @@
+---
+id: KMV11
+title: The Re-Encoding Transformation in Algebraic List-Decoding of Reed–Solomon Codes
+role: paper-note
+status: verified
+licence: NOASSERTION
+cites: []
+submissions: []
+relations:
+- rel: motivates
+  target: leads/shift.md
+---
+
 [Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # The Re-Encoding Transformation in Algebraic List-Decoding of Reed–Solomon Codes

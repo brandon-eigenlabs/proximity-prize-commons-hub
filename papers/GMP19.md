@@ -1,3 +1,20 @@
+---
+id: GMP19
+title: Bounding the Number of Common Zeros of Multivariate Polynomials and Their Consecutive Derivatives
+role: paper-note
+status: verified
+licence: NOASSERTION
+cites: []
+submissions: []
+relations:
+- rel: motivates
+  target: leads/fibre-count.md
+- rel: motivates
+  target: leads/joint-caps.md
+- rel: motivates
+  target: leads/two-boxes.md
+---
+
 [Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # Bounding the Number of Common Zeros of Multivariate Polynomials and Their Consecutive Derivatives

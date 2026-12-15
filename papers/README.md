@@ -56,6 +56,7 @@ Start with the protected [Lean target](benchmark.md) and the [reduction](ABF26.m
 | --- | --- | --- | --- |
 | [Roj99](Roj99.md) | 1999 | Toric intersection theory for affine root counting<br/>J. Maurice Rojas | A sparse system can have isolated solutions where a coordinate vanishes. Its exponent sets help count roots on the different coordinate strata. |
 | [PS08](PS08.md) | 2008 | A refinement of the Bernštein–Kušnirenko estimate<br/>Patrice Philippon, Martín Sombra | When coefficients depend on one parameter, their vanishing orders can refine a bound obtained from exponent sets alone. |
+| [LN25](LN25.md) | 2025 | The Smith form of Sylvester and Bézout matrices for zero-dimensional ideals<br/>Etna Lindy, Vanni Noferini | The Smith form separates the number of independent conditions lost in a fibre from the total intersection multiplicity. This distinction matters when a projection can merge several marked points. |
 
 ## Grids, multiplicities and footprints
 

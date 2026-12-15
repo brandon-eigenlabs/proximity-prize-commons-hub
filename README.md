@@ -2,9 +2,11 @@
 
 A reading guide to the **KoalaBear lower track**. Follow a proof from the protocol statement to a specific Lean line, compare the published radii or find a research question with a concrete first test.
 
-**v0.8.0** · Snapshot at 2026-12-15 15:19 UTC · 34 papers · 4 primary references · 19 concepts · 29 proof notes · 127 accepted records
+**v0.9.0** · Competition results as of 2026-12-15 16:07 UTC · 35 papers · 4 primary references · 20 concepts · 29 proof notes · 127 accepted records
 
 The highest accepted result in this snapshot is **69.83 bits** at `108/343`, with **179,604 agreements**. [Open the source](https://github.com/proximity-prize/proximity-prize/tree/9c7c362a582c7106bd85640fba438f18586a3d84/ProximityPrize/SubmissionLower) · [Check the live leaderboard](https://better.codes/)
+
+[Proof contract](overview/00-contract-and-thresholds.md) · [Publication timeline](overview/01-frontier-chronicle.md) · [Credits and dependencies](overview/02-attribution.md) · [Collection and rights](COMMONS.md)
 
 ## Start here
 
@@ -27,13 +29,15 @@ The highest accepted result in this snapshot is **69.83 bits** at `108/343`, wit
 | 69.85 failed | 314/997 | 179,584 | [The first attempt](submissions/ea8ee432.md) |
 | 69.85 validating | 314/997 | 179,584 | [A second attempt with the same proof](submissions/5b6723c7.md) |
 
-**New worked example.** [Two excluded regions overlap in ten places](leads/two-boxes.md). See why two independent cubics have at most thirteen common zeros on a 5 by 6 grid. [Beelen and Datta](papers/BD18.md) give the general statement. The example includes a check of every possible pair of leading exponents.
+**Read a fibre three ways.** [One determinant order, three different counts](leads/determinant-order.md) compares two simple points, a double contact and a point at infinity. A short Python program checks every specialization over the field of seven elements.
+
+**Earlier calculation.** [Two excluded regions overlap in ten places](leads/two-boxes.md). See why two independent cubics have at most thirteen common zeros on a 5 by 6 grid. [Beelen and Datta](papers/BD18.md) give the general statement. The example includes a check of every possible pair of leading exponents.
 
 The two degree tests leave [655 of 1,104 integer triples](leads/joint-caps.md). The worked example separates that count from the dimension of an interpolation space. It includes a short Python check and a reading guide to [Koetter and Vardy](papers/KV03.md).
 
 The [69.81 replay proposal](submissions/080a4c38.md) was rejected because the required improvement had moved. It still gives a useful comparison of 199 shortened files.
 
-[Run a query](queries.md) to connect proof notes with sources and status. [Research Commons field notes](feedback/README.md) track the two reports behind this hub.
+[Explore the attribution data](overview/02-attribution.md) and [check a failed counting strategy](negatives/direct-shortening.md). [Run a query](queries.md) to connect proof notes with sources and status. [Research Commons field notes](feedback/README.md) track the reports behind this hub.
 
 ## What changed at 69.80?
 
@@ -43,8 +47,10 @@ The exact fraction matters. Moving anywhere inside the 179,643-agreement cell st
 
 ## Download and cite
 
-[BibTeX](data/bibliography.bib) · [CSL-JSON](data/bibliography.csl.json) · [Reading notes](data/literature.json) · [Proof notes](data/submissions.json) · [Results CSV](data/accepted.csv) · [JSON-LD graph](data/graph.jsonld)
+[BibTeX](data/bibliography.bib) · [CSL-JSON](data/bibliography.csl.json) · [Reading notes](data/literature.json) · [Proof notes](data/proof-notes.json) · [Results CSV](data/accepted.csv) · [JSON-LD graph](data/graph.jsonld)
 
-[Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.8.0) · [Research Commons repository](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub) · [Report a correction](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new)
+[Bibliography with locators](data/bibliography.json) · [Accepted snapshot](data/frontier.json) · [Lineage](data/submissions.json) · [Lead tests](data/leads.json) · [Typed graph](data/semantic-graph.jsonld) · [Inventory](inventory.json)
+
+[Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-009) · [Research Commons repository](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub) · [Report a correction](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new)
 
 This independent reading guide uses AI-assisted curation. It carries no endorsement from the competition or the authors of the linked works. Cite the original proofs and papers for their results.

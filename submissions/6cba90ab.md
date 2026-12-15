@@ -1,3 +1,64 @@
+---
+id: 6cba90ab
+title: Two restrictions on exceptional factors
+role: submission-note
+status: verified
+licence: NOASSERTION
+cites:
+- DKT26
+- GS99
+- Jer26
+- KMV11
+- KV03
+- NZ14
+- PS08
+- Roj99
+- benchmark
+submissions:
+- 01382a78-ddad-4a13-bb42-db685f3a572c
+- 582e3790-36db-40df-8926-8dc9a00e9558
+- 5b6723c7-88c1-4778-9a21-06d1214ccc01
+- 77f6590e-28a6-480e-b540-bccd544cf54a
+- c749f0dd-e9f6-4c22-922f-825cca413a4b
+- c76a4242-1ffc-4481-8c39-3c7be0b0c0b8
+- ea8ee432-4524-45f7-b282-d931cf514264
+relations:
+- rel: motivates
+  target: leads/boundary.md
+- rel: motivates
+  target: leads/degree-support.md
+- rel: motivates
+  target: leads/determinant-order.md
+- rel: motivates
+  target: leads/fibre-count.md
+- rel: motivates
+  target: leads/joint-caps.md
+- rel: motivates
+  target: leads/shift.md
+- rel: motivates
+  target: leads/two-boxes.md
+- rel: cites
+  target: papers/DKT26.md
+- rel: cites
+  target: papers/GS99.md
+- rel: cites
+  target: papers/Jer26.md
+- rel: cites
+  target: papers/KMV11.md
+- rel: cites
+  target: papers/KV03.md
+- rel: cites
+  target: papers/NZ14.md
+- rel: cites
+  target: papers/PS08.md
+- rel: cites
+  target: papers/Roj99.md
+- rel: cites
+  target: papers/benchmark.md
+- rel: implements
+  target: overview/00-contract-and-thresholds.md
+---
+
 [Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # Two restrictions on exceptional factors
@@ -48,6 +109,7 @@ Trace which factor products can simultaneously approach both bounds. For each ad
 - [When is a torus count enough?](../leads/boundary.md)
 - [How many triples survive both degree tests?](../leads/joint-caps.md)
 - [How much do two excluded regions overlap?](../leads/two-boxes.md)
+- [What does a double root of the resultant buy?](../leads/determinant-order.md)
 
 ## Read the source
 

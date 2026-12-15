@@ -1,3 +1,28 @@
+---
+id: johnson
+title: The Johnson comparison
+role: concept
+status: verified
+licence: NOASSERTION
+cites:
+- BCHKS25
+- BCIKS20
+- DKT26
+- GS99
+submissions: []
+relations:
+- rel: motivates
+  target: leads/shortening.md
+- rel: cites
+  target: papers/BCHKS25.md
+- rel: cites
+  target: papers/BCIKS20.md
+- rel: cites
+  target: papers/DKT26.md
+- rel: cites
+  target: papers/GS99.md
+---
+
 [Home](../README.md) · [Concepts](README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # The Johnson comparison

@@ -1,3 +1,37 @@
+---
+id: interleaving
+title: Two interleaving arguments
+role: concept
+status: verified
+licence: NOASSERTION
+cites:
+- ACFY25
+- DG25-IRS
+- DKT26
+- GGR11
+- Jo26-IRS
+- ark-irs
+- ark-transfer
+submissions: []
+relations:
+- rel: motivates
+  target: leads/projection.md
+- rel: cites
+  target: papers/ACFY25.md
+- rel: cites
+  target: papers/DG25-IRS.md
+- rel: cites
+  target: papers/DKT26.md
+- rel: cites
+  target: papers/GGR11.md
+- rel: cites
+  target: papers/Jo26-IRS.md
+- rel: cites
+  target: papers/ark-irs.md
+- rel: cites
+  target: papers/ark-transfer.md
+---
+
 [Home](../README.md) · [Concepts](README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # Two interleaving arguments

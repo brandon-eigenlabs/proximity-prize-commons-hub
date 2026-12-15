@@ -1,3 +1,32 @@
+---
+id: replay
+title: Reading a verification result
+role: concept
+status: verified
+licence: NOASSERTION
+cites:
+- ark-irs
+- benchmark
+submissions:
+- 080a4c38-8d64-4eee-bebb-7e271db33e91
+- 4e0fab13-ad15-4c6c-b8e7-06cd58d62a53
+- 582e3790-36db-40df-8926-8dc9a00e9558
+- 5b6723c7-88c1-4778-9a21-06d1214ccc01
+- 6230653b-cf38-4380-8daf-b2e7c9b81b8f
+- a4fbcd5d-a03b-40e2-957b-6a87e166c17b
+- ba241ea9-2b2a-4050-bdc1-7dc048d2e49e
+- be03bbed-d82a-47f2-b06f-199d027593f5
+- c106f49f-c3d1-4c4d-ac21-3598ec4a674c
+- c76a4242-1ffc-4481-8c39-3c7be0b0c0b8
+- d3c18418-814b-493e-ad03-baf29dad2120
+- d48e9844-0958-4985-b7df-d5e0adb8992b
+relations:
+- rel: cites
+  target: papers/ark-irs.md
+- rel: cites
+  target: papers/benchmark.md
+---
+
 [Home](../README.md) · [Concepts](README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # Reading a verification result

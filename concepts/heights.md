@@ -1,3 +1,46 @@
+---
+id: heights
+title: Covering the overhead intervals
+role: concept
+status: verified
+licence: NOASSERTION
+cites:
+- DKT26
+- benchmark
+submissions:
+- 01382a78-ddad-4a13-bb42-db685f3a572c
+- 080a4c38-8d64-4eee-bebb-7e271db33e91
+- 18a870ff-52b7-4710-90d0-b71f040bb425
+- 225ab0c1-2fe6-4e2c-8a7e-679c99255b1e
+- 3e5312a2-8066-449b-8f84-e982aba4a916
+- 4c648bf4-da57-4806-a1fd-ad1c8ca1b6c8
+- 597caa19-0eab-456f-ace9-7b86d53d06c5
+- 5b6723c7-88c1-4778-9a21-06d1214ccc01
+- 61206c71-82cd-45b9-92da-808fe3282bc1
+- 6230653b-cf38-4380-8daf-b2e7c9b81b8f
+- 6cba90ab-6219-4de3-80af-2e03c43cd7a6
+- 77f6590e-28a6-480e-b540-bccd544cf54a
+- 7c653bba-3e00-45cc-b35b-879422265b70
+- 951b57b7-c811-414f-bb32-66ed65af8790
+- a4fbcd5d-a03b-40e2-957b-6a87e166c17b
+- ba241ea9-2b2a-4050-bdc1-7dc048d2e49e
+- be03bbed-d82a-47f2-b06f-199d027593f5
+- c106f49f-c3d1-4c4d-ac21-3598ec4a674c
+- c749f0dd-e9f6-4c22-922f-825cca413a4b
+- c9571cd8-300a-4b46-8c0b-49080dcbd00a
+- d3c18418-814b-493e-ad03-baf29dad2120
+- ea8ee432-4524-45f7-b282-d931cf514264
+relations:
+- rel: motivates
+  target: leads/degree-support.md
+- rel: motivates
+  target: leads/joint-caps.md
+- rel: cites
+  target: papers/DKT26.md
+- rel: cites
+  target: papers/benchmark.md
+---
+
 [Home](../README.md) · [Concepts](README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # Covering the overhead intervals

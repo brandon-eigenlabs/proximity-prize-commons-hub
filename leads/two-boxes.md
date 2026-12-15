@@ -1,3 +1,33 @@
+---
+id: two-boxes
+title: How much do two excluded regions overlap?
+role: lead
+status: active-lead
+licence: NOASSERTION
+cites:
+- BD18
+- GMP19
+submissions:
+- 225ab0c1-2fe6-4e2c-8a7e-679c99255b1e
+- 3ce55748-4ef8-495d-9ea9-4e0a0a980b3e
+- 582e3790-36db-40df-8926-8dc9a00e9558
+- 597caa19-0eab-456f-ace9-7b86d53d06c5
+- 5b6723c7-88c1-4778-9a21-06d1214ccc01
+- 6cba90ab-6219-4de3-80af-2e03c43cd7a6
+- 78870eea-f2c7-46bf-990f-c2d7c9d44bfc
+- ba241ea9-2b2a-4050-bdc1-7dc048d2e49e
+- c749f0dd-e9f6-4c22-922f-825cca413a4b
+- ea8ee432-4524-45f7-b282-d931cf514264
+- efc37876-0811-4612-a92e-0e61e7988f02
+relations:
+- rel: cites
+  target: papers/BD18.md
+- rel: cites
+  target: papers/GMP19.md
+- rel: extends
+  target: concepts/footprint.md
+---
+
 [Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](README.md) · [Methods](../methods.md)
 
 # How much do two excluded regions overlap?
@@ -58,6 +88,12 @@ print(len(common))
 The [69.85 construction](../submissions/5b6723c7.md) uses a choice between finding an auxiliary equation and continuing to another layer. A count of excluded quotient shapes is conditional on which earlier choices have failed. Try recording each excluded set of monomials in one fixed basis on the same branch of the argument. If two restrictions really hold there, compute the size of their union and the remaining dimension.
 
 A Cartesian grid is a strong assumption. The two seed coordinates of a prize label are related by Frobenius. There is no reason to treat these labels as every point on a product of two independent sets. Also, an upper bound on the number of common zeros differs from a bound on the dimension of a space of quotient polynomials. The example gives a check on the combinatorics. A proof of the connection to a particular quotient space remains open.
+
+## What a proof needs
+
+Produce two simultaneous relations in one ideal and one term order, with distinct leading exponents and controlled boundary terms.
+
+**When to stop.** Stop if dependence collapses the two constraints, or the union of boxes leaves too many standard monomials.
 
 ## Source trail
 

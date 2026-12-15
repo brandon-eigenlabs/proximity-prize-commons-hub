@@ -1,3 +1,16 @@
+---
+id: DKSS13
+title: Extensions to the Method of Multiplicities, with Applications to Kakeya Sets and Mergers
+role: paper-note
+status: verified
+licence: NOASSERTION
+cites: []
+submissions: []
+relations:
+- rel: motivates
+  target: leads/fibre-count.md
+---
+
 [Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # Extensions to the Method of Multiplicities, with Applications to Kakeya Sets and Mergers

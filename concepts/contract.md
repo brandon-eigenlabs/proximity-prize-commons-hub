@@ -1,3 +1,32 @@
+---
+id: contract
+title: What the certificate proves
+role: concept
+status: verified
+licence: NOASSERTION
+cites:
+- ABF26
+- ark-irs
+- benchmark
+- prize
+submissions:
+- 080a4c38-8d64-4eee-bebb-7e271db33e91
+- be03bbed-d82a-47f2-b06f-199d027593f5
+relations:
+- rel: motivates
+  target: leads/integer-budget.md
+- rel: cites
+  target: papers/ABF26.md
+- rel: cites
+  target: papers/ark-irs.md
+- rel: cites
+  target: papers/benchmark.md
+- rel: cites
+  target: papers/prize.md
+- rel: derives-from
+  target: papers/benchmark.md
+---
+
 [Home](../README.md) · [Concepts](README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # What the certificate proves

@@ -1,3 +1,16 @@
+---
+id: Man26
+title: 'Mutual Correlated Agreement and List-Decoding: Improvements and Separations'
+role: paper-note
+status: verified
+licence: NOASSERTION
+cites: []
+submissions: []
+relations:
+- rel: motivates
+  target: leads/scoping.md
+---
+
 [Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # Mutual Correlated Agreement and List-Decoding: Improvements and Separations

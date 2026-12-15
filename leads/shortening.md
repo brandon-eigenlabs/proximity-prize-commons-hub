@@ -1,3 +1,25 @@
+---
+id: shortening
+title: Pay for shortening before using it
+role: lead
+status: active-lead
+licence: NOASSERTION
+cites:
+- BCHKS25
+- Cho26
+- Jo26-shortening
+submissions: []
+relations:
+- rel: cites
+  target: papers/BCHKS25.md
+- rel: cites
+  target: papers/Cho26.md
+- rel: cites
+  target: papers/Jo26-shortening.md
+- rel: derives-from
+  target: papers/Jo26-shortening.md
+---
+
 [Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](README.md) · [Methods](../methods.md)
 
 # Pay for shortening before using it
@@ -5,6 +27,8 @@
 **Research lead**
 
 A small number of shortened positions may put a residual branch back inside a proved Johnson estimate. The transfer has an explicit combinatorial cost.
+
+The [three-cut negative result](../negatives/direct-shortening.md) checks the unrestricted version. The remaining question concerns shared positions within one branch.
 
 ## First test
 
@@ -25,6 +49,12 @@ binom(n,t) / binom(A,t) = ∏_{i=0}^{t−1} (n−i)/(A−i) ≥ (n/A)^t > 2^3300
 ```
 
 Verify the last comparison by checking 262144^61606 > 2^33000 · 179633^61606. The full integer allowance is below 2^58. Even a residual upper estimate of one bad seed would spend too much with this multiplier. This rules out the direct substitution with a positive integer estimate at that cutoff. It leaves room for a residual zero theorem, a much smaller set of choices or a different structural split.
+
+## What a proof needs
+
+Prove the restricted branch has shared coordinates, account for all choices and include the full exceptional-set factor.
+
+**When to stop.** Reject unrestricted transfer at the three tested agreement cuts. Stop any variant whose multiplier alone exceeds the shared integer budget.
 
 ## Source trail
 

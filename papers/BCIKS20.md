@@ -1,3 +1,20 @@
+---
+id: BCIKS20
+title: Proximity Gaps for Reed-Solomon Codes
+role: paper-note
+status: verified
+licence: NOASSERTION
+cites: []
+submissions: []
+relations:
+- rel: motivates
+  target: concepts/agreement.md
+- rel: motivates
+  target: concepts/interpolation.md
+- rel: motivates
+  target: concepts/johnson.md
+---
+
 [Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # Proximity Gaps for Reed-Solomon Codes

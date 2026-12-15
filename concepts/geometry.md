@@ -1,3 +1,57 @@
+---
+id: geometry
+title: Projection, slopes and seed degrees
+role: concept
+status: verified
+licence: NOASSERTION
+cites:
+- CWYZ26
+- DKT26
+- GG25
+- Jer26
+submissions:
+- 225ab0c1-2fe6-4e2c-8a7e-679c99255b1e
+- 3ce55748-4ef8-495d-9ea9-4e0a0a980b3e
+- 4c648bf4-da57-4806-a1fd-ad1c8ca1b6c8
+- 582e3790-36db-40df-8926-8dc9a00e9558
+- 597caa19-0eab-456f-ace9-7b86d53d06c5
+- 5b6723c7-88c1-4778-9a21-06d1214ccc01
+- 6cba90ab-6219-4de3-80af-2e03c43cd7a6
+- 77f6590e-28a6-480e-b540-bccd544cf54a
+- 78870eea-f2c7-46bf-990f-c2d7c9d44bfc
+- 7c653bba-3e00-45cc-b35b-879422265b70
+- 951b57b7-c811-414f-bb32-66ed65af8790
+- a4fbcd5d-a03b-40e2-957b-6a87e166c17b
+- ba241ea9-2b2a-4050-bdc1-7dc048d2e49e
+- c106f49f-c3d1-4c4d-ac21-3598ec4a674c
+- c749f0dd-e9f6-4c22-922f-825cca413a4b
+- c76a4242-1ffc-4481-8c39-3c7be0b0c0b8
+- d48e9844-0958-4985-b7df-d5e0adb8992b
+- ea8ee432-4524-45f7-b282-d931cf514264
+- efc37876-0811-4612-a92e-0e61e7988f02
+relations:
+- rel: motivates
+  target: leads/boundary.md
+- rel: motivates
+  target: leads/degree-support.md
+- rel: motivates
+  target: leads/determinant-order.md
+- rel: motivates
+  target: leads/fibre-count.md
+- rel: motivates
+  target: leads/shift.md
+- rel: motivates
+  target: leads/two-boxes.md
+- rel: cites
+  target: papers/CWYZ26.md
+- rel: cites
+  target: papers/DKT26.md
+- rel: cites
+  target: papers/GG25.md
+- rel: cites
+  target: papers/Jer26.md
+---
+
 [Home](../README.md) · [Concepts](README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # Projection, slopes and seed degrees
@@ -52,7 +106,8 @@ Compare bounds computed on the full projection with the sum after splitting. Acc
 - [What does a change of coordinates cost?](../leads/shift.md)
 - [When is a torus count enough?](../leads/boundary.md)
 - [How much do two excluded regions overlap?](../leads/two-boxes.md)
+- [What does a double root of the resultant buy?](../leads/determinant-order.md)
 
 ## Related concepts
 
-[Multiplicity and common factors](multiplicity.md) · [Covering the overhead intervals](heights.md) · [Interpolation and local rank](interpolation.md) · [Footprints and high-order zeros](footprint.md) · [Polynomial translation in interpolation](shift.md) · [Mixed volume and coordinate boundaries](mixed.md)
+[Multiplicity and common factors](multiplicity.md) · [Covering the overhead intervals](heights.md) · [Interpolation and local rank](interpolation.md) · [Footprints and high-order zeros](footprint.md) · [Polynomial translation in interpolation](shift.md) · [Mixed volume and coordinate boundaries](mixed.md) · [How many roots does a resultant count?](resultant.md)

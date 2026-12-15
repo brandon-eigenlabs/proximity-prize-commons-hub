@@ -1,3 +1,40 @@
+---
+id: budget
+title: One budget for two errors
+role: concept
+status: verified
+licence: NOASSERTION
+cites:
+- ABF26
+- DKT26
+- ark-irs
+- benchmark
+submissions:
+- 01382a78-ddad-4a13-bb42-db685f3a572c
+- 3ce55748-4ef8-495d-9ea9-4e0a0a980b3e
+- 4c648bf4-da57-4806-a1fd-ad1c8ca1b6c8
+- 61206c71-82cd-45b9-92da-808fe3282bc1
+- 6230653b-cf38-4380-8daf-b2e7c9b81b8f
+- 77f6590e-28a6-480e-b540-bccd544cf54a
+- 951b57b7-c811-414f-bb32-66ed65af8790
+- be03bbed-d82a-47f2-b06f-199d027593f5
+- c9571cd8-300a-4b46-8c0b-49080dcbd00a
+- ea8ee432-4524-45f7-b282-d931cf514264
+relations:
+- rel: motivates
+  target: leads/integer-budget.md
+- rel: cites
+  target: papers/ABF26.md
+- rel: cites
+  target: papers/DKT26.md
+- rel: cites
+  target: papers/ark-irs.md
+- rel: cites
+  target: papers/benchmark.md
+- rel: bounds
+  target: overview/00-contract-and-thresholds.md
+---
+
 [Home](../README.md) · [Concepts](README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # One budget for two errors

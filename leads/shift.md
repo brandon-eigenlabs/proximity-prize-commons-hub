@@ -1,3 +1,34 @@
+---
+id: shift
+title: What does a change of coordinates cost?
+role: lead
+status: active-lead
+licence: NOASSERTION
+cites:
+- GS99
+- KMV11
+- NZ14
+submissions:
+- 225ab0c1-2fe6-4e2c-8a7e-679c99255b1e
+- 3ce55748-4ef8-495d-9ea9-4e0a0a980b3e
+- 582e3790-36db-40df-8926-8dc9a00e9558
+- 597caa19-0eab-456f-ace9-7b86d53d06c5
+- 5b6723c7-88c1-4778-9a21-06d1214ccc01
+- 6cba90ab-6219-4de3-80af-2e03c43cd7a6
+- 77f6590e-28a6-480e-b540-bccd544cf54a
+- ba241ea9-2b2a-4050-bdc1-7dc048d2e49e
+- c749f0dd-e9f6-4c22-922f-825cca413a4b
+- ea8ee432-4524-45f7-b282-d931cf514264
+- efc37876-0811-4612-a92e-0e61e7988f02
+relations:
+- rel: cites
+  target: papers/GS99.md
+- rel: cites
+  target: papers/KMV11.md
+- rel: cites
+  target: papers/NZ14.md
+---
+
 [Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](README.md) · [Methods](../methods.md)
 
 # What does a change of coordinates cost?
@@ -77,6 +108,12 @@ for bound in [4, 5]:
 ```
 
 </details>
+
+## What a proof needs
+
+Prove the transformation is invertible on the relevant space or give a one-way inclusion sufficient for the rank inequality.
+
+**When to stop.** Reject a dimension claim if the transformed support exceeds the claimed cap or the saving disappears after undoing the substitution.
 
 ## Source trail
 

@@ -1,3 +1,27 @@
+---
+id: shift
+title: Polynomial translation in interpolation
+role: concept
+status: verified
+licence: NOASSERTION
+cites:
+- GS99
+- KMV11
+- NZ14
+submissions:
+- 6cba90ab-6219-4de3-80af-2e03c43cd7a6
+- 77f6590e-28a6-480e-b540-bccd544cf54a
+relations:
+- rel: motivates
+  target: leads/shift.md
+- rel: cites
+  target: papers/GS99.md
+- rel: cites
+  target: papers/KMV11.md
+- rel: cites
+  target: papers/NZ14.md
+---
+
 [Home](../README.md) · [Concepts](README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # Polynomial translation in interpolation

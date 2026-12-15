@@ -1,3 +1,25 @@
+---
+id: shortening
+title: Shortening and restricted challenges
+role: concept
+status: verified
+licence: NOASSERTION
+cites:
+- BCHKS25
+- Cho26
+- Jo26-shortening
+submissions: []
+relations:
+- rel: motivates
+  target: leads/shortening.md
+- rel: cites
+  target: papers/BCHKS25.md
+- rel: cites
+  target: papers/Cho26.md
+- rel: cites
+  target: papers/Jo26-shortening.md
+---
+
 [Home](../README.md) · [Concepts](README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # Shortening and restricted challenges

@@ -1,3 +1,36 @@
+---
+id: agreement
+title: Mutual correlated agreement
+role: concept
+status: verified
+licence: NOASSERTION
+cites:
+- ABF26
+- BCHKS25
+- BCIKS20
+- BKS18
+- Hab25
+- ark-transfer
+submissions: []
+relations:
+- rel: motivates
+  target: leads/projection.md
+- rel: motivates
+  target: leads/scoping.md
+- rel: cites
+  target: papers/ABF26.md
+- rel: cites
+  target: papers/BCHKS25.md
+- rel: cites
+  target: papers/BCIKS20.md
+- rel: cites
+  target: papers/BKS18.md
+- rel: cites
+  target: papers/Hab25.md
+- rel: cites
+  target: papers/ark-transfer.md
+---
+
 [Home](../README.md) · [Concepts](README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # Mutual correlated agreement

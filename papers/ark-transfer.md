@@ -1,3 +1,16 @@
+---
+id: ark-transfer
+title: ArkLib — interleaving and Reed–Solomon controls
+role: paper-note
+status: verified
+licence: NOASSERTION
+cites: []
+submissions: []
+relations:
+- rel: motivates
+  target: leads/projection.md
+---
+
 [Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # ArkLib — interleaving and Reed–Solomon controls

@@ -1,3 +1,18 @@
+---
+id: DKT26
+title: 'Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs'
+role: paper-note
+status: verified
+licence: NOASSERTION
+cites: []
+submissions: []
+relations:
+- rel: motivates
+  target: leads/degree-support.md
+- rel: motivates
+  target: leads/projection.md
+---
+
 [Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs

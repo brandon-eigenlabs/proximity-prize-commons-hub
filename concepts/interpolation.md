@@ -1,3 +1,58 @@
+---
+id: interpolation
+title: Interpolation and local rank
+role: concept
+status: verified
+licence: NOASSERTION
+cites:
+- BCIKS20
+- DKT26
+- GS99
+- GT17
+- Jer26
+- KV03
+submissions:
+- 01382a78-ddad-4a13-bb42-db685f3a572c
+- 18a870ff-52b7-4710-90d0-b71f040bb425
+- 225ab0c1-2fe6-4e2c-8a7e-679c99255b1e
+- 3ce55748-4ef8-495d-9ea9-4e0a0a980b3e
+- 3e5312a2-8066-449b-8f84-e982aba4a916
+- 4e0fab13-ad15-4c6c-b8e7-06cd58d62a53
+- 582e3790-36db-40df-8926-8dc9a00e9558
+- 597caa19-0eab-456f-ace9-7b86d53d06c5
+- 5b6723c7-88c1-4778-9a21-06d1214ccc01
+- 61206c71-82cd-45b9-92da-808fe3282bc1
+- 6cba90ab-6219-4de3-80af-2e03c43cd7a6
+- ba241ea9-2b2a-4050-bdc1-7dc048d2e49e
+- c749f0dd-e9f6-4c22-922f-825cca413a4b
+- d3c18418-814b-493e-ad03-baf29dad2120
+- ea8ee432-4524-45f7-b282-d931cf514264
+- efc37876-0811-4612-a92e-0e61e7988f02
+relations:
+- rel: motivates
+  target: leads/degree-support.md
+- rel: motivates
+  target: leads/folded.md
+- rel: motivates
+  target: leads/joint-caps.md
+- rel: motivates
+  target: leads/shift.md
+- rel: motivates
+  target: leads/two-boxes.md
+- rel: cites
+  target: papers/BCIKS20.md
+- rel: cites
+  target: papers/DKT26.md
+- rel: cites
+  target: papers/GS99.md
+- rel: cites
+  target: papers/GT17.md
+- rel: cites
+  target: papers/Jer26.md
+- rel: cites
+  target: papers/KV03.md
+---
+
 [Home](../README.md) · [Concepts](README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # Interpolation and local rank

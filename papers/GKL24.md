@@ -1,3 +1,16 @@
+---
+id: GKL24
+title: Linear Proximity Gap for Linear Codes within the 1.5 Johnson Bound
+role: paper-note
+status: verified
+licence: NOASSERTION
+cites: []
+submissions: []
+relations:
+- rel: motivates
+  target: concepts/scope.md
+---
+
 [Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # Linear Proximity Gap for Linear Codes within the 1.5 Johnson Bound

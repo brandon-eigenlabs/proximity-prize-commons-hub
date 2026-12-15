@@ -1,3 +1,34 @@
+---
+id: footprint
+title: Footprints and high-order zeros
+role: concept
+status: verified
+licence: NOASSERTION
+cites:
+- BD18
+- DKSS13
+- GMP19
+- GT17
+submissions:
+- 5b6723c7-88c1-4778-9a21-06d1214ccc01
+- 78870eea-f2c7-46bf-990f-c2d7c9d44bfc
+- c749f0dd-e9f6-4c22-922f-825cca413a4b
+- efc37876-0811-4612-a92e-0e61e7988f02
+relations:
+- rel: motivates
+  target: leads/fibre-count.md
+- rel: motivates
+  target: leads/two-boxes.md
+- rel: cites
+  target: papers/BD18.md
+- rel: cites
+  target: papers/DKSS13.md
+- rel: cites
+  target: papers/GMP19.md
+- rel: cites
+  target: papers/GT17.md
+---
+
 [Home](../README.md) · [Concepts](README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # Footprints and high-order zeros

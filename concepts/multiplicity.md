@@ -1,3 +1,54 @@
+---
+id: multiplicity
+title: Multiplicity and common factors
+role: concept
+status: verified
+licence: NOASSERTION
+cites:
+- DKSS13
+- DKT26
+- GMP19
+- GS99
+- Jer26
+- KV03
+submissions:
+- 01382a78-ddad-4a13-bb42-db685f3a572c
+- 18a870ff-52b7-4710-90d0-b71f040bb425
+- 225ab0c1-2fe6-4e2c-8a7e-679c99255b1e
+- 3e5312a2-8066-449b-8f84-e982aba4a916
+- 597caa19-0eab-456f-ace9-7b86d53d06c5
+- 6cba90ab-6219-4de3-80af-2e03c43cd7a6
+- 77f6590e-28a6-480e-b540-bccd544cf54a
+- 78870eea-f2c7-46bf-990f-c2d7c9d44bfc
+- 7c653bba-3e00-45cc-b35b-879422265b70
+- c749f0dd-e9f6-4c22-922f-825cca413a4b
+- d3c18418-814b-493e-ad03-baf29dad2120
+- d48e9844-0958-4985-b7df-d5e0adb8992b
+- ea8ee432-4524-45f7-b282-d931cf514264
+- efc37876-0811-4612-a92e-0e61e7988f02
+relations:
+- rel: motivates
+  target: leads/degree-support.md
+- rel: motivates
+  target: leads/determinant-order.md
+- rel: motivates
+  target: leads/fibre-count.md
+- rel: motivates
+  target: leads/joint-caps.md
+- rel: cites
+  target: papers/DKSS13.md
+- rel: cites
+  target: papers/DKT26.md
+- rel: cites
+  target: papers/GMP19.md
+- rel: cites
+  target: papers/GS99.md
+- rel: cites
+  target: papers/Jer26.md
+- rel: cites
+  target: papers/KV03.md
+---
+
 [Home](../README.md) · [Concepts](README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # Multiplicity and common factors
@@ -43,7 +94,8 @@ At each layer check the residual coefficient box, the drop in local order and th
 - [Charge attainable degrees together](../leads/degree-support.md)
 - [How many double zeros fit in nine points?](../leads/fibre-count.md)
 - [How many triples survive both degree tests?](../leads/joint-caps.md)
+- [What does a double root of the resultant buy?](../leads/determinant-order.md)
 
 ## Related concepts
 
-[Interpolation and local rank](interpolation.md) · [Projection, slopes and seed degrees](geometry.md) · [Covering the overhead intervals](heights.md) · [Footprints and high-order zeros](footprint.md) · [Polynomial translation in interpolation](shift.md) · [Which way does a rank bound go?](rank.md)
+[Interpolation and local rank](interpolation.md) · [Projection, slopes and seed degrees](geometry.md) · [Covering the overhead intervals](heights.md) · [Footprints and high-order zeros](footprint.md) · [Polynomial translation in interpolation](shift.md) · [Which way does a rank bound go?](rank.md) · [How many roots does a resultant count?](resultant.md)

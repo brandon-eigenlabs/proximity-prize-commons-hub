@@ -1,3 +1,16 @@
+---
+id: ACFY25
+title: 'WHIR: Reed–Solomon Proximity Testing with Super-Fast Verification'
+role: paper-note
+status: verified
+licence: NOASSERTION
+cites: []
+submissions: []
+relations:
+- rel: motivates
+  target: leads/projection.md
+---
+
 [Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # WHIR: Reed–Solomon Proximity Testing with Super-Fast Verification

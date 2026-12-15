@@ -1056,5 +1056,31 @@
     "archive": "arXiv",
     "archive_location": "1706.02114",
     "type": "article-journal"
+  },
+  {
+    "id": "LN25",
+    "title": "The Smith form of Sylvester and Bézout matrices for zero-dimensional ideals",
+    "author": [
+      {
+        "given": "Etna",
+        "family": "Lindy"
+      },
+      {
+        "given": "Vanni",
+        "family": "Noferini"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2512.08550v2",
+    "publisher": "arXiv preprint 2512.08550, version 2",
+    "archive": "arXiv",
+    "archive_location": "2512.08550",
+    "type": "manuscript"
   }
 ]

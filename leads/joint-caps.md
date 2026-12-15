@@ -1,3 +1,40 @@
+---
+id: joint-caps
+title: How many triples survive both degree tests?
+role: lead
+status: active-lead
+licence: NOASSERTION
+cites:
+- GMP19
+- GS99
+- KV03
+submissions:
+- 01382a78-ddad-4a13-bb42-db685f3a572c
+- 18a870ff-52b7-4710-90d0-b71f040bb425
+- 225ab0c1-2fe6-4e2c-8a7e-679c99255b1e
+- 3e5312a2-8066-449b-8f84-e982aba4a916
+- 597caa19-0eab-456f-ace9-7b86d53d06c5
+- 5b6723c7-88c1-4778-9a21-06d1214ccc01
+- 61206c71-82cd-45b9-92da-808fe3282bc1
+- 6cba90ab-6219-4de3-80af-2e03c43cd7a6
+- 77f6590e-28a6-480e-b540-bccd544cf54a
+- 7c653bba-3e00-45cc-b35b-879422265b70
+- ba241ea9-2b2a-4050-bdc1-7dc048d2e49e
+- c749f0dd-e9f6-4c22-922f-825cca413a4b
+- d3c18418-814b-493e-ad03-baf29dad2120
+- ea8ee432-4524-45f7-b282-d931cf514264
+- efc37876-0811-4612-a92e-0e61e7988f02
+relations:
+- rel: cites
+  target: papers/GMP19.md
+- rel: cites
+  target: papers/GS99.md
+- rel: cites
+  target: papers/KV03.md
+- rel: derives-from
+  target: submissions/6cba90ab.md
+---
+
 [Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](README.md) · [Methods](../methods.md)
 
 # How many triples survive both degree tests?
@@ -74,6 +111,12 @@ for score,p,q in [(6982,295,937), (6983,108,343), (6985,314,997)]:
 The last three lines give the integer score in hundredths of a bit, the minimum agreement and the largest positive overhead. The arithmetic check does not verify any Lean proof.
 
 </details>
+
+## What a proof needs
+
+Show how the surviving triples control the actual quotient dimension on each live branch.
+
+**When to stop.** Stop if a proposed saving counts exponent triples without bounding the required dimension in the correct direction.
 
 ## Source trail
 

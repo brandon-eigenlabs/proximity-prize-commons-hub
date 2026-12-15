@@ -1,3 +1,28 @@
+---
+id: mixed
+title: Mixed volume and coordinate boundaries
+role: concept
+status: verified
+licence: NOASSERTION
+cites:
+- PS08
+- Roj99
+submissions:
+- 6cba90ab-6219-4de3-80af-2e03c43cd7a6
+- 78870eea-f2c7-46bf-990f-c2d7c9d44bfc
+- c749f0dd-e9f6-4c22-922f-825cca413a4b
+- efc37876-0811-4612-a92e-0e61e7988f02
+relations:
+- rel: motivates
+  target: leads/boundary.md
+- rel: motivates
+  target: leads/determinant-order.md
+- rel: cites
+  target: papers/PS08.md
+- rel: cites
+  target: papers/Roj99.md
+---
+
 [Home](../README.md) · [Concepts](README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # Mixed volume and coordinate boundaries
@@ -29,7 +54,8 @@ Write the two support sets twice, before and after removing a monomial. Check ev
 ## Research questions
 
 - [When is a torus count enough?](../leads/boundary.md)
+- [What does a double root of the resultant buy?](../leads/determinant-order.md)
 
 ## Related concepts
 
-[Projection, slopes and seed degrees](geometry.md) · [Footprints and high-order zeros](footprint.md) · [Interpolation and local rank](interpolation.md) · [Polynomial translation in interpolation](shift.md)
+[Projection, slopes and seed degrees](geometry.md) · [Footprints and high-order zeros](footprint.md) · [Interpolation and local rank](interpolation.md) · [Polynomial translation in interpolation](shift.md) · [How many roots does a resultant count?](resultant.md)

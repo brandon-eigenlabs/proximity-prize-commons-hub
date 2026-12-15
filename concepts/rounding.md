@@ -1,3 +1,28 @@
+---
+id: rounding
+title: Radius, agreement and the score
+role: concept
+status: verified
+licence: NOASSERTION
+cites:
+- DKT26
+- ark-irs
+- benchmark
+submissions:
+- be03bbed-d82a-47f2-b06f-199d027593f5
+relations:
+- rel: motivates
+  target: leads/integer-budget.md
+- rel: cites
+  target: papers/DKT26.md
+- rel: cites
+  target: papers/ark-irs.md
+- rel: cites
+  target: papers/benchmark.md
+- rel: bounds
+  target: overview/00-contract-and-thresholds.md
+---
+
 [Home](../README.md) · [Concepts](README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # Radius, agreement and the score

@@ -1,3 +1,30 @@
+---
+id: rank
+title: Which way does a rank bound go?
+role: concept
+status: verified
+licence: NOASSERTION
+cites:
+- BD10
+- FG15
+- GK16
+submissions:
+- 3e5312a2-8066-449b-8f84-e982aba4a916
+- 78870eea-f2c7-46bf-990f-c2d7c9d44bfc
+- c749f0dd-e9f6-4c22-922f-825cca413a4b
+relations:
+- rel: motivates
+  target: leads/determinant-order.md
+- rel: motivates
+  target: leads/folded.md
+- rel: cites
+  target: papers/BD10.md
+- rel: cites
+  target: papers/FG15.md
+- rel: cites
+  target: papers/GK16.md
+---
+
 [Home](../README.md) · [Concepts](README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # Which way does a rank bound go?
@@ -31,7 +58,8 @@ Write the map, its domain and codomain dimensions, and the inequality required b
 ## Research questions
 
 - [Which seeds lose rank?](../leads/folded.md)
+- [What does a double root of the resultant buy?](../leads/determinant-order.md)
 
 ## Related concepts
 
-[Interpolation and local rank](interpolation.md) · [Multiplicity and common factors](multiplicity.md) · [Footprints and high-order zeros](footprint.md) · [What transfers to this instance?](scope.md)
+[Interpolation and local rank](interpolation.md) · [Multiplicity and common factors](multiplicity.md) · [Footprints and high-order zeros](footprint.md) · [What transfers to this instance?](scope.md) · [How many roots does a resultant count?](resultant.md)

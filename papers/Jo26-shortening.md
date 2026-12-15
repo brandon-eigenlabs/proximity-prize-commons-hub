@@ -1,3 +1,16 @@
+---
+id: Jo26-shortening
+title: Reed–Solomon Mutual Correlated Agreement Beyond the Johnson Radius
+role: paper-note
+status: verified
+licence: NOASSERTION
+cites: []
+submissions: []
+relations:
+- rel: motivates
+  target: leads/shortening.md
+---
+
 [Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # Reed–Solomon Mutual Correlated Agreement Beyond the Johnson Radius

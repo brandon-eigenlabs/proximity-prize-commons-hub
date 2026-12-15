@@ -1,3 +1,37 @@
+---
+id: lists
+title: Bounding the doubled list
+role: concept
+status: verified
+licence: NOASSERTION
+cites:
+- ACFY25
+- CS25
+- DKT26
+- GGR11
+- Man26
+- ark-irs
+submissions:
+- 61206c71-82cd-45b9-92da-808fe3282bc1
+- 951b57b7-c811-414f-bb32-66ed65af8790
+- c9571cd8-300a-4b46-8c0b-49080dcbd00a
+relations:
+- rel: motivates
+  target: leads/projection.md
+- rel: cites
+  target: papers/ACFY25.md
+- rel: cites
+  target: papers/CS25.md
+- rel: cites
+  target: papers/DKT26.md
+- rel: cites
+  target: papers/GGR11.md
+- rel: cites
+  target: papers/Man26.md
+- rel: cites
+  target: papers/ark-irs.md
+---
+
 [Home](../README.md) · [Concepts](README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # Bounding the doubled list

@@ -1,3 +1,28 @@
+---
+id: profile
+title: The KoalaBear instance
+role: concept
+status: verified
+licence: NOASSERTION
+cites:
+- ABF26
+- DKT26
+- ark-irs
+- benchmark
+submissions: []
+relations:
+- rel: motivates
+  target: leads/scoping.md
+- rel: cites
+  target: papers/ABF26.md
+- rel: cites
+  target: papers/DKT26.md
+- rel: cites
+  target: papers/ark-irs.md
+- rel: cites
+  target: papers/benchmark.md
+---
+
 [Home](../README.md) · [Concepts](README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
 
 # The KoalaBear instance
