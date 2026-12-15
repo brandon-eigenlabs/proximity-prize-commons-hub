@@ -1,0 +1,112 @@
+[
+  {
+    "centibits": 6979,
+    "maxAgreement": 179643,
+    "stepsFrom6979": 0
+  },
+  {
+    "centibits": 6980,
+    "maxAgreement": 179633,
+    "stepsFrom6979": 10
+  },
+  {
+    "centibits": 6981,
+    "maxAgreement": 179623,
+    "stepsFrom6979": 20
+  },
+  {
+    "centibits": 6982,
+    "maxAgreement": 179613,
+    "stepsFrom6979": 30
+  },
+  {
+    "centibits": 6983,
+    "maxAgreement": 179604,
+    "stepsFrom6979": 39
+  },
+  {
+    "centibits": 6984,
+    "maxAgreement": 179594,
+    "stepsFrom6979": 49
+  },
+  {
+    "centibits": 6985,
+    "maxAgreement": 179584,
+    "stepsFrom6979": 59
+  },
+  {
+    "centibits": 6986,
+    "maxAgreement": 179574,
+    "stepsFrom6979": 69
+  },
+  {
+    "centibits": 6987,
+    "maxAgreement": 179565,
+    "stepsFrom6979": 78
+  },
+  {
+    "centibits": 6988,
+    "maxAgreement": 179555,
+    "stepsFrom6979": 88
+  },
+  {
+    "centibits": 6989,
+    "maxAgreement": 179545,
+    "stepsFrom6979": 98
+  },
+  {
+    "centibits": 6990,
+    "maxAgreement": 179536,
+    "stepsFrom6979": 107
+  },
+  {
+    "centibits": 6991,
+    "maxAgreement": 179526,
+    "stepsFrom6979": 117
+  },
+  {
+    "centibits": 6992,
+    "maxAgreement": 179516,
+    "stepsFrom6979": 127
+  },
+  {
+    "centibits": 6993,
+    "maxAgreement": 179506,
+    "stepsFrom6979": 137
+  },
+  {
+    "centibits": 6994,
+    "maxAgreement": 179497,
+    "stepsFrom6979": 146
+  },
+  {
+    "centibits": 6995,
+    "maxAgreement": 179487,
+    "stepsFrom6979": 156
+  },
+  {
+    "centibits": 6996,
+    "maxAgreement": 179477,
+    "stepsFrom6979": 166
+  },
+  {
+    "centibits": 6997,
+    "maxAgreement": 179468,
+    "stepsFrom6979": 175
+  },
+  {
+    "centibits": 6998,
+    "maxAgreement": 179458,
+    "stepsFrom6979": 185
+  },
+  {
+    "centibits": 6999,
+    "maxAgreement": 179448,
+    "stepsFrom6979": 195
+  },
+  {
+    "centibits": 7000,
+    "maxAgreement": 179438,
+    "stepsFrom6979": 205
+  }
+]

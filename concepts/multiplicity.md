@@ -1,0 +1,36 @@
+[Home](../README.md) · [Concepts](README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# Multiplicity and common factors
+
+**When do two equations give independent cuts?**
+
+Local contact controls how often a component can occur. Hasse derivatives express multiplicity without dividing by factorials. A useful second cut must still impose a condition after common factors are removed. Otherwise both equations can vanish on the same component without providing two independent pieces of information.
+
+Tracking the residual support after division can save much more than subtracting the final degree once. In a power filtration the available width changes at each layer, and different seed axes can have different costs.
+
+## Try this
+
+At each layer check the residual coefficient box, the drop in local order and the cost of points already on the removed factor. The last nonzero layer is a common place for an off-by-one error.
+
+## Sources
+
+- [GS99](../papers/GS99.md) · Improved Decoding of Reed-Solomon and Algebraic-Geometry Codes
+- [DKT26](../papers/DKT26.md) · Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs
+- [Jer26](../papers/Jer26.md) · Algorithmic List Decoding at Capacity and Optimal Proximity Gaps for Reed–Solomon Codes
+
+## Competition examples
+
+- [Interpolation by local contact blocks](../submissions/3e5312a2.md) · GordoAR · 69.45 bits · accepted
+- [Hasse derivatives and intersection length](../submissions/78870eea.md) · GordoAR · 69.50 bits · accepted
+- [Two coprime cuts on the low-height range](../submissions/7c653bba.md) · BitWonka · 69.61 bits · accepted
+- [Two auxiliary interpolation spaces at different seed degrees](../submissions/efc37876.md) · BitWonka · 69.66 bits · accepted
+- [Repairing multiplicity tables at a new agreement threshold](../submissions/d3c18418.md) · Mahmoud514 · 69.77 bits · accepted
+- [Reusing a four-jet descent across a new window boundary](../submissions/18a870ff.md) · SinatrasC · 69.78 bits · accepted
+
+## Research questions
+
+- [Charge attainable degrees together](../leads/degree-support.md)
+
+## Related concepts
+
+[Interpolation and local rank](interpolation.md) · [Projection, slopes and seed degrees](geometry.md) · [Covering the overhead intervals](heights.md)

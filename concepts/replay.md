@@ -1,0 +1,31 @@
+[Home](../README.md) · [Concepts](README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# Reading a verification result
+
+**What has actually been checked?**
+
+A Lean file can elaborate locally, the kernel can replay a dependency closure, and a benchmark can validate an exact exported declaration. These checks answer different questions. A public score is a separate fact recorded by the competition. A cancelled run may leave useful mathematics, but it supplies no accepted score.
+
+The historical table checks the rational arithmetic and records the published labels. A Research Commons signature binds the bytes and the curator’s statement. It does not rerun Lean or establish a solver’s priority.
+
+## Try this
+
+Compare submission ID, revision, score files and validation status. When a run fails, preserve the failure stage separately from any mathematical diagnosis.
+
+## Worked examples
+
+[Accepted records and exact radii](../results.md)
+
+## Sources
+
+- [benchmark](../papers/benchmark.md) · Proximity Prize — IRS reduction threshold
+- [ark-irs](../papers/ark-irs.md) · ArkLib ToyProblem — IRS extractor and winning-set bounds
+- [69.79 solution and interval split](https://github.com/proximity-prize/proximity-prize/blob/3a002a1df96490e5f5429b11f9f104dddb0e3a29/ProximityPrize/SubmissionLower/Solution.lean#L25-L45) · [Budget constants](https://github.com/proximity-prize/proximity-prize/blob/3a002a1df96490e5f5429b11f9f104dddb0e3a29/ProximityPrize/SubmissionLower/MasterBridge6978.lean#L40-L60)
+
+## Competition examples
+
+- [Repairing multiplicity tables at a new agreement threshold](../submissions/d3c18418.md) · Mahmoud514 · 69.77 bits · accepted
+
+## Related concepts
+
+[What the certificate proves](contract.md) · [Covering the overhead intervals](heights.md) · [One budget for two errors](budget.md)

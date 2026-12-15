@@ -1,0 +1,15 @@
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Methods](../methods.md)
+
+# Research questions
+
+The most direct mathematical lead is [tracking joint degree support](degree-support.md). The [shortening calculation](shortening.md) is a useful check on whether a promising theorem gives a competitive finite estimate. These pages separate deductions, hypotheses and tests still to run.
+
+## Questions
+
+| Question | Evidence | Next test |
+| --- | --- | --- |
+| [Balancing the certified errors](integer-budget.md) | Derived control | Check the least feasible A and the score against integer powers. Increasing the allowed radius within one rounding interval can improve the score without changing the agreement event. |
+| [Separate the two width reductions](projection.md) | Proved reductions with finite checks remaining | Compare explicit candidate counts, including extension characteristic and coefficient independence. Avoid multiplying the MCA error by the width. |
+| [Charge attainable degrees together](degree-support.md) | Research lead | Check the finite support and divisibility constraints for each degree group, then prove that the grouped bounds cover the same exceptional set without double counting. |
+| [Pay for shortening before using it](shortening.md) | Research lead | For each branch test (A−t)² > (n−t)(k−t−1), then include binom(n,t)/binom(A,t) and the full exceptional-set constant. Discard a branch strategy if its numerator already exceeds the shared budget. |
+| [Test a transfer against the fixed profile](scoping.md) | Applicability check | Before using a source, fix the evaluation domain, challenge field, dimensional convention, agreement-set quantifiers and direction of the desired estimate. |

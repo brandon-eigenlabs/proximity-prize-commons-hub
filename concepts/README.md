@@ -1,0 +1,44 @@
+[Home](../README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# Concepts
+
+Pick the question closest to the proof obligation. Each page gives a diagnostic, connects to the source passages and links back to related examples.
+
+## Read the benchmark
+
+| Concept | Question |
+| --- | --- |
+| [What the certificate proves](contract.md) | What does one more centibit require? |
+| [The KoalaBear instance](profile.md) | Which parameters must stay fixed? |
+| [Radius, agreement and the score](rounding.md) | Why can two radii have the same agreement count? |
+| [One budget for two errors](budget.md) | Which quantity has to be saved? |
+| [Reading a verification result](replay.md) | What has actually been checked? |
+
+## Understand the two errors
+
+| Concept | Question |
+| --- | --- |
+| [Mutual correlated agreement](agreement.md) | What makes an affine-line challenge bad? |
+| [Two interleaving arguments](interleaving.md) | Why do widths eight and sixteen both appear? |
+| [Bounding the doubled list](lists.md) | When is a scalar list estimate enough? |
+| [The Johnson comparison](johnson.md) | Where does the classical calculation stop helping? |
+
+## Improve a count
+
+| Concept | Question |
+| --- | --- |
+| [Interpolation and local rank](interpolation.md) | How does a surplus of coefficients constrain the list? |
+| [Multiplicity and common factors](multiplicity.md) | When do two equations give independent cuts? |
+| [Projection, slopes and seed degrees](geometry.md) | What information can be lost when projecting a surface? |
+| [Covering the overhead intervals](heights.md) | Which endpoint actually controls the proof? |
+| [Shortening and restricted challenges](shortening.md) | Can a small residual case return to a known regime? |
+
+## Check an analogy
+
+| Concept | Question |
+| --- | --- |
+| [What transfers to this instance?](scope.md) | Which plausible analogies require another theorem? |
+
+## Follow the links as data
+
+The [JSON-LD graph](../data/graph.jsonld) uses SKOS for concept relationships. Each work and proof note also points back to the concepts it discusses.
