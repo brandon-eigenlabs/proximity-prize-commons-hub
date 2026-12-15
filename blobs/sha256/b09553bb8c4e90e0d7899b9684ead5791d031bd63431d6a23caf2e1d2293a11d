@@ -1,0 +1,61 @@
+---
+id: DK14
+title: Essentially optimal interactive certificates in linear algebra
+role: paper-note
+status: verified
+licence: NOASSERTION
+cites: []
+submissions: []
+relations:
+- rel: motivates
+  target: leads/scalar-blocks.md
+---
+
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# Essentially optimal interactive certificates in linear algebra
+
+**DK14 · 2014 · Conference paper**
+
+Jean-Guillaume Dumas, Erich Kaltofen  
+Proceedings of the 39th International Symposium on Symbolic and Algebraic Computation, 146–153
+
+[DOI 10.1145/2608628.2608644](https://doi.org/10.1145/2608628.2608644) · [arXiv 1401.4567v4](https://arxiv.org/abs/1401.4567v4) · [arXiv 1401.4567v4 PDF](https://arxiv.org/pdf/1401.4567v4)
+
+## Why read it
+
+A rank bound saves scalar interpolation constraints. This paper asks what evidence a verifier needs when the matrix is too expensive to reduce again.
+
+## Where to look
+
+**[Section 4.2 and Figure 3](https://arxiv.org/pdf/1401.4567v4#page=12)**  
+For an upper rank claim, the verifier chooses two mixing transformations. The prover supplies a nonzero kernel vector for the resulting leading square block.
+
+**[Theorem 4 and proof](https://arxiv.org/pdf/1401.4567v4#page=13)**  
+For a sufficiently large challenge set the protocol has perfect completeness. The soundness calculation controls the chance that mixing hides a larger rank.
+
+## Scope
+
+The soundness analysis uses a random challenge. The benchmark needs a closed theorem for a particular matrix. A fixed list of null vectors can supply deterministic evidence.
+
+## Test to run
+
+Construct a rank-two 3 × 3 matrix with a zero upper-left 2 × 2 minor. Explain why that minor alone fails to certify rank at most one.
+
+## Connected concepts
+
+[Rank bounds from null vectors](../concepts/nullspace.md)
+
+## Research questions
+
+- [Which blocks cover ten fewer agreements?](../leads/scalar-blocks.md)
+
+## Text consulted
+
+The year follows the published record. The locators and PDF digest refer to the linked arXiv version.
+
+The cited PDF has SHA-256 `6b3b735726bfd9d51e3384f0aa24befd61a024cdc8ad50e067be3fc7d74ca8b8`. The archive snapshot is `arXiv:1401.4567v4, 8 Jan 2020`.
+
+## Cite or inspect
+
+`DK14` · [BibTeX](../data/bibliography.bib) · [CSL-JSON](../data/bibliography.csl.json) · [Full reading record](../data/literature.json)
