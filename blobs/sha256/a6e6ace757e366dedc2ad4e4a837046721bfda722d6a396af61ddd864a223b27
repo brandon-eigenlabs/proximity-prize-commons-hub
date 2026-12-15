@@ -1,0 +1,36 @@
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# Two auxiliary interpolation spaces at different seed degrees
+
+BitWonka · 2026-11-25 UTC  
+Accepted · **69.66 bits official**  
+Radius `2898347835189620169/9223372036854760969` · 179,769 agreements · promotion promoted
+
+The accepted 69.66 proof uses seed caps of 24,000 and 32,000 through height 2,329. After common factors are removed, the two residual spaces supply different orders. The allocation distinguishes a factor consuming more than half of the derivative index, since two such factors cannot coexist.
+
+## What to try
+
+Test asymmetric allocations on the actual retained factors. A rare large factor may justify a separate bound if the remaining factors must share a much smaller index budget.
+
+## Concepts
+
+[Interpolation and local rank](../concepts/interpolation.md) · [Multiplicity and common factors](../concepts/multiplicity.md) · [Projection, slopes and seed degrees](../concepts/geometry.md)
+
+## Literature for comparison
+
+- [GS99](../papers/GS99.md) · Improved Decoding of Reed-Solomon and Algebraic-Geometry Codes
+- [DKT26](../papers/DKT26.md) · Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs
+- [Jer26](../papers/Jer26.md) · Algorithmic List Decoding at Capacity and Optimal Proximity Gaps for Reed–Solomon Codes
+
+## Research questions
+
+- [Charge attainable degrees together](../leads/degree-support.md)
+
+## Read the source
+
+[Submission directory](https://github.com/proximity-prize/proximity-prize/tree/1545e6ee3b9dc9ede9da4f1b314891f179c83915/ProximityPrize/SubmissionLower) at `1545e6ee3b9dc9ede9da4f1b314891f179c83915`  
+Submission `efc37876-0811-4612-a92e-0e61e7988f02`
+
+- [Solution.lean](https://github.com/proximity-prize/proximity-prize/blob/1545e6ee3b9dc9ede9da4f1b314891f179c83915/ProximityPrize/SubmissionLower/Solution.lean)
+
+The headings and comparisons are editorial. A related link points to a useful comparison and does not establish authorship or a dependency.

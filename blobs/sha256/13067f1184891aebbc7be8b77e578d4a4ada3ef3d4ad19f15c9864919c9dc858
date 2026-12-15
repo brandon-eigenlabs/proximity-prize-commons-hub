@@ -1,0 +1,35 @@
+[Home](../README.md) · [Concepts](README.md) · [Bibliography](../papers/README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# Interpolation and local rank
+
+**How does a surplus of coefficients constrain the list?**
+
+An interpolation space supplies unknown coefficients. Local vanishing requirements impose linear conditions. Count the rank of these conditions tightly enough and there is a nonzero auxiliary equation. A separate degree or divisibility argument must then force the intended messages to satisfy it identically.
+
+Dependencies among local constraints matter. Jet coordinates record derivative information. Monomials carrying different derivative orders may have different usable degrees. One uniform rectangular support can discard the margin needed at the last admissible height.
+
+## Try this
+
+Try to identify the largest loss in the rank inequality at the first failing height. Record the number of unused coefficients after each family of conditions and test that a nonzero equation survives all of them.
+
+## Sources
+
+- [GS99](../papers/GS99.md) · Improved Decoding of Reed-Solomon and Algebraic-Geometry Codes
+- [DKT26](../papers/DKT26.md) · Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs
+- [Jer26](../papers/Jer26.md) · Algorithmic List Decoding at Capacity and Optimal Proximity Gaps for Reed–Solomon Codes
+- [BCIKS20](../papers/BCIKS20.md) · Proximity Gaps for Reed-Solomon Codes
+
+## Competition examples
+
+- [Interpolation by local contact blocks](../submissions/3e5312a2.md) · GordoAR · 69.45 bits · accepted
+- [Two auxiliary interpolation spaces at different seed degrees](../submissions/efc37876.md) · BitWonka · 69.66 bits · accepted
+- [Repairing multiplicity tables at a new agreement threshold](../submissions/d3c18418.md) · Mahmoud514 · 69.77 bits · accepted
+- [Reusing a four-jet descent across a new window boundary](../submissions/18a870ff.md) · SinatrasC · 69.78 bits · accepted
+
+## Research questions
+
+- [Charge attainable degrees together](../leads/degree-support.md)
+
+## Related concepts
+
+[Multiplicity and common factors](multiplicity.md) · [Covering the overhead intervals](heights.md) · [Projection, slopes and seed degrees](geometry.md) · [Bounding the doubled list](lists.md)

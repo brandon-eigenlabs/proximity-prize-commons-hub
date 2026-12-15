@@ -1,0 +1,9 @@
+/journal/
+/tmp/
+/quarantine/
+/cache/
+/anchors/
+*.key
+.DS_Store
+.env
+.env.*

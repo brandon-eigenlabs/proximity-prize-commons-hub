@@ -1,0 +1,157 @@
+[
+  {
+    "id": "3e5312a2-8066-449b-8f84-e982aba4a916",
+    "author": "GordoAR",
+    "title": "Interpolation by local contact blocks",
+    "revision": "cdcad546ae059d43df9a14a106dee5c4c02ba46f",
+    "files": [
+      "ProximityPrize/SubmissionLower/AnchorDimension82170.lean",
+      "ProximityPrize/SubmissionLower/AnchorCuts82170.lean",
+      "ProximityPrize/SubmissionLower/LowAnchor82170.lean"
+    ],
+    "concepts": [
+      "anchor rank",
+      "jet support",
+      "contact multiplicity"
+    ],
+    "description": "GordoAR’s accepted proof builds an order-90 interpolation polynomial for message degree at most 133,367. The local constraint rank can be bounded separately on derivative blocks. After charging all 262,144 nodes, the certified dimension surplus is 49,153,058.",
+    "leads": "For another degree cutoff, first recompute the surplus. Locate blocks where contact equations share a kernel before increasing the multiplicity everywhere.",
+    "status": "accepted",
+    "date": "2026-11-21",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/cdcad546ae059d43df9a14a106dee5c4c02ba46f/ProximityPrize/SubmissionLower",
+    "scoreCentiBits": 6945,
+    "related": []
+  },
+  {
+    "id": "78870eea-f2c7-46bf-990f-c2d7c9d44bfc",
+    "author": "GordoAR",
+    "title": "Hasse derivatives and intersection length",
+    "revision": "1f272164de7e034e58bea52d7a55b8dca712557e",
+    "files": [
+      "ProximityPrize/SubmissionLower/Shared50Persistent.lean",
+      "ProximityPrize/SubmissionLower/Shared50Multiplicity.lean",
+      "ProximityPrize/SubmissionLower/Shared50OrderDivision.lean"
+    ],
+    "concepts": [
+      "persistence",
+      "Hasse derivatives",
+      "local intersection"
+    ],
+    "description": "For a surface that persists through the cuts, the lower Hasse derivatives still vanish on the chosen messages and remain within the width budget. Their membership in the surface ideal certifies a local order. The proof multiplies the two vanishing orders when charging the intersection.",
+    "leads": "Track the highest derivative order that still meets the width bound. An improvement there can lower the cost of every persistent component sharing the same cut.",
+    "status": "accepted",
+    "date": "2026-11-21",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/1f272164de7e034e58bea52d7a55b8dca712557e/ProximityPrize/SubmissionLower",
+    "scoreCentiBits": 6950,
+    "related": []
+  },
+  {
+    "id": "7c653bba-3e00-45cc-b35b-879422265b70",
+    "author": "BitWonka",
+    "title": "Two coprime cuts on the low-height range",
+    "revision": "d7f2abf63be33cf2eaf130307ab6c93911630ffe",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean"
+    ],
+    "concepts": [
+      "coprime cuts",
+      "seed degree",
+      "intersection multiplicity"
+    ],
+    "description": "BitWonka extends the low-height argument through 2,358. When the contact space has excess dimension, the construction finds two coprime equations. Their local orders give a product bound on intersection length on each persistent surface. The proof also reduces the auxiliary seed cap to 27,000.",
+    "leads": "Measure the dimension lost to a common divisor separately at each order. If the residual space is large enough for two coprime equations, a finer bound may remove a difficult case from the final table.",
+    "status": "accepted",
+    "date": "2026-11-24",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/d7f2abf63be33cf2eaf130307ab6c93911630ffe/ProximityPrize/SubmissionLower",
+    "scoreCentiBits": 6961,
+    "related": []
+  },
+  {
+    "id": "efc37876-0811-4612-a92e-0e61e7988f02",
+    "author": "BitWonka",
+    "title": "Two auxiliary interpolation spaces at different seed degrees",
+    "revision": "1545e6ee3b9dc9ede9da4f1b314891f179c83915",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean"
+    ],
+    "concepts": [
+      "auxiliary interpolation",
+      "common divisors",
+      "resource allocation"
+    ],
+    "description": "The accepted 69.66 proof uses seed caps of 24,000 and 32,000 through height 2,329. After common factors are removed, the two residual spaces supply different orders. The allocation distinguishes a factor consuming more than half of the derivative index, since two such factors cannot coexist.",
+    "leads": "Test asymmetric allocations on the actual retained factors. A rare large factor may justify a separate bound if the remaining factors must share a much smaller index budget.",
+    "status": "accepted",
+    "date": "2026-11-25",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/1545e6ee3b9dc9ede9da4f1b314891f179c83915/ProximityPrize/SubmissionLower",
+    "scoreCentiBits": 6966,
+    "related": []
+  },
+  {
+    "id": "d3c18418-814b-493e-ad03-baf29dad2120",
+    "author": "Mahmoud514",
+    "title": "Repairing multiplicity tables at a new agreement threshold",
+    "revision": "92c55a617d91c0de13f02a846e6afde960d4424b",
+    "files": [
+      "ProximityPrize/SubmissionLower/Jet4_Subcase2bPool24k.lean"
+    ],
+    "concepts": [
+      "Jet4",
+      "interval certificates",
+      "multiplicity"
+    ],
+    "description": "Mahmoud514’s accepted four-window proof covers the low range through 2,370. A changed layer requirement invalidated parts of the nonpersistent case table. The replacement certifies intervals of total degrees, selecting a multiplicity from the lower endpoint and checking its cost at the upper endpoint.",
+    "leads": "For each pair of derivative bounds, record the first uncovered total degree and the slack at the proposed right endpoint. These diagnostics show whether splitting the interval will fix a failed check.",
+    "status": "accepted",
+    "date": "2026-12-12",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/92c55a617d91c0de13f02a846e6afde960d4424b/ProximityPrize/SubmissionLower",
+    "scoreCentiBits": 6977,
+    "related": []
+  },
+  {
+    "id": "18a870ff-52b7-4710-90d0-b71f040bb425",
+    "author": "SinatrasC",
+    "title": "Reusing a four-jet descent across a new window boundary",
+    "revision": "f8d1d8fc337763cacb742b567d6cbec2592fdf39",
+    "files": [
+      "ProximityPrize/SubmissionLower/Low6978Below2350.lean",
+      "ProximityPrize/SubmissionLower/Jet4_Step3Descent.lean",
+      "ProximityPrize/SubmissionLower/Jet4_Subcase2bBank230.lean",
+      "ProximityPrize/SubmissionLower/Jet4_Subcase2bMain.lean",
+      "ProximityPrize/SubmissionLower/MasterBridge6978.lean"
+    ],
+    "concepts": [
+      "Jet4",
+      "symbol filtration",
+      "window boundary"
+    ],
+    "description": "SinatrasC’s accepted proof uses message degree 133,421 through height 2,350. It keeps the 32 multiplicity-24,000 certificate modules and changes the rank estimates that connect them to the new agreement threshold. A separate count covers heights 2,351 through 2,428.",
+    "leads": "Check each auxiliary bank against its downstream layer requirement. One small bank can fail even when the main four-jet space still has spare dimension.",
+    "status": "accepted",
+    "date": "2026-12-13",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/f8d1d8fc337763cacb742b567d6cbec2592fdf39/ProximityPrize/SubmissionLower",
+    "scoreCentiBits": 6978,
+    "related": []
+  },
+  {
+    "id": "be03bbed-d82a-47f2-b06f-199d027593f5",
+    "author": "Meganpark980320",
+    "title": "Extending the transition with a fixed low-height endpoint",
+    "revision": "3a002a1df96490e5f5429b11f9f104dddb0e3a29",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean"
+    ],
+    "concepts": [
+      "transition interval",
+      "height partition",
+      "endpoint estimates"
+    ],
+    "description": "Meganpark980320’s accepted 69.79 proof credits ECUsam’s earlier construction. It ends the low range at 2,344 and carries the next count through 2,448. This shifts the first transition without regenerating all of the low-height arguments.",
+    "leads": "Compare the incremental cost of one more low-height layer with that of lowering the first transition by one height. Apply both tests to the same agreement and the same final budget.",
+    "status": "accepted",
+    "date": "2026-12-14",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/3a002a1df96490e5f5429b11f9f104dddb0e3a29/ProximityPrize/SubmissionLower",
+    "scoreCentiBits": 6979,
+    "related": []
+  }
+]

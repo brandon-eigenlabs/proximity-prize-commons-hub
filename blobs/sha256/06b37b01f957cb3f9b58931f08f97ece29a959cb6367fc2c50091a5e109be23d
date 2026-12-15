@@ -1,0 +1,38 @@
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# On the Distribution of the Distances of Random Words
+
+**DG25 · 2025 · Result stated and proved in a preprint**
+
+Benjamin E. Diamond, Angus Gruen  
+IACR Cryptology ePrint Archive, preprint
+
+[ePrint 2025/2010](https://eprint.iacr.org/2025/2010) · [Archived PDF](https://opencryptology.org/2025/2010/versions/20260915T125246Z.pdf)
+
+## Why read it
+
+A check on proposed very small false-witness bounds. The probability model and its covering-radius hypotheses must be verified first.
+
+## Where to look
+
+**[Theorem 2.5](https://opencryptology.org/2025/2010/versions/20260915T125246Z.pdf#page=8)**  
+A lower bound on proximity-gap error comes from the probability that a uniformly random ambient word lies near the code, times a finite-field correction.
+
+**[Theorems 3.9–3.10](https://opencryptology.org/2025/2010/versions/20260915T125246Z.pdf#page=11)**  
+Explicit Hamming-ball estimates help evaluate the random-word probability in suitable parameter ranges.
+
+## Scope
+
+This gives an obstruction to small error. Its direction does not prove a safe radius.
+
+## Connected concepts
+
+[What transfers to this instance?](../concepts/scope.md)
+
+## Text consulted
+
+The cited PDF has SHA-256 `d164111953f533a72e718300204facceb636dadbf369839aa8148a2ef9bddd7c`. The archive snapshot is `20260915T125246Z`.
+
+## Cite or inspect
+
+`DG25` · [BibTeX](../data/bibliography.bib) · [CSL-JSON](../data/bibliography.csl.json) · [Full reading record](../data/literature.json)
