@@ -40,6 +40,7 @@ Write down the lower set of derivative orders. List the leading monomials of the
 
 - [How many double zeros fit in nine points?](../leads/fibre-count.md)
 - [How many triples survive both degree tests?](../leads/joint-caps.md)
+- [How much do two excluded regions overlap?](../leads/two-boxes.md)
 
 ## Text consulted
 

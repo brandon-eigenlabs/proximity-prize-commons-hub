@@ -36,7 +36,9 @@ Try to identify the largest loss in the rank inequality at the first failing hei
 - [Joining the seed argument to a height-2,380 cutoff](../submissions/61206c71.md) · Mahmoud514 · failed · 69.81 claimed
 - [Shrinking the quotient space at each multiplicity](../submissions/597caa19.md) · Mahmoud514 · failed · 69.82 claimed
 - [Extending the low window with a pole-polynomial power](../submissions/ba241ea9.md) · gopikannappan · failed · 69.82 claimed
-- [Moving the first height boundary to 2,418](../submissions/ea8ee432.md) · gunjoh001 · validating · 69.85 claimed
+- [Which Taylor coefficients can be read directly?](../submissions/01382a78.md) · patternrecognition9-del · validating · 69.84 claimed
+- [What changed between two 69.85 attempts?](../submissions/5b6723c7.md) · gunjoh001 · validating · 69.85 claimed
+- [Moving the first height boundary to 2,418](../submissions/ea8ee432.md) · gunjoh001 · failed · 69.85 claimed
 
 ## Research questions
 
@@ -44,6 +46,7 @@ Try to identify the largest loss in the rank inequality at the first failing hei
 - [What does a change of coordinates cost?](../leads/shift.md)
 - [Which seeds lose rank?](../leads/folded.md)
 - [How many triples survive both degree tests?](../leads/joint-caps.md)
+- [How much do two excluded regions overlap?](../leads/two-boxes.md)
 
 ## Related concepts
 

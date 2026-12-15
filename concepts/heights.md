@@ -42,8 +42,10 @@ Move one boundary by a single integer and compare the available margins on both 
 - [Shrinking the quotient space at each multiplicity](../submissions/597caa19.md) · Mahmoud514 · failed · 69.82 claimed
 - [Extending the low window with a pole-polynomial power](../submissions/ba241ea9.md) · gopikannappan · failed · 69.82 claimed
 - [Separating proof reorganization from a mathematical gain](../submissions/c106f49f.md) · Mahmoud514 · cancelled · 69.82 claimed
+- [Which Taylor coefficients can be read directly?](../submissions/01382a78.md) · patternrecognition9-del · validating · 69.84 claimed
 - [What changed in the 69.81 replay?](../submissions/080a4c38.md) · terrapinelf · rejected · 69.81 claimed
-- [Moving the first height boundary to 2,418](../submissions/ea8ee432.md) · gunjoh001 · validating · 69.85 claimed
+- [What changed between two 69.85 attempts?](../submissions/5b6723c7.md) · gunjoh001 · validating · 69.85 claimed
+- [Moving the first height boundary to 2,418](../submissions/ea8ee432.md) · gunjoh001 · failed · 69.85 claimed
 
 ## Research questions
 

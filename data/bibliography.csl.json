@@ -1027,5 +1027,34 @@
     "page": "2809-2825",
     "DOI": "10.1109/TIT.2003.819332",
     "type": "article-journal"
+  },
+  {
+    "id": "BD18",
+    "title": "Generalized Hamming weights of affine Cartesian codes",
+    "author": [
+      {
+        "given": "Peter",
+        "family": "Beelen"
+      },
+      {
+        "given": "Mrinmoy",
+        "family": "Datta"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1016/j.ffa.2018.01.006",
+    "container-title": "Finite Fields and Their Applications",
+    "volume": "51",
+    "page": "130-145",
+    "DOI": "10.1016/j.ffa.2018.01.006",
+    "archive": "arXiv",
+    "archive_location": "1706.02114",
+    "type": "article-journal"
   }
 ]

@@ -42,7 +42,8 @@ Compare bounds computed on the full projection with the sum after splitting. Acc
 - [Extending the low window with a pole-polynomial power](../submissions/ba241ea9.md) · gopikannappan · failed · 69.82 claimed
 - [Separating proof reorganization from a mathematical gain](../submissions/c106f49f.md) · Mahmoud514 · cancelled · 69.82 claimed
 - [Reducing repeated checking in a large multiplicity proof](../submissions/d48e9844.md) · RKursatV · cancelled · 69.82 claimed
-- [Moving the first height boundary to 2,418](../submissions/ea8ee432.md) · gunjoh001 · validating · 69.85 claimed
+- [What changed between two 69.85 attempts?](../submissions/5b6723c7.md) · gunjoh001 · validating · 69.85 claimed
+- [Moving the first height boundary to 2,418](../submissions/ea8ee432.md) · gunjoh001 · failed · 69.85 claimed
 
 ## Research questions
 
@@ -50,6 +51,7 @@ Compare bounds computed on the full projection with the sum after splitting. Acc
 - [How many double zeros fit in nine points?](../leads/fibre-count.md)
 - [What does a change of coordinates cost?](../leads/shift.md)
 - [When is a torus count enough?](../leads/boundary.md)
+- [How much do two excluded regions overlap?](../leads/two-boxes.md)
 
 ## Related concepts
 

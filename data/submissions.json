@@ -797,6 +797,39 @@
     "test": "Check equivalence of the optimized graph predicate before benchmarking. Retain declarations that affect elaboration through attributes even if their names are absent from the final statement."
   },
   {
+    "id": "01382a78-ddad-4a13-bb42-db685f3a572c",
+    "author": "patternrecognition9-del",
+    "title": "Which Taylor coefficients can be read directly?",
+    "revision": "a526abccfd78c11768950df12ab84d2c5f55717d",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/Derive6984.lean",
+      "ProximityPrize/SubmissionLower/Cover6984.lean",
+      "ProximityPrize/SubmissionLower/MidLink6984.lean",
+      "ProximityPrize/SubmissionLower/Order2BankExists.lean",
+      "ProximityPrize/SubmissionLower/Order2PeelBridge.lean",
+      "ProximityPrize/SubmissionLower/PoleMoment84.lean",
+      "ProximityPrize/SubmissionLower/score.txt",
+      "ProximityPrize/SubmissionLower/radius.txt"
+    ],
+    "concepts": [
+      "Taylor coefficients",
+      "pole order",
+      "interpolation",
+      "finite sums"
+    ],
+    "description": "At 319/1013 the required agreement is 179,594, ten below the [accepted 69.83 proof](6cba90ab.md). The first positive interval ends at 2,399. The middle intervals are 2,400 through 2,500 and 2,501 through 2,863. MidLink6984.lean records the join.\n\nThe order-two interpolation argument separates low Taylor indices from the rest. Write q for the sum of the three exponents and j for the first derivative exponent plus twice the second derivative exponent. For each triple with q at most B and j at most J, the untrimmed pole cost is (B + J − q)(B − q). Reading the first j Taylor indices directly saves j(B − q). These sums over exponent triples reproduce all four numerical lemmas in PoleMoment84.lean.\n\n| B | J | Untrimmed | Trimmed | Saving |\n| ---: | ---: | ---: | ---: | ---: |\n| 56 | 15 | 4,168,164 | 3,356,598 | 811,566 |\n| 60 | 17 | 6,367,440 | 5,071,956 | 1,295,484 |\n| 67 | 19 | 10,804,200 | 8,596,896 | 2,207,304 |\n| 72 | 21 | 16,022,930 | 12,675,135 | 3,347,795 |\n\nThe arithmetic checks the size of the saving once the Taylor restriction is justified. The kernel argument and the transfer to the interpolation space are separate proof obligations.",
+    "leads": "Check the boundary at Taylor indices j − 1 and j for one monomial with j positive. Verify that all shifted terms in the first computation stay within the allowed degree.",
+    "status": "validating",
+    "date": "2026-12-15",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/a526abccfd78c11768950df12ab84d2c5f55717d/ProximityPrize/SubmissionLower",
+    "claimedCentiBits": 6984,
+    "related": [
+      "6cba90ab-6219-4de3-80af-2e03c43cd7a6",
+      "5b6723c7-88c1-4778-9a21-06d1214ccc01"
+    ]
+  },
+  {
     "id": "080a4c38-8d64-4eee-bebb-7e271db33e91",
     "author": "terrapinelf",
     "title": "What changed in the 69.81 replay?",
@@ -825,6 +858,38 @@
     ]
   },
   {
+    "id": "5b6723c7-88c1-4778-9a21-06d1214ccc01",
+    "author": "gunjoh001",
+    "title": "What changed between two 69.85 attempts?",
+    "revision": "e6d6998a095b6453363715af2fca2a767473a893",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/PanelCore85.lean",
+      "ProximityPrize/SubmissionLower/PanelFees85.lean",
+      "ProximityPrize/SubmissionLower/Panel85.lean",
+      "ProximityPrize/SubmissionLower/Finish14Window.lean",
+      "ProximityPrize/SubmissionLower/JointExclusion.lean",
+      "ProximityPrize/SubmissionLower/score.txt",
+      "ProximityPrize/SubmissionLower/radius.txt"
+    ],
+    "concepts": [
+      "four jets",
+      "quotient shapes",
+      "verification",
+      "chart selection"
+    ],
+    "description": "The lower proof tree stayed the same. I compared every relative path and Git blob ID under ProximityPrize/SubmissionLower in the public revisions for [the earlier attempt](ea8ee432.md) and this one. They agree on all 584 Lean files and both text files. A new run of this source gives evidence about verification. Counting both as separate mathematical advances would overstate the progress.\n\nPanelCore85.lean offers a useful way to read the four-jet argument. The alternative in more85 is between an auxiliary chart and a condition called Free85. The latter says that each irreducible factor of the retained polynomial fails to divide at least one member of the prescribed layer. The witness can depend on the factor. In raw85 an avoidance argument then supplies one polynomial coprime to the product. PanelFees85.lean makes the choices explicit, including order 379 at the end.\n\n[Two overlapping boxes](../leads/two-boxes.md) gives a small arithmetic check relevant to the proposed subtraction of excluded quotient shapes. Its grid calculation has a separate set of hypotheses.",
+    "leads": "Trace one path through more85 and list the exclusions valid at its last layer. Before subtracting dimensions, check for overlap and prove the exclusions in one common polynomial space.",
+    "status": "validating",
+    "date": "2026-12-15",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/e6d6998a095b6453363715af2fca2a767473a893/ProximityPrize/SubmissionLower",
+    "claimedCentiBits": 6985,
+    "related": [
+      "ea8ee432-4524-45f7-b282-d931cf514264",
+      "6cba90ab-6219-4de3-80af-2e03c43cd7a6"
+    ]
+  },
+  {
     "id": "ea8ee432-4524-45f7-b282-d931cf514264",
     "author": "gunjoh001",
     "title": "Moving the first height boundary to 2,418",
@@ -843,9 +908,9 @@
       "jet index",
       "integer certificate"
     ],
-    "description": "The 69.85 proposal uses 314/997, giving 179,584 agreements and a last overhead of 34,047. The first positive interval ends at 2,418. The next three start at 2,419, 2,520 and 2,887. Those boundaries come from the case tests in Solution.lean. The name through2415 is inherited.\n\nIn the [accepted 69.83 argument](6cba90ab.md), the first interval ends at 2,380 and family_contact uses order 12,645. The new order is 13,072. Both versions of Link09Pole put the same five upper bounds on the moving product. The [655-triple calculation](../leads/joint-caps.md) checks their joint effect. The higher contact order needs its own proof.",
+    "description": "The 69.85 proposal uses 314/997, giving 179,584 agreements and a last overhead of 34,047. The first positive interval ends at 2,418. The next three start at 2,419, 2,520 and 2,887. Those boundaries come from the case tests in Solution.lean. The name through2415 is inherited.\n\nIn the [accepted 69.83 argument](6cba90ab.md), the first interval ends at 2,380 and family_contact uses order 12,645. The new order is 13,072. Both versions of Link09Pole put the same five upper bounds on the moving product. The [655-triple calculation](../leads/joint-caps.md) checks their joint effect. The higher contact order needs its own proof.\n\nThe [workflow](https://github.com/proximity-prize/proximity-prize/actions/runs/49557586180) failed during submission to the independent verifier. This status leaves the mathematical claim unresolved. The [later attempt](5b6723c7.md) contains the same 586 files in the lower submission directory.",
     "leads": "Compare the proofs of family_contact and the next interval at heights 2,381 and 2,418. Identify the first estimate that fails if the earlier contact order is retained. Check that a change of height also reaches the anchor reserve.",
-    "status": "validating",
+    "status": "failed",
     "date": "2026-12-15",
     "url": "https://github.com/proximity-prize/proximity-prize/tree/ab45f9e88d1366eb6e16debd34c497551f1600bf/ProximityPrize/SubmissionLower",
     "claimedCentiBits": 6985,

@@ -31,12 +31,14 @@ Start with the [69.79 proof](be03bbed.md), or use the [worked example](../worked
 
 | Date | Contributor | Claim | Read the argument |
 | --- | --- | --- | --- |
-| 2026-12-15 | gunjoh001 | 69.85 | [Moving the first height boundary to 2,418](ea8ee432.md) |
+| 2026-12-15 | gunjoh001 | 69.85 | [What changed between two 69.85 attempts?](5b6723c7.md) |
+| 2026-12-15 | patternrecognition9-del | 69.84 | [Which Taylor coefficients can be read directly?](01382a78.md) |
 
 ## Failed submissions
 
 | Date | Contributor | Claim | Read the argument |
 | --- | --- | --- | --- |
+| 2026-12-15 | gunjoh001 | 69.85 | [Moving the first height boundary to 2,418](ea8ee432.md) |
 | 2026-12-14 | gopikannappan | 69.82 | [Extending the low window with a pole-polynomial power](ba241ea9.md) |
 | 2026-12-14 | Mahmoud514 | 69.82 | [Shrinking the quotient space at each multiplicity](597caa19.md) |
 | 2026-12-14 | RKursatV | 69.82 | [Comparing short and long transition windows](4c648bf4.md) |

@@ -1648,6 +1648,60 @@
       "checked_version": "IEEE Transactions on Information Theory, November 2003",
       "pdf_sha256": "dc76eee04ce771aee544f61bdbeb784877e6e20dbd482372bb49aae4b8656c33",
       "version_note": "The PDF is a university-hosted copy of the journal article. Printed page 2809 is page 1 of this file."
+    },
+    {
+      "id": "BD18",
+      "title": "Generalized Hamming weights of affine Cartesian codes",
+      "authors": [
+        "Peter Beelen",
+        "Mrinmoy Datta"
+      ],
+      "venue": "Finite Fields and Their Applications 51, 130–145",
+      "year": 2018,
+      "urls": [
+        "https://doi.org/10.1016/j.ffa.2018.01.006",
+        "https://arxiv.org/abs/1706.02114",
+        "https://arxiv.org/pdf/1706.02114"
+      ],
+      "identifiers": {
+        "doi": "10.1016/j.ffa.2018.01.006",
+        "arxiv": "1706.02114"
+      },
+      "concepts": [
+        "footprint bound",
+        "Cartesian codes",
+        "monomial order",
+        "common zeros"
+      ],
+      "status": "Journal article",
+      "citations": [
+        {
+          "location": "Section 2, equation (4)",
+          "summary": "Common zeros on the grid are bounded by the number of exponent vectors outside the upward closures of the leading terms.",
+          "url": "https://arxiv.org/pdf/1706.02114#page=3"
+        },
+        {
+          "location": "Theorem 3.9",
+          "summary": "Among subsets of a fixed size under a total degree cap, the initial segment in descending lexicographic order minimizes the upward closure.",
+          "url": "https://arxiv.org/pdf/1706.02114#page=6"
+        },
+        {
+          "location": "Theorem 4.6",
+          "summary": "Gives the exact maximum number of simultaneous zeros on the grid, including a construction that attains the upper bound.",
+          "url": "https://arxiv.org/pdf/1706.02114#page=8"
+        },
+        {
+          "location": "Theorem 5.4",
+          "summary": "The complement of this maximum determines the minimum support size of a subcode of the specified dimension.",
+          "url": "https://arxiv.org/pdf/1706.02114#page=9"
+        }
+      ],
+      "relevance": "The footprint counts a union of excluded regions in an exponent box. Optimizing the union makes it possible to convert a rank statement into a common-zero bound in this setting.",
+      "limits": "The evaluation set must be Cartesian, with individual degrees bounded by its side lengths. The prize uses linked seed coordinates and also employs higher-order conditions. Each difference needs an argument.",
+      "lead": "For a 5 by 6 grid and two independent polynomials of total degree at most three, compute the largest possible footprint. Find two polynomials attaining it.",
+      "checked_version": "arXiv:1706.02114v2, 1 August 2017",
+      "pdf_sha256": "a1d8ca2ff7dfcbcbbbdf22a284de3371f1969f967532874c379a55ba05bb8f56",
+      "version_note": "Bibliographic details refer to the published article. Numbering and PDF page links follow the archived text consulted."
     }
   ],
   "leads": [
@@ -1764,6 +1818,16 @@
       ],
       "summary": "The accepted 69.83 proof bounds three degrees of one product. Two extra inequalities sharply reduce the number of triples allowed by the individual bounds.",
       "next_step": "Count the triples that survive each inequality. Can the remaining products force additional independent restrictions on a single interpolation space?"
+    },
+    {
+      "id": "two-boxes",
+      "status": "Sharp finite example and an open transfer question",
+      "sources": [
+        "BD18",
+        "GMP19"
+      ],
+      "summary": "Two independent cubics have at most 13 common zeros on a 5 by 6 grid. Inclusion and exclusion make the overlap visible. A similar issue arises when two restrictions eliminate possible quotient shapes.",
+      "next_step": "Check 45 leading-term pairs. Then identify which restrictions on a quotient can hold at the same time."
     }
   ]
 }

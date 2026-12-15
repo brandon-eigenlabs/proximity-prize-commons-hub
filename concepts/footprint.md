@@ -19,16 +19,19 @@ Draw the allowed exponent pairs. Cross out all multiples of the first leading mo
 - [GT17](../papers/GT17.md) · More results on the number of zeros of multiplicity at least r
 - [GMP19](../papers/GMP19.md) · Bounding the Number of Common Zeros of Multivariate Polynomials and Their Consecutive Derivatives
 - [DKSS13](../papers/DKSS13.md) · Extensions to the Method of Multiplicities, with Applications to Kakeya Sets and Mergers
+- [BD18](../papers/BD18.md) · Generalized Hamming weights of affine Cartesian codes
 
 ## Competition examples
 
 - [Hasse derivatives and intersection length](../submissions/78870eea.md) · GordoAR · 69.50 bits · accepted
 - [Two auxiliary interpolation spaces at different seed degrees](../submissions/efc37876.md) · BitWonka · 69.66 bits · accepted
 - [One four-jet source and a mixed-volume estimate](../submissions/c749f0dd.md) · tianhanz · 69.80 bits · accepted
+- [What changed between two 69.85 attempts?](../submissions/5b6723c7.md) · gunjoh001 · validating · 69.85 claimed
 
 ## Research questions
 
 - [How many double zeros fit in nine points?](../leads/fibre-count.md)
+- [How much do two excluded regions overlap?](../leads/two-boxes.md)
 
 ## Related concepts
 

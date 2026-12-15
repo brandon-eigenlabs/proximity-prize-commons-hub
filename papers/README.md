@@ -64,6 +64,7 @@ Start with the protected [Lean target](benchmark.md) and the [reduction](ABF26.m
 | [DKSS13](DKSS13.md) | 2013 | Extensions to the Method of Multiplicities, with Applications to Kakeya Sets and Mergers<br/>Zeev Dvir, Swastik Kopparty, Shubhangi Saraf, Madhu Sudan | Separates contact lost to differentiation from contact retained on a parametrized curve. |
 | [GT17](GT17.md) | 2017 | More results on the number of zeros of multiplicity at least r<br/>Olav Geil, Casper Thomsen | Counts the points actually reaching a multiplicity threshold by assigning the leading coefficient’s degree across fibres. |
 | [GMP19](GMP19.md) | 2019 | Bounding the Number of Common Zeros of Multivariate Polynomials and Their Consecutive Derivatives<br/>Olav Geil, Umberto Martínez-Peñas | Translates a finite set of derivative constraints on a grid into a count of monomials outside a leading ideal. |
+| [BD18](BD18.md) | 2018 | Generalized Hamming weights of affine Cartesian codes<br/>Peter Beelen, Mrinmoy Datta | The footprint counts a union of excluded regions in an exponent box. Optimizing the union makes it possible to convert a rank statement into a common-zero bound in this setting. |
 
 ## Other codes, generators and domains
 
