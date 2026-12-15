@@ -1,0 +1,82 @@
+---
+id: 3e5312a2
+title: Interpolation by local contact blocks
+role: submission-note
+status: verified
+licence: NOASSERTION
+cites:
+- DKT26
+- FG15
+- GK16
+- GS99
+- benchmark
+submissions: []
+relations:
+- rel: motivates
+  target: leads/degree-support.md
+- rel: motivates
+  target: leads/determinant-order.md
+- rel: motivates
+  target: leads/folded.md
+- rel: motivates
+  target: leads/joint-caps.md
+- rel: motivates
+  target: leads/product-rank.md
+- rel: cites
+  target: papers/DKT26.md
+- rel: cites
+  target: papers/FG15.md
+- rel: cites
+  target: papers/GK16.md
+- rel: cites
+  target: papers/GS99.md
+- rel: cites
+  target: papers/benchmark.md
+- rel: implements
+  target: overview/00-contract-and-thresholds.md
+---
+
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# Interpolation by local contact blocks
+
+GordoAR · 2026-11-21 UTC  
+Accepted · **69.45 bits official**  
+Radius `2891135038911389412/9223372036854696499` · 179,974 agreements · Promoted
+
+GordoAR’s accepted proof builds an order-90 interpolation polynomial for message degree at most 133,367. The local constraint rank can be bounded separately on derivative blocks. After charging all 262,144 nodes, the certified dimension surplus is 49,153,058.
+
+## What to try
+
+For another degree cutoff, first recompute the surplus. Locate blocks where contact equations share a kernel before increasing the multiplicity everywhere.
+
+## Concepts
+
+[Interpolation and local rank](../concepts/interpolation.md) · [Multiplicity and common factors](../concepts/multiplicity.md) · [Covering the overhead intervals](../concepts/heights.md) · [Which way does a rank bound go?](../concepts/rank.md)
+
+## Literature for comparison
+
+- [GS99](../papers/GS99.md) · Improved Decoding of Reed-Solomon and Algebraic-Geometry Codes
+- [DKT26](../papers/DKT26.md) · Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs
+- [benchmark](../papers/benchmark.md) · Proximity Prize — IRS reduction threshold
+- [GK16](../papers/GK16.md) · Explicit subspace designs
+- [FG15](../papers/FG15.md) · Dimension Expanders via Rank Condensers
+
+## Research questions
+
+- [Charge attainable degrees together](../leads/degree-support.md)
+- [Which seeds lose rank?](../leads/folded.md)
+- [How many triples survive both degree tests?](../leads/joint-caps.md)
+- [What does a double root of the resultant buy?](../leads/determinant-order.md)
+- [How many independent products can two planes give?](../leads/product-rank.md)
+
+## Read the source
+
+[Submission directory](https://github.com/proximity-prize/proximity-prize/tree/cdcad546ae059d43df9a14a106dee5c4c02ba46f/ProximityPrize/SubmissionLower) at `cdcad546ae059d43df9a14a106dee5c4c02ba46f`  
+Submission `3e5312a2-8066-449b-8f84-e982aba4a916`
+
+- [AnchorDimension82170.lean](https://github.com/proximity-prize/proximity-prize/blob/cdcad546ae059d43df9a14a106dee5c4c02ba46f/ProximityPrize/SubmissionLower/AnchorDimension82170.lean)
+- [AnchorCuts82170.lean](https://github.com/proximity-prize/proximity-prize/blob/cdcad546ae059d43df9a14a106dee5c4c02ba46f/ProximityPrize/SubmissionLower/AnchorCuts82170.lean)
+- [LowAnchor82170.lean](https://github.com/proximity-prize/proximity-prize/blob/cdcad546ae059d43df9a14a106dee5c4c02ba46f/ProximityPrize/SubmissionLower/LowAnchor82170.lean)
+
+The headings and comparisons are editorial. A related link points to a useful comparison and does not establish authorship or a dependency.

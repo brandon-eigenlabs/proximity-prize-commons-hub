@@ -1,0 +1,1188 @@
+[
+  {
+    "id": "prize",
+    "title": "The Proximity Prize",
+    "author": [
+      {
+        "literal": "Proximity Prize organizers"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://proximityprize.org/",
+    "publisher": "Official prize statement",
+    "type": "webpage"
+  },
+  {
+    "id": "benchmark",
+    "title": "Proximity Prize — IRS reduction threshold",
+    "author": [
+      {
+        "literal": "Proximity Prize benchmark contributors"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://github.com/proximity-prize/proximity-prize/blob/8c47b284a04af36952bd7e4cdd90063ee1e0a503/README.md",
+    "publisher": "Public benchmark and Lean declarations",
+    "type": "webpage"
+  },
+  {
+    "id": "ark-irs",
+    "title": "ArkLib ToyProblem — IRS extractor and winning-set bounds",
+    "author": [
+      {
+        "literal": "ArkLib contributors"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://github.com/Verified-zkEVM/ArkLib/blob/151fd2944b7b7948d73e6d06cc738db5a5660aa0/ArkLib/ProofSystem/ToyProblem/Impl/IRS.lean",
+    "publisher": "Verified-zkEVM/ArkLib, Lean source",
+    "type": "webpage"
+  },
+  {
+    "id": "ark-transfer",
+    "title": "ArkLib — interleaving and Reed–Solomon controls",
+    "author": [
+      {
+        "literal": "ArkLib contributors"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://github.com/Verified-zkEVM/ArkLib/blob/151fd2944b7b7948d73e6d06cc738db5a5660aa0/ArkLib/Data/CodingTheory/ProximityGenerator/Interleaving.lean",
+    "publisher": "Verified-zkEVM/ArkLib, Lean source",
+    "type": "webpage"
+  },
+  {
+    "id": "ABF26",
+    "title": "Open Problems in List Decoding and Correlated Agreement",
+    "author": [
+      {
+        "given": "Gal",
+        "family": "Arnon"
+      },
+      {
+        "given": "Dan",
+        "family": "Boneh"
+      },
+      {
+        "given": "Giacomo",
+        "family": "Fenzi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://eprint.iacr.org/2026/680",
+    "publisher": "IACR Cryptology ePrint Archive, preprint",
+    "note": "IACR Cryptology ePrint Archive, Report 2026/680",
+    "type": "manuscript"
+  },
+  {
+    "id": "DKT26",
+    "title": "Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs",
+    "author": [
+      {
+        "given": "Quang",
+        "family": "Dao"
+      },
+      {
+        "given": "Scott Duke",
+        "family": "Kominers"
+      },
+      {
+        "given": "Justin",
+        "family": "Thaler"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://eprint.iacr.org/2026/2056",
+    "publisher": "IACR Cryptology ePrint Archive, preprint",
+    "note": "IACR Cryptology ePrint Archive, Report 2026/2056",
+    "type": "manuscript"
+  },
+  {
+    "id": "Jo26-IRS",
+    "title": "Interleaving Stability for Mutual Correlated Agreement and Curve Decodability",
+    "author": [
+      {
+        "given": "Sunghyeon",
+        "family": "Jo"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://eprint.iacr.org/2026/891",
+    "publisher": "IACR Cryptology ePrint Archive, preprint",
+    "note": "IACR Cryptology ePrint Archive, Report 2026/891",
+    "type": "manuscript"
+  },
+  {
+    "id": "Jo26-shortening",
+    "title": "Reed–Solomon Mutual Correlated Agreement Beyond the Johnson Radius",
+    "author": [
+      {
+        "given": "Sunghyeon",
+        "family": "Jo"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://eprint.iacr.org/2026/1432",
+    "publisher": "IACR Cryptology ePrint Archive, preprint",
+    "note": "IACR Cryptology ePrint Archive, Report 2026/1432",
+    "type": "manuscript"
+  },
+  {
+    "id": "Cho26",
+    "title": "Shortening Bounds for Reed-Solomon MCA",
+    "author": [
+      {
+        "given": "Przemek",
+        "family": "Chojecki"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://eprint.iacr.org/2026/1463",
+    "publisher": "IACR Cryptology ePrint Archive, preprint",
+    "note": "IACR Cryptology ePrint Archive, Report 2026/1463",
+    "type": "manuscript"
+  },
+  {
+    "id": "BCHKS25",
+    "title": "On Proximity Gaps for Reed–Solomon Codes",
+    "author": [
+      {
+        "given": "Eli",
+        "family": "Ben-Sasson"
+      },
+      {
+        "given": "Dan",
+        "family": "Carmon"
+      },
+      {
+        "given": "Ulrich",
+        "family": "Haböck"
+      },
+      {
+        "given": "Swastik",
+        "family": "Kopparty"
+      },
+      {
+        "given": "Shubhangi",
+        "family": "Saraf"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://eprint.iacr.org/2025/2055",
+    "container-title": "STOC 2026",
+    "DOI": "10.1145/3798129.3800827",
+    "note": "IACR Cryptology ePrint Archive, Report 2025/2055",
+    "type": "paper-conference"
+  },
+  {
+    "id": "ACFY25",
+    "title": "WHIR: Reed–Solomon Proximity Testing with Super-Fast Verification",
+    "author": [
+      {
+        "given": "Gal",
+        "family": "Arnon"
+      },
+      {
+        "given": "Alessandro",
+        "family": "Chiesa"
+      },
+      {
+        "given": "Giacomo",
+        "family": "Fenzi"
+      },
+      {
+        "given": "Eylon",
+        "family": "Yogev"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://eprint.iacr.org/2024/1586",
+    "container-title": "EUROCRYPT 2025",
+    "DOI": "10.1007/978-3-031-91134-7_8",
+    "note": "IACR Cryptology ePrint Archive, Report 2024/1586",
+    "type": "paper-conference"
+  },
+  {
+    "id": "BCIKS20",
+    "title": "Proximity Gaps for Reed-Solomon Codes",
+    "author": [
+      {
+        "given": "Eli",
+        "family": "Ben-Sasson"
+      },
+      {
+        "given": "Dan",
+        "family": "Carmon"
+      },
+      {
+        "given": "Yuval",
+        "family": "Ishai"
+      },
+      {
+        "given": "Swastik",
+        "family": "Kopparty"
+      },
+      {
+        "given": "Shubhangi",
+        "family": "Saraf"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "URL": "https://eprint.iacr.org/2020/654",
+    "container-title": "Journal of the ACM",
+    "volume": "70",
+    "issue": "5",
+    "DOI": "10.1145/3614423",
+    "note": "IACR Cryptology ePrint Archive, Report 2020/654",
+    "type": "article-journal"
+  },
+  {
+    "id": "Hab25",
+    "title": "A note on mutual correlated agreement for Reed-Solomon codes",
+    "author": [
+      {
+        "given": "Ulrich",
+        "family": "Haböck"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://eprint.iacr.org/2025/2110",
+    "publisher": "IACR Cryptology ePrint Archive, preprint",
+    "note": "IACR Cryptology ePrint Archive, Report 2025/2110",
+    "type": "manuscript"
+  },
+  {
+    "id": "GGR11",
+    "title": "List Decoding Tensor Products and Interleaved Codes",
+    "author": [
+      {
+        "given": "Parikshit",
+        "family": "Gopalan"
+      },
+      {
+        "given": "Venkatesan",
+        "family": "Guruswami"
+      },
+      {
+        "given": "Prasad",
+        "family": "Raghavendra"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/0811.4395v1",
+    "container-title": "SIAM Journal on Computing",
+    "volume": "40",
+    "issue": "5",
+    "page": "1432-1462",
+    "DOI": "10.1137/090778274",
+    "archive": "arXiv",
+    "archive_location": "0811.4395v1",
+    "type": "article-journal"
+  },
+  {
+    "id": "GS99",
+    "title": "Improved Decoding of Reed-Solomon and Algebraic-Geometry Codes",
+    "author": [
+      {
+        "given": "Venkatesan",
+        "family": "Guruswami"
+      },
+      {
+        "given": "Madhu",
+        "family": "Sudan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1109/18.782097",
+    "container-title": "IEEE Transactions on Information Theory",
+    "volume": "45",
+    "issue": "6",
+    "page": "1757-1767",
+    "DOI": "10.1109/18.782097",
+    "type": "article-journal"
+  },
+  {
+    "id": "BKS18",
+    "title": "Worst-Case to Average Case Reductions for the Distance to a Code",
+    "author": [
+      {
+        "given": "Eli",
+        "family": "Ben-Sasson"
+      },
+      {
+        "given": "Swastik",
+        "family": "Kopparty"
+      },
+      {
+        "given": "Shubhangi",
+        "family": "Saraf"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.4230/LIPIcs.CCC.2018.24",
+    "container-title": "CCC 2018",
+    "DOI": "10.4230/LIPIcs.CCC.2018.24",
+    "type": "paper-conference"
+  },
+  {
+    "id": "GKL24",
+    "title": "Linear Proximity Gap for Linear Codes within the 1.5 Johnson Bound",
+    "author": [
+      {
+        "given": "Yiwen",
+        "family": "Gao"
+      },
+      {
+        "given": "Haibin",
+        "family": "Kan"
+      },
+      {
+        "given": "Yuan",
+        "family": "Li"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "URL": "https://eprint.iacr.org/2024/1810",
+    "publisher": "IACR Cryptology ePrint Archive, preprint",
+    "note": "IACR Cryptology ePrint Archive, Report 2024/1810",
+    "type": "manuscript"
+  },
+  {
+    "id": "GG25",
+    "title": "Optimal Proximity Gaps for Subspace-Design Codes and (Random) Reed-Solomon Codes",
+    "author": [
+      {
+        "given": "Rohan",
+        "family": "Goyal"
+      },
+      {
+        "given": "Venkatesan",
+        "family": "Guruswami"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://eprint.iacr.org/2025/2054",
+    "container-title": "STOC 2026",
+    "DOI": "10.1145/3798129.3800864",
+    "note": "IACR Cryptology ePrint Archive, Report 2025/2054",
+    "type": "paper-conference"
+  },
+  {
+    "id": "BCGM25",
+    "title": "All Polynomial Generators Preserve Distance with Mutual Correlated Agreement",
+    "author": [
+      {
+        "given": "Sarah",
+        "family": "Bordage"
+      },
+      {
+        "given": "Alessandro",
+        "family": "Chiesa"
+      },
+      {
+        "given": "Ziyi",
+        "family": "Guan"
+      },
+      {
+        "given": "Ignacio",
+        "family": "Manzur"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://eprint.iacr.org/2025/2051",
+    "container-title": "CCC 2026",
+    "DOI": "10.4230/LIPIcs.CCC.2026.24",
+    "note": "IACR Cryptology ePrint Archive, Report 2025/2051",
+    "type": "paper-conference"
+  },
+  {
+    "id": "Jer26",
+    "title": "Algorithmic List Decoding at Capacity and Optimal Proximity Gaps for Reed–Solomon Codes",
+    "author": [
+      {
+        "given": "Fernando Granha",
+        "family": "Jeronimo"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2609.05870v1",
+    "publisher": "Electronic Colloquium on Computational Complexity and arXiv, preprint",
+    "archive": "arXiv",
+    "archive_location": "2609.05870v1",
+    "type": "manuscript"
+  },
+  {
+    "id": "CS25",
+    "title": "On Reed–Solomon Proximity Gaps Conjectures",
+    "author": [
+      {
+        "given": "Elizabeth",
+        "family": "Crites"
+      },
+      {
+        "given": "Alistair",
+        "family": "Stewart"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://eprint.iacr.org/2025/2046",
+    "publisher": "IACR Cryptology ePrint Archive, preprint",
+    "note": "IACR Cryptology ePrint Archive, Report 2025/2046",
+    "type": "manuscript"
+  },
+  {
+    "id": "DG25",
+    "title": "On the Distribution of the Distances of Random Words",
+    "author": [
+      {
+        "given": "Benjamin E.",
+        "family": "Diamond"
+      },
+      {
+        "given": "Angus",
+        "family": "Gruen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://eprint.iacr.org/2025/2010",
+    "publisher": "IACR Cryptology ePrint Archive, preprint",
+    "note": "IACR Cryptology ePrint Archive, Report 2025/2010",
+    "type": "manuscript"
+  },
+  {
+    "id": "KKH26",
+    "title": "Failure of proximity gaps close to capacity",
+    "author": [
+      {
+        "given": "Dmitry",
+        "family": "Krachun"
+      },
+      {
+        "given": "Stepan",
+        "family": "Kazanin"
+      },
+      {
+        "given": "Ulrich",
+        "family": "Haböck"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://eprint.iacr.org/2026/782",
+    "publisher": "IACR Cryptology ePrint Archive, preprint",
+    "note": "IACR Cryptology ePrint Archive, Report 2026/782",
+    "type": "manuscript"
+  },
+  {
+    "id": "Man26",
+    "title": "Mutual Correlated Agreement and List-Decoding: Improvements and Separations",
+    "author": [
+      {
+        "given": "Ignacio",
+        "family": "Manzur"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://eprint.iacr.org/2026/2617",
+    "publisher": "IACR Cryptology ePrint Archive, preprint",
+    "note": "IACR Cryptology ePrint Archive, Report 2026/2617",
+    "type": "manuscript"
+  },
+  {
+    "id": "CWYZ26",
+    "title": "Affine Combiners for Reed–Solomon Proximity Gaps",
+    "author": [
+      {
+        "given": "Alessandro",
+        "family": "Chiesa"
+      },
+      {
+        "given": "Guy",
+        "family": "Weissenberg"
+      },
+      {
+        "given": "Eylon",
+        "family": "Yogev"
+      },
+      {
+        "given": "Kai Zhe",
+        "family": "Zheng"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2611.15128v2",
+    "publisher": "arXiv and IACR ePrint, preprint",
+    "archive": "arXiv",
+    "archive_location": "2611.15128v2",
+    "note": "IACR Cryptology ePrint Archive, Report 2026/2863",
+    "type": "manuscript"
+  },
+  {
+    "id": "DG25-IRS",
+    "title": "Proximity Gaps in Interleaved Codes",
+    "author": [
+      {
+        "given": "Benjamin E.",
+        "family": "Diamond"
+      },
+      {
+        "given": "Angus",
+        "family": "Gruen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.62056/a0ljbkrz",
+    "container-title": "IACR Communications in Cryptology",
+    "volume": "1",
+    "issue": "4",
+    "DOI": "10.62056/a0ljbkrz",
+    "note": "IACR Cryptology ePrint Archive, Report 2024/1351",
+    "type": "article-journal"
+  },
+  {
+    "id": "DKSS13",
+    "title": "Extensions to the Method of Multiplicities, with Applications to Kakeya Sets and Mergers",
+    "author": [
+      {
+        "given": "Zeev",
+        "family": "Dvir"
+      },
+      {
+        "given": "Swastik",
+        "family": "Kopparty"
+      },
+      {
+        "given": "Shubhangi",
+        "family": "Saraf"
+      },
+      {
+        "given": "Madhu",
+        "family": "Sudan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1137/100783704",
+    "container-title": "SIAM Journal on Computing",
+    "volume": "42",
+    "issue": "6",
+    "page": "2305-2328",
+    "DOI": "10.1137/100783704",
+    "archive": "arXiv",
+    "archive_location": "0901.2529",
+    "type": "article-journal"
+  },
+  {
+    "id": "GT17",
+    "title": "More results on the number of zeros of multiplicity at least r",
+    "author": [
+      {
+        "given": "Olav",
+        "family": "Geil"
+      },
+      {
+        "given": "Casper",
+        "family": "Thomsen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1016/j.disc.2017.01.004",
+    "container-title": "Discrete Mathematics",
+    "volume": "340",
+    "issue": "5",
+    "page": "1028-1038",
+    "DOI": "10.1016/j.disc.2017.01.004",
+    "archive": "arXiv",
+    "archive_location": "1410.7084",
+    "type": "article-journal"
+  },
+  {
+    "id": "GMP19",
+    "title": "Bounding the Number of Common Zeros of Multivariate Polynomials and Their Consecutive Derivatives",
+    "author": [
+      {
+        "given": "Olav",
+        "family": "Geil"
+      },
+      {
+        "given": "Umberto",
+        "family": "Martínez-Peñas"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1017/S0963548318000342",
+    "container-title": "Combinatorics, Probability and Computing",
+    "volume": "28",
+    "issue": "2",
+    "page": "253-279",
+    "DOI": "10.1017/S0963548318000342",
+    "archive": "arXiv",
+    "archive_location": "1707.01354",
+    "type": "article-journal"
+  },
+  {
+    "id": "KMV11",
+    "title": "The Re-Encoding Transformation in Algebraic List-Decoding of Reed–Solomon Codes",
+    "author": [
+      {
+        "given": "Ralf",
+        "family": "Koetter"
+      },
+      {
+        "given": "Jun",
+        "family": "Ma"
+      },
+      {
+        "given": "Alexander",
+        "family": "Vardy"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1109/TIT.2010.2096034",
+    "container-title": "IEEE Transactions on Information Theory",
+    "volume": "57",
+    "issue": "2",
+    "page": "633-647",
+    "DOI": "10.1109/TIT.2010.2096034",
+    "archive": "arXiv",
+    "archive_location": "1005.5734",
+    "type": "article-journal"
+  },
+  {
+    "id": "NZ14",
+    "title": "Multi-trial Guruswami–Sudan decoding for generalised Reed–Solomon codes",
+    "author": [
+      {
+        "given": "Johan S. R.",
+        "family": "Nielsen"
+      },
+      {
+        "given": "Alexander",
+        "family": "Zeh"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1007/s10623-014-9951-7",
+    "container-title": "Designs, Codes and Cryptography",
+    "volume": "73",
+    "issue": "2",
+    "page": "507-527",
+    "DOI": "10.1007/s10623-014-9951-7",
+    "archive": "arXiv",
+    "archive_location": "1301.6236",
+    "type": "article-journal"
+  },
+  {
+    "id": "Roj99",
+    "title": "Toric intersection theory for affine root counting",
+    "author": [
+      {
+        "given": "J. Maurice",
+        "family": "Rojas"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1016/S0022-4049(98)00023-1",
+    "container-title": "Journal of Pure and Applied Algebra",
+    "volume": "136",
+    "issue": "1",
+    "page": "67-100",
+    "DOI": "10.1016/S0022-4049(98)00023-1",
+    "archive": "arXiv",
+    "archive_location": "math/9606215",
+    "type": "article-journal"
+  },
+  {
+    "id": "PS08",
+    "title": "A refinement of the Bernštein–Kušnirenko estimate",
+    "author": [
+      {
+        "given": "Patrice",
+        "family": "Philippon"
+      },
+      {
+        "given": "Martín",
+        "family": "Sombra"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1016/j.aim.2008.03.019",
+    "container-title": "Advances in Mathematics",
+    "volume": "218",
+    "issue": "5",
+    "page": "1370-1418",
+    "DOI": "10.1016/j.aim.2008.03.019",
+    "archive": "arXiv",
+    "archive_location": "0709.3306",
+    "type": "article-journal"
+  },
+  {
+    "id": "BD10",
+    "title": "Wronskians and Linear Independence",
+    "author": [
+      {
+        "given": "Alin",
+        "family": "Bostan"
+      },
+      {
+        "given": "Philippe",
+        "family": "Dumas"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.4169/000298910X515785",
+    "container-title": "The American Mathematical Monthly",
+    "volume": "117",
+    "issue": "8",
+    "page": "722-727",
+    "DOI": "10.4169/000298910X515785",
+    "archive": "arXiv",
+    "archive_location": "1301.6598",
+    "type": "article-journal"
+  },
+  {
+    "id": "GK16",
+    "title": "Explicit subspace designs",
+    "author": [
+      {
+        "given": "Venkatesan",
+        "family": "Guruswami"
+      },
+      {
+        "given": "Swastik",
+        "family": "Kopparty"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1007/s00493-014-3169-1",
+    "container-title": "Combinatorica",
+    "volume": "36",
+    "issue": "2",
+    "page": "161-185",
+    "DOI": "10.1007/s00493-014-3169-1",
+    "type": "article-journal"
+  },
+  {
+    "id": "FG15",
+    "title": "Dimension Expanders via Rank Condensers",
+    "author": [
+      {
+        "given": "Michael A.",
+        "family": "Forbes"
+      },
+      {
+        "given": "Venkatesan",
+        "family": "Guruswami"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.4230/LIPIcs.APPROX-RANDOM.2015.800",
+    "volume": "40",
+    "page": "800-814",
+    "collection-title": "Leibniz International Proceedings in Informatics",
+    "container-title": "APPROX/RANDOM 2015",
+    "DOI": "10.4230/LIPIcs.APPROX-RANDOM.2015.800",
+    "archive": "arXiv",
+    "archive_location": "1411.7455",
+    "type": "paper-conference"
+  },
+  {
+    "id": "KV03",
+    "title": "Algebraic Soft-Decision Decoding of Reed–Solomon Codes",
+    "author": [
+      {
+        "given": "Ralf",
+        "family": "Koetter"
+      },
+      {
+        "given": "Alexander",
+        "family": "Vardy"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1109/TIT.2003.819332",
+    "container-title": "IEEE Transactions on Information Theory",
+    "volume": "49",
+    "issue": "11",
+    "page": "2809-2825",
+    "DOI": "10.1109/TIT.2003.819332",
+    "type": "article-journal"
+  },
+  {
+    "id": "BD18",
+    "title": "Generalized Hamming weights of affine Cartesian codes",
+    "author": [
+      {
+        "given": "Peter",
+        "family": "Beelen"
+      },
+      {
+        "given": "Mrinmoy",
+        "family": "Datta"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1016/j.ffa.2018.01.006",
+    "container-title": "Finite Fields and Their Applications",
+    "volume": "51",
+    "page": "130-145",
+    "DOI": "10.1016/j.ffa.2018.01.006",
+    "archive": "arXiv",
+    "archive_location": "1706.02114",
+    "type": "article-journal"
+  },
+  {
+    "id": "LN25",
+    "title": "The Smith form of Sylvester and Bézout matrices for zero-dimensional ideals",
+    "author": [
+      {
+        "given": "Etna",
+        "family": "Lindy"
+      },
+      {
+        "given": "Vanni",
+        "family": "Noferini"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2512.08550v2",
+    "publisher": "arXiv preprint 2512.08550, version 2",
+    "archive": "arXiv",
+    "archive_location": "2512.08550",
+    "type": "manuscript"
+  },
+  {
+    "id": "EKL09",
+    "title": "On the product of vector spaces in a commutative field extension",
+    "author": [
+      {
+        "given": "Shalom",
+        "family": "Eliahou"
+      },
+      {
+        "given": "Michel",
+        "family": "Kervaire"
+      },
+      {
+        "given": "Cédric",
+        "family": "Lecouvey"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1016/j.jnt.2008.06.004",
+    "container-title": "Journal of Number Theory",
+    "volume": "129",
+    "issue": "2",
+    "page": "339-348",
+    "DOI": "10.1016/j.jnt.2008.06.004",
+    "archive": "arXiv",
+    "archive_location": "0802.4186",
+    "type": "article-journal"
+  },
+  {
+    "id": "BSZ18K",
+    "title": "Revisiting Kneser’s Theorem for Field Extensions",
+    "author": [
+      {
+        "given": "Christine",
+        "family": "Bachoc"
+      },
+      {
+        "given": "Oriol",
+        "family": "Serra"
+      },
+      {
+        "given": "Gilles",
+        "family": "Zémor"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1007/s00493-016-3529-0",
+    "container-title": "Combinatorica",
+    "volume": "38",
+    "issue": "4",
+    "page": "759-777",
+    "DOI": "10.1007/s00493-016-3529-0",
+    "archive": "arXiv",
+    "archive_location": "1510.01354",
+    "type": "article-journal"
+  },
+  {
+    "id": "BSZ17V",
+    "title": "An analogue of Vosper’s theorem for extension fields",
+    "author": [
+      {
+        "given": "Christine",
+        "family": "Bachoc"
+      },
+      {
+        "given": "Oriol",
+        "family": "Serra"
+      },
+      {
+        "given": "Gilles",
+        "family": "Zémor"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1017/s0305004117000044",
+    "container-title": "Mathematical Proceedings of the Cambridge Philosophical Society",
+    "volume": "163",
+    "issue": "3",
+    "page": "423-452",
+    "DOI": "10.1017/s0305004117000044",
+    "archive": "arXiv",
+    "archive_location": "1501.00602",
+    "type": "article-journal"
+  }
+]
