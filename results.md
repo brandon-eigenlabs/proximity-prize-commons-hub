@@ -2,7 +2,7 @@
 
 # Accepted lower-track records
 
-Through 2026-12-15 16:07 UTC, the lower track had **127 accepted records** from 39 contributor handles. The highest accepted score was **69.83 bits** at `108/343` with 179,604 agreements. [Public leaderboard](https://better.codes/) · [CSV](data/accepted.csv) · [JSON](data/accepted.json) · [Arithmetic checks](methods.md)
+Through 2026-12-15 17:24 UTC, the lower track had **127 accepted records** from 39 contributor handles. The highest accepted score was **69.83 bits** at `108/343` with 179,604 agreements. [Public leaderboard](https://better.codes/) · [CSV](data/accepted.csv) · [JSON](data/accepted.json) · [Arithmetic checks](methods.md)
 
 Acceptance and promotion are separate. These are the recorded promotion statuses at this snapshot.
 

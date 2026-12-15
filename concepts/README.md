@@ -29,6 +29,7 @@ Pick the question closest to the proof obligation. Each page gives a diagnostic,
 | --- | --- |
 | [Interpolation and local rank](interpolation.md) | How does a surplus of coefficients constrain the list? |
 | [Which way does a rank bound go?](rank.md) | Do we need a kernel or a certificate of independence? |
+| [What is the rank of a product of two spaces?](product-spaces.md) | When can a smaller field explain a loss of dimension? |
 | [Multiplicity and common factors](multiplicity.md) | When do two equations give independent cuts? |
 | [Footprints and high-order zeros](footprint.md) | Can two polynomials with the same degree give different counts? |
 | [Polynomial translation in interpolation](shift.md) | When does moving points onto an axis simplify a contact condition? |

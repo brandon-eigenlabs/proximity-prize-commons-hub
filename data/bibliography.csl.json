@@ -1082,5 +1082,107 @@
     "archive": "arXiv",
     "archive_location": "2512.08550",
     "type": "manuscript"
+  },
+  {
+    "id": "EKL09",
+    "title": "On the product of vector spaces in a commutative field extension",
+    "author": [
+      {
+        "given": "Shalom",
+        "family": "Eliahou"
+      },
+      {
+        "given": "Michel",
+        "family": "Kervaire"
+      },
+      {
+        "given": "Cédric",
+        "family": "Lecouvey"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1016/j.jnt.2008.06.004",
+    "container-title": "Journal of Number Theory",
+    "volume": "129",
+    "issue": "2",
+    "page": "339-348",
+    "DOI": "10.1016/j.jnt.2008.06.004",
+    "archive": "arXiv",
+    "archive_location": "0802.4186",
+    "type": "article-journal"
+  },
+  {
+    "id": "BSZ18K",
+    "title": "Revisiting Kneser’s Theorem for Field Extensions",
+    "author": [
+      {
+        "given": "Christine",
+        "family": "Bachoc"
+      },
+      {
+        "given": "Oriol",
+        "family": "Serra"
+      },
+      {
+        "given": "Gilles",
+        "family": "Zémor"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1007/s00493-016-3529-0",
+    "container-title": "Combinatorica",
+    "volume": "38",
+    "issue": "4",
+    "page": "759-777",
+    "DOI": "10.1007/s00493-016-3529-0",
+    "archive": "arXiv",
+    "archive_location": "1510.01354",
+    "type": "article-journal"
+  },
+  {
+    "id": "BSZ17V",
+    "title": "An analogue of Vosper’s theorem for extension fields",
+    "author": [
+      {
+        "given": "Christine",
+        "family": "Bachoc"
+      },
+      {
+        "given": "Oriol",
+        "family": "Serra"
+      },
+      {
+        "given": "Gilles",
+        "family": "Zémor"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1017/s0305004117000044",
+    "container-title": "Mathematical Proceedings of the Cambridge Philosophical Society",
+    "volume": "163",
+    "issue": "3",
+    "page": "423-452",
+    "DOI": "10.1017/s0305004117000044",
+    "archive": "arXiv",
+    "archive_location": "1501.00602",
+    "type": "article-journal"
   }
 ]

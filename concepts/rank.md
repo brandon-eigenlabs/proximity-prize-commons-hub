@@ -17,6 +17,8 @@ relations:
   target: leads/determinant-order.md
 - rel: motivates
   target: leads/folded.md
+- rel: motivates
+  target: leads/product-rank.md
 - rel: cites
   target: papers/BD10.md
 - rel: cites
@@ -59,7 +61,8 @@ Write the map, its domain and codomain dimensions, and the inequality required b
 
 - [Which seeds lose rank?](../leads/folded.md)
 - [What does a double root of the resultant buy?](../leads/determinant-order.md)
+- [How many independent products can two planes give?](../leads/product-rank.md)
 
 ## Related concepts
 
-[Interpolation and local rank](interpolation.md) · [Multiplicity and common factors](multiplicity.md) · [Footprints and high-order zeros](footprint.md) · [What transfers to this instance?](scope.md) · [How many roots does a resultant count?](resultant.md)
+[Interpolation and local rank](interpolation.md) · [Multiplicity and common factors](multiplicity.md) · [Footprints and high-order zeros](footprint.md) · [What transfers to this instance?](scope.md) · [How many roots does a resultant count?](resultant.md) · [What is the rank of a product of two spaces?](product-spaces.md)

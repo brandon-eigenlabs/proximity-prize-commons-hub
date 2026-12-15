@@ -50,6 +50,14 @@ Start with the protected [Lean target](benchmark.md) and the [reduction](ABF26.m
 | [GK16](GK16.md) | 2016 | Explicit subspace designs<br/>Venkatesan Guruswami, Swastik Kopparty | Evaluating at a progression of multiples of the variable gives a determinant test that can work when ordinary derivatives fail. |
 | [FG15](FG15.md) | 2015 | Dimension Expanders via Rank Condensers<br/>Michael A. Forbes, Venkatesan Guruswami | The degree of a determinant limits how many nonzero seeds lose rank. Extra output rows can improve the estimate when the evaluation windows are spaced appropriately. |
 
+## Multiplication, rank and intermediate fields
+
+| Key | Year | Reference | Use |
+| --- | --- | --- | --- |
+| [EKL09](EKL09.md) | 2009 | On the product of vector spaces in a commutative field extension<br/>Shalom Eliahou, Michel Kervaire, Cédric Lecouvey | The minimum rank of a multiplication map can depend on which intermediate fields exist. This gives a numerical test for proposed lower bounds on the number of independent products. |
+| [BSZ18K](BSZ18K.md) | 2018 | Revisiting Kneser’s Theorem for Field Extensions<br/>Christine Bachoc, Oriol Serra, Gilles Zémor | When one factor remains fixed, a single larger field can explain unexpectedly small products across many choices of the second factor. This allows several rank losses to be checked against the same divisibility condition. |
+| [BSZ17V](BSZ17V.md) | 2017 | An analogue of Vosper’s theorem for extension fields<br/>Christine Bachoc, Oriol Serra, Gilles Zémor | At equality in the product dimension bound, the two sets of basis vectors can be tied together by one geometric progression ratio. This is a concrete obstruction to treating the two factors as independent. |
+
 ## Sparse intersections and mixed volume
 
 | Key | Year | Reference | Use |

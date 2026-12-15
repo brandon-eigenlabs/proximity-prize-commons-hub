@@ -5,6 +5,29 @@
   "as_of": "2026-12-15",
   "leads": [
     {
+      "id": "product-rank",
+      "title": "How many independent products can two planes give?",
+      "state": "active-lead",
+      "hypothesis": "A field acting on a product span might constrain the dimension of an interpolation layer.",
+      "test_protocol": "Enumerate the 25,250 ordered pairs in the two examples. Then write the actual linear map in the proposed application and check which direction of the inequality would save a coefficient.",
+      "proof_or_resource_obligation": "Identify the two factors over one base field, prove that the relevant multiplication takes place in a field, and give a linear inclusion or quotient that yields the needed direction of the estimate.",
+      "stop_criteria": "Stop if there are unaccounted zero divisors, if the field quotient loses an uncontrolled kernel, or if only a lower bound is obtained where an upper bound is needed.",
+      "cites": [
+        "BSZ17V",
+        "BSZ18K",
+        "EKL09"
+      ],
+      "submissions": [
+        "3e5312a2-8066-449b-8f84-e982aba4a916",
+        "c749f0dd-e9f6-4c22-922f-825cca413a4b"
+      ],
+      "concepts": [
+        "interpolation",
+        "product-spaces",
+        "rank"
+      ]
+    },
+    {
       "id": "boundary",
       "title": "When is a torus count enough?",
       "state": "active-lead",

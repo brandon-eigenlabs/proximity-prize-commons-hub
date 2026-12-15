@@ -36,6 +36,8 @@ relations:
 - rel: motivates
   target: leads/joint-caps.md
 - rel: motivates
+  target: leads/product-rank.md
+- rel: motivates
   target: leads/shift.md
 - rel: motivates
   target: leads/two-boxes.md
@@ -102,7 +104,8 @@ Try to identify the largest loss in the rank inequality at the first failing hei
 - [Which seeds lose rank?](../leads/folded.md)
 - [How many triples survive both degree tests?](../leads/joint-caps.md)
 - [How much do two excluded regions overlap?](../leads/two-boxes.md)
+- [How many independent products can two planes give?](../leads/product-rank.md)
 
 ## Related concepts
 
-[Multiplicity and common factors](multiplicity.md) · [Covering the overhead intervals](heights.md) · [Projection, slopes and seed degrees](geometry.md) · [Bounding the doubled list](lists.md) · [Footprints and high-order zeros](footprint.md) · [Polynomial translation in interpolation](shift.md) · [Mixed volume and coordinate boundaries](mixed.md) · [Which way does a rank bound go?](rank.md)
+[Multiplicity and common factors](multiplicity.md) · [Covering the overhead intervals](heights.md) · [Projection, slopes and seed degrees](geometry.md) · [Bounding the doubled list](lists.md) · [Footprints and high-order zeros](footprint.md) · [Polynomial translation in interpolation](shift.md) · [Mixed volume and coordinate boundaries](mixed.md) · [Which way does a rank bound go?](rank.md) · [What is the rank of a product of two spaces?](product-spaces.md)

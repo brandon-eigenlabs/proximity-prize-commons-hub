@@ -70,4 +70,4 @@ Write down domain, field, rate, radius, generator and quantifiers side by side. 
 
 ## Related concepts
 
-[What the certificate proves](contract.md) · [The KoalaBear instance](profile.md) · [Mutual correlated agreement](agreement.md) · [Which way does a rank bound go?](rank.md)
+[What the certificate proves](contract.md) · [The KoalaBear instance](profile.md) · [Mutual correlated agreement](agreement.md) · [Which way does a rank bound go?](rank.md) · [What is the rank of a product of two spaces?](product-spaces.md)

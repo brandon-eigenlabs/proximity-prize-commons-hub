@@ -1749,6 +1749,151 @@
       "pdf_sha256": "8424230359a4ef34c59acb213df565b5c1c1cfda8cab87ae2466d552eef98233",
       "checked_version": "arXiv:2512.08550v2, 16 December 2025",
       "version_note": "The linked statements use PDF page numbers in version 2."
+    },
+    {
+      "id": "EKL09",
+      "title": "On the product of vector spaces in a commutative field extension",
+      "authors": [
+        "Shalom Eliahou",
+        "Michel Kervaire",
+        "Cédric Lecouvey"
+      ],
+      "venue": "Journal of Number Theory 129 (2), 339–348",
+      "year": 2009,
+      "urls": [
+        "https://doi.org/10.1016/j.jnt.2008.06.004",
+        "https://arxiv.org/abs/0802.4186v1",
+        "https://arxiv.org/pdf/0802.4186v1"
+      ],
+      "identifiers": {
+        "doi": "10.1016/j.jnt.2008.06.004",
+        "arxiv": "0802.4186"
+      },
+      "concepts": [
+        "field extensions",
+        "product spaces",
+        "intermediate fields",
+        "linear Kneser theorem"
+      ],
+      "status": "Journal article",
+      "citations": [
+        {
+          "location": "Theorem 1.1",
+          "summary": "The least possible product dimension is obtained by minimizing a rounded sum of the two dimensions over the degrees of finite intermediate fields.",
+          "url": "https://arxiv.org/pdf/0802.4186v1#page=2"
+        },
+        {
+          "location": "Theorem 3.1",
+          "summary": "The stabilizer term in the Hou, Leung and Xiang inequality accounts for a product span that is smaller than the usual sum of dimensions minus one.",
+          "url": "https://arxiv.org/pdf/0802.4186v1#page=3"
+        },
+        {
+          "location": "Example 5.2",
+          "summary": "For prime extension degree different from the characteristic, the minimum is the smaller of the extension degree and the sum of dimensions minus one.",
+          "url": "https://arxiv.org/pdf/0802.4186v1#page=6"
+        }
+      ],
+      "relevance": "The minimum rank of a multiplication map can depend on which intermediate fields exist. This gives a numerical test for proposed lower bounds on the number of independent products.",
+      "limits": "Theorem 1.1 assumes separability of the elements algebraic over the base. Its minimum is over pairs of prescribed dimensions. A specific pair may have a larger product span.",
+      "lead": "For two planes in extensions of degrees four and five over the binary field, compare the minima with a complete enumeration.",
+      "checked_version": "arXiv:0802.4186v1, 28 February 2008",
+      "pdf_sha256": "7e40823ef51a24592dd037cfa64b75fe2b665ff3129761de31f7b888bd87dfe3",
+      "version_note": "The publication year refers to the journal issue. Page links and statement numbers refer to the cited arXiv version."
+    },
+    {
+      "id": "BSZ18K",
+      "title": "Revisiting Kneser’s Theorem for Field Extensions",
+      "authors": [
+        "Christine Bachoc",
+        "Oriol Serra",
+        "Gilles Zémor"
+      ],
+      "venue": "Combinatorica 38 (4), 759–777",
+      "year": 2018,
+      "urls": [
+        "https://doi.org/10.1007/s00493-016-3529-0",
+        "https://arxiv.org/abs/1510.01354v2",
+        "https://arxiv.org/pdf/1510.01354v2"
+      ],
+      "identifiers": {
+        "doi": "10.1007/s00493-016-3529-0",
+        "arxiv": "1510.01354"
+      },
+      "concepts": [
+        "field extensions",
+        "product spaces",
+        "stabilizers",
+        "linear Kneser theorem"
+      ],
+      "status": "Journal article",
+      "citations": [
+        {
+          "location": "Theorem 2",
+          "summary": "The authors recall the earlier separable result and explain its formulation using the stabilizer of the product.",
+          "url": "https://arxiv.org/pdf/1510.01354v2#page=2"
+        },
+        {
+          "location": "Theorem 3",
+          "summary": "The new statement starts with one fixed nonzero finite-dimensional factor and an arbitrary field extension, including inseparable extensions.",
+          "url": "https://arxiv.org/pdf/1510.01354v2#page=2"
+        },
+        {
+          "location": "Theorem 3, conclusion on PDF page 3",
+          "summary": "A single larger field stabilizes every deficient product for that first factor, unless all products already satisfy the dimension lower bound.",
+          "url": "https://arxiv.org/pdf/1510.01354v2#page=3"
+        }
+      ],
+      "relevance": "When one factor remains fixed, a single larger field can explain unexpectedly small products across many choices of the second factor. This allows several rank losses to be checked against the same divisibility condition.",
+      "limits": "The multiplication must take place inside a field. Applying the statement directly to a truncated polynomial algebra or a product of residue fields would require a separate argument.",
+      "lead": "Fix a binary plane in the field with sixteen elements. Enumerate the second planes with product rank two and compare their stabilizers.",
+      "checked_version": "arXiv:1510.01354v2, 24 February 2017",
+      "pdf_sha256": "491f2f613e8bf45f65f67bbb15dbd1b18d1927220963ded38ce73de4f74b927e",
+      "version_note": "The publication year refers to the journal issue. Page links and statement numbers refer to the cited arXiv version."
+    },
+    {
+      "id": "BSZ17V",
+      "title": "An analogue of Vosper’s theorem for extension fields",
+      "authors": [
+        "Christine Bachoc",
+        "Oriol Serra",
+        "Gilles Zémor"
+      ],
+      "venue": "Mathematical Proceedings of the Cambridge Philosophical Society 163 (3), 423–452",
+      "year": 2017,
+      "urls": [
+        "https://doi.org/10.1017/s0305004117000044",
+        "https://arxiv.org/abs/1501.00602v2",
+        "https://arxiv.org/pdf/1501.00602v2"
+      ],
+      "identifiers": {
+        "doi": "10.1017/s0305004117000044",
+        "arxiv": "1501.00602"
+      },
+      "concepts": [
+        "field extensions",
+        "product spaces",
+        "linear Vosper theorem",
+        "equality cases"
+      ],
+      "status": "Journal article",
+      "citations": [
+        {
+          "location": "Theorem 3",
+          "summary": "In the stated finite field range, equality forces bases of successive powers of the same element, with a separate scalar for each factor.",
+          "url": "https://arxiv.org/pdf/1501.00602v2#page=2"
+        },
+        {
+          "location": "Theorem 10",
+          "summary": "A minimal subspace attaining the first expansion minimum and containing the identity is a field. A strict dimension deficit below the ambient dimension forces that field to be larger than the base.",
+          "url": "https://arxiv.org/pdf/1501.00602v2#page=8"
+        }
+      ],
+      "relevance": "At equality in the product dimension bound, the two sets of basis vectors can be tied together by one geometric progression ratio. This is a concrete obstruction to treating the two factors as independent.",
+      "limits": "Theorem 3 needs a finite base field, prime extension degree p, factor dimensions at least two and product dimension at most p minus two. These hypotheses exclude the degree-four example and many function field settings.",
+      "lead": "In the field with 32 elements, test whether two binary planes have rank-three product exactly when they share a basis ratio.",
+      "checked_version": "arXiv:1501.00602v2, 14 January 2017",
+      "pdf_sha256": "2db1298da4f9c42e365d2cbb94746ddac8d8970a9d7e5a5fc20e24d38d5982cc",
+      "version_note": "The publication year refers to the journal issue. Page links and statement numbers refer to the cited arXiv version."
     }
   ],
   "leads": [
@@ -1885,6 +2030,17 @@
       "status": "Checked examples and an open counting question",
       "summary": "Two common roots, one double contact and one intersection at infinity can each contribute two to a resultant order. Which of these contributions can correspond to a marked finite point?",
       "next_step": "Fix the projection and compare determinant order, matrix nullity and the number of finite common roots. Test the implied map from the objects being counted to the roots."
+    },
+    {
+      "id": "product-rank",
+      "sources": [
+        "EKL09",
+        "BSZ18K",
+        "BSZ17V"
+      ],
+      "status": "Two complete finite enumerations and an open transfer question",
+      "summary": "Two binary planes have four basis products. Their span can have dimension two, three or four. Which maps in an interpolation argument retain a field multiplication structure, and which estimates improve if that structure is known?",
+      "next_step": "Enumerate the 25,250 ordered pairs in the two examples. Then write the actual linear map in the proposed application and check which direction of the inequality would save a coefficient."
     }
   ]
 }
