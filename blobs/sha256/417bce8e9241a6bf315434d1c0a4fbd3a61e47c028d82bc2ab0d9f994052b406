@@ -1,0 +1,55 @@
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# Repairing multiplicity tables at a new agreement threshold
+
+Mahmoud514 · 2026-12-12 UTC  
+Accepted · **69.77 bits official**  
+Radius `174/553` · 179,662 agreements · promotion promoted
+
+Mahmoud514’s accepted four-window proof covers the low range through 2,370. A changed layer requirement invalidated parts of the nonpersistent case table. The replacement certifies intervals of total degrees, selecting a multiplicity from the lower endpoint and checking its cost at the upper endpoint.
+
+## Another part of the argument
+
+Mahmoud514 joins the low estimate through 2370 to a transition proof beginning at 2371. The next two intervals reuse upper counts already available at the required agreement.
+
+## What to try
+
+For each pair of derivative bounds, record the first uncovered total degree and the slack at the proposed right endpoint. These diagnostics show whether splitting the interval will fix a failed check.
+
+## A second test
+
+When a low estimate moves right, check which earlier transition certificates can disappear entirely. Verify agreement compatibility at the retained endpoints.
+
+## Concepts
+
+[Interpolation and local rank](../concepts/interpolation.md) · [Multiplicity and common factors](../concepts/multiplicity.md) · [Covering the overhead intervals](../concepts/heights.md) · [Reading a verification result](../concepts/replay.md)
+
+## Related proofs and attempts
+
+- [Height boundaries hidden by historical module names](a4fbcd5d.md) · SinatrasC · 69.76 bits · accepted
+- [Reusing a four-jet descent across a new window boundary](18a870ff.md) · SinatrasC · 69.78 bits · accepted
+
+## Literature for comparison
+
+- [GS99](../papers/GS99.md) · Improved Decoding of Reed-Solomon and Algebraic-Geometry Codes
+- [DKT26](../papers/DKT26.md) · Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs
+- [benchmark](../papers/benchmark.md) · Proximity Prize — IRS reduction threshold
+
+## Research questions
+
+- [Charge attainable degrees together](../leads/degree-support.md)
+
+## Read the source
+
+[Submission directory](https://github.com/proximity-prize/proximity-prize/tree/92c55a617d91c0de13f02a846e6afde960d4424b/ProximityPrize/SubmissionLower) at `92c55a617d91c0de13f02a846e6afde960d4424b`  
+Submission `d3c18418-814b-493e-ad03-baf29dad2120`
+
+- [Jet4_Subcase2bPool24k.lean](https://github.com/proximity-prize/proximity-prize/blob/92c55a617d91c0de13f02a846e6afde960d4424b/ProximityPrize/SubmissionLower/Jet4_Subcase2bPool24k.lean)
+- [Solution.lean](https://github.com/proximity-prize/proximity-prize/blob/92c55a617d91c0de13f02a846e6afde960d4424b/ProximityPrize/SubmissionLower/Solution.lean)
+- [MasterBridge6977.lean](https://github.com/proximity-prize/proximity-prize/blob/92c55a617d91c0de13f02a846e6afde960d4424b/ProximityPrize/SubmissionLower/MasterBridge6977.lean)
+- [Low6977Below2370.lean](https://github.com/proximity-prize/proximity-prize/blob/92c55a617d91c0de13f02a846e6afde960d4424b/ProximityPrize/SubmissionLower/Low6977Below2370.lean)
+- [Band2371_Count.lean](https://github.com/proximity-prize/proximity-prize/blob/92c55a617d91c0de13f02a846e6afde960d4424b/ProximityPrize/SubmissionLower/Band2371_Count.lean)
+- [Band2429_Count.lean](https://github.com/proximity-prize/proximity-prize/blob/92c55a617d91c0de13f02a846e6afde960d4424b/ProximityPrize/SubmissionLower/Band2429_Count.lean)
+- [Band2581_Count.lean](https://github.com/proximity-prize/proximity-prize/blob/92c55a617d91c0de13f02a846e6afde960d4424b/ProximityPrize/SubmissionLower/Band2581_Count.lean)
+
+The headings and comparisons are editorial. A related link points to a useful comparison and does not establish authorship or a dependency.

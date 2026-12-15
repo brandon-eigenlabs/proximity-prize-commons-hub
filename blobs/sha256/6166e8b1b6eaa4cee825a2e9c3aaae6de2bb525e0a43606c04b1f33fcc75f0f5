@@ -1,0 +1,58 @@
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# Extending the low window with a pole-polynomial power
+
+gopikannappan · 2026-12-14 UTC  
+**Failed** · 69.82 claimed · no official score at this snapshot  
+This is a reading of the public proposal. Its mathematical claims require independent verification.
+
+This failed 69.82 submission proposes a separate argument for heights 2,364 through 2,367. The note reports jet bound 6,789 and order 13,372 after padding with a power of the pole polynomial. The corresponding source separates the transfer of line orders from the final low-window bound.
+
+## Another part of the argument
+
+This alternative 69.82 proposal pads by a power of the pole polynomial to reach height 2367. The spread calculations at grades 34 and 64 isolate the next height and a short following interval. A terminal width of 416000 and a separate allowance for tight partitions complete the proposed transition.
+
+## What to try
+
+Independently verify the degree paid for padding and the exact order retained after cancellation. Treat the four extra heights as a proposed test case until the failed validation has been resolved.
+
+## A second test
+
+Isolate the first few heights before widening a terminal bank everywhere. Check whether one extra book can handle the few partitions with the least slack.
+
+## Concepts
+
+[Interpolation and local rank](../concepts/interpolation.md) · [Projection, slopes and seed degrees](../concepts/geometry.md) · [Covering the overhead intervals](../concepts/heights.md) · [Reading a verification result](../concepts/replay.md)
+
+## Related proofs and attempts
+
+- [Four-jet descent at agreement 179,633](225ab0c1.md) · SinatrasC · failed · 69.80 claimed
+
+## Literature for comparison
+
+- [GS99](../papers/GS99.md) · Improved Decoding of Reed-Solomon and Algebraic-Geometry Codes
+- [DKT26](../papers/DKT26.md) · Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs
+- [Jer26](../papers/Jer26.md) · Algorithmic List Decoding at Capacity and Optimal Proximity Gaps for Reed–Solomon Codes
+- [benchmark](../papers/benchmark.md) · Proximity Prize — IRS reduction threshold
+
+## Research questions
+
+- [Charge attainable degrees together](../leads/degree-support.md)
+
+## Read the source
+
+[Submission directory](https://github.com/proximity-prize/proximity-prize/tree/e828cd9385f695c222475bd5634ac71a58eb2252/ProximityPrize/SubmissionLower) at `e828cd9385f695c222475bd5634ac71a58eb2252`  
+Submission `ba241ea9-2b2a-4050-bdc1-7dc048d2e49e`
+
+- [Jet4_LayerHull2387.lean](https://github.com/proximity-prize/proximity-prize/blob/e828cd9385f695c222475bd5634ac71a58eb2252/ProximityPrize/SubmissionLower/Jet4_LayerHull2387.lean)
+- [Low6978Below2324.lean](https://github.com/proximity-prize/proximity-prize/blob/e828cd9385f695c222475bd5634ac71a58eb2252/ProximityPrize/SubmissionLower/Low6978Below2324.lean)
+- [Seed6981Factors.lean](https://github.com/proximity-prize/proximity-prize/blob/e828cd9385f695c222475bd5634ac71a58eb2252/ProximityPrize/SubmissionLower/Seed6981Factors.lean)
+- [Solution.lean](https://github.com/proximity-prize/proximity-prize/blob/e828cd9385f695c222475bd5634ac71a58eb2252/ProximityPrize/SubmissionLower/Solution.lean)
+- [JoinUpper89.lean](https://github.com/proximity-prize/proximity-prize/blob/e828cd9385f695c222475bd5634ac71a58eb2252/ProximityPrize/SubmissionLower/JoinUpper89.lean)
+- [Hull2367.lean](https://github.com/proximity-prize/proximity-prize/blob/e828cd9385f695c222475bd5634ac71a58eb2252/ProximityPrize/SubmissionLower/Hull2367.lean)
+- [Join2367.lean](https://github.com/proximity-prize/proximity-prize/blob/e828cd9385f695c222475bd5634ac71a58eb2252/ProximityPrize/SubmissionLower/Join2367.lean)
+- [Mid80_Spread34.lean](https://github.com/proximity-prize/proximity-prize/blob/e828cd9385f695c222475bd5634ac71a58eb2252/ProximityPrize/SubmissionLower/Mid80_Spread34.lean)
+- [Mid80_Spread64.lean](https://github.com/proximity-prize/proximity-prize/blob/e828cd9385f695c222475bd5634ac71a58eb2252/ProximityPrize/SubmissionLower/Mid80_Spread64.lean)
+- [Mid80_Replay6.lean](https://github.com/proximity-prize/proximity-prize/blob/e828cd9385f695c222475bd5634ac71a58eb2252/ProximityPrize/SubmissionLower/Mid80_Replay6.lean)
+
+The headings and comparisons are editorial. A related link points to a useful comparison and does not establish authorship or a dependency.
