@@ -1,0 +1,45 @@
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# Hasse derivatives and intersection length
+
+GordoAR · 2026-11-21 UTC  
+Accepted · **69.50 bits official**  
+Radius `2892859073143766509/9223372036854774115` · 179,925 agreements · Promoted
+
+For a surface that persists through the cuts, the lower Hasse derivatives still vanish on the chosen messages and remain within the width budget. Their membership in the surface ideal certifies a local order. The proof multiplies the two vanishing orders when charging the intersection.
+
+## What to try
+
+Track the highest derivative order that still meets the width bound. An improvement there can lower the cost of every persistent component sharing the same cut.
+
+## Concepts
+
+[Multiplicity and common factors](../concepts/multiplicity.md) · [Projection, slopes and seed degrees](../concepts/geometry.md) · [Which way does a rank bound go?](../concepts/rank.md) · [Mixed volume and coordinate boundaries](../concepts/mixed.md) · [Footprints and high-order zeros](../concepts/footprint.md)
+
+## Literature for comparison
+
+- [GS99](../papers/GS99.md) · Improved Decoding of Reed-Solomon and Algebraic-Geometry Codes
+- [DKT26](../papers/DKT26.md) · Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs
+- [Jer26](../papers/Jer26.md) · Algorithmic List Decoding at Capacity and Optimal Proximity Gaps for Reed–Solomon Codes
+- [GK16](../papers/GK16.md) · Explicit subspace designs
+- [FG15](../papers/FG15.md) · Dimension Expanders via Rank Condensers
+- [Roj99](../papers/Roj99.md) · Toric intersection theory for affine root counting
+- [PS08](../papers/PS08.md) · A refinement of the Bernštein–Kušnirenko estimate
+
+## Research questions
+
+- [Charge attainable degrees together](../leads/degree-support.md)
+- [How many double zeros fit in nine points?](../leads/fibre-count.md)
+- [When is a torus count enough?](../leads/boundary.md)
+- [How much do two excluded regions overlap?](../leads/two-boxes.md)
+
+## Read the source
+
+[Submission directory](https://github.com/proximity-prize/proximity-prize/tree/1f272164de7e034e58bea52d7a55b8dca712557e/ProximityPrize/SubmissionLower) at `1f272164de7e034e58bea52d7a55b8dca712557e`  
+Submission `78870eea-f2c7-46bf-990f-c2d7c9d44bfc`
+
+- [Shared50Persistent.lean](https://github.com/proximity-prize/proximity-prize/blob/1f272164de7e034e58bea52d7a55b8dca712557e/ProximityPrize/SubmissionLower/Shared50Persistent.lean)
+- [Shared50Multiplicity.lean](https://github.com/proximity-prize/proximity-prize/blob/1f272164de7e034e58bea52d7a55b8dca712557e/ProximityPrize/SubmissionLower/Shared50Multiplicity.lean)
+- [Shared50OrderDivision.lean](https://github.com/proximity-prize/proximity-prize/blob/1f272164de7e034e58bea52d7a55b8dca712557e/ProximityPrize/SubmissionLower/Shared50OrderDivision.lean)
+
+The headings and comparisons are editorial. A related link points to a useful comparison and does not establish authorship or a dependency.

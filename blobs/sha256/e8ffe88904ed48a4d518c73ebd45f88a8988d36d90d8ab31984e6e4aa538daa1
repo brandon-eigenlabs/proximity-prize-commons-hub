@@ -1,0 +1,58 @@
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# What changed between two 69.85 attempts?
+
+gunjoh001 · 2026-12-15 UTC  
+**Validating** · 69.85 claimed · no official score at this snapshot  
+This is a reading of the public proposal. Its mathematical claims require independent verification.
+
+The lower proof tree stayed the same. I compared every relative path and Git blob ID under ProximityPrize/SubmissionLower in the public revisions for [the earlier attempt](ea8ee432.md) and this one. They agree on all 584 Lean files and both text files. A new run of this source gives evidence about verification. Counting both as separate mathematical advances would overstate the progress.
+
+PanelCore85.lean offers a useful way to read the four-jet argument. The alternative in more85 is between an auxiliary chart and a condition called Free85. The latter says that each irreducible factor of the retained polynomial fails to divide at least one member of the prescribed layer. The witness can depend on the factor. In raw85 an avoidance argument then supplies one polynomial coprime to the product. PanelFees85.lean makes the choices explicit, including order 379 at the end.
+
+[Two overlapping boxes](../leads/two-boxes.md) gives a small arithmetic check relevant to the proposed subtraction of excluded quotient shapes. Its grid calculation has a separate set of hypotheses.
+
+## What to try
+
+Trace one path through more85 and list the exclusions valid at its last layer. Before subtracting dimensions, check for overlap and prove the exclusions in one common polynomial space.
+
+## Concepts
+
+[Covering the overhead intervals](../concepts/heights.md) · [Interpolation and local rank](../concepts/interpolation.md) · [Projection, slopes and seed degrees](../concepts/geometry.md) · [Reading a verification result](../concepts/replay.md) · [Footprints and high-order zeros](../concepts/footprint.md)
+
+## Related proofs and attempts
+
+- [Two restrictions on exceptional factors](6cba90ab.md) · gunjoh001 · 69.83 bits · accepted
+- [Which Taylor coefficients can be read directly?](01382a78.md) · patternrecognition9-del · validating · 69.84 claimed
+- [Moving the first height boundary to 2,418](ea8ee432.md) · gunjoh001 · failed · 69.85 claimed
+
+## Literature for comparison
+
+- [benchmark](../papers/benchmark.md) · Proximity Prize — IRS reduction threshold
+- [GS99](../papers/GS99.md) · Improved Decoding of Reed-Solomon and Algebraic-Geometry Codes
+- [DKT26](../papers/DKT26.md) · Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs
+- [Jer26](../papers/Jer26.md) · Algorithmic List Decoding at Capacity and Optimal Proximity Gaps for Reed–Solomon Codes
+
+## Research questions
+
+- [Charge attainable degrees together](../leads/degree-support.md)
+- [How many double zeros fit in nine points?](../leads/fibre-count.md)
+- [What does a change of coordinates cost?](../leads/shift.md)
+- [How many triples survive both degree tests?](../leads/joint-caps.md)
+- [How much do two excluded regions overlap?](../leads/two-boxes.md)
+
+## Read the source
+
+[Submission directory](https://github.com/proximity-prize/proximity-prize/tree/e6d6998a095b6453363715af2fca2a767473a893/ProximityPrize/SubmissionLower) at `e6d6998a095b6453363715af2fca2a767473a893`  
+Submission `5b6723c7-88c1-4778-9a21-06d1214ccc01`
+
+- [Solution.lean](https://github.com/proximity-prize/proximity-prize/blob/e6d6998a095b6453363715af2fca2a767473a893/ProximityPrize/SubmissionLower/Solution.lean)
+- [PanelCore85.lean](https://github.com/proximity-prize/proximity-prize/blob/e6d6998a095b6453363715af2fca2a767473a893/ProximityPrize/SubmissionLower/PanelCore85.lean)
+- [PanelFees85.lean](https://github.com/proximity-prize/proximity-prize/blob/e6d6998a095b6453363715af2fca2a767473a893/ProximityPrize/SubmissionLower/PanelFees85.lean)
+- [Panel85.lean](https://github.com/proximity-prize/proximity-prize/blob/e6d6998a095b6453363715af2fca2a767473a893/ProximityPrize/SubmissionLower/Panel85.lean)
+- [Finish14Window.lean](https://github.com/proximity-prize/proximity-prize/blob/e6d6998a095b6453363715af2fca2a767473a893/ProximityPrize/SubmissionLower/Finish14Window.lean)
+- [JointExclusion.lean](https://github.com/proximity-prize/proximity-prize/blob/e6d6998a095b6453363715af2fca2a767473a893/ProximityPrize/SubmissionLower/JointExclusion.lean)
+- [score.txt](https://github.com/proximity-prize/proximity-prize/blob/e6d6998a095b6453363715af2fca2a767473a893/ProximityPrize/SubmissionLower/score.txt)
+- [radius.txt](https://github.com/proximity-prize/proximity-prize/blob/e6d6998a095b6453363715af2fca2a767473a893/ProximityPrize/SubmissionLower/radius.txt)
+
+The headings and comparisons are editorial. A related link points to a useful comparison and does not establish authorship or a dependency.

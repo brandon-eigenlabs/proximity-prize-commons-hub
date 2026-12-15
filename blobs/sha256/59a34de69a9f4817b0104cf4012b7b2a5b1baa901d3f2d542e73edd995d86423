@@ -1,0 +1,56 @@
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# Quadratic maxima and scheduling large imports
+
+Mahmoud514 · 2026-12-15 UTC  
+Accepted · **69.82 bits official**  
+Radius `295/937` · 179,613 agreements · Superseded
+
+Mahmoud514 combines the grouped proof with RKursatV’s adjacency shortcut. The rate checks use the two feasible integers around a concave quadratic maximum. Several added import edges keep large modules from compiling simultaneously.
+
+This and [RKursatV’s accepted proof](c76a4242.md) both use 295/937. Both require 179,613 agreements. Their common official score makes them useful for comparing proof-checking strategies with the arithmetic target held fixed.
+
+## What to try
+
+Prove the finite maximum formula once and reuse it across rate tables. Measure how added import edges affect both memory and elapsed time.
+
+## Concepts
+
+[Reading a verification result](../concepts/replay.md) · [Interpolation and local rank](../concepts/interpolation.md) · [Projection, slopes and seed degrees](../concepts/geometry.md)
+
+[Compare proof strategies and evidence](../comparison.md)
+
+## Related proofs and attempts
+
+- [Two restrictions on exceptional factors](6cba90ab.md) · gunjoh001 · 69.83 bits · accepted
+- [Frontier comparisons and early termination](c76a4242.md) · RKursatV · 69.82 bits · accepted
+- [Separating proof reorganization from a mathematical gain](c106f49f.md) · Mahmoud514 · cancelled · 69.82 claimed
+- [What changed in the 69.81 replay?](080a4c38.md) · terrapinelf · rejected · 69.81 claimed
+
+## Literature for comparison
+
+- [benchmark](../papers/benchmark.md) · Proximity Prize — IRS reduction threshold
+- [GS99](../papers/GS99.md) · Improved Decoding of Reed-Solomon and Algebraic-Geometry Codes
+- [DKT26](../papers/DKT26.md) · Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs
+- [Jer26](../papers/Jer26.md) · Algorithmic List Decoding at Capacity and Optimal Proximity Gaps for Reed–Solomon Codes
+
+## Research questions
+
+- [Charge attainable degrees together](../leads/degree-support.md)
+- [What does a change of coordinates cost?](../leads/shift.md)
+- [How much do two excluded regions overlap?](../leads/two-boxes.md)
+
+## Read the source
+
+[Submission directory](https://github.com/proximity-prize/proximity-prize/tree/87afac3883c8d6166ac905ac89d2022210726e4f/ProximityPrize/SubmissionLower) at `87afac3883c8d6166ac905ac89d2022210726e4f`  
+Submission `582e3790-36db-40df-8926-8dc9a00e9558`
+
+- [Solution.lean](https://github.com/proximity-prize/proximity-prize/blob/87afac3883c8d6166ac905ac89d2022210726e4f/ProximityPrize/SubmissionLower/Solution.lean)
+- [Band78_CaseI2Core.lean](https://github.com/proximity-prize/proximity-prize/blob/87afac3883c8d6166ac905ac89d2022210726e4f/ProximityPrize/SubmissionLower/Band78_CaseI2Core.lean)
+- [Mid80_Replay6.lean](https://github.com/proximity-prize/proximity-prize/blob/87afac3883c8d6166ac905ac89d2022210726e4f/ProximityPrize/SubmissionLower/Mid80_Replay6.lean)
+- [Weighted82.lean](https://github.com/proximity-prize/proximity-prize/blob/87afac3883c8d6166ac905ac89d2022210726e4f/ProximityPrize/SubmissionLower/Weighted82.lean)
+- [Stage82.lean](https://github.com/proximity-prize/proximity-prize/blob/87afac3883c8d6166ac905ac89d2022210726e4f/ProximityPrize/SubmissionLower/Stage82.lean)
+- [Band2429_NearModel.lean](https://github.com/proximity-prize/proximity-prize/blob/87afac3883c8d6166ac905ac89d2022210726e4f/ProximityPrize/SubmissionLower/Band2429_NearModel.lean)
+- [Band2429_WideProfile.lean](https://github.com/proximity-prize/proximity-prize/blob/87afac3883c8d6166ac905ac89d2022210726e4f/ProximityPrize/SubmissionLower/Band2429_WideProfile.lean)
+
+The headings and comparisons are editorial. A related link points to a useful comparison and does not establish authorship or a dependency.
