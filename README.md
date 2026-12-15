@@ -12,11 +12,13 @@ The [69.79 proof](https://github.com/brandon-eigenlabs/proximity-prize-commons-h
 
 ### Current snapshot
 
+[Explore the rank of all 57 planes](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/leads/folded.md) in a three-dimensional polynomial space over the field of seven elements. The calculation explains [which rank bound helps interpolation](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/concepts/rank.md) and includes a reproducible Python example.
+
 [Count three torus roots and four affine points](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/leads/boundary.md), then follow a [69.81 replay proposal](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/submissions/080a4c38.md) that shortens 199 files. [Query the graph](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/queries.md) or see [Research Commons field notes](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/feedback/README.md).
 
 Try the [nine-point example](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/leads/fibre-count.md) to see how counting one row at a time changes a multiplicity estimate from six to five. A short Python check covers every six-point subset.
 
-**[v0.5.0](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.5.0)** · 2026-12-15 11:47 UTC · 33 references · 26 annotated submissions · 124 accepted results
+**[v0.6.0](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.6.0)** · 2026-12-15 12:38 UTC · 36 references · 26 annotated submissions · 124 accepted results
 
 The highest accepted result in this snapshot is [69.80 bits](https://github.com/proximity-prize/proximity-prize/tree/abfd53ebf9d686e3ec83832a383f3244ceb4244a/ProximityPrize/SubmissionLower) at `305/969`. Its promotion status was `queued`. [Live standings](https://better.codes/) and [methods](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/methods.md) explain which dates and statuses to compare. Unaccepted submissions are research leads only.
 
@@ -26,6 +28,7 @@ The highest accepted result in this snapshot is [69.80 bits](https://github.com/
 
 | Store | Wiki | Members | Research Commons edition ID |
 | --- | --- | --- | --- |
+| [v0.6.0](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/v0.6.0) | [Read](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.6.0) | 111 | `95a4c8e13c5ef399b20bcc5bd5cec61ed4ad9667affeb81fae08675c9fcc58a6` |
 | [v0.5.0](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/v0.5.0) | [Read](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.5.0) | 106 | `8a3f536bb8e2e5a74c0f319ad76853905994c00d39696e183b203a0e30bdc8e7` |
 | [v0.4.0](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/v0.4.0) | [Read](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.4.0) | 100 | `2ad6a61cf3e82c33b3d24f8833ce2d1271c4478f07ef2945ab9ee81aa4f8e04d` |
 | [v0.3.0](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/v0.3.0) | [Read](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.3.0) | 94 | `2d9ce3748f8ed12d5eeb5b1111ec2a4c4c75cb95744416bcdd6f99bed6a19079` |
@@ -39,31 +42,31 @@ The stable collection ID is `e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934b
 These commands use the [Research Commons CLI](https://github.com/research-common/research-commons/tree/60eab7694d0139f4589a48de874fce1e8c75d974) at version 1.0.0-rc.1. Reading requires no signing key. Run in a fresh directory.
 
 ```sh
-git clone --branch v0.5.0 --single-branch https://github.com/brandon-eigenlabs/proximity-prize-commons-hub.git proximity-prize-commons-hub
+git clone --branch v0.6.0 --single-branch https://github.com/brandon-eigenlabs/proximity-prize-commons-hub.git proximity-prize-commons-hub
 cd proximity-prize-commons-hub
 commons hub check
 commons show e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934bba79bb6d0a8c6
-commons show 8a3f536bb8e2e5a74c0f319ad76853905994c00d39696e183b203a0e30bdc8e7
-commons verify 6637849123eea258cd111424193a926f77ac7d3f677898d59f169c6a476989cd
-commons verify sha256:5ec068e8eb0cd3f0762321af1bb889b46c1d64b31ca25f71fcaa6753033310fb
+commons show 95a4c8e13c5ef399b20bcc5bd5cec61ed4ad9667affeb81fae08675c9fcc58a6
+commons verify 95a1f9f040ac84a9b011d4ec736066a5261a74756a0415a9fa4c63338b29f008
+commons verify sha256:a5db2602d4f1c1fb28f64ebc00cc7c631cc197a50941148350d3dfb816406927
 ```
 
 For example, to check the reading copy against the signed digests, use the commands below from inside the checkout. They read the tagged Git tree and hash each file without executing its contents.
 
 ```sh
-git fetch origin refs/tags/wiki-v0.5.0:refs/tags/wiki-v0.5.0
+git fetch origin refs/tags/wiki-v0.6.0:refs/tags/wiki-v0.6.0
 python3 - <<'PY'
 import hashlib, json, pathlib, subprocess
-inventory = pathlib.Path("blobs/sha256/5ec068e8eb0cd3f0762321af1bb889b46c1d64b31ca25f71fcaa6753033310fb").read_bytes()
+inventory = pathlib.Path("blobs/sha256/a5db2602d4f1c1fb28f64ebc00cc7c631cc197a50941148350d3dfb816406927").read_bytes()
 def read(path):
-    return subprocess.check_output(["git", "show", "wiki-v0.5.0:" + path])
+    return subprocess.check_output(["git", "show", "wiki-v0.6.0:" + path])
 if read("inventory.json") != inventory:
     raise SystemExit("Inventory mismatch")
 for item in json.loads(inventory)["files"]:
     digest = "sha256:" + hashlib.sha256(read(item["path"])).hexdigest()
     if digest != item["content"]:
         raise SystemExit(item["path"])
-print("Verified all 106 reading files")
+print("Verified all 111 reading files")
 PY
 ```
 
