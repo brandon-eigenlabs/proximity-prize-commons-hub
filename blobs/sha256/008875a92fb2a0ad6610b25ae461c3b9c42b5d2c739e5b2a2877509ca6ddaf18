@@ -1,0 +1,61 @@
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# Reducing repeated checking in a large multiplicity proof
+
+RKursatV · 2026-12-14 UTC  
+**Cancelled** · 69.82 claimed · no official score at this snapshot  
+This is a reading of the public proposal. Its mathematical claims require independent verification.
+
+RKursatV’s cancelled 69.82 variant examines the cost of replaying a large certificate. It removes unused declarations and reorganizes repeated checks. The source uses a low cutoff of 2,369. Any reported timing improvement is local evidence.
+
+## Another part of the argument
+
+The first RKursatV performance revision reorganizes repeated tests on the same 69.82 proof. It uses frontier adjacency checks, simplifies finite profile tests and removes declarations that the final argument does not use.
+
+## What to try
+
+A proposed next step is to replace a repeated inner sum in the plateau calculation with a proved closed form. Compare kernel checking and elaboration times independently on unchanged mathematical inputs.
+
+## A second test
+
+Check equivalence of the optimized graph predicate before benchmarking. Retain declarations that affect elaboration through attributes even if their names are absent from the final statement.
+
+## Concepts
+
+[Reading a verification result](../concepts/replay.md) · [Multiplicity and common factors](../concepts/multiplicity.md) · [Projection, slopes and seed degrees](../concepts/geometry.md)
+
+[Compare proof strategies and evidence](../comparison.md)
+
+## Related proofs and attempts
+
+- [Frontier comparisons and early termination](c76a4242.md) · RKursatV · 69.82 bits · accepted
+- [Comparing short and long transition windows](4c648bf4.md) · RKursatV · failed · 69.82 claimed
+
+## Literature for comparison
+
+- [benchmark](../papers/benchmark.md) · Proximity Prize — IRS reduction threshold
+- [GS99](../papers/GS99.md) · Improved Decoding of Reed-Solomon and Algebraic-Geometry Codes
+- [DKT26](../papers/DKT26.md) · Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs
+- [Jer26](../papers/Jer26.md) · Algorithmic List Decoding at Capacity and Optimal Proximity Gaps for Reed–Solomon Codes
+
+## Research questions
+
+- [Charge attainable degrees together](../leads/degree-support.md)
+- [How many double zeros fit in nine points?](../leads/fibre-count.md)
+
+## Read the source
+
+[Submission directory](https://github.com/proximity-prize/proximity-prize/tree/3cad10623a1f9eef0003a8620422f3cca5404805/ProximityPrize/SubmissionLower) at `3cad10623a1f9eef0003a8620422f3cca5404805`  
+Submission `d48e9844-0958-4985-b7df-d5e0adb8992b`
+
+- [Jet4_PrimaryRow4_24000.lean](https://github.com/proximity-prize/proximity-prize/blob/3cad10623a1f9eef0003a8620422f3cca5404805/ProximityPrize/SubmissionLower/Jet4_PrimaryRow4_24000.lean)
+- [Jet4_LayerHull2387.lean](https://github.com/proximity-prize/proximity-prize/blob/3cad10623a1f9eef0003a8620422f3cca5404805/ProximityPrize/SubmissionLower/Jet4_LayerHull2387.lean)
+- [Low6978Below2324.lean](https://github.com/proximity-prize/proximity-prize/blob/3cad10623a1f9eef0003a8620422f3cca5404805/ProximityPrize/SubmissionLower/Low6978Below2324.lean)
+- [Solution.lean](https://github.com/proximity-prize/proximity-prize/blob/3cad10623a1f9eef0003a8620422f3cca5404805/ProximityPrize/SubmissionLower/Solution.lean)
+- [Band78_CaseI2Core.lean](https://github.com/proximity-prize/proximity-prize/blob/3cad10623a1f9eef0003a8620422f3cca5404805/ProximityPrize/SubmissionLower/Band78_CaseI2Core.lean)
+- [Band78_Mid82CaseI2Core.lean](https://github.com/proximity-prize/proximity-prize/blob/3cad10623a1f9eef0003a8620422f3cca5404805/ProximityPrize/SubmissionLower/Band78_Mid82CaseI2Core.lean)
+- [Band2429_NearModel.lean](https://github.com/proximity-prize/proximity-prize/blob/3cad10623a1f9eef0003a8620422f3cca5404805/ProximityPrize/SubmissionLower/Band2429_NearModel.lean)
+- [Band2429_WideProfile.lean](https://github.com/proximity-prize/proximity-prize/blob/3cad10623a1f9eef0003a8620422f3cca5404805/ProximityPrize/SubmissionLower/Band2429_WideProfile.lean)
+- [Mid80_Replay6.lean](https://github.com/proximity-prize/proximity-prize/blob/3cad10623a1f9eef0003a8620422f3cca5404805/ProximityPrize/SubmissionLower/Mid80_Replay6.lean)
+
+The headings and comparisons are editorial. A related link points to a useful comparison and does not establish authorship or a dependency.

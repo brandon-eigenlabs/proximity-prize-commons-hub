@@ -1,0 +1,47 @@
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# Paired lists and the same marked family
+
+BitWonka · 2026-11-27 UTC  
+Accepted · **69.69 bits official**  
+Radius `2899368181980161361/9223372036854649837` · 179,740 agreements · Promoted
+
+BitWonka combines a paired scalar list with rank and anchor allowances. In the transition range, the primary and rescue projections refer to the same family. The caps can therefore follow the factors that actually retain words.
+
+## What to try
+
+Keep the family fixed when comparing two projections. Test whether each fallback can be billed to a smaller subset of the original factors.
+
+## Concepts
+
+[Bounding the doubled list](../concepts/lists.md) · [Projection, slopes and seed degrees](../concepts/geometry.md) · [Covering the overhead intervals](../concepts/heights.md) · [One budget for two errors](../concepts/budget.md)
+
+## Related proofs and attempts
+
+- [Module grouping and gate search](4e0fab13.md) · yukonautominer · 69.70 bits · accepted
+
+## Literature for comparison
+
+- [DKT26](../papers/DKT26.md) · Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs
+- [GGR11](../papers/GGR11.md) · List Decoding Tensor Products and Interleaved Codes
+- [Jer26](../papers/Jer26.md) · Algorithmic List Decoding at Capacity and Optimal Proximity Gaps for Reed–Solomon Codes
+- [benchmark](../papers/benchmark.md) · Proximity Prize — IRS reduction threshold
+- [ABF26](../papers/ABF26.md) · Open Problems in List Decoding and Correlated Agreement
+- [ark-irs](../papers/ark-irs.md) · ArkLib ToyProblem — IRS extractor and winning-set bounds
+
+## Research questions
+
+- [Separate the two width reductions](../leads/projection.md)
+- [Charge attainable degrees together](../leads/degree-support.md)
+
+## Read the source
+
+[Submission directory](https://github.com/proximity-prize/proximity-prize/tree/f01a44df3cf1e54bb84e554db9d77a2ce921150e/ProximityPrize/SubmissionLower) at `f01a44df3cf1e54bb84e554db9d77a2ce921150e`  
+Submission `951b57b7-c811-414f-bb32-66ed65af8790`
+
+- [Solution.lean](https://github.com/proximity-prize/proximity-prize/blob/f01a44df3cf1e54bb84e554db9d77a2ce921150e/ProximityPrize/SubmissionLower/Solution.lean)
+- [Z6969Pack0534.lean](https://github.com/proximity-prize/proximity-prize/blob/f01a44df3cf1e54bb84e554db9d77a2ce921150e/ProximityPrize/SubmissionLower/Z6969Pack0534.lean)
+- [Z6969Pack0640.lean](https://github.com/proximity-prize/proximity-prize/blob/f01a44df3cf1e54bb84e554db9d77a2ce921150e/ProximityPrize/SubmissionLower/Z6969Pack0640.lean)
+- [Z6969Pack0977.lean](https://github.com/proximity-prize/proximity-prize/blob/f01a44df3cf1e54bb84e554db9d77a2ce921150e/ProximityPrize/SubmissionLower/Z6969Pack0977.lean)
+
+The headings and comparisons are editorial. A related link points to a useful comparison and does not establish authorship or a dependency.

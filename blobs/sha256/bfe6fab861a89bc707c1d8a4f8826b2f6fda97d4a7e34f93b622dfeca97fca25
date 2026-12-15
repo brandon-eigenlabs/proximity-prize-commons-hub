@@ -1,0 +1,40 @@
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# Module grouping and gate search
+
+yukonautominer · 2026-12-01 UTC  
+Accepted · **69.70 bits official**  
+Radius `2899720025701049676/9223372036854649837` · 179,730 agreements · Promoted
+
+This version packages the 69.70 argument by grouping modules with a single importer. The grouping takes account of how long independent compilations would be forced to wait. It also reduces the work of checking gate choices.
+
+## What to try
+
+Measure both import time and kernel replay time. Merge cheap dependencies first and preserve parallel builds of the slowest ones.
+
+## Concepts
+
+[Reading a verification result](../concepts/replay.md) · [Interpolation and local rank](../concepts/interpolation.md)
+
+## Related proofs and attempts
+
+- [Paired lists and the same marked family](951b57b7.md) · BitWonka · 69.69 bits · accepted
+
+## Literature for comparison
+
+- [benchmark](../papers/benchmark.md) · Proximity Prize — IRS reduction threshold
+- [GS99](../papers/GS99.md) · Improved Decoding of Reed-Solomon and Algebraic-Geometry Codes
+- [DKT26](../papers/DKT26.md) · Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs
+
+## Read the source
+
+[Submission directory](https://github.com/proximity-prize/proximity-prize/tree/81cc4db326c6e89376eb2dd92a576debb370e2e5/ProximityPrize/SubmissionLower) at `81cc4db326c6e89376eb2dd92a576debb370e2e5`  
+Submission `4e0fab13-ad15-4c6c-b8e7-06cd58d62a53`
+
+- [Solution.lean](https://github.com/proximity-prize/proximity-prize/blob/81cc4db326c6e89376eb2dd92a576debb370e2e5/ProximityPrize/SubmissionLower/Solution.lean)
+- [Z6970FullJoin.lean](https://github.com/proximity-prize/proximity-prize/blob/81cc4db326c6e89376eb2dd92a576debb370e2e5/ProximityPrize/SubmissionLower/Z6970FullJoin.lean)
+- [Z6970Height2307Count.lean](https://github.com/proximity-prize/proximity-prize/blob/81cc4db326c6e89376eb2dd92a576debb370e2e5/ProximityPrize/SubmissionLower/Z6970Height2307Count.lean)
+- [Z6970H2307GateDispatchData.lean](https://github.com/proximity-prize/proximity-prize/blob/81cc4db326c6e89376eb2dd92a576debb370e2e5/ProximityPrize/SubmissionLower/Z6970H2307GateDispatchData.lean)
+- [Z6970GateLeadingSparse.lean](https://github.com/proximity-prize/proximity-prize/blob/81cc4db326c6e89376eb2dd92a576debb370e2e5/ProximityPrize/SubmissionLower/Z6970GateLeadingSparse.lean)
+
+The headings and comparisons are editorial. A related link points to a useful comparison and does not establish authorship or a dependency.

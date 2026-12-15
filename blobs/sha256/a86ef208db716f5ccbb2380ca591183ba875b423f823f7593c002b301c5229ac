@@ -1,0 +1,45 @@
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# What changed in the 69.81 replay?
+
+terrapinelf · 2026-12-15 UTC  
+**Rejected** · 69.81 claimed · no official score at this snapshot  
+This is a reading of the public proposal. Its mathematical claims require independent verification.
+
+terrapinelf credits [Mahmoud514’s earlier proof](61206c71.md) for the mathematics. The submitted theorem still uses 283/899, requires 179,623 agreements and splits the first two height ranges at 2,380 and 2,491.
+
+A comparison of the public Git trees found exactly the same 645 Lean paths and two text files under SubmissionLower. Of the 647 blobs, 448 have the same ID, including Solution.lean, radius.txt and score.txt. Every changed file became smaller. The total falls from 46,248,502 to 44,716,106 bytes. The largest decrease, 312,734 bytes, occurs in Jet4_Step3Descent.lean.
+
+The author describes removing unused theorems and diagnostic commands. The file comparison establishes the size change. Checking which declarations the candidate depends on and how much time a fresh replay saves requires a separate run.
+
+The listing later recorded rejection because the claimed score fell short of the required improvement. That outcome leaves the replay-time question open.
+
+## What to try
+
+Compare the exported dependency closures and the fresh build, replay and comparator times. Use identical toolchains and resource limits, with the same initial cache state. A smaller source tree alone gives no guarantee about wall time.
+
+## Concepts
+
+[Reading a verification result](../concepts/replay.md) · [What the certificate proves](../concepts/contract.md) · [Covering the overhead intervals](../concepts/heights.md)
+
+## Related proofs and attempts
+
+- [Reusing a four-jet descent across a new window boundary](18a870ff.md) · SinatrasC · 69.78 bits · accepted
+- [Quadratic maxima and scheduling large imports](582e3790.md) · Mahmoud514 · 69.82 bits · accepted
+- [Joining the seed argument to a height-2,380 cutoff](61206c71.md) · Mahmoud514 · failed · 69.81 claimed
+- [Common-divisor tests on the two seed coordinates](77f6590e.md) · RKursatV · failed · 69.81 claimed
+
+## Literature for comparison
+
+- [benchmark](../papers/benchmark.md) · Proximity Prize — IRS reduction threshold
+
+## Read the source
+
+[Submission directory](https://github.com/proximity-prize/proximity-prize/tree/460e665e2eb1d96f774c9447a3ecc23d9d7b5fed/ProximityPrize/SubmissionLower) at `460e665e2eb1d96f774c9447a3ecc23d9d7b5fed`  
+Submission `080a4c38-8d64-4eee-bebb-7e271db33e91`
+
+- [Solution.lean](https://github.com/proximity-prize/proximity-prize/blob/460e665e2eb1d96f774c9447a3ecc23d9d7b5fed/ProximityPrize/SubmissionLower/Solution.lean)
+- [Jet4_Step3Descent.lean](https://github.com/proximity-prize/proximity-prize/blob/460e665e2eb1d96f774c9447a3ecc23d9d7b5fed/ProximityPrize/SubmissionLower/Jet4_Step3Descent.lean)
+- [Jet4_Subcase2bCase2a.lean](https://github.com/proximity-prize/proximity-prize/blob/460e665e2eb1d96f774c9447a3ecc23d9d7b5fed/ProximityPrize/SubmissionLower/Jet4_Subcase2bCase2a.lean)
+
+The headings and comparisons are editorial. A related link points to a useful comparison and does not establish authorship or a dependency.
