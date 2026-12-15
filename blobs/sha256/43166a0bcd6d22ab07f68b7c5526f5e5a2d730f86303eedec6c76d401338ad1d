@@ -1,0 +1,1666 @@
+{
+  "schema": "yukon-commons-bibliography/1",
+  "challenge": "proximity-prize/proximity-prize",
+  "licence": "NOASSERTION",
+  "as_of": "2026-12-15",
+  "entries": [
+    {
+      "id": "prize",
+      "authors": [
+        "Proximity Prize organizers"
+      ],
+      "title": "The Proximity Prize",
+      "year": 2026,
+      "venue": "Official prize statement",
+      "relevance": "Distinguishes the finite KoalaBear instance from the two broad threshold problems.",
+      "identifiers": {
+        "url": "https://proximityprize.org/"
+      },
+      "locators": [
+        {
+          "location": "The grand MCA challenge and the grand list-decoding challenge",
+          "claim": "The organizers ask for the largest tolerable radius at a fixed error target, for smooth evaluation domains and specified rates."
+        },
+        {
+          "location": "Companion challenge on better.codes",
+          "claim": "The Lean competition studies the toy protocol of Arnon, Boneh and Fenzi, Construction 6.9."
+        }
+      ],
+      "transfer_status": "context-only",
+      "concepts": [
+        "contract",
+        "scope"
+      ],
+      "limitations": "The page gives the challenge scope. Use the protected Lean target for the exact score and hypotheses."
+    },
+    {
+      "id": "benchmark",
+      "authors": [
+        "Proximity Prize benchmark contributors"
+      ],
+      "title": "Proximity Prize — IRS reduction threshold",
+      "year": 2026,
+      "venue": "Public benchmark and Lean declarations",
+      "relevance": "Use this contract when comparing any proposed theorem or numerical witness.",
+      "identifiers": {
+        "url": "https://github.com/proximity-prize/proximity-prize/blob/8c47b284a04af36952bd7e4cdd90063ee1e0a503/README.md",
+        "commit": "8c47b284a04af36952bd7e4cdd90063ee1e0a503"
+      },
+      "locators": [
+        {
+          "location": "TargetLower.lean, claimedRadius through ProtocolClaim, lines 27–56",
+          "claim": "At one admissible rational radius, prove the extractor certificate at most 2⁻¹²⁸ and the 128-fold spot-check term at most 2^(−B/100)."
+        },
+        {
+          "location": "IRSProfile.lean, Field, totalDimension, interleaving, domain, alphabetRate and minRelativeDistance",
+          "claim": "The code uses the sextic extension of KoalaBear, length 262144, base dimension 131072, width eight and alphabet rate 1/2. The open upper radius endpoint is 131073/262144."
+        },
+        {
+          "location": "README, lower certificate and baseline sections",
+          "claim": "The seed lower certificate uses radius 1/4. Its displayed score is a starting point, independent of later leaderboard results."
+        }
+      ],
+      "transfer_status": "deployed",
+      "concepts": [
+        "budget",
+        "contract",
+        "heights",
+        "profile",
+        "replay",
+        "rounding"
+      ],
+      "limitations": "The score measures the spot-check exponent. The challenge makes no claim about full-protocol security or equality with winning-set soundness."
+    },
+    {
+      "id": "ark-irs",
+      "authors": [
+        "ArkLib contributors"
+      ],
+      "title": "ArkLib ToyProblem — IRS extractor and winning-set bounds",
+      "year": 2026,
+      "venue": "Verified-zkEVM/ArkLib, Lean source",
+      "relevance": "For width eight the list term has sixteen columns. At a fixed radius the two numerator bounds share one finite budget.",
+      "identifiers": {
+        "commit": "151fd2944b7b7948d73e6d06cc738db5a5660aa0",
+        "url": "https://github.com/Verified-zkEVM/ArkLib/blob/151fd2944b7b7948d73e6d06cc738db5a5660aa0/ArkLib/ProofSystem/ToyProblem/Impl/IRS.lean"
+      },
+      "locators": [
+        {
+          "location": "Impl/IRS.lean, certifiedGammaError and coe_certifiedGammaError, lines 670–688",
+          "claim": "The certified combination error is affine-line MCA plus the maximum list size of the twice-interleaved code divided by the challenge-field cardinality."
+        },
+        {
+          "location": "SoundnessBounds.lean, winningSetDensity and winningSetDensity_le_certifiedGammaError",
+          "claim": "A proved upper bound on the certificate bounds winning-set density. The reverse implication would require additional reasoning."
+        },
+        {
+          "location": "SoundnessBounds.lean, epsCa_le_winningSetDensity and listDecoding_le_winningSetDensity",
+          "claim": "Separate lower bounds from CA and list size help analyze unsafe radii."
+        }
+      ],
+      "transfer_status": "deployed",
+      "concepts": [
+        "budget",
+        "contract",
+        "interleaving",
+        "lists",
+        "profile",
+        "replay",
+        "rounding"
+      ],
+      "limitations": "A proof about CA alone or a lower bound on winning-set density cannot establish the lower-track reduction field."
+    },
+    {
+      "id": "ark-transfer",
+      "authors": [
+        "ArkLib contributors"
+      ],
+      "title": "ArkLib — interleaving and Reed–Solomon controls",
+      "year": 2026,
+      "venue": "Verified-zkEVM/ArkLib, Lean source",
+      "relevance": "The affine-line seed space has exactly the field size, so the projection equality applies directly. Test the list bound separately.",
+      "identifiers": {
+        "commit": "151fd2944b7b7948d73e6d06cc738db5a5660aa0",
+        "url": "https://github.com/Verified-zkEVM/ArkLib/blob/151fd2944b7b7948d73e6d06cc738db5a5660aa0/ArkLib/Data/CodingTheory/ProximityGenerator/Interleaving.lean"
+      },
+      "locators": [
+        {
+          "location": "ProximityGenerator/Interleaving.lean, isMCA_iff_isProjectionBad and mcaError_moduleInterleavedCode_eq_of_card_le",
+          "claim": "MCA has an integer agreement-set test. With a nonempty interleaving and at most field-size many seeds, interleaving preserves the error exactly."
+        },
+        {
+          "location": "ReedSolomon/Interleaved.lean, interleavedCodeSet_isListDecodable, lines 211–218",
+          "claim": "The formal library gives a width-independent list bound below Johnson with positive slack, using pairwise agreement."
+        },
+        {
+          "location": "ReedSolomon/MutualCorrelatedAgreement/Capacity.lean, exists_capacity_mcaError",
+          "claim": "The all-rate theorem asserts the existence of length and error parameters. A finite application must check the length and evaluate the error bound."
+        }
+      ],
+      "transfer_status": "context-only",
+      "concepts": [
+        "agreement",
+        "interleaving"
+      ],
+      "limitations": "The Johnson lemma requires positive slack and the asymptotic theorem has concrete side conditions."
+    },
+    {
+      "id": "ABF26",
+      "authors": [
+        "Gal Arnon",
+        "Dan Boneh",
+        "Giacomo Fenzi"
+      ],
+      "title": "Open Problems in List Decoding and Correlated Agreement",
+      "year": 2026,
+      "venue": "IACR Cryptology ePrint Archive, preprint",
+      "relevance": "The central reference for interpreting the challenge. Lemma 6.10 is the reduction-side certificate used in Lean.",
+      "identifiers": {
+        "eprint": "2026/680",
+        "url": "https://eprint.iacr.org/2026/680"
+      },
+      "locators": [
+        {
+          "location": "Definitions 4.1 and 4.3, Theorem 4.7",
+          "claim": "CA asks for a common explanation somewhere. MCA demands that the explanation work on the same large set witnessing the combined word. The revised paper records interleaving invariance."
+        },
+        {
+          "location": "Construction 6.9 and Lemma 6.10",
+          "claim": "A uniform scalar combines two claimed instances. Extraction error is bounded by the sum of MCA error and the two-copy list size divided by the field size."
+        },
+        {
+          "location": "Definition 6.11 and Lemmas 6.12–6.13, pp. 31–33",
+          "claim": "Winning challenges have a separate combinatorial definition. The authors derive lower bounds using lists and correlated agreement."
+        },
+        {
+          "location": "Sections 6.4 and 6.4.1",
+          "claim": "The concrete example uses a sextic extension of the KoalaBear field, total dimension 2²⁰, 128 repetitions and an IRS family including width eight."
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "agreement",
+        "budget",
+        "contract",
+        "profile",
+        "scope"
+      ],
+      "limitations": "Questions about optimal proximity thresholds remain separate from the proved reduction lemmas."
+    },
+    {
+      "id": "DKT26",
+      "authors": [
+        "Quang Dao",
+        "Scott Duke Kominers",
+        "Justin Thaler"
+      ],
+      "title": "Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs",
+      "year": 2026,
+      "venue": "IACR Cryptology ePrint Archive, preprint",
+      "relevance": "This is a close numerical and methodological comparison for the Lean proof. It also distinguishes the two interleaving reductions.",
+      "identifiers": {
+        "eprint": "2026/2056",
+        "url": "https://eprint.iacr.org/2026/2056"
+      },
+      "locators": [
+        {
+          "location": "Corollary 3.12 and Sections 3.2–3.4",
+          "claim": "A rank bound yields a low-degree polynomial kernel vector. The first-order analysis exploits dependencies among local interpolation conditions."
+        },
+        {
+          "location": "Theorems 4.4, 5.1 and 5.2, pp. 29–31",
+          "claim": "The paper gives explicit Johnson MCA estimates and first-order list and line-MCA bounds above a rate-dependent agreement curve. The first-order results impose characteristic conditions."
+        },
+        {
+          "location": "Corollaries 6.4 and 6.6, pp. 37–38",
+          "claim": "A scalar list bound over a sufficiently large extension bounds an interleaved list. Full agreement-set MCA transfers separately."
+        },
+        {
+          "location": "Section 10, A fixed-length benchmark",
+          "claim": "For the same KoalaBear instance the authors report 66.15 bits at 183210 agreements, with a 63.99-bit Johnson reference. They describe later submissions using multiple equations and shared factors."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "budget",
+        "geometry",
+        "heights",
+        "interleaving",
+        "interpolation",
+        "johnson",
+        "lists",
+        "multiplicity",
+        "profile",
+        "rounding"
+      ],
+      "limitations": "The numerical example is historical. At rate 1/2 its first-order threshold alone does not reach agreement near 0.685."
+    },
+    {
+      "id": "Jo26-IRS",
+      "authors": [
+        "Sunghyeon Jo"
+      ],
+      "title": "Interleaving Stability for Mutual Correlated Agreement and Curve Decodability",
+      "year": 2026,
+      "venue": "IACR Cryptology ePrint Archive, preprint",
+      "relevance": "Supports applying scalar MCA estimates directly to the benchmark without multiplying the error by eight.",
+      "identifiers": {
+        "eprint": "2026/891",
+        "url": "https://eprint.iacr.org/2026/891"
+      },
+      "locators": [
+        {
+          "location": "Lemma 4.1 and Theorem 4.2, pp. 6–8",
+          "claim": "Linear combinations of the rows preserve bad seeds outside controlled proper subspaces, giving a finite-field transfer."
+        },
+        {
+          "location": "Theorem 4.4 and Corollaries 4.5–4.6",
+          "claim": "With at most field-size many seeds the transfer gives equality. For an interleaved RS code of total dimension k and width s, affine-line MCA reduces to the scalar code of dimension k/s."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "interleaving"
+      ],
+      "limitations": "The invariant is MCA. The same assertion about worst-case list size does not follow from this theorem."
+    },
+    {
+      "id": "Jo26-shortening",
+      "authors": [
+        "Sunghyeon Jo"
+      ],
+      "title": "Reed–Solomon Mutual Correlated Agreement Beyond the Johnson Radius",
+      "year": 2026,
+      "venue": "IACR Cryptology ePrint Archive, preprint",
+      "relevance": "Provides a finite comparison bound for residual branches where shortening to the Johnson regime costs very few coordinates.",
+      "identifiers": {
+        "eprint": "2026/1432",
+        "url": "https://eprint.iacr.org/2026/1432"
+      },
+      "locators": [
+        {
+          "location": "Lemma 3.1 and Theorem 3.2, pp. 7–8",
+          "claim": "Shortening at t coordinates preserves a bad slope on every t-subset of its witnessing set. Double counting gives a multiplier of binom(n,t)/binom(A,t)."
+        },
+        {
+          "location": "Theorem 3.4",
+          "claim": "At reciprocal integer rates, the number of bad parameters admits a polynomial bound a fixed number of integer steps beyond Johnson."
+        },
+        {
+          "location": "Theorem 4.2",
+          "claim": "Counting violated MDS consistency checks gives a second finite bound, applicable without choosing a Johnson margin."
+        },
+        {
+          "location": "Theorem 5.1",
+          "claim": "A fully specified prime-field example passes the 128-bit MCA target one integer step beyond Johnson at several rates."
+        }
+      ],
+      "transfer_status": "context-only",
+      "concepts": [
+        "shortening"
+      ],
+      "limitations": "Theorem 5.1 takes dimension 2¹⁸ and a different challenge field. Its numerical result does not certify the KoalaBear benchmark."
+    },
+    {
+      "id": "Cho26",
+      "authors": [
+        "Przemek Chojecki"
+      ],
+      "title": "Shortening Bounds for Reed-Solomon MCA",
+      "year": 2026,
+      "venue": "IACR Cryptology ePrint Archive, preprint",
+      "relevance": "The sparse-versus-far split suggests supporting separate exceptional-set bounds before taking the larger one.",
+      "identifiers": {
+        "eprint": "2026/1463",
+        "url": "https://eprint.iacr.org/2026/1463"
+      },
+      "locators": [
+        {
+          "location": "Definition 2.4 and Theorem 2.5",
+          "claim": "The bad-slope maximum splits exactly into a column-far CA contribution and a contribution from pairs of small joint support."
+        },
+        {
+          "location": "Theorem 6.2",
+          "claim": "Agreement-set shortening is expressed for a restricted challenge set and a specified integer agreement threshold."
+        },
+        {
+          "location": "Corollary A.5",
+          "claim": "Four proposed KoalaBear rows have explicit additional hypotheses. The domain length in this example is 2²¹."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "shortening"
+      ],
+      "limitations": "The KoalaBear appendix rows are conditional and concern a different length. The split applies to the scalar MCA numerator."
+    },
+    {
+      "id": "BCHKS25",
+      "authors": [
+        "Eli Ben-Sasson",
+        "Dan Carmon",
+        "Ulrich Haböck",
+        "Swastik Kopparty",
+        "Shubhangi Saraf"
+      ],
+      "title": "On Proximity Gaps for Reed–Solomon Codes",
+      "year": 2026,
+      "venue": "STOC 2026, full version on IACR ePrint 2025/2055",
+      "relevance": "Theorem 4.6 is a direct Johnson-range control for scalar MCA and a possible endpoint for a shortening argument.",
+      "identifiers": {
+        "eprint": "2025/2055",
+        "doi": "10.1145/3798129.3800827",
+        "url": "https://eprint.iacr.org/2025/2055"
+      },
+      "locators": [
+        {
+          "location": "Theorem 1.5",
+          "claim": "Quantifies correlated agreement on lines below the Johnson radius with explicit dependence on the slack."
+        },
+        {
+          "location": "Theorem 4.6, pp. 28–29",
+          "claim": "A polynomial family of combinations admits a finite bound on parameters with an unexplained agreement set. The line case uses family degree one."
+        },
+        {
+          "location": "Corollary 1.7",
+          "claim": "A characteristic-two family supplies a lower-bound obstruction at a specified Johnson boundary."
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "agreement",
+        "johnson",
+        "shortening"
+      ],
+      "limitations": "This theorem uses dimension k+1 and reduced rate k/n. In the benchmark its k is 131071. The binary example uses different fields."
+    },
+    {
+      "id": "ACFY25",
+      "authors": [
+        "Gal Arnon",
+        "Alessandro Chiesa",
+        "Giacomo Fenzi",
+        "Eylon Yogev"
+      ],
+      "title": "WHIR: Reed–Solomon Proximity Testing with Super-Fast Verification",
+      "year": 2025,
+      "venue": "EUROCRYPT 2025, full version on IACR ePrint 2024/1586",
+      "relevance": "Supplies a paper counterpart of the width-independent list control in ArkLib. Width sixteen is the relevant input.",
+      "identifiers": {
+        "eprint": "2024/1586",
+        "doi": "10.1007/978-3-031-91134-7_8",
+        "url": "https://eprint.iacr.org/2024/1586"
+      },
+      "locators": [
+        {
+          "location": "Theorem 4.3 and Lemma 4.4, pp. 21–22",
+          "claim": "The usual Johnson list bound transfers to any interleaving width at the same radius and list size by viewing the symbols in an extension field."
+        },
+        {
+          "location": "Definition 4.9 and Lemma 4.10",
+          "claim": "The mutual condition is stated for a proximity generator. Its reduction from an ordinary proximity guarantee is restricted by unique decoding."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "interleaving",
+        "lists"
+      ],
+      "limitations": "At the target radii beyond unique decoding, the implication in Lemma 4.10 does not supply the required MCA estimate."
+    },
+    {
+      "id": "BCIKS20",
+      "authors": [
+        "Eli Ben-Sasson",
+        "Dan Carmon",
+        "Yuval Ishai",
+        "Swastik Kopparty",
+        "Shubhangi Saraf"
+      ],
+      "title": "Proximity Gaps for Reed-Solomon Codes",
+      "year": 2023,
+      "venue": "Journal of the ACM 70(5), preprint on IACR ePrint 2020/654",
+      "relevance": "Sets the classical affine-line comparison and the interpolation approach for correlated agreement.",
+      "identifiers": {
+        "eprint": "2020/654",
+        "doi": "10.1145/3614423",
+        "url": "https://eprint.iacr.org/2020/654"
+      },
+      "locators": [
+        {
+          "location": "Theorem 1.2",
+          "claim": "Bounds the fraction of nearby points in an affine space containing a far point, with different parameter ranges up to Johnson."
+        },
+        {
+          "location": "Theorem 1.4",
+          "claim": "Too many nearby points on a line force simultaneous agreement of the two input words with two codewords on a large set."
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "agreement",
+        "interpolation",
+        "johnson"
+      ],
+      "limitations": "The existence of one large common agreement set differs from the lower track’s requirement on every witnessing set. Check the rate convention before using a boundary."
+    },
+    {
+      "id": "Hab25",
+      "authors": [
+        "Ulrich Haböck"
+      ],
+      "title": "A note on mutual correlated agreement for Reed-Solomon codes",
+      "year": 2025,
+      "venue": "IACR Cryptology ePrint Archive, preprint",
+      "relevance": "A compact control for verifying which agreement set a proof preserves.",
+      "identifiers": {
+        "eprint": "2025/2110",
+        "url": "https://eprint.iacr.org/2025/2110"
+      },
+      "locators": [
+        {
+          "location": "Theorem 2 and Remark 3",
+          "claim": "Gives an explicit exceptional-set bound for the mutual line condition at a sequence of radii below Johnson. Its proof starts from the agreement of a nearby codeword with the given line."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "agreement"
+      ],
+      "limitations": "The result uses a discrete radius parameter and a specific degree convention. Its bound need not equal the strongest available one."
+    },
+    {
+      "id": "GGR11",
+      "authors": [
+        "Parikshit Gopalan",
+        "Venkatesan Guruswami",
+        "Prasad Raghavendra"
+      ],
+      "title": "List Decoding Tensor Products and Interleaved Codes",
+      "year": 2011,
+      "venue": "SIAM Journal on Computing 40(5), pp. 1432–1462",
+      "relevance": "This transfer also applies outside the usual pairwise Johnson proof when an explicit scalar list bound is already known.",
+      "identifiers": {
+        "arxiv": "0811.4395v1",
+        "doi": "10.1137/090778274",
+        "url": "https://arxiv.org/abs/0811.4395v1"
+      },
+      "locators": [
+        {
+          "location": "Theorem 2.5 of arXiv v1, Section 2.1",
+          "claim": "Below the minimum distance, a scalar list-size bound gives an interleaved bound independent of the number of columns. The loss depends on radius and distance."
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "interleaving",
+        "lists"
+      ],
+      "limitations": "The induced power of the scalar list size can exceed the allowable error budget. Compare with the extension-field transfer in DKT26."
+    },
+    {
+      "id": "GS99",
+      "authors": [
+        "Venkatesan Guruswami",
+        "Madhu Sudan"
+      ],
+      "title": "Improved Decoding of Reed-Solomon and Algebraic-Geometry Codes",
+      "year": 1999,
+      "venue": "IEEE Transactions on Information Theory 45(6), pp. 1757–1767",
+      "relevance": "The proof separates the dimension count that produces an interpolant from the divisibility argument that captures candidates.",
+      "identifiers": {
+        "doi": "10.1109/18.782097",
+        "url": "https://doi.org/10.1109/18.782097"
+      },
+      "locators": [
+        {
+          "location": "Section II, Lemmas 4–6, pp. 1760–1761",
+          "claim": "A polynomial interpolant vanishing to high multiplicity at received points forces a candidate with enough agreements to satisfy a polynomial relation."
+        },
+        {
+          "location": "Theorems 8 and 12, pp. 1761–1762",
+          "claim": "The reconstruction algorithm and its parameters yield an efficient list-decoding control for polynomial evaluation codes."
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "interpolation",
+        "johnson",
+        "multiplicity",
+        "shift"
+      ],
+      "limitations": "The classical decoding theorem supplies a list bound. Additional reasoning is needed for simultaneous agreement on a parameterized line."
+    },
+    {
+      "id": "BKS18",
+      "authors": [
+        "Eli Ben-Sasson",
+        "Swastik Kopparty",
+        "Shubhangi Saraf"
+      ],
+      "title": "Worst-Case to Average Case Reductions for the Distance to a Code",
+      "year": 2018,
+      "venue": "CCC 2018, LIPIcs 102, Article 24",
+      "relevance": "An elementary consistency control for line-based reductions, useful before introducing Reed–Solomon-specific arguments.",
+      "identifiers": {
+        "doi": "10.4230/LIPIcs.CCC.2018.24",
+        "url": "https://doi.org/10.4230/LIPIcs.CCC.2018.24"
+      },
+      "locators": [
+        {
+          "location": "Theorem 7, Section 4, pp. 24:8–24:9",
+          "claim": "For a linear code and an affine set containing a far word, the theorem bounds the probability of a nearby sample below a stated distance threshold."
+        },
+        {
+          "location": "Lemma 8",
+          "claim": "On a line, many unusually close samples yield two codewords agreeing with the two directions on many common positions."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "agreement"
+      ],
+      "limitations": "Its distance range and ordinary agreement conclusion restrict direct use in this track."
+    },
+    {
+      "id": "GKL24",
+      "authors": [
+        "Yiwen Gao",
+        "Haibin Kan",
+        "Yuan Li"
+      ],
+      "title": "Linear Proximity Gap for Linear Codes within the 1.5 Johnson Bound",
+      "year": 2024,
+      "venue": "IACR Cryptology ePrint Archive, preprint",
+      "relevance": "A control for comparing an exceptional-set proof against an argument requiring only the minimum distance.",
+      "identifiers": {
+        "eprint": "2024/1810",
+        "url": "https://eprint.iacr.org/2024/1810"
+      },
+      "locators": [
+        {
+          "location": "Theorem 3",
+          "claim": "Counts bad parameters of a two-word combination using the code distance, a positive slack and a cube-root radius bound."
+        },
+        {
+          "location": "Theorem 4",
+          "claim": "Extends the line estimate to a batch of words under its stated agreement assumptions."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "scope"
+      ],
+      "limitations": "The cube-root range is more restrictive here than the classical square-root Johnson range."
+    },
+    {
+      "id": "GG25",
+      "authors": [
+        "Rohan Goyal",
+        "Venkatesan Guruswami"
+      ],
+      "title": "Optimal Proximity Gaps for Subspace-Design Codes and (Random) Reed-Solomon Codes",
+      "year": 2026,
+      "venue": "STOC 2026, full version on IACR ePrint 2025/2054",
+      "relevance": "The deterministic implication in Theorem 3.5 gives a criterion for relating geometric families of candidates to MCA.",
+      "identifiers": {
+        "eprint": "2025/2054",
+        "doi": "10.1145/3798129.3800864",
+        "url": "https://eprint.iacr.org/2025/2054"
+      },
+      "locators": [
+        {
+          "location": "Theorem 3.5",
+          "claim": "A curve-decoding guarantee with enough agreement witnesses bounds mutual correlated agreement by the bad-seed count divided by the field size."
+        },
+        {
+          "location": "Theorem 1.3",
+          "claim": "For a sufficiently large field, randomly chosen evaluation points give near-capacity line MCA with high probability."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "geometry",
+        "scope"
+      ],
+      "limitations": "Uniformly random points are different from the fixed multiplicative subgroup in the protected profile. The random-domain theorem cannot be substituted for a deterministic estimate."
+    },
+    {
+      "id": "BCGM25",
+      "authors": [
+        "Sarah Bordage",
+        "Alessandro Chiesa",
+        "Ziyi Guan",
+        "Ignacio Manzur"
+      ],
+      "title": "All Polynomial Generators Preserve Distance with Mutual Correlated Agreement",
+      "year": 2026,
+      "venue": "CCC 2026, LIPIcs 383, Article 24, full version on IACR ePrint 2025/2051",
+      "relevance": "A single uniform challenge combining two words is the degree-one specialization. The general statement helps audit which parameter-space transformations preserve the required witness.",
+      "identifiers": {
+        "eprint": "2025/2051",
+        "doi": "10.4230/LIPIcs.CCC.2026.24",
+        "url": "https://eprint.iacr.org/2025/2051"
+      },
+      "locators": [
+        {
+          "location": "Lemma 3.22",
+          "claim": "Shows how a generator guarantee for MCA yields a corresponding correlated-agreement guarantee."
+        },
+        {
+          "location": "Theorem 8.2 and Corollary 8.4",
+          "claim": "Gives polynomial-generator MCA estimates and specializes to affine spaces."
+        },
+        {
+          "location": "Theorem 9.2",
+          "claim": "The Reed–Solomon estimate sums the bounds for the degrees in individual seed variables."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "scope"
+      ],
+      "limitations": "A larger generator family or an extra sampled variable changes the error calculation. Recheck the specialized seed distribution."
+    },
+    {
+      "id": "Jer26",
+      "authors": [
+        "Fernando Granha Jeronimo"
+      ],
+      "title": "Algorithmic List Decoding at Capacity and Optimal Proximity Gaps for Reed–Solomon Codes",
+      "year": 2026,
+      "venue": "Electronic Colloquium on Computational Complexity and arXiv, preprint",
+      "relevance": "The decomposition motivates tracking regular and singular components separately and controlling fibers of the parameter projection.",
+      "identifiers": {
+        "arxiv": "2609.05870v1",
+        "url": "https://arxiv.org/abs/2609.05870v1"
+      },
+      "locators": [
+        {
+          "location": "Theorems 1.1–1.2, pp. 3–4",
+          "claim": "For all sufficiently large lengths over prime fields, fixed slack below capacity gives polynomial list and exceptional-parameter bounds on prescribed evaluation sets."
+        },
+        {
+          "location": "Theorem 5.5",
+          "claim": "A parametric jet equation is decomposed into controlled algebraic families, with exceptional parameters accounted for separately."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "geometry",
+        "interpolation",
+        "multiplicity"
+      ],
+      "limitations": "The main capacity results use prime fields and a length cutoff. The challenge field has extension degree six, even though its evaluation domain is defined over the prime subfield."
+    },
+    {
+      "id": "CS25",
+      "authors": [
+        "Elizabeth Crites",
+        "Alistair Stewart"
+      ],
+      "title": "On Reed–Solomon Proximity Gaps Conjectures",
+      "year": 2025,
+      "venue": "IACR Cryptology ePrint Archive, preprint",
+      "relevance": "To use the list transfer for base dimension 131072, the relevant CA dimension in this theorem is 131071.",
+      "identifiers": {
+        "eprint": "2025/2046",
+        "url": "https://eprint.iacr.org/2025/2046"
+      },
+      "locators": [
+        {
+          "location": "Section 4, Theorem 2",
+          "claim": "Under an explicit small-error condition, a line-CA bound at RS dimension k controls the scalar list size at dimension k+1 for the same error count."
+        },
+        {
+          "location": "Lemma 3 and Theorem 3, pp. 19–20",
+          "claim": "A list over a subfield persists after scalar extension. The authors construct difficult lines over extension fields using the smaller evaluation field."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "lists"
+      ],
+      "limitations": "Transferring an upper list bound out to an extension field requires a theorem valid over that extension. Lemma 3 propagates lower bounds in the opposite numerical direction."
+    },
+    {
+      "id": "DG25",
+      "authors": [
+        "Benjamin E. Diamond",
+        "Angus Gruen"
+      ],
+      "title": "On the Distribution of the Distances of Random Words",
+      "year": 2025,
+      "venue": "IACR Cryptology ePrint Archive, preprint",
+      "relevance": "A check on proposed very small false-witness bounds. The probability model and its covering-radius hypotheses must be verified first.",
+      "identifiers": {
+        "eprint": "2025/2010",
+        "url": "https://eprint.iacr.org/2025/2010"
+      },
+      "locators": [
+        {
+          "location": "Theorem 2.5",
+          "claim": "A lower bound on proximity-gap error comes from the probability that a uniformly random ambient word lies near the code, times a finite-field correction."
+        },
+        {
+          "location": "Theorems 3.9–3.10",
+          "claim": "Explicit Hamming-ball estimates help evaluate the random-word probability in suitable parameter ranges."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "scope"
+      ],
+      "limitations": "This gives an obstruction to small error. Its direction does not prove a safe radius."
+    },
+    {
+      "id": "KKH26",
+      "authors": [
+        "Dmitry Krachun",
+        "Stepan Kazanin",
+        "Ulrich Haböck"
+      ],
+      "title": "Failure of proximity gaps close to capacity",
+      "year": 2026,
+      "venue": "IACR Cryptology ePrint Archive, preprint",
+      "relevance": "Tests the limits of extrapolating a fixed-gap RS estimate toward capacity on smooth domains.",
+      "identifiers": {
+        "eprint": "2026/782",
+        "url": "https://eprint.iacr.org/2026/782"
+      },
+      "locators": [
+        {
+          "location": "Theorem 1",
+          "claim": "For infinitely many power-of-two lengths and suitable prime fields with multiplicative subgroups, the authors construct large lists and many nearby combinations along a line with a far direction. The gap from capacity shrinks with length."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "scope"
+      ],
+      "limitations": "The lengths and primes vary. No counterexample for this fixed KoalaBear extension follows directly."
+    },
+    {
+      "id": "Man26",
+      "authors": [
+        "Ignacio Manzur"
+      ],
+      "title": "Mutual Correlated Agreement and List-Decoding: Improvements and Separations",
+      "year": 2026,
+      "venue": "IACR Cryptology ePrint Archive, preprint",
+      "relevance": "A useful control against treating the two terms of the extractor certificate as interchangeable.",
+      "identifiers": {
+        "eprint": "2026/2617",
+        "url": "https://eprint.iacr.org/2026/2617"
+      },
+      "locators": [
+        {
+          "location": "Theorem 7.1 and Corollary 7.2",
+          "claim": "Quantifies mutual agreement for polynomial-power generators in terms of the radius gap."
+        },
+        {
+          "location": "Theorem 8.1",
+          "claim": "Converts list decodability to a finite MCA estimate under a positive-gap inequality involving the list size."
+        },
+        {
+          "location": "Theorem 10.1",
+          "claim": "Constructed families of linear codes can have small MCA error at one radius and very large lists at a smaller radius, even after scalar extension."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "lists",
+        "scope"
+      ],
+      "limitations": "These separations concern general linear codes. They do not settle the fixed RS profile or rule out RS-specific transfers."
+    },
+    {
+      "id": "CWYZ26",
+      "authors": [
+        "Alessandro Chiesa",
+        "Guy Weissenberg",
+        "Eylon Yogev",
+        "Kai Zhe Zheng"
+      ],
+      "title": "Affine Combiners for Reed–Solomon Proximity Gaps",
+      "year": 2026,
+      "venue": "arXiv and IACR ePrint, preprint",
+      "relevance": "Provides methods for partitioning exceptional algebraic families by dimension when both the seed and the interpolant vary.",
+      "identifiers": {
+        "arxiv": "2611.15128v2",
+        "eprint": "2026/2863",
+        "url": "https://arxiv.org/abs/2611.15128v2"
+      },
+      "locators": [
+        {
+          "location": "Section 1, Definition of the MCA error for affine combiners",
+          "claim": "The combiner uses two independent scalars, one multiplying the evaluation coordinate. The definition permits an explicit loss in the agreement set."
+        },
+        {
+          "location": "Theorem 1.1",
+          "claim": "For a fixed evaluation domain with positive Johnson slack, the authors bound the MCA error allowing a one-coordinate loss."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "geometry",
+        "scope"
+      ],
+      "limitations": "The lower track samples one scalar and requires the same witnessing set. Neither the second challenge nor the one-coordinate loss is available there."
+    },
+    {
+      "id": "DG25-IRS",
+      "authors": [
+        "Benjamin E. Diamond",
+        "Angus Gruen"
+      ],
+      "title": "Proximity Gaps in Interleaved Codes",
+      "year": 2025,
+      "venue": "IACR Communications in Cryptology 1(4)",
+      "relevance": "Gives a clean line-to-interleaving transfer and makes its decoding-radius hypothesis explicit.",
+      "identifiers": {
+        "doi": "10.62056/a0ljbkrz",
+        "eprint": "2024/1351",
+        "url": "https://doi.org/10.62056/a0ljbkrz"
+      },
+      "locators": [
+        {
+          "location": "Definition 2.1",
+          "claim": "A false witness is a line parameter giving a close combination when the two input words lack a common agreement set. The error probability is normalized by field size."
+        },
+        {
+          "location": "Theorem 3.1",
+          "claim": "Interleaving preserves the affine-line bound at integer radius e within half the minimum distance rounded down from (d−1)/2, provided the false-witness count is at least e+1."
+        },
+        {
+          "location": "Corollary 3.7",
+          "claim": "The Reed–Solomon tensor statement inherits the unique-decoding restriction and uses the block length as its count parameter."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "interleaving"
+      ],
+      "limitations": "The fixed [262144, 131072] Reed–Solomon code has distance 131073. Theorem 3.1 stops at 65536 errors. A 69.80-bit claim has to tolerate at least 82511 errors, so this theorem alone cannot justify the target transfer."
+    },
+    {
+      "id": "DKSS13",
+      "authors": [
+        "Zeev Dvir",
+        "Swastik Kopparty",
+        "Shubhangi Saraf",
+        "Madhu Sudan"
+      ],
+      "title": "Extensions to the Method of Multiplicities, with Applications to Kakeya Sets and Mergers",
+      "year": 2013,
+      "venue": "SIAM Journal on Computing 42(6), 2305–2328",
+      "relevance": "Separates contact lost to differentiation from contact retained on a parametrized curve.",
+      "identifiers": {
+        "doi": "10.1137/100783704",
+        "arxiv": "0901.2529",
+        "url": "https://doi.org/10.1137/100783704"
+      },
+      "locators": [
+        {
+          "location": "Lemma 5",
+          "claim": "Differentiating in the Hasse sense decreases a known multiplicity lower bound by at most the total derivative order."
+        },
+        {
+          "location": "Proposition 6 and Corollary 7",
+          "claim": "Composition transports multiplicity with a factor from the local vanishing of the inner map. The next page specializes to a line."
+        },
+        {
+          "location": "Lemma 8",
+          "claim": "On a product of n copies of a finite set, total multiplicity is at most the total degree times the set size to the power n−1."
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "directions",
+        "footprint",
+        "multiplicity"
+      ],
+      "limitations": "The grid sum assumes a nonzero polynomial. After restricting to a curve, a polynomial may vanish identically. In that case the univariate root count gives no useful bound."
+    },
+    {
+      "id": "GT17",
+      "authors": [
+        "Olav Geil",
+        "Casper Thomsen"
+      ],
+      "title": "More results on the number of zeros of multiplicity at least r",
+      "year": 2017,
+      "venue": "Discrete Mathematics 340(5), 1028–1038",
+      "relevance": "Counts the points actually reaching a multiplicity threshold by assigning the leading coefficient’s degree across fibres.",
+      "identifiers": {
+        "doi": "10.1016/j.disc.2017.01.004",
+        "arxiv": "1410.7084",
+        "url": "https://doi.org/10.1016/j.disc.2017.01.004"
+      },
+      "locators": [
+        {
+          "location": "Theorem 4 and Corollary 5",
+          "claim": "The lexicographic leading exponents give an upper bound on total multiplicity with a separate weight for each coordinate. Dividing by the requested order bounds the number of high-contact points."
+        },
+        {
+          "location": "Theorem 9",
+          "claim": "A recursive bound for the number of points of order at least r improves or matches the single sum estimate, and never exceeds the grid size."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "footprint",
+        "interpolation"
+      ],
+      "limitations": "The recursion uses a Cartesian product and a particular lexicographic order. A graphed set of exceptional slopes may have very unequal fibre sizes. The additional closed forms impose further hypotheses."
+    },
+    {
+      "id": "GMP19",
+      "authors": [
+        "Olav Geil",
+        "Umberto Martínez-Peñas"
+      ],
+      "title": "Bounding the Number of Common Zeros of Multivariate Polynomials and Their Consecutive Derivatives",
+      "year": 2019,
+      "venue": "Combinatorics, Probability and Computing 28(2), 253–279",
+      "relevance": "Translates a finite set of derivative constraints on a grid into a count of monomials outside a leading ideal.",
+      "identifiers": {
+        "doi": "10.1017/S0963548318000342",
+        "arxiv": "1707.01354",
+        "url": "https://doi.org/10.1017/S0963548318000342"
+      },
+      "locators": [
+        {
+          "location": "Theorem 1",
+          "claim": "The number of common grid zeros satisfying all selected derivative conditions, multiplied by the size of the derivative set, is bounded by the footprint of an enlarged ideal."
+        },
+        {
+          "location": "Corollaries 2 to 4",
+          "claim": "Total-order, coordinatewise and weighted multiplicity constraints fit the same framework."
+        },
+        {
+          "location": "Theorem 3",
+          "claim": "A leading monomial in the allowed region guarantees a nonvanishing selected derivative somewhere on the grid."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "footprint",
+        "multiplicity"
+      ],
+      "limitations": "The derivative orders must form a finite decreasing set. Arbitrary sparse samples or a support that changes by point require an additional reduction."
+    },
+    {
+      "id": "KMV11",
+      "authors": [
+        "Ralf Koetter",
+        "Jun Ma",
+        "Alexander Vardy"
+      ],
+      "title": "The Re-Encoding Transformation in Algebraic List-Decoding of Reed–Solomon Codes",
+      "year": 2011,
+      "venue": "IEEE Transactions on Information Theory 57(2), 633–647",
+      "relevance": "A shift moves selected points onto the horizontal axis. The new coefficients then carry explicit factors, even when the prescribed multiplicity varies with the point.",
+      "identifiers": {
+        "doi": "10.1109/TIT.2010.2096034",
+        "arxiv": "1005.5734",
+        "url": "https://doi.org/10.1109/TIT.2010.2096034"
+      },
+      "locators": [
+        {
+          "location": "Theorem 3",
+          "claim": "The prescribed shift preserves the interpolation problem with its particular weighted ordering."
+        },
+        {
+          "location": "Lemma 4 and Corollary 5",
+          "claim": "At points on the axis, each coefficient is a multiple of a product of univariate factors. The required exponent falls by one per increase in the second-variable index."
+        },
+        {
+          "location": "Propositions 6 and 7",
+          "claim": "The transformation has different tests at points with and without a denominator zero. The exceptional case includes other points over selected abscissas."
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "residuals",
+        "shift"
+      ],
+      "limitations": "The weighted degree comparison relies on the degree of the shift. A second point above a selected abscissa needs separate treatment when a denominator introduced by rescaling vanishes there."
+    },
+    {
+      "id": "NZ14",
+      "authors": [
+        "Johan S. R. Nielsen",
+        "Alexander Zeh"
+      ],
+      "title": "Multi-trial Guruswami–Sudan decoding for generalised Reed–Solomon codes",
+      "year": 2014,
+      "venue": "Designs, Codes and Cryptography 73(2), 507–527",
+      "relevance": "The generating set expresses an entire multiplicity interpolation module in terms of the polynomial cutting out the abscissas and a polynomial interpolating the ordinates.",
+      "identifiers": {
+        "doi": "10.1007/s10623-014-9951-7",
+        "arxiv": "1301.6236",
+        "url": "https://doi.org/10.1007/s10623-014-9951-7"
+      },
+      "locators": [
+        {
+          "location": "Lemma 3 and proof",
+          "claim": "If the actual second-variable degree lies below the prescribed multiplicity, contact forces a power of the abscissa polynomial into the leading coefficient."
+        },
+        {
+          "location": "Theorem 4",
+          "claim": "Triangular generators combine powers of the vanishing polynomial with powers of the difference between the second variable and the interpolant."
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "shift"
+      ],
+      "limitations": "Use Lemma 3 for the highest nonzero coefficient in the second variable. Its proof needs the absence of higher terms. Lower coefficients can cancel after translation, as the three-point example in this edition illustrates. The bounded degree region also has to be carried through the basis change."
+    },
+    {
+      "id": "Roj99",
+      "authors": [
+        "J. Maurice Rojas"
+      ],
+      "title": "Toric intersection theory for affine root counting",
+      "year": 1999,
+      "venue": "Journal of Pure and Applied Algebra 136(1), 67–100",
+      "relevance": "A sparse system can have isolated solutions where a coordinate vanishes. Its exponent sets help count roots on the different coordinate strata.",
+      "identifiers": {
+        "doi": "10.1016/S0022-4049(98)00023-1",
+        "arxiv": "math/9606215",
+        "url": "https://doi.org/10.1016/S0022-4049(98)00023-1"
+      },
+      "locators": [
+        {
+          "location": "Setting and Main Result",
+          "claim": "The coefficient field is algebraically closed and can have positive characteristic. The root count keeps track of the allowed coordinate strata."
+        },
+        {
+          "location": "Main Theorem 1, Definition 4 and Affine Point Theorem II",
+          "claim": "Coordinate restrictions and conditions on the supports determine when an affine count can be obtained from mixed volumes."
+        },
+        {
+          "location": "Section 3.1",
+          "claim": "The comparison with degree estimates illustrates how the support of a polynomial system changes the numerical bound."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "mixed"
+      ],
+      "limitations": "Read the definitions of nice and cornered before using the affine formula. A torus count can overlook an entire coordinate stratum. The generic number is an upper bound under the stated hypotheses and equality needs a separate argument."
+    },
+    {
+      "id": "PS08",
+      "authors": [
+        "Patrice Philippon",
+        "Martín Sombra"
+      ],
+      "title": "A refinement of the Bernštein–Kušnirenko estimate",
+      "year": 2008,
+      "venue": "Advances in Mathematics 218(5), 1370–1418",
+      "relevance": "When coefficients depend on one parameter, their vanishing orders can refine a bound obtained from exponent sets alone.",
+      "identifiers": {
+        "doi": "10.1016/j.aim.2008.03.019",
+        "arxiv": "0709.3306",
+        "url": "https://doi.org/10.1016/j.aim.2008.03.019"
+      },
+      "locators": [
+        {
+          "location": "Introduction",
+          "claim": "The mixed-volume bound applies to isolated roots in a torus over an algebraically closed field."
+        },
+        {
+          "location": "Roof functions and mixed integrals",
+          "claim": "The valuations of the coefficients define concave functions over the projected Newton polytopes."
+        },
+        {
+          "location": "Theorem 1.2 and Corollary 1.3",
+          "claim": "A sum of mixed integrals gives an upper bound. A single concave majorant suffices for the stated unmixed estimate."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "mixed",
+        "resultant"
+      ],
+      "limitations": "Theorem 1.2 assumes primitivity in the parameter and counts isolated points with multiplicities. The Laurent coordinates are invertible. A common coefficient factor or a zero Laurent coordinate must be handled separately."
+    },
+    {
+      "id": "BD10",
+      "authors": [
+        "Alin Bostan",
+        "Philippe Dumas"
+      ],
+      "title": "Wronskians and Linear Independence",
+      "year": 2010,
+      "venue": "The American Mathematical Monthly 117(8), 722–727",
+      "relevance": "A determinant built from derivatives can vanish even when the columns are independent over the base field. The example on page 2 is a short test for this failure.",
+      "identifiers": {
+        "doi": "10.4169/000298910X515785",
+        "arxiv": "1301.6598",
+        "url": "https://doi.org/10.4169/000298910X515785"
+      },
+      "locators": [
+        {
+          "location": "Theorem 2",
+          "claim": "The criterion is stated for formal power series and rational functions in characteristic zero."
+        },
+        {
+          "location": "Positive characteristic after Theorem 2",
+          "claim": "The pair 1 and Xᵖ explains why the field of constants matters."
+        },
+        {
+          "location": "Lemma 1",
+          "claim": "For monomials the determinant factors through a Vandermonde product of the exponents. Distinct integer exponents can coincide in the field."
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "rank"
+      ],
+      "limitations": "The formal power series criterion in Theorem 2 assumes characteristic zero. For rational functions in characteristic p, every function of Xᵖ is constant for ordinary differentiation."
+    },
+    {
+      "id": "GK16",
+      "authors": [
+        "Venkatesan Guruswami",
+        "Swastik Kopparty"
+      ],
+      "title": "Explicit subspace designs",
+      "year": 2016,
+      "venue": "Combinatorica 36(2), 161–185",
+      "relevance": "Evaluating at a progression of multiples of the variable gives a determinant test that can work when ordinary derivatives fail.",
+      "identifiers": {
+        "doi": "10.1007/s00493-014-3169-1",
+        "url": "https://doi.org/10.1007/s00493-014-3169-1"
+      },
+      "locators": [
+        {
+          "location": "Lemma 10",
+          "claim": "The ordinary derivative version uses polynomials of degree below m with m below the field characteristic."
+        },
+        {
+          "location": "Lemma 12",
+          "claim": "For the folded test, m is below the size of the finite field and the multiplier generates its multiplicative group."
+        },
+        {
+          "location": "Appendix A",
+          "claim": "The proof of the folded criterion uses the effect of multiplicative shifts on polynomial coefficients."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "fixed-field",
+        "rank"
+      ],
+      "limitations": "The two criteria have different size hypotheses. Keep the polynomials formal. Even when the determinant polynomial is nonzero, a selected scalar can be a root."
+    },
+    {
+      "id": "FG15",
+      "authors": [
+        "Michael A. Forbes",
+        "Venkatesan Guruswami"
+      ],
+      "title": "Dimension Expanders via Rank Condensers",
+      "year": 2015,
+      "venue": "APPROX/RANDOM 2015, LIPIcs 40, 800–814",
+      "relevance": "The degree of a determinant limits how many nonzero seeds lose rank. Extra output rows can improve the estimate when the evaluation windows are spaced appropriately.",
+      "identifiers": {
+        "doi": "10.4230/LIPIcs.APPROX-RANDOM.2015.800",
+        "arxiv": "1411.7455",
+        "url": "https://doi.org/10.4230/LIPIcs.APPROX-RANDOM.2015.800"
+      },
+      "locators": [
+        {
+          "location": "Construction 2.7",
+          "claim": "The linear map evaluates polynomials at successive multiples of a seed, with a multiplier of large multiplicative order."
+        },
+        {
+          "location": "Proposition 6.2 and Corollary 6.3",
+          "claim": "After removing the power of the variable, the determinant has degree at most r(n − r). For r rows this bounds the number of exceptional nonzero seeds."
+        },
+        {
+          "location": "Theorem 2.8 and Corollary 6.4",
+          "claim": "Multiplicity controls the total deficiency. For the stated finite-field construction with t rows the loss bound is r(n − r)/(t − r + 1)."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "rank"
+      ],
+      "limitations": "These bounds control the rank lost by a given full-rank input. To save interpolation conditions, identify the original linear map and prove a bound on its image dimension or exhibit a kernel."
+    },
+    {
+      "id": "KV03",
+      "authors": [
+        "Ralf Koetter",
+        "Alexander Vardy"
+      ],
+      "title": "Algebraic Soft-Decision Decoding of Reed–Solomon Codes",
+      "year": 2003,
+      "venue": "IEEE Transactions on Information Theory 49(11), 2809–2825",
+      "relevance": "This gives an explicit comparison between the number of interpolation conditions and the weighted degree of the polynomial one obtains. It is a useful model for checking finite counts before optimizing a smooth approximation.",
+      "identifiers": {
+        "doi": "10.1109/TIT.2003.819332",
+        "url": "https://doi.org/10.1109/TIT.2003.819332"
+      },
+      "locators": [
+        {
+          "location": "Section II, Lemma 1",
+          "claim": "The weighted-degree restriction gives a lattice of allowed monomials. Its size controls when the interpolation problem has a nonzero solution."
+        },
+        {
+          "location": "Definition 3",
+          "claim": "A bivariate point of multiplicity m contributes m(m + 1)/2 conditions. Sum these costs over the entries of a multiplicity matrix."
+        },
+        {
+          "location": "Theorem 3",
+          "claim": "A sufficiently high score for a codeword forces its message polynomial to appear in a linear factor of the interpolant. The threshold is determined by interpolation cost."
+        },
+        {
+          "location": "Theorem 7",
+          "claim": "The optimality statement compares expected scores at equal cost. Its input includes symbol reliabilities."
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "interpolation",
+        "multiplicity"
+      ],
+      "limitations": "Reliability scores refer to decoding with side information. The prize bound needs a worst-case statement for a prescribed finite field and point set. An expectation guarantee alone leaves that implication open."
+    },
+    {
+      "id": "BD18",
+      "authors": [
+        "Peter Beelen",
+        "Mrinmoy Datta"
+      ],
+      "title": "Generalized Hamming weights of affine Cartesian codes",
+      "year": 2018,
+      "venue": "Finite Fields and Their Applications 51, 130–145",
+      "relevance": "The footprint counts a union of excluded regions in an exponent box. Optimizing the union makes it possible to convert a rank statement into a common-zero bound in this setting.",
+      "identifiers": {
+        "doi": "10.1016/j.ffa.2018.01.006",
+        "arxiv": "1706.02114",
+        "url": "https://doi.org/10.1016/j.ffa.2018.01.006"
+      },
+      "locators": [
+        {
+          "location": "Section 2, equation (4)",
+          "claim": "Common zeros on the grid are bounded by the number of exponent vectors outside the upward closures of the leading terms."
+        },
+        {
+          "location": "Theorem 3.9",
+          "claim": "Among subsets of a fixed size under a total degree cap, the initial segment in descending lexicographic order minimizes the upward closure."
+        },
+        {
+          "location": "Theorem 4.6",
+          "claim": "Gives the exact maximum number of simultaneous zeros on the grid, including a construction that attains the upper bound."
+        },
+        {
+          "location": "Theorem 5.4",
+          "claim": "The complement of this maximum determines the minimum support size of a subcode of the specified dimension."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "footprint"
+      ],
+      "limitations": "The evaluation set must be Cartesian, with individual degrees bounded by its side lengths. The prize uses linked seed coordinates and also employs higher-order conditions. Each difference needs an argument."
+    },
+    {
+      "id": "LN25",
+      "authors": [
+        "Etna Lindy",
+        "Vanni Noferini"
+      ],
+      "title": "The Smith form of Sylvester and Bézout matrices for zero-dimensional ideals",
+      "year": 2025,
+      "venue": "arXiv preprint 2512.08550, version 2",
+      "relevance": "The Smith form separates the number of independent conditions lost in a fibre from the total intersection multiplicity. This distinction matters when a projection can merge several marked points.",
+      "identifiers": {
+        "arxiv": "2512.08550",
+        "url": "https://arxiv.org/abs/2512.08550v2"
+      },
+      "locators": [
+        {
+          "location": "Theorem 4.3",
+          "claim": "With coprime leading coefficients, the nontrivial invariant factors of the Sylvester matrix describe the quotient as a module over the parameter ring."
+        },
+        {
+          "location": "Theorem 4.10",
+          "claim": "Over the algebraic closure and under the leading-coefficient hypothesis, local indices at the finite common roots recover the partial multiplicities of a fibre."
+        },
+        {
+          "location": "Theorem 4.18",
+          "claim": "A shared zero of the leading coefficients can put an intersection at infinity. Its local indices also enter the parameter multiplicities."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "resultant"
+      ],
+      "limitations": "First establish a zero-dimensional intersection and specify the projection. A shared component needs separate treatment. Local point counts use the algebraic closure, and a label can have more than one representative."
+    },
+    {
+      "id": "EKL09",
+      "authors": [
+        "Shalom Eliahou",
+        "Michel Kervaire",
+        "Cédric Lecouvey"
+      ],
+      "title": "On the product of vector spaces in a commutative field extension",
+      "year": 2009,
+      "venue": "Journal of Number Theory 129 (2), 339–348",
+      "relevance": "The minimum rank of a multiplication map can depend on which intermediate fields exist. This gives a numerical test for proposed lower bounds on the number of independent products.",
+      "identifiers": {
+        "doi": "10.1016/j.jnt.2008.06.004",
+        "arxiv": "0802.4186",
+        "url": "https://doi.org/10.1016/j.jnt.2008.06.004"
+      },
+      "locators": [
+        {
+          "location": "Theorem 1.1",
+          "claim": "The least possible product dimension is obtained by minimizing a rounded sum of the two dimensions over the degrees of finite intermediate fields."
+        },
+        {
+          "location": "Theorem 3.1",
+          "claim": "The stabilizer term in the Hou, Leung and Xiang inequality accounts for a product span that is smaller than the usual sum of dimensions minus one."
+        },
+        {
+          "location": "Example 5.2",
+          "claim": "For prime extension degree different from the characteristic, the minimum is the smaller of the extension degree and the sum of dimensions minus one."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "product-spaces"
+      ],
+      "limitations": "Theorem 1.1 assumes separability of the elements algebraic over the base. Its minimum is over pairs of prescribed dimensions. A specific pair may have a larger product span."
+    },
+    {
+      "id": "BSZ18K",
+      "authors": [
+        "Christine Bachoc",
+        "Oriol Serra",
+        "Gilles Zémor"
+      ],
+      "title": "Revisiting Kneser’s Theorem for Field Extensions",
+      "year": 2018,
+      "venue": "Combinatorica 38 (4), 759–777",
+      "relevance": "When one factor remains fixed, a single larger field can explain unexpectedly small products across many choices of the second factor. This allows several rank losses to be checked against the same divisibility condition.",
+      "identifiers": {
+        "doi": "10.1007/s00493-016-3529-0",
+        "arxiv": "1510.01354",
+        "url": "https://doi.org/10.1007/s00493-016-3529-0"
+      },
+      "locators": [
+        {
+          "location": "Theorem 2",
+          "claim": "The authors recall the earlier separable result and explain its formulation using the stabilizer of the product."
+        },
+        {
+          "location": "Theorem 3",
+          "claim": "The new statement starts with one fixed nonzero finite-dimensional factor and an arbitrary field extension, including inseparable extensions."
+        },
+        {
+          "location": "Theorem 3, conclusion on PDF page 3",
+          "claim": "A single larger field stabilizes every deficient product for that first factor, unless all products already satisfy the dimension lower bound."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "product-spaces"
+      ],
+      "limitations": "The multiplication must take place inside a field. Applying the statement directly to a truncated polynomial algebra or a product of residue fields would require a separate argument."
+    },
+    {
+      "id": "BSZ17V",
+      "authors": [
+        "Christine Bachoc",
+        "Oriol Serra",
+        "Gilles Zémor"
+      ],
+      "title": "An analogue of Vosper’s theorem for extension fields",
+      "year": 2017,
+      "venue": "Mathematical Proceedings of the Cambridge Philosophical Society 163 (3), 423–452",
+      "relevance": "At equality in the product dimension bound, the two sets of basis vectors can be tied together by one geometric progression ratio. This is a concrete obstruction to treating the two factors as independent.",
+      "identifiers": {
+        "doi": "10.1017/s0305004117000044",
+        "arxiv": "1501.00602",
+        "url": "https://doi.org/10.1017/s0305004117000044"
+      },
+      "locators": [
+        {
+          "location": "Theorem 3",
+          "claim": "In the stated finite field range, equality forces bases of successive powers of the same element, with a separate scalar for each factor."
+        },
+        {
+          "location": "Theorem 10",
+          "claim": "A minimal subspace attaining the first expansion minimum and containing the identity is a field. A strict dimension deficit below the ambient dimension forces that field to be larger than the base."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "product-spaces"
+      ],
+      "limitations": "Theorem 3 needs a finite base field, prime extension degree p, factor dimensions at least two and product dimension at most p minus two. These hypotheses exclude the degree-four example and many function field settings."
+    },
+    {
+      "id": "CHT11",
+      "authors": [
+        "Susan Cooper",
+        "Brian Harbourne",
+        "Zach Teitler"
+      ],
+      "title": "Combinatorial bounds on Hilbert functions of fat points in projective space",
+      "year": 2011,
+      "venue": "Journal of Pure and Applied Algebra 215 (9), 2165–2179",
+      "relevance": "Restricting forms to successive lines separates the contributions of points on each line from conditions still required elsewhere. It gives a model for keeping two groups of multiplicities through successive divisions.",
+      "identifiers": {
+        "doi": "10.1016/j.jpaa.2010.12.006",
+        "arxiv": "0912.1915",
+        "url": "https://doi.org/10.1016/j.jpaa.2010.12.006"
+      },
+      "locators": [
+        {
+          "location": "Theorem 1.1",
+          "claim": "A full reduction by lines in the projective plane bounds the Hilbert function from both sides. Under extra conditions the reduction vector determines it."
+        },
+        {
+          "location": "Theorem 1.1.3",
+          "claim": "For a chain of short exact sequences, add the contributions of the restrictions and the last residual space to upper-bound the initial space of sections."
+        },
+        {
+          "location": "Remark 1.2.6",
+          "claim": "Each entry of the plane reduction vector sums the current multiplicities on the selected line."
+        },
+        {
+          "location": "Theorem 2.2.2",
+          "claim": "The specified separation condition on the entries of a full reduction vector suffices for equality of the two bounds."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "residuals"
+      ],
+      "limitations": "The line reduction results use homogeneous forms and projective points. A weighted monomial region and a nonlinear graph require separate restriction and quotient estimates. Distinguish the dimension of the ideal from the Hilbert function of the points."
+    },
+    {
+      "id": "LO08",
+      "authors": [
+        "Kwankyu Lee",
+        "Michael E. O’Sullivan"
+      ],
+      "title": "List decoding of Reed–Solomon codes from a Gröbner basis perspective",
+      "year": 2008,
+      "venue": "Journal of Symbolic Computation 43 (9), 645–658",
+      "relevance": "Generators for a common-multiplicity interpolation ideal let a reader compare degree-bounded coefficient spaces with the constraints obtained by translating at each received point.",
+      "identifiers": {
+        "doi": "10.1016/j.jsc.2008.01.002",
+        "arxiv": "math/0601022",
+        "url": "https://doi.org/10.1016/j.jsc.2008.01.002"
+      },
+      "locators": [
+        {
+          "location": "Proposition 1",
+          "claim": "A weighted-degree inequality and sufficient agreement force a candidate message polynomial to give a root."
+        },
+        {
+          "location": "Proposition 3",
+          "claim": "Two generators, the graph of the received interpolant and the product over all abscissas, generate an ideal whose power gives the uniform interpolation conditions."
+        },
+        {
+          "location": "Corollary 4",
+          "claim": "With an ordinate-degree cap at least the multiplicity, a finite list generates the truncated space as a module over univariate polynomials."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "residuals"
+      ],
+      "limitations": "The displayed generators use one common multiplicity and distinct abscissas. Dividing by a graph that misses points leaves different orders on the two subsets, so these generators cannot simply be reused with a smaller common order."
+    },
+    {
+      "id": "Kop14",
+      "authors": [
+        "Swastik Kopparty"
+      ],
+      "title": "Some remarks on multiplicity codes",
+      "year": 2014,
+      "venue": "Discrete Geometry and Algebraic Combinatorics, Contemporary Mathematics 625, 155–176",
+      "relevance": "Each coefficient in the restriction to a line measures a whole group of multivariate derivatives at the same point. This identifies the matrix whose rank matters when several directions are used together.",
+      "identifiers": {
+        "doi": "10.1090/conm/625/12497",
+        "arxiv": "1505.07547",
+        "url": "https://doi.org/10.1090/conm/625/12497"
+      },
+      "locators": [
+        {
+          "location": "Equation (1)",
+          "claim": "The coefficient of a translation monomial is the Hasse derivative of that multi-index."
+        },
+        {
+          "location": "Section 4.1.1, equation (3)",
+          "claim": "The order-j coefficient on a line through the point is a homogeneous form of degree j in its direction."
+        },
+        {
+          "location": "Section 4.1.1, equation (4)",
+          "claim": "At another parameter on the same line, the univariate Hasse derivative uses the multivariate derivatives of matching total order at the translated point."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "directions"
+      ],
+      "limitations": "The identities are local and hold over finite fields. The decoding algorithm needs separate control of which lines are good. Evaluating a restricted polynomial as a function can also lose information about its formal coefficients."
+    },
+    {
+      "id": "LW19",
+      "authors": [
+        "Ray Li",
+        "Mary Wootters"
+      ],
+      "title": "Lifted Multiplicity Codes and the Disjoint Repair Group Property",
+      "year": 2019,
+      "venue": "APPROX/RANDOM 2019, LIPIcs 145, 38:1–38:18",
+      "relevance": "A small Vandermonde system turns derivatives on lines into multivariate derivatives at their common point. It also shows why multiple directions give only one constant coefficient.",
+      "identifiers": {
+        "doi": "10.4230/LIPIcs.APPROX-RANDOM.2019.38",
+        "arxiv": "1905.02270",
+        "url": "https://doi.org/10.4230/LIPIcs.APPROX-RANDOM.2019.38"
+      },
+      "locators": [
+        {
+          "location": "Lemma 2.5, equation (1)",
+          "claim": "At order i each finite slope yields a row of powers from zero to i, applied to the i+1 mixed derivatives."
+        },
+        {
+          "location": "Corollary 2.6",
+          "claim": "The restrictions to r distinct lines with finite slopes determine all derivatives of total order strictly below r at the common point."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "directions"
+      ],
+      "limitations": "The matrix in Lemma 2.5 uses distinct finite slopes through a fixed point. The full code construction has further field and degree assumptions. The equalities concern formal line data, so a proof using only function values must first justify recovery of that data."
+    },
+    {
+      "id": "GXY18",
+      "authors": [
+        "Venkatesan Guruswami",
+        "Chaoping Xing",
+        "Chen Yuan"
+      ],
+      "title": "Subspace designs based on algebraic function fields",
+      "year": 2018,
+      "venue": "Transactions of the American Mathematical Society 370(12), 8757–8775",
+      "relevance": "An orbit determinant detects dependence over the fixed field. The authors give additional hypotheses under which independence over the constants survives the larger field of scalars.",
+      "identifiers": {
+        "doi": "10.1090/tran/7369",
+        "arxiv": "1704.05992",
+        "url": "https://doi.org/10.1090/tran/7369"
+      },
+      "locators": [
+        {
+          "location": "Lemma 3.3",
+          "claim": "The automorphism Moore determinant of a list vanishes precisely when that list is dependent over the fixed field."
+        },
+        {
+          "location": "Remark 3",
+          "claim": "For primitive scaling of the rational coordinate, the fixed field is generated by its power of degree q minus one. A degree restriction connects this case to the polynomial folded Wronskian."
+        },
+        {
+          "location": "Theorem 3.6 and proof",
+          "claim": "Under the function field construction, an intersection with a vanishing space forces lower bounds for valuations of the determinant. The global divisor degree controls their sum."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "fixed-field"
+      ],
+      "limitations": "A finite set of evaluation points does not by itself give the divisor, place and independence conditions of the design theorem."
+    },
+    {
+      "id": "ALR18",
+      "authors": [
+        "Daniel Augot",
+        "Pierre Loidreau",
+        "Gwezheneg Robert"
+      ],
+      "title": "Generalized Gabidulin codes over fields of any characteristic",
+      "year": 2018,
+      "venue": "Designs, Codes and Cryptography 86(8), 1807–1848",
+      "relevance": "The paper compares ranks of a coordinate matrix and a matrix of conjugates. The equality condition specifies exactly how the choice of automorphism affects a proposed independence test.",
+      "identifiers": {
+        "doi": "10.1007/s10623-017-0425-6",
+        "arxiv": "1703.09125",
+        "url": "https://doi.org/10.1007/s10623-017-0425-6"
+      },
+      "locators": [
+        {
+          "location": "Theorems 3 and 4",
+          "claim": "The authors identify two pairs of weights using the annihilator polynomial, the matrix of conjugates and a coordinate matrix."
+        },
+        {
+          "location": "Proposition 5",
+          "claim": "When the automorphism fixes exactly the chosen base field, all four rank weights agree."
+        },
+        {
+          "location": "Theorem 5, statement on PDF pages 10–11",
+          "claim": "In a finite-degree extension the stated fixed-field condition is equivalent to the general bound on the dimension of a root space and to the corresponding annihilator degree criterion."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "fixed-field"
+      ],
+      "limitations": "The calculation is over a finite-degree field extension. Counting independent specialized rows for the prize requires a separate argument about the evaluation domain."
+    }
+  ],
+  "rights_notice": "Curated metadata and original mappings only. Authors retain rights to their papers, proofs, code and notes. No additional permission to redistribute is granted here."
+}

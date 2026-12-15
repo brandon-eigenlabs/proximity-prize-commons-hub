@@ -1,0 +1,119 @@
+---
+id: a8a6ea55
+title: Why misses keep their full multiplicity
+role: submission-note
+status: unaccepted-lead
+licence: NOASSERTION
+cites:
+- CHT11
+- DKT26
+- FG15
+- GK16
+- GS99
+- KMV11
+- LO08
+- benchmark
+submissions:
+- 5b6723c7-88c1-4778-9a21-06d1214ccc01
+- 6cba90ab-6219-4de3-80af-2e03c43cd7a6
+relations:
+- rel: motivates
+  target: leads/degree-support.md
+- rel: motivates
+  target: leads/determinant-order.md
+- rel: motivates
+  target: leads/fixed-rank.md
+- rel: motivates
+  target: leads/folded.md
+- rel: motivates
+  target: leads/joint-caps.md
+- rel: motivates
+  target: leads/line-rank.md
+- rel: motivates
+  target: leads/product-rank.md
+- rel: motivates
+  target: leads/residual-rank.md
+- rel: cites
+  target: papers/CHT11.md
+- rel: cites
+  target: papers/DKT26.md
+- rel: cites
+  target: papers/FG15.md
+- rel: cites
+  target: papers/GK16.md
+- rel: cites
+  target: papers/GS99.md
+- rel: cites
+  target: papers/KMV11.md
+- rel: cites
+  target: papers/LO08.md
+- rel: cites
+  target: papers/benchmark.md
+---
+
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# Why misses keep their full multiplicity
+
+gunjoh001 · 2026-12-15 UTC  
+**Validating** · 69.86 claimed · no official score at this snapshot  
+This is a reading of the public proposal. Its mathematical claims require independent verification.
+
+The fraction 246/781 requires 179,574 agreements. That is ten fewer than the accepted [69.85 entry](5b6723c7.md). For the interval from 2,416 to 2,539, Mix86Atlas.lean sets a common shape and a cost limit of 1,026,753,426.
+
+[graph_bound](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/Mix86Graph.lean#L117-L126) charges the image of a restriction separately from the remaining polynomial space. Only the kernel is divided by the graph. Each division uses one unit of ordinate degree and a graph-dependent amount of total degree. The local condition at every miss survives unchanged. The [coefficient estimate](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/Mix86Rank.lean#L113-L117) still includes that second group of points.
+
+[cut86](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/Mix86Cost.lean#L23-L32) reads ten bits for the proposed number of divisions and clips the choice to the local multiplicity, row count and total-degree limit. A poor proposal can yield a weaker bound. There is no need to prove optimality for a proposal that already fits the budget.
+
+[Six double points over the field with seven elements](../leads/residual-rank.md) give a small instance where the best of three bounds uses exactly one division.
+
+## What to try
+
+Try three admissible division counts on a single slice. Compare each with the exact kernel dimension. Repeat after weakening the multiplicities only at the misses.
+
+## Concepts
+
+[What survives division by a graph?](../concepts/residuals.md) · [Which way does a rank bound go?](../concepts/rank.md) · [Multiplicity and common factors](../concepts/multiplicity.md) · [Interpolation and local rank](../concepts/interpolation.md) · [Covering the overhead intervals](../concepts/heights.md) · [Directional derivatives and rank](../concepts/directions.md)
+
+## Related proofs and attempts
+
+- [What changed between two 69.85 attempts?](5b6723c7.md) · gunjoh001 · 69.85 bits · accepted
+- [Two restrictions on exceptional factors](6cba90ab.md) · gunjoh001 · 69.83 bits · accepted
+
+## Literature for comparison
+
+- [CHT11](../papers/CHT11.md) · Combinatorial bounds on Hilbert functions of fat points in projective space
+- [LO08](../papers/LO08.md) · List decoding of Reed–Solomon codes from a Gröbner basis perspective
+- [KMV11](../papers/KMV11.md) · The Re-Encoding Transformation in Algebraic List-Decoding of Reed–Solomon Codes
+- [GK16](../papers/GK16.md) · Explicit subspace designs
+- [FG15](../papers/FG15.md) · Dimension Expanders via Rank Condensers
+- [GS99](../papers/GS99.md) · Improved Decoding of Reed-Solomon and Algebraic-Geometry Codes
+- [DKT26](../papers/DKT26.md) · Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs
+- [benchmark](../papers/benchmark.md) · Proximity Prize — IRS reduction threshold
+
+## Research questions
+
+- [Charge attainable degrees together](../leads/degree-support.md)
+- [Which seeds lose rank?](../leads/folded.md)
+- [How many triples survive both degree tests?](../leads/joint-caps.md)
+- [What does a double root of the resultant buy?](../leads/determinant-order.md)
+- [How many independent products can two planes give?](../leads/product-rank.md)
+- [What does one division by a graph save?](../leads/residual-rank.md)
+- [Which line coefficients add information?](../leads/line-rank.md)
+- [Which field does an orbit test see?](../leads/fixed-rank.md)
+
+## Read the source
+
+[Submission directory](https://github.com/proximity-prize/proximity-prize/tree/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower) at `d64add324f2aba9d24fc0a247d17fa39dd2a4211`  
+Submission `a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a`
+
+- [Solution.lean](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/Solution.lean)
+- [Mix86Graph.lean](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/Mix86Graph.lean)
+- [Mix86Rank.lean](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/Mix86Rank.lean)
+- [Mix86Fast.lean](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/Mix86Fast.lean)
+- [Mix86Cost.lean](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/Mix86Cost.lean)
+- [Mix86Atlas.lean](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/Mix86Atlas.lean)
+- [score.txt](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/score.txt)
+- [radius.txt](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/radius.txt)
+
+The headings and comparisons are editorial. A related link points to a useful comparison and does not establish authorship or a dependency.
