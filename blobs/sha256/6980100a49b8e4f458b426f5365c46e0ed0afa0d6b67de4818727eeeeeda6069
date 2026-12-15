@@ -1,0 +1,51 @@
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# Wronskians and Linear Independence
+
+**BD10 · 2010 · Journal article**
+
+Alin Bostan, Philippe Dumas  
+The American Mathematical Monthly 117(8), 722–727
+
+[DOI 10.4169/000298910X515785](https://doi.org/10.4169/000298910X515785) · [arXiv 1301.6598](https://arxiv.org/abs/1301.6598) · [arXiv 1301.6598 PDF](https://arxiv.org/pdf/1301.6598)
+
+## Why read it
+
+A determinant built from derivatives can vanish even when the columns are independent over the base field. The example on page 2 is a short test for this failure.
+
+## Where to look
+
+**[Theorem 2](https://arxiv.org/pdf/1301.6598#page=2)**  
+The criterion is stated for formal power series and rational functions in characteristic zero.
+
+**[Positive characteristic after Theorem 2](https://arxiv.org/pdf/1301.6598#page=2)**  
+The pair 1 and Xᵖ explains why the field of constants matters.
+
+**[Lemma 1](https://arxiv.org/pdf/1301.6598#page=2)**  
+For monomials the determinant factors through a Vandermonde product of the exponents. Distinct integer exponents can coincide in the field.
+
+## Scope
+
+The formal power series criterion in Theorem 2 assumes characteristic zero. For rational functions in characteristic p, every function of Xᵖ is constant for ordinary differentiation.
+
+## Test to run
+
+Compute the first two derivative rows of 1 and Xᵖ. Which coefficient of the translated polynomial (X + T)ᵖ detects the missing direction?
+
+## Connected concepts
+
+[Which way does a rank bound go?](../concepts/rank.md)
+
+## Research questions
+
+- [Which seeds lose rank?](../leads/folded.md)
+
+## Text consulted
+
+Bibliographic details refer to the published article. Numbering and PDF page links follow the archived text consulted.
+
+The cited PDF has SHA-256 `186e02a1292740242fdbbc20b22f226989eba3043096edb1759b4c4398d96bc7`. The archive snapshot is `arXiv:1301.6598v1`.
+
+## Cite or inspect
+
+`BD10` · [BibTeX](../data/bibliography.bib) · [CSL-JSON](../data/bibliography.csl.json) · [Full reading record](../data/literature.json)

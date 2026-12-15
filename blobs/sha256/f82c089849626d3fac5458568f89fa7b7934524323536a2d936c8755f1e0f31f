@@ -1,0 +1,51 @@
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# Explicit subspace designs
+
+**GK16 · 2016 · Journal article**
+
+Venkatesan Guruswami, Swastik Kopparty  
+Combinatorica 36(2), 161–185
+
+[DOI 10.1007/s00493-014-3169-1](https://doi.org/10.1007/s00493-014-3169-1) · [PDF](https://www.math.utoronto.ca/swastik/subspace-designs.pdf)
+
+## Why read it
+
+Evaluating at a progression of multiples of the variable gives a determinant test that can work when ordinary derivatives fail.
+
+## Where to look
+
+**[Lemma 10](https://www.math.utoronto.ca/swastik/subspace-designs.pdf#page=7)**  
+The ordinary derivative version uses polynomials of degree below m with m below the field characteristic.
+
+**[Lemma 12](https://www.math.utoronto.ca/swastik/subspace-designs.pdf#page=8)**  
+For the folded test, m is below the size of the finite field and the multiplier generates its multiplicative group.
+
+**[Appendix A](https://www.math.utoronto.ca/swastik/subspace-designs.pdf#page=18)**  
+The proof of the folded criterion uses the effect of multiplicative shifts on polynomial coefficients.
+
+## Scope
+
+The two criteria have different size hypotheses. Keep the polynomials formal. Even when the determinant polynomial is nonzero, a selected scalar can be a root.
+
+## Test to run
+
+Use two rows at X and γX. Try the same columns first with a generator of the multiplicative group and then with a multiplier of order two.
+
+## Connected concepts
+
+[Which way does a rank bound go?](../concepts/rank.md)
+
+## Research questions
+
+- [Which seeds lose rank?](../leads/folded.md)
+
+## Text consulted
+
+Bibliographic details refer to the published article. Numbering and PDF page links follow the archived text consulted.
+
+The cited PDF has SHA-256 `86df20e46f421f3d5a3c55c915e3713858cf3988b6a021b83b27533a01d49a5c`. The archive snapshot is `March 2013 author manuscript`.
+
+## Cite or inspect
+
+`GK16` · [BibTeX](../data/bibliography.bib) · [CSL-JSON](../data/bibliography.csl.json) · [Full reading record](../data/literature.json)
