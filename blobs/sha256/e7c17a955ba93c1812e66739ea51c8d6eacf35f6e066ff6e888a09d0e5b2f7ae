@@ -1,0 +1,126 @@
+---
+id: c749f0dd
+title: One four-jet source and a mixed-volume estimate
+role: submission-note
+status: verified
+licence: NOASSERTION
+cites:
+- DKT26
+- FG15
+- GK16
+- GS99
+- Jer26
+- PS08
+- Roj99
+- benchmark
+submissions:
+- 18a870ff-52b7-4710-90d0-b71f040bb425
+- 6cba90ab-6219-4de3-80af-2e03c43cd7a6
+relations:
+- rel: motivates
+  target: leads/boundary.md
+- rel: motivates
+  target: leads/degree-support.md
+- rel: motivates
+  target: leads/determinant-order.md
+- rel: motivates
+  target: leads/fibre-count.md
+- rel: motivates
+  target: leads/folded.md
+- rel: motivates
+  target: leads/joint-caps.md
+- rel: motivates
+  target: leads/product-rank.md
+- rel: motivates
+  target: leads/residual-rank.md
+- rel: motivates
+  target: leads/shift.md
+- rel: motivates
+  target: leads/two-boxes.md
+- rel: cites
+  target: papers/DKT26.md
+- rel: cites
+  target: papers/FG15.md
+- rel: cites
+  target: papers/GK16.md
+- rel: cites
+  target: papers/GS99.md
+- rel: cites
+  target: papers/Jer26.md
+- rel: cites
+  target: papers/PS08.md
+- rel: cites
+  target: papers/Roj99.md
+- rel: cites
+  target: papers/benchmark.md
+- rel: implements
+  target: overview/00-contract-and-thresholds.md
+---
+
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# One four-jet source and a mixed-volume estimate
+
+tianhanz · 2026-12-15 UTC  
+Accepted · **69.80 bits official**  
+Radius `305/969` · 179,633 agreements · Promoted
+
+The accepted 69.80 proof takes a different route to the low and middle estimates. A single multiplicity-24000 source supplies a filtration, and a dimension estimate on its point layers gives order 413. A separate contact calculation enters a mixed-volume price. The next three intervals start at 2416, 2734 and 33600.
+
+## What to try
+
+Retarget the source mass with a sharper local rank estimate. Test the contact order together with the degree and index of the resultant, since smaller values can permit a lower required order.
+
+## Concepts
+
+[Multiplicity and common factors](../concepts/multiplicity.md) · [Interpolation and local rank](../concepts/interpolation.md) · [Projection, slopes and seed degrees](../concepts/geometry.md) · [Covering the overhead intervals](../concepts/heights.md) · [Which way does a rank bound go?](../concepts/rank.md) · [Mixed volume and coordinate boundaries](../concepts/mixed.md) · [Footprints and high-order zeros](../concepts/footprint.md)
+
+[Compare proof strategies and evidence](../comparison.md)
+
+## Related proofs and attempts
+
+- [Reusing a four-jet descent across a new window boundary](18a870ff.md) · SinatrasC · 69.78 bits · accepted
+- [Two restrictions on exceptional factors](6cba90ab.md) · gunjoh001 · 69.83 bits · accepted
+
+## Literature for comparison
+
+- [GS99](../papers/GS99.md) · Improved Decoding of Reed-Solomon and Algebraic-Geometry Codes
+- [DKT26](../papers/DKT26.md) · Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs
+- [Jer26](../papers/Jer26.md) · Algorithmic List Decoding at Capacity and Optimal Proximity Gaps for Reed–Solomon Codes
+- [benchmark](../papers/benchmark.md) · Proximity Prize — IRS reduction threshold
+- [GK16](../papers/GK16.md) · Explicit subspace designs
+- [FG15](../papers/FG15.md) · Dimension Expanders via Rank Condensers
+- [Roj99](../papers/Roj99.md) · Toric intersection theory for affine root counting
+- [PS08](../papers/PS08.md) · A refinement of the Bernštein–Kušnirenko estimate
+
+## Research questions
+
+- [Charge attainable degrees together](../leads/degree-support.md)
+- [How many double zeros fit in nine points?](../leads/fibre-count.md)
+- [What does a change of coordinates cost?](../leads/shift.md)
+- [When is a torus count enough?](../leads/boundary.md)
+- [Which seeds lose rank?](../leads/folded.md)
+- [How many triples survive both degree tests?](../leads/joint-caps.md)
+- [How much do two excluded regions overlap?](../leads/two-boxes.md)
+- [What does a double root of the resultant buy?](../leads/determinant-order.md)
+- [How many independent products can two planes give?](../leads/product-rank.md)
+- [What does one division by a graph save?](../leads/residual-rank.md)
+
+## Read the source
+
+[Submission directory](https://github.com/proximity-prize/proximity-prize/tree/abfd53ebf9d686e3ec83832a383f3244ceb4244a/ProximityPrize/SubmissionLower) at `abfd53ebf9d686e3ec83832a383f3244ceb4244a`  
+Submission `c749f0dd-e9f6-4c22-922f-825cca413a4b`
+
+- [Solution.lean](https://github.com/proximity-prize/proximity-prize/blob/abfd53ebf9d686e3ec83832a383f3244ceb4244a/ProximityPrize/SubmissionLower/Solution.lean)
+- [Join80.lean](https://github.com/proximity-prize/proximity-prize/blob/abfd53ebf9d686e3ec83832a383f3244ceb4244a/ProximityPrize/SubmissionLower/Join80.lean)
+- [Port79_21Bank.lean](https://github.com/proximity-prize/proximity-prize/blob/abfd53ebf9d686e3ec83832a383f3244ceb4244a/ProximityPrize/SubmissionLower/Port79_21Bank.lean)
+- [Port79_21Supply.lean](https://github.com/proximity-prize/proximity-prize/blob/abfd53ebf9d686e3ec83832a383f3244ceb4244a/ProximityPrize/SubmissionLower/Port79_21Supply.lean)
+- [Port79_21Wide.lean](https://github.com/proximity-prize/proximity-prize/blob/abfd53ebf9d686e3ec83832a383f3244ceb4244a/ProximityPrize/SubmissionLower/Port79_21Wide.lean)
+- [Port79_21Loss.lean](https://github.com/proximity-prize/proximity-prize/blob/abfd53ebf9d686e3ec83832a383f3244ceb4244a/ProximityPrize/SubmissionLower/Port79_21Loss.lean)
+- [Height2415.lean](https://github.com/proximity-prize/proximity-prize/blob/abfd53ebf9d686e3ec83832a383f3244ceb4244a/ProximityPrize/SubmissionLower/Height2415.lean)
+- [Solve12Head.lean](https://github.com/proximity-prize/proximity-prize/blob/abfd53ebf9d686e3ec83832a383f3244ceb4244a/ProximityPrize/SubmissionLower/Solve12Head.lean)
+- [Merge03Price.lean](https://github.com/proximity-prize/proximity-prize/blob/abfd53ebf9d686e3ec83832a383f3244ceb4244a/ProximityPrize/SubmissionLower/Merge03Price.lean)
+- [Link08Window.lean](https://github.com/proximity-prize/proximity-prize/blob/abfd53ebf9d686e3ec83832a383f3244ceb4244a/ProximityPrize/SubmissionLower/Link08Window.lean)
+- [Focus27.lean](https://github.com/proximity-prize/proximity-prize/blob/abfd53ebf9d686e3ec83832a383f3244ceb4244a/ProximityPrize/SubmissionLower/Focus27.lean)
+
+The headings and comparisons are editorial. A related link points to a useful comparison and does not establish authorship or a dependency.

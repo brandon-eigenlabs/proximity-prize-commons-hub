@@ -1,0 +1,64 @@
+---
+id: LO08
+title: List decoding of Reed–Solomon codes from a Gröbner basis perspective
+role: paper-note
+status: verified
+licence: NOASSERTION
+cites: []
+submissions: []
+relations:
+- rel: motivates
+  target: leads/residual-rank.md
+---
+
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# List decoding of Reed–Solomon codes from a Gröbner basis perspective
+
+**LO08 · 2008 · Journal article**
+
+Kwankyu Lee, Michael E. O’Sullivan  
+Journal of Symbolic Computation 43 (9), 645–658
+
+[DOI 10.1016/j.jsc.2008.01.002](https://doi.org/10.1016/j.jsc.2008.01.002) · [arXiv math/0601022v3](https://arxiv.org/abs/math/0601022v3) · [arXiv math/0601022v3 PDF](https://arxiv.org/pdf/math/0601022v3)
+
+## Why read it
+
+Generators for a common-multiplicity interpolation ideal let a reader compare degree-bounded coefficient spaces with the constraints obtained by translating at each received point.
+
+## Where to look
+
+**[Proposition 1](https://arxiv.org/pdf/math/0601022v3#page=3)**  
+A weighted-degree inequality and sufficient agreement force a candidate message polynomial to give a root.
+
+**[Proposition 3](https://arxiv.org/pdf/math/0601022v3#page=4)**  
+Two generators, the graph of the received interpolant and the product over all abscissas, generate an ideal whose power gives the uniform interpolation conditions.
+
+**[Corollary 4](https://arxiv.org/pdf/math/0601022v3#page=5)**  
+With an ordinate-degree cap at least the multiplicity, a finite list generates the truncated space as a module over univariate polynomials.
+
+## Scope
+
+The displayed generators use one common multiplicity and distinct abscissas. Dividing by a graph that misses points leaves different orders on the two subsets, so these generators cannot simply be reused with a smaller common order.
+
+## Test to run
+
+For six distinct abscissas build the generator matrix and the matrix of translated coefficients. Use the same total-degree and ordinate-degree bounds in both computations.
+
+## Connected concepts
+
+[What survives division by a graph?](../concepts/residuals.md)
+
+## Research questions
+
+- [What does one division by a graph save?](../leads/residual-rank.md)
+
+## Text consulted
+
+The publication year refers to the journal issue. Page links and statement numbers refer to the cited arXiv version.
+
+The cited PDF has SHA-256 `23b20cfe5ccb2b4a42bab8e705968133363eefbd285cf93292c3603a32ad4554`. The archive snapshot is `arXiv:math/0601022v3, 11 December 2007`.
+
+## Cite or inspect
+
+`LO08` · [BibTeX](../data/bibliography.bib) · [CSL-JSON](../data/bibliography.csl.json) · [Full reading record](../data/literature.json)
