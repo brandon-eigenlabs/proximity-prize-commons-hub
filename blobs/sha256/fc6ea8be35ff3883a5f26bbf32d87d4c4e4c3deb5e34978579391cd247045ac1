@@ -1,0 +1,64 @@
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# Four-jet descent at agreement 179,633
+
+SinatrasC · 2026-12-13 UTC  
+**Failed** · 69.80 claimed · no official score at this snapshot  
+This is a reading of the public proposal. Its mathematical claims require independent verification.
+
+This 69.80 attempt uses height 2,331 as the last low case and 133,402 as the message degree limit. It combines a changed interpolation dimension with the existing multiplicity-24,000 case certificates. The low-window filename preserves an older cutoff.
+
+## Another part of the argument
+
+This 69.80 candidate covers 2332 through 2467 in one transition. Two pair tests impose distinct degree thresholds, so two graphs encode which helpers can fail together. The replay chooses certificates for both failure patterns.
+
+## What to try
+
+Read the final theorem statements to recover the active endpoints. Recheck reserve, layer width and the ceiling division together before reusing any historical table.
+
+## A second test
+
+Keep both edge predicates when retargeting the helper thresholds. A weaker predicate can still make a fallback affordable when the stronger one does not apply.
+
+## Concepts
+
+[Interpolation and local rank](../concepts/interpolation.md) · [Multiplicity and common factors](../concepts/multiplicity.md) · [Covering the overhead intervals](../concepts/heights.md) · [Projection, slopes and seed degrees](../concepts/geometry.md)
+
+## Related proofs and attempts
+
+- [Reusing a four-jet descent across a new window boundary](18a870ff.md) · SinatrasC · 69.78 bits · accepted
+- [Joining the seed argument to a height-2,380 cutoff](61206c71.md) · Mahmoud514 · failed · 69.81 claimed
+- [Shrinking the quotient space at each multiplicity](597caa19.md) · Mahmoud514 · failed · 69.82 claimed
+- [Extending the low window with a pole-polynomial power](ba241ea9.md) · gopikannappan · failed · 69.82 claimed
+
+## Literature for comparison
+
+- [GS99](../papers/GS99.md) · Improved Decoding of Reed-Solomon and Algebraic-Geometry Codes
+- [DKT26](../papers/DKT26.md) · Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs
+- [benchmark](../papers/benchmark.md) · Proximity Prize — IRS reduction threshold
+- [Jer26](../papers/Jer26.md) · Algorithmic List Decoding at Capacity and Optimal Proximity Gaps for Reed–Solomon Codes
+
+## Research questions
+
+- [Charge attainable degrees together](../leads/degree-support.md)
+- [How many double zeros fit in nine points?](../leads/fibre-count.md)
+
+## Read the source
+
+[Submission directory](https://github.com/proximity-prize/proximity-prize/tree/aa139af1f6192630a004d5fe1846c6067a280aaa/ProximityPrize/SubmissionLower) at `aa139af1f6192630a004d5fe1846c6067a280aaa`  
+Submission `225ab0c1-2fe6-4e2c-8a7e-679c99255b1e`
+
+- [Low6978Below2324.lean](https://github.com/proximity-prize/proximity-prize/blob/aa139af1f6192630a004d5fe1846c6067a280aaa/ProximityPrize/SubmissionLower/Low6978Below2324.lean)
+- [Jet4_Step3Descent.lean](https://github.com/proximity-prize/proximity-prize/blob/aa139af1f6192630a004d5fe1846c6067a280aaa/ProximityPrize/SubmissionLower/Jet4_Step3Descent.lean)
+- [Jet4_PrimaryRow4_24000.lean](https://github.com/proximity-prize/proximity-prize/blob/aa139af1f6192630a004d5fe1846c6067a280aaa/ProximityPrize/SubmissionLower/Jet4_PrimaryRow4_24000.lean)
+- [Jet4_Subcase2bPool24k.lean](https://github.com/proximity-prize/proximity-prize/blob/aa139af1f6192630a004d5fe1846c6067a280aaa/ProximityPrize/SubmissionLower/Jet4_Subcase2bPool24k.lean)
+- [Solution.lean](https://github.com/proximity-prize/proximity-prize/blob/aa139af1f6192630a004d5fe1846c6067a280aaa/ProximityPrize/SubmissionLower/Solution.lean)
+- [MasterBridge6978.lean](https://github.com/proximity-prize/proximity-prize/blob/aa139af1f6192630a004d5fe1846c6067a280aaa/ProximityPrize/SubmissionLower/MasterBridge6978.lean)
+- [Band78A1_Count.lean](https://github.com/proximity-prize/proximity-prize/blob/aa139af1f6192630a004d5fe1846c6067a280aaa/ProximityPrize/SubmissionLower/Band78A1_Count.lean)
+- [Band78A1_PairBanks.lean](https://github.com/proximity-prize/proximity-prize/blob/aa139af1f6192630a004d5fe1846c6067a280aaa/ProximityPrize/SubmissionLower/Band78A1_PairBanks.lean)
+- [Band78_CaseI2Core.lean](https://github.com/proximity-prize/proximity-prize/blob/aa139af1f6192630a004d5fe1846c6067a280aaa/ProximityPrize/SubmissionLower/Band78_CaseI2Core.lean)
+- [Table80.lean](https://github.com/proximity-prize/proximity-prize/blob/aa139af1f6192630a004d5fe1846c6067a280aaa/ProximityPrize/SubmissionLower/Table80.lean)
+- [Band2429_Count.lean](https://github.com/proximity-prize/proximity-prize/blob/aa139af1f6192630a004d5fe1846c6067a280aaa/ProximityPrize/SubmissionLower/Band2429_Count.lean)
+- [Band2581_Count.lean](https://github.com/proximity-prize/proximity-prize/blob/aa139af1f6192630a004d5fe1846c6067a280aaa/ProximityPrize/SubmissionLower/Band2581_Count.lean)
+
+The headings and comparisons are editorial. A related link points to a useful comparison and does not establish authorship or a dependency.

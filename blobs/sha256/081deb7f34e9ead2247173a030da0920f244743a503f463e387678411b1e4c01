@@ -1,0 +1,658 @@
+{
+  "collection": "e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934bba79bb6d0a8c6",
+  "tag": "v0.3.0",
+  "snapshot": "2026-12-15T09:32:00Z",
+  "files": [
+    {
+      "path": "README.md",
+      "role": "guide",
+      "media_type": "text/markdown",
+      "content": "sha256:5d91c06ddb6e7969e45652ff550e84758b4304cd58f9e59464444572fcfd3727",
+      "title": "Proximity Prize · Soundness"
+    },
+    {
+      "path": "comparison.md",
+      "role": "guide",
+      "media_type": "text/markdown",
+      "content": "sha256:8c191d2f30aca6d340ce3881a2b0e58c71697cd7c382aa479ad2492366705262",
+      "title": "From 69.79 to 69.80"
+    },
+    {
+      "path": "concepts/README.md",
+      "role": "index",
+      "media_type": "text/markdown",
+      "content": "sha256:dd42bcac4cb69e6e4e3bd585f50cbb7aaf7b974bd74767f2e4f6ca590d7fe414",
+      "title": "Concepts"
+    },
+    {
+      "path": "concepts/agreement.md",
+      "role": "concept",
+      "media_type": "text/markdown",
+      "content": "sha256:5281e09ca13affc101b1bd8474e58d9b449d491135af2c6d9c5e79155ed22ef1",
+      "title": "Mutual correlated agreement"
+    },
+    {
+      "path": "concepts/budget.md",
+      "role": "concept",
+      "media_type": "text/markdown",
+      "content": "sha256:9d3bdf3e7b75c5ada48cd4c675fef2ba935e190094293fa35c86141a70bd8bef",
+      "title": "One budget for two errors"
+    },
+    {
+      "path": "concepts/contract.md",
+      "role": "concept",
+      "media_type": "text/markdown",
+      "content": "sha256:f65aa92f9bef3f8c80198ed2ae75e5df4a73a724e578a772f34842da8bd363c1",
+      "title": "What the certificate proves"
+    },
+    {
+      "path": "concepts/footprint.md",
+      "role": "concept",
+      "media_type": "text/markdown",
+      "content": "sha256:af5635353a8856c3421a1fa281a0d9be6692ed93e4f795964d10eaebe4fede2e",
+      "title": "Footprints and high-order zeros"
+    },
+    {
+      "path": "concepts/geometry.md",
+      "role": "concept",
+      "media_type": "text/markdown",
+      "content": "sha256:e8b35fbd4e358c65e78c3733a645ec27ea6b63cd4718bbfd396353d042527c5e",
+      "title": "Projection, slopes and seed degrees"
+    },
+    {
+      "path": "concepts/heights.md",
+      "role": "concept",
+      "media_type": "text/markdown",
+      "content": "sha256:50dede96f3b04aa92bc59b5852c1e740824da215a1a07779ced54a20391eadc2",
+      "title": "Covering the overhead intervals"
+    },
+    {
+      "path": "concepts/interleaving.md",
+      "role": "concept",
+      "media_type": "text/markdown",
+      "content": "sha256:7ac7a3a0d73395a2e9eaf50126e8eb201f31069c4bac6393de86459e25d62ed4",
+      "title": "Two interleaving arguments"
+    },
+    {
+      "path": "concepts/interpolation.md",
+      "role": "concept",
+      "media_type": "text/markdown",
+      "content": "sha256:efdd2cbf68b488fa2ea0c66da0a1c535dce1fd2f00e842563521aa1974174ef7",
+      "title": "Interpolation and local rank"
+    },
+    {
+      "path": "concepts/johnson.md",
+      "role": "concept",
+      "media_type": "text/markdown",
+      "content": "sha256:7613cb461def48b528f4701e3245ac215313f13d63480cdcd94c07a7688d1a51",
+      "title": "The Johnson comparison"
+    },
+    {
+      "path": "concepts/lists.md",
+      "role": "concept",
+      "media_type": "text/markdown",
+      "content": "sha256:cecf0dcd25e89e07dfd4c27d806708f185759bcfc59696faa99d6d0d32e14b17",
+      "title": "Bounding the doubled list"
+    },
+    {
+      "path": "concepts/multiplicity.md",
+      "role": "concept",
+      "media_type": "text/markdown",
+      "content": "sha256:84f6b449a45f93aae51238ca94202fdf9d979e49c882b86e7187c8db83946f68",
+      "title": "Multiplicity and common factors"
+    },
+    {
+      "path": "concepts/profile.md",
+      "role": "concept",
+      "media_type": "text/markdown",
+      "content": "sha256:efdd6dd830f4ff3732d5dc70197a4be12a748c9ddcf5501954f4015377c3d8cd",
+      "title": "The KoalaBear instance"
+    },
+    {
+      "path": "concepts/replay.md",
+      "role": "concept",
+      "media_type": "text/markdown",
+      "content": "sha256:a8ea6388ca2b400ef7792da9203b015bac575927de3bcf8fd70e9d482e66c4ed",
+      "title": "Reading a verification result"
+    },
+    {
+      "path": "concepts/rounding.md",
+      "role": "concept",
+      "media_type": "text/markdown",
+      "content": "sha256:70e3f7f5f0e1adb1c4cc8b60444bf44deaf484148ea19b1390dd1b8b1b8437e0",
+      "title": "Radius, agreement and the score"
+    },
+    {
+      "path": "concepts/scope.md",
+      "role": "concept",
+      "media_type": "text/markdown",
+      "content": "sha256:11cce2bc6340ce9434591001337319b3f95f23d3c49f43421b6125474c8dff7c",
+      "title": "What transfers to this instance?"
+    },
+    {
+      "path": "concepts/shortening.md",
+      "role": "concept",
+      "media_type": "text/markdown",
+      "content": "sha256:dcb14cc535552c1f3d2137fe0bd8110f33c5ac6a63866716c16c9d8797d99ade",
+      "title": "Shortening and restricted challenges"
+    },
+    {
+      "path": "data/accepted.csv",
+      "role": "dataset",
+      "media_type": "text/csv",
+      "content": "sha256:8c0c28018a5c80222fa5d04efb1301b662a051122f5d2da64860eaa8c96251f7",
+      "title": "Accepted scores and exact radii"
+    },
+    {
+      "path": "data/accepted.json",
+      "role": "dataset",
+      "media_type": "application/json",
+      "content": "sha256:08527fcd96f24dbe9d3667035df8ec05e27b467106e87553c1bd8a24ce8364d4",
+      "title": "Accepted records by publication time"
+    },
+    {
+      "path": "data/bibliography.bib",
+      "role": "bibliography",
+      "media_type": "application/x-bibtex",
+      "content": "sha256:eaa01b87653bcf6f258e94debbab95146be18805701566f33dfe5069f6d1baaf",
+      "title": "BibTeX references"
+    },
+    {
+      "path": "data/bibliography.csl.json",
+      "role": "bibliography",
+      "media_type": "application/json",
+      "content": "sha256:5729dc600455bd94cc477e616ee6895bf7113c6c90c31f1b1406d2d5e5e3f089",
+      "title": "CSL-JSON references"
+    },
+    {
+      "path": "data/graph.jsonld",
+      "role": "semantic-graph",
+      "media_type": "application/ld+json",
+      "content": "sha256:d8a974d5fc0e28e4fd5f471f3ca105036d4ea097fa440cb0c3dc1162fa302c17",
+      "title": "Concepts, works, proof notes and their evidence"
+    },
+    {
+      "path": "data/literature.json",
+      "role": "bibliography",
+      "media_type": "application/json",
+      "content": "sha256:c3abf9f86f665bb0fb1c1a7ff0132401c4a16b3145383f7936fecb2c3e6b99a1",
+      "title": "Reading records and source locations"
+    },
+    {
+      "path": "data/submissions.json",
+      "role": "dataset",
+      "media_type": "application/json",
+      "content": "sha256:f2a1ce2006c279940ea12ae184cefd65306f4c4e59c9d9fe3feec7d6ad64a89f",
+      "title": "Selected submissions and comparisons"
+    },
+    {
+      "path": "data/thresholds.json",
+      "role": "dataset",
+      "media_type": "application/json",
+      "content": "sha256:ed8cdac9c0bd2b63a531e7f42a4743782acaa8e37fea189946dfe93e161dd20c",
+      "title": "Arithmetic requirements by centibit"
+    },
+    {
+      "path": "leads/README.md",
+      "role": "index",
+      "media_type": "text/markdown",
+      "content": "sha256:8d618feeb2416db7663e4543666396d80974dee975e3627339bb69aa2af09bbe",
+      "title": "Research questions"
+    },
+    {
+      "path": "leads/degree-support.md",
+      "role": "question",
+      "media_type": "text/markdown",
+      "content": "sha256:4b290a4b2820789a1db91b0bc62614472e9050071e88dcc037f344cdcc769e8c",
+      "title": "Charge attainable degrees together"
+    },
+    {
+      "path": "leads/fibre-count.md",
+      "role": "question",
+      "media_type": "text/markdown",
+      "content": "sha256:7b22ea49906b670f6f4b079414d7411675b7ef93ea960469a6dbdc01ecc40f36",
+      "title": "How many double zeros fit in nine points?"
+    },
+    {
+      "path": "leads/integer-budget.md",
+      "role": "question",
+      "media_type": "text/markdown",
+      "content": "sha256:d251fa733b08970c28d32adf1660b033943cd6e1690caae8cc5e2223b00b1d06",
+      "title": "Balancing the certified errors"
+    },
+    {
+      "path": "leads/projection.md",
+      "role": "question",
+      "media_type": "text/markdown",
+      "content": "sha256:d0b1f7c5c47d36bb97a210e21928bb62dd1a91f10fa048c6b286082e44643684",
+      "title": "Separate the two width reductions"
+    },
+    {
+      "path": "leads/scoping.md",
+      "role": "question",
+      "media_type": "text/markdown",
+      "content": "sha256:8962c3943e47e98b3930b0dff8ab35e5189a054cf3ada7b78258dbd143cd8ef2",
+      "title": "Test a transfer against the fixed profile"
+    },
+    {
+      "path": "leads/shortening.md",
+      "role": "question",
+      "media_type": "text/markdown",
+      "content": "sha256:6c2d8796341a5ca060865e430019965cbb1d7e7d06ff80016c7739bb6ad64484",
+      "title": "Pay for shortening before using it"
+    },
+    {
+      "path": "methods.md",
+      "role": "guide",
+      "media_type": "text/markdown",
+      "content": "sha256:4f729f868d1e1f7f57267d85ac0b6d69118419ebd1ee3866174473273e4c7bdf",
+      "title": "How this edition was checked"
+    },
+    {
+      "path": "papers/ABF26.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:aab7cdbaa47728db24a877a6e21fd09acee4c8c563123ccfb08e95230196aec7",
+      "title": "Open Problems in List Decoding and Correlated Agreement"
+    },
+    {
+      "path": "papers/ACFY25.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:5903f2f420971d27f3337e987c6e11fdb9a5a11e865d2871dec7a265d7b3dc4d",
+      "title": "WHIR: Reed–Solomon Proximity Testing with Super-Fast Verification"
+    },
+    {
+      "path": "papers/BCGM25.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:3bc9ef32f74e98423a8c4481d76d7690ba08e6ed4c9e4024b1ba7b98c63ba1b9",
+      "title": "All Polynomial Generators Preserve Distance with Mutual Correlated Agreement"
+    },
+    {
+      "path": "papers/BCHKS25.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:1875af45981ac9a92b78a39993f0c4b8cf8772693966646185555b1399e274a4",
+      "title": "On Proximity Gaps for Reed–Solomon Codes"
+    },
+    {
+      "path": "papers/BCIKS20.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:883dea167ed55d11291c31f4d63720c1e3c85d594ff83e52837560f9d5764d6e",
+      "title": "Proximity Gaps for Reed-Solomon Codes"
+    },
+    {
+      "path": "papers/BKS18.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:80b99bea78cc8a63dab44328bc568e6d0a5ca147515ed26c115b252e7e1d5209",
+      "title": "Worst-Case to Average Case Reductions for the Distance to a Code"
+    },
+    {
+      "path": "papers/CS25.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:3315adf814565b0e495aea932f674c8b63b5f755968deaa6f46a2a5f91f851a3",
+      "title": "On Reed–Solomon Proximity Gaps Conjectures"
+    },
+    {
+      "path": "papers/CWYZ26.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:1fdce1423e27b35b9f92eb508158f7110567516e118eaecdffbae51c5ef4f465",
+      "title": "Affine Combiners for Reed–Solomon Proximity Gaps"
+    },
+    {
+      "path": "papers/Cho26.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:2b70577ffc44fe46b20d1f93526adf44db5ab6ec2c6794b05af365df13bf2fe3",
+      "title": "Shortening Bounds for Reed-Solomon MCA"
+    },
+    {
+      "path": "papers/DG25-IRS.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:cdf50098450d5fdfb228f0ba09e4f9daae585ac51b075bf29996860d59350b2e",
+      "title": "Proximity Gaps in Interleaved Codes"
+    },
+    {
+      "path": "papers/DG25.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:06b37b01f957cb3f9b58931f08f97ece29a959cb6367fc2c50091a5e109be23d",
+      "title": "On the Distribution of the Distances of Random Words"
+    },
+    {
+      "path": "papers/DKSS13.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:718a017a59d42d7b9ce85d95e9a141b28ba8ee5cd5f1d51ab8f7703b0a7da954",
+      "title": "Extensions to the Method of Multiplicities, with Applications to Kakeya Sets and Mergers"
+    },
+    {
+      "path": "papers/DKT26.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:e68532820906034b792c82ebd7c848ecb6cfa90860c57c543b9cf32ef984159e",
+      "title": "Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs"
+    },
+    {
+      "path": "papers/GG25.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:355e24de85cce96b64736b1863b3052fff090fa0b266cc042e30b1798cf790e5",
+      "title": "Optimal Proximity Gaps for Subspace-Design Codes and (Random) Reed-Solomon Codes"
+    },
+    {
+      "path": "papers/GGR11.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:0a17c04d07704ecae511c93f0d1395edf81e369ad6a4288e4bfecf7572ff8f68",
+      "title": "List Decoding Tensor Products and Interleaved Codes"
+    },
+    {
+      "path": "papers/GKL24.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:8af99b9672d2c042475066e4fb9b0a220517f3e0e27ff3a91ce030e28aca06a1",
+      "title": "Linear Proximity Gap for Linear Codes within the 1.5 Johnson Bound"
+    },
+    {
+      "path": "papers/GMP19.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:20b862969440dbeff8647efbbdc9295dd30a67c735c4a4f858966f01630c6bef",
+      "title": "Bounding the Number of Common Zeros of Multivariate Polynomials and Their Consecutive Derivatives"
+    },
+    {
+      "path": "papers/GS99.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:a6e790b2767a4800da7f855f5512aa0d58444133bdef561842396087f060f94f",
+      "title": "Improved Decoding of Reed-Solomon and Algebraic-Geometry Codes"
+    },
+    {
+      "path": "papers/GT17.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:b29886ab6dadeb2f9bb92bcc771b8ee65e96b7da4cb5a8c865b7401fe764fed3",
+      "title": "More results on the number of zeros of multiplicity at least r"
+    },
+    {
+      "path": "papers/Hab25.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:2f1ef26f1aba2530327fe09362f209f7a820304bdfc7fcbf5c89ce8be9fc1e08",
+      "title": "A note on mutual correlated agreement for Reed-Solomon codes"
+    },
+    {
+      "path": "papers/Jer26.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:507fb503484d2384ba0ed1941c80eef37a187610571c454bb5e7b877f2652cb3",
+      "title": "Algorithmic List Decoding at Capacity and Optimal Proximity Gaps for Reed–Solomon Codes"
+    },
+    {
+      "path": "papers/Jo26-IRS.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:a9951050eab519fc53ed0c4cbd8f952d59ad32f796e41a1d4c2ddc2fd983c5da",
+      "title": "Interleaving Stability for Mutual Correlated Agreement and Curve Decodability"
+    },
+    {
+      "path": "papers/Jo26-shortening.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:18d3468eeab1fa7bfa22d61984378239a1afa279b74041c030cfb5e1e53d9fe1",
+      "title": "Reed–Solomon Mutual Correlated Agreement Beyond the Johnson Radius"
+    },
+    {
+      "path": "papers/KKH26.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:044c865cab88f928549670c28c86e372965db68e357df84e4ca5ccb2468c9efd",
+      "title": "Failure of proximity gaps close to capacity"
+    },
+    {
+      "path": "papers/Man26.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:72f7baa710007f3ff439cbcbf0f1d52d1ee3636c74ffdb6e198dd24d3cec7805",
+      "title": "Mutual Correlated Agreement and List-Decoding: Improvements and Separations"
+    },
+    {
+      "path": "papers/README.md",
+      "role": "index",
+      "media_type": "text/markdown",
+      "content": "sha256:ee390b147f0179180b034052b835aa7c06a2dd85bd33e3254b6a722cff42bc95",
+      "title": "Annotated bibliography"
+    },
+    {
+      "path": "papers/ark-irs.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:39efb3e1ff2d102e2417daeefe72f7949d17b78d51539f3946c281416a35c7ce",
+      "title": "ArkLib ToyProblem — IRS extractor and winning-set bounds"
+    },
+    {
+      "path": "papers/ark-transfer.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:a88edc821ff0f473c583266d5343e5ff9ceb02f9554ddd71b6348a08f43c96f5",
+      "title": "ArkLib — interleaving and Reed–Solomon controls"
+    },
+    {
+      "path": "papers/benchmark.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:e3433e7e476673d9ad3dc28c31cce878f9e3d954c927ce11e75c8874898fa8aa",
+      "title": "Proximity Prize — IRS reduction threshold"
+    },
+    {
+      "path": "papers/prize.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:26d5d1d44836a3c7fdd7d30f588f46e13e7411dfb939d27e1ca9b6e4e9f5579c",
+      "title": "The Proximity Prize"
+    },
+    {
+      "path": "results.md",
+      "role": "guide",
+      "media_type": "text/markdown",
+      "content": "sha256:b54006dc3001e0ac1f3980813ca2346ee2e6b38083bafd3e55b2a40afe91064a",
+      "title": "Accepted lower-track records"
+    },
+    {
+      "path": "submissions/18a870ff.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:3a323327b55f13a3f1907d0c0cd2ba435546e3acb28c93f96683d29f83578c3f",
+      "title": "Reusing a four-jet descent across a new window boundary"
+    },
+    {
+      "path": "submissions/225ab0c1.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:fc6ea8be35ff3883a5f26bbf32d87d4c4e4c3deb5e34978579391cd247045ac1",
+      "title": "Four-jet descent at agreement 179,633"
+    },
+    {
+      "path": "submissions/3ce55748.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:a38ea92fba7013d31eebec84ccc32dfabf5a9d53ab2e93798fddf09dc6cdbfe5",
+      "title": "Grouping factors by their first cut"
+    },
+    {
+      "path": "submissions/3e5312a2.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:f0e837a1be8e7e11226c7aa73350de7d8ce8b4b682b02222f0ed8fc1c976291e",
+      "title": "Interpolation by local contact blocks"
+    },
+    {
+      "path": "submissions/4c648bf4.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:1389f37ba22fc18bbe8fdd0ef1e40520f9320846c9a42d3d08ceab23d70244c1",
+      "title": "Comparing short and long transition windows"
+    },
+    {
+      "path": "submissions/4e0fab13.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:33d379c9105693be3de734311bd4fe5cb77f0ef7d79c867dfce56eb2a0e35f28",
+      "title": "Module grouping and gate search"
+    },
+    {
+      "path": "submissions/582e3790.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:5d60b61bde8e28cdad4be4ba0890c3c72da3d07fe07489e6c8a084d2b525ed89",
+      "title": "Quadratic maxima and scheduling large imports"
+    },
+    {
+      "path": "submissions/597caa19.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:bcf232454d775d0bf14763d16e1cd017288a82eaebc5935595cf7ef6896b240b",
+      "title": "Shrinking the quotient space at each multiplicity"
+    },
+    {
+      "path": "submissions/61206c71.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:d6ee7041dd161a8188828ff79f379dd9c12aacad212424b57830c953598790ba",
+      "title": "Joining the seed argument to a height-2,380 cutoff"
+    },
+    {
+      "path": "submissions/6230653b.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:427c61e7f36800c708fd97ce5ded2893a207624fa3613fd9b8615d4cefe08c56",
+      "title": "Four transitions before the merged 69.79 proof"
+    },
+    {
+      "path": "submissions/77f6590e.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:911fb8ea514729a79fdcecd029717e3ed6d55fdd0404a706c71e71874e2fa8b8",
+      "title": "Common-divisor tests on the two seed coordinates"
+    },
+    {
+      "path": "submissions/78870eea.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:dec172316d437dd416494263c03e78a0fa908b9df4f7536e3e73490927021e63",
+      "title": "Hasse derivatives and intersection length"
+    },
+    {
+      "path": "submissions/7c653bba.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:5c0b8eb7f66dafd25d30f466c8a5e5409289aace764213fde7e57fceda79f33c",
+      "title": "Two coprime cuts on the low-height range"
+    },
+    {
+      "path": "submissions/951b57b7.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:8a5ddb84eaaae3d34a923ef7dff4e3c67c23e6bbc5f0ec5f2ac4f1601ab87086",
+      "title": "Paired lists and the same marked family"
+    },
+    {
+      "path": "submissions/README.md",
+      "role": "index",
+      "media_type": "text/markdown",
+      "content": "sha256:c98c6bdd76b5e2a0eb8b66998d0a6b499c5ecc877468b2c3da04f63137cdf3df",
+      "title": "Proof notes from the competition"
+    },
+    {
+      "path": "submissions/a4fbcd5d.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:a95912cb199356ed01431a123da23505013c1228c52091dee36f6aa16209a9bf",
+      "title": "Height boundaries hidden by historical module names"
+    },
+    {
+      "path": "submissions/ba241ea9.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:6166e8b1b6eaa4cee825a2e9c3aaae6de2bb525e0a43606c04b1f33fcc75f0f5",
+      "title": "Extending the low window with a pole-polynomial power"
+    },
+    {
+      "path": "submissions/be03bbed.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:dd3463569def96a0e0f6e938b186a3ecb96fd576f143060ca64803df8ba2c487",
+      "title": "Extending the transition with a fixed low-height endpoint"
+    },
+    {
+      "path": "submissions/c106f49f.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:9244f34cdce5fbafa67ff54b6790dfd0084c67c25f7f4ec15c64968074ee14eb",
+      "title": "Separating proof reorganization from a mathematical gain"
+    },
+    {
+      "path": "submissions/c749f0dd.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:54f565e7bb95a901bcc2374ee91ae28ae72e14d7108150cf72e248d1d23ae2bc",
+      "title": "One four-jet source and a mixed-volume estimate"
+    },
+    {
+      "path": "submissions/c76a4242.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:366815ad05387f544b0f15308c03ee4d7538161e1cf830a1308974d44d1c1158",
+      "title": "Frontier comparisons and early termination"
+    },
+    {
+      "path": "submissions/c9571cd8.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:a72e6a25c42449f26aa9af68186f063aa97ef5f54fe5ea0cf79c2799e207050a",
+      "title": "Two transition bands and one rank reserve"
+    },
+    {
+      "path": "submissions/d3c18418.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:417bce8e9241a6bf315434d1c0a4fbd3a61e47c028d82bc2ab0d9f994052b406",
+      "title": "Repairing multiplicity tables at a new agreement threshold"
+    },
+    {
+      "path": "submissions/d48e9844.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:191a80c1d6e8c3cf131f6c17618c11d6a8d727ab565260a88e7c05d53bd450d2",
+      "title": "Reducing repeated checking in a large multiplicity proof"
+    },
+    {
+      "path": "submissions/efc37876.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:1d36c167625fd529cc9978096b6ed95de792c7cf08906649d797ec072388c7bb",
+      "title": "Two auxiliary interpolation spaces at different seed degrees"
+    },
+    {
+      "path": "targets.md",
+      "role": "guide",
+      "media_type": "text/markdown",
+      "content": "sha256:9a14e7d1f7897dfba0f0389c930eb4d0d0a46ba6a6926ec8d2d89064a270a139",
+      "title": "The arithmetic cost of a centibit"
+    },
+    {
+      "path": "worked.md",
+      "role": "guide",
+      "media_type": "text/markdown",
+      "content": "sha256:da4189277ef55f713c9e39b1e84b858f2b48690f965427ba5ff38e2637f0d55c",
+      "title": "How the 69.79 proof closes"
+    }
+  ]
+}
