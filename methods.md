@@ -2,7 +2,7 @@
 
 # How this edition was checked
 
-This edition covers `irs-reduction-threshold-lower` only. It is a curated snapshot at 2026-12-15 08:43 UTC. The [competition](https://better.codes/) is the authority on status. The [protected Lean target](https://github.com/proximity-prize/proximity-prize/blob/8c47b284a04af36952bd7e4cdd90063ee1e0a503/ProximityPrize/Benchmark/TargetLower.lean#L27-L56) defines the claim. A submission can be accepted without becoming the promoted checkout.
+This edition covers `irs-reduction-threshold-lower` only. It is a curated snapshot at 2026-12-15 09:07 UTC. The [competition](https://better.codes/) is the authority on status. The [protected Lean target](https://github.com/proximity-prize/proximity-prize/blob/8c47b284a04af36952bd7e4cdd90063ee1e0a503/ProximityPrize/Benchmark/TargetLower.lean#L27-L56) defines the claim. A submission can be accepted without becoming the promoted checkout.
 
 ## Results
 
@@ -27,4 +27,4 @@ The [graph](data/graph.jsonld) has a local JSON-LD context. Follow `skos:related
 
 This reading branch uses descriptive filenames. The companion [Research Commons](https://github.com/research-common/research-commons/tree/next) collection has resource ID `e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934bba79bb6d0a8c6`. Its signed inventory maps filenames to SHA-256 digests. Signatures attest to the curated content under one dedicated key. They do not certify institutional identity, correctness of a proof, independent reproduction or priority.
 
-For a stable citation, identify `wiki-v0.1.0` and link to a page in that tag. For a correction, include the page, the source location and the replacement claim in [an issue](https://github.com/brandon-eigenlabs/commons-hub/issues/new).
+For a stable citation, identify `wiki-v0.2.0` and link to a page in that tag. For a correction, include the page, the source location and the replacement claim in [an issue](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new).

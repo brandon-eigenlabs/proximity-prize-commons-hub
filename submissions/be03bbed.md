@@ -8,15 +8,29 @@ Radius `1843/5856` · 179,643 agreements · promotion promoted
 
 Meganpark980320’s accepted 69.79 proof credits ECUsam’s earlier construction. It ends the low range at 2,344 and carries the next count through 2,448. This shifts the first transition without regenerating all of the low-height arguments.
 
+## Another part of the argument
+
+The accepted 69.79 revision extends the first transition through 2448 while retaining the next three boundaries. Several numerical checks subdivide their height ranges internally so that the same family of banks covers the whole transition.
+
 ## What to try
 
 Compare the incremental cost of one more low-height layer with that of lowering the first transition by one height. Apply both tests to the same agreement and the same final budget.
 
+## A second test
+
+Keep the outer family fixed and add internal interval endpoints only where a rank or volume inequality fails. Compare peak memory and replay duration with the four-band version.
+
 ## Concepts
 
-[Covering the overhead intervals](../concepts/heights.md) · [One budget for two errors](../concepts/budget.md) · [What the certificate proves](../concepts/contract.md) · [Radius, agreement and the score](../concepts/rounding.md)
+[Covering the overhead intervals](../concepts/heights.md) · [One budget for two errors](../concepts/budget.md) · [What the certificate proves](../concepts/contract.md) · [Radius, agreement and the score](../concepts/rounding.md) · [Reading a verification result](../concepts/replay.md)
+
+[Compare proof strategies and evidence](../comparison.md)
 
 [Work through the height and budget calculation](../worked.md)
+
+## Related proofs and attempts
+
+- [Four transitions before the merged 69.79 proof](6230653b.md) · ECUsam · failed · 69.79 claimed
 
 ## Literature for comparison
 
@@ -34,5 +48,12 @@ Compare the incremental cost of one more low-height layer with that of lowering 
 Submission `be03bbed-d82a-47f2-b06f-199d027593f5`
 
 - [Solution.lean](https://github.com/proximity-prize/proximity-prize/blob/3a002a1df96490e5f5429b11f9f104dddb0e3a29/ProximityPrize/SubmissionLower/Solution.lean)
+- [MasterBridge6978.lean](https://github.com/proximity-prize/proximity-prize/blob/3a002a1df96490e5f5429b11f9f104dddb0e3a29/ProximityPrize/SubmissionLower/MasterBridge6978.lean)
+- [Band78A1_Count.lean](https://github.com/proximity-prize/proximity-prize/blob/3a002a1df96490e5f5429b11f9f104dddb0e3a29/ProximityPrize/SubmissionLower/Band78A1_Count.lean)
+- [Band78A1_NearModel.lean](https://github.com/proximity-prize/proximity-prize/blob/3a002a1df96490e5f5429b11f9f104dddb0e3a29/ProximityPrize/SubmissionLower/Band78A1_NearModel.lean)
+- [Band78_CaseI2Core.lean](https://github.com/proximity-prize/proximity-prize/blob/3a002a1df96490e5f5429b11f9f104dddb0e3a29/ProximityPrize/SubmissionLower/Band78_CaseI2Core.lean)
+- [Band2429_Count.lean](https://github.com/proximity-prize/proximity-prize/blob/3a002a1df96490e5f5429b11f9f104dddb0e3a29/ProximityPrize/SubmissionLower/Band2429_Count.lean)
+- [Band2581_Count.lean](https://github.com/proximity-prize/proximity-prize/blob/3a002a1df96490e5f5429b11f9f104dddb0e3a29/ProximityPrize/SubmissionLower/Band2581_Count.lean)
+- [Far6978Geometry.lean](https://github.com/proximity-prize/proximity-prize/blob/3a002a1df96490e5f5429b11f9f104dddb0e3a29/ProximityPrize/SubmissionLower/Far6978Geometry.lean)
 
 The headings and comparisons are editorial. A related link points to a useful comparison and does not establish authorship or a dependency.

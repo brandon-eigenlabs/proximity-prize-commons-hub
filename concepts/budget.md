@@ -26,7 +26,14 @@ Recompute the sum before spending a gain on a difficult height interval. Anchor 
 
 ## Competition examples
 
+- [Paired lists and the same marked family](../submissions/951b57b7.md) · BitWonka · 69.69 bits · accepted
+- [Two transition bands and one rank reserve](../submissions/c9571cd8.md) · SinatrasC · 69.72 bits · accepted
+- [Grouping factors by their first cut](../submissions/3ce55748.md) · using-system · 69.73 bits · accepted
 - [Extending the transition with a fixed low-height endpoint](../submissions/be03bbed.md) · Meganpark980320 · 69.79 bits · accepted
+- [Joining the seed argument to a height-2,380 cutoff](../submissions/61206c71.md) · Mahmoud514 · failed · 69.81 claimed
+- [Four transitions before the merged 69.79 proof](../submissions/6230653b.md) · ECUsam · failed · 69.79 claimed
+- [Common-divisor tests on the two seed coordinates](../submissions/77f6590e.md) · RKursatV · failed · 69.81 claimed
+- [Comparing short and long transition windows](../submissions/4c648bf4.md) · RKursatV · failed · 69.82 claimed
 
 ## Research questions
 

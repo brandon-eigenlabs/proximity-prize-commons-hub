@@ -28,6 +28,19 @@ Compare bounds computed on the full projection with the sum after splitting. Acc
 - [Hasse derivatives and intersection length](../submissions/78870eea.md) · GordoAR · 69.50 bits · accepted
 - [Two coprime cuts on the low-height range](../submissions/7c653bba.md) · BitWonka · 69.61 bits · accepted
 - [Two auxiliary interpolation spaces at different seed degrees](../submissions/efc37876.md) · BitWonka · 69.66 bits · accepted
+- [Paired lists and the same marked family](../submissions/951b57b7.md) · BitWonka · 69.69 bits · accepted
+- [Grouping factors by their first cut](../submissions/3ce55748.md) · using-system · 69.73 bits · accepted
+- [Height boundaries hidden by historical module names](../submissions/a4fbcd5d.md) · SinatrasC · 69.76 bits · accepted
+- [One four-jet source and a mixed-volume estimate](../submissions/c749f0dd.md) · tianhanz · 69.80 bits · accepted
+- [Four-jet descent at agreement 179,633](../submissions/225ab0c1.md) · SinatrasC · failed · 69.80 claimed
+- [Common-divisor tests on the two seed coordinates](../submissions/77f6590e.md) · RKursatV · failed · 69.81 claimed
+- [Comparing short and long transition windows](../submissions/4c648bf4.md) · RKursatV · failed · 69.82 claimed
+- [Shrinking the quotient space at each multiplicity](../submissions/597caa19.md) · Mahmoud514 · failed · 69.82 claimed
+- [Extending the low window with a pole-polynomial power](../submissions/ba241ea9.md) · gopikannappan · failed · 69.82 claimed
+- [Separating proof reorganization from a mathematical gain](../submissions/c106f49f.md) · Mahmoud514 · cancelled · 69.82 claimed
+- [Reducing repeated checking in a large multiplicity proof](../submissions/d48e9844.md) · RKursatV · cancelled · 69.82 claimed
+- [Quadratic maxima and scheduling large imports](../submissions/582e3790.md) · Mahmoud514 · validating · 69.82 claimed
+- [Frontier comparisons and early termination](../submissions/c76a4242.md) · RKursatV · validating · 69.82 claimed
 
 ## Research questions
 

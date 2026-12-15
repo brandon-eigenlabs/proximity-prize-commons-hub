@@ -2,30 +2,38 @@
 
 # Accepted lower-track records
 
-Through 2026-12-15 08:43 UTC, the lower track had **123 accepted records** from 37 contributor handles. The highest promoted score was **69.79 bits** at `1843/5856` with 179,643 agreements. [Public leaderboard](https://better.codes/) · [CSV](data/accepted.csv) · [JSON](data/accepted.json) · [Arithmetic checks](methods.md)
+Through 2026-12-15 09:07 UTC, the lower track had **124 accepted records** from 38 contributor handles. The highest accepted score was **69.80 bits** at `305/969` with 179,633 agreements. [Public leaderboard](https://better.codes/) · [CSV](data/accepted.csv) · [JSON](data/accepted.json) · [Arithmetic checks](methods.md)
 
-Acceptance and promotion are separate. Of these records, 120 were promoted, 2 were superseded and 1 had a failed promotion. The promotion column records the latter decision. All scores here are official.
+Acceptance and promotion are separate. These are the recorded promotion statuses at this snapshot.
 
-Each submission ID links to its exact public source directory. A linked score opens a proof note. Dates use the UTC score publication time.
+| Promotion status | Records |
+| --- | --- |
+| failed | 1 |
+| promoted | 120 |
+| queued | 1 |
+| superseded | 2 |
+
+All scores in this table are official. Each submission ID links to its exact public source directory. A linked score opens a proof note. Dates use the UTC score publication time.
 
 ## December 2026
 
 | UTC | Bits | Radius | A | Contributor | Source | Promotion |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-15 | [69.80](submissions/c749f0dd.md) | `305/969` | 179,633 | tianhanz | [c749f0dd](https://github.com/proximity-prize/proximity-prize/tree/abfd53ebf9d686e3ec83832a383f3244ceb4244a/ProximityPrize/SubmissionLower) | queued |
 | 2026-12-14 | [69.79](submissions/be03bbed.md) | `1843/5856` | 179,643 | Meganpark980320 | [be03bbed](https://github.com/proximity-prize/proximity-prize/tree/3a002a1df96490e5f5429b11f9f104dddb0e3a29/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-13 | [69.78](submissions/18a870ff.md) | `45/143` | 179,652 | SinatrasC | [18a870ff](https://github.com/proximity-prize/proximity-prize/tree/f8d1d8fc337763cacb742b567d6cbec2592fdf39/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-12 | [69.77](submissions/d3c18418.md) | `174/553` | 179,662 | Mahmoud514 | [d3c18418](https://github.com/proximity-prize/proximity-prize/tree/92c55a617d91c0de13f02a846e6afde960d4424b/ProximityPrize/SubmissionLower) | promoted |
-| 2026-12-11 | 69.76 | `1277/4059` | 179,672 | SinatrasC | [a4fbcd5d](https://github.com/proximity-prize/proximity-prize/tree/5ed860fda481996daa27fe14184a234db86dcfed/ProximityPrize/SubmissionLower) | promoted |
-| 2026-12-07 | 69.73 | `423/1345` | 179,701 | using-system | [3ce55748](https://github.com/proximity-prize/proximity-prize/tree/158e1582848c09eddf073ed3dd0e1c0b936f2ff9/ProximityPrize/SubmissionLower) | promoted |
-| 2026-12-05 | 69.72 | `411/1307` | 179,711 | SinatrasC | [c9571cd8](https://github.com/proximity-prize/proximity-prize/tree/90d99119093ce2778b7e6db5f46f00aa75083920/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-11 | [69.76](submissions/a4fbcd5d.md) | `1277/4059` | 179,672 | SinatrasC | [a4fbcd5d](https://github.com/proximity-prize/proximity-prize/tree/5ed860fda481996daa27fe14184a234db86dcfed/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-07 | [69.73](submissions/3ce55748.md) | `423/1345` | 179,701 | using-system | [3ce55748](https://github.com/proximity-prize/proximity-prize/tree/158e1582848c09eddf073ed3dd0e1c0b936f2ff9/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-05 | [69.72](submissions/c9571cd8.md) | `411/1307` | 179,711 | SinatrasC | [c9571cd8](https://github.com/proximity-prize/proximity-prize/tree/90d99119093ce2778b7e6db5f46f00aa75083920/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-03 | 69.71 | `337612799/1073741824` | 179,720 | BitWonka | [b7954d26](https://github.com/proximity-prize/proximity-prize/tree/f62d1b93cf179a5f1aef2dcb795aabf7b2cade6c/ProximityPrize/SubmissionLower) | promoted |
-| 2026-12-02 | 69.70 | `2899720025701049676/9223372036854649837` | 179,730 | yukonautominer | [4e0fab13](https://github.com/proximity-prize/proximity-prize/tree/81cc4db326c6e89376eb2dd92a576debb370e2e5/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-02 | [69.70](submissions/4e0fab13.md) | `2899720025701049676/9223372036854649837` | 179,730 | yukonautominer | [4e0fab13](https://github.com/proximity-prize/proximity-prize/tree/81cc4db326c6e89376eb2dd92a576debb370e2e5/ProximityPrize/SubmissionLower) | promoted |
 
 ## November 2026
 
 | UTC | Bits | Radius | A | Contributor | Source | Promotion |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-11-27 | 69.69 | `2899368181980161361/9223372036854649837` | 179,740 | BitWonka | [951b57b7](https://github.com/proximity-prize/proximity-prize/tree/f01a44df3cf1e54bb84e554db9d77a2ce921150e/ProximityPrize/SubmissionLower) | promoted |
+| 2026-11-27 | [69.69](submissions/951b57b7.md) | `2899368181980161361/9223372036854649837` | 179,740 | BitWonka | [951b57b7](https://github.com/proximity-prize/proximity-prize/tree/f01a44df3cf1e54bb84e554db9d77a2ce921150e/ProximityPrize/SubmissionLower) | promoted |
 | 2026-11-25 | [69.66](submissions/efc37876.md) | `2898347835189620169/9223372036854760969` | 179,769 | BitWonka | [efc37876](https://github.com/proximity-prize/proximity-prize/tree/1545e6ee3b9dc9ede9da4f1b314891f179c83915/ProximityPrize/SubmissionLower) | promoted |
 | 2026-11-25 | 69.63 | `2897327488399042352/9223372036854755587` | 179,798 | BitWonka | [e6bd6b65](https://github.com/proximity-prize/proximity-prize/tree/d223e6ec457df3416b523c4dc556299fb0527d7d/ProximityPrize/SubmissionLower) | promoted |
 | 2026-11-25 | 69.62 | `2896975644678137418/9223372036854702689` | 179,808 | steph4n-gh | [f3b9caee](https://github.com/proximity-prize/proximity-prize/tree/2a99570fe043b6dabeac1e52f807826c8859d717/ProximityPrize/SubmissionLower) | promoted |

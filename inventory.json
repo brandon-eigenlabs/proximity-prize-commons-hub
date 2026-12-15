@@ -1,14 +1,21 @@
 {
   "collection": "e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934bba79bb6d0a8c6",
-  "tag": "v0.1.0",
-  "snapshot": "2026-12-15T08:43:00Z",
+  "tag": "v0.2.0",
+  "snapshot": "2026-12-15T09:07:00Z",
   "files": [
     {
       "path": "README.md",
       "role": "guide",
       "media_type": "text/markdown",
-      "content": "sha256:1c178d0a8709ef1890ea1e42f1e406e9c240523fd737b97549ccc981a3152711",
+      "content": "sha256:e5f1dbd963501c968d4399b37cfe07fa53937cf07f5b670562eaf77062b5ca60",
       "title": "Proximity Prize · Soundness"
+    },
+    {
+      "path": "comparison.md",
+      "role": "guide",
+      "media_type": "text/markdown",
+      "content": "sha256:8c191d2f30aca6d340ce3881a2b0e58c71697cd7c382aa479ad2492366705262",
+      "title": "From 69.79 to 69.80"
     },
     {
       "path": "concepts/README.md",
@@ -28,7 +35,7 @@
       "path": "concepts/budget.md",
       "role": "concept",
       "media_type": "text/markdown",
-      "content": "sha256:06bcd066e7fae59d52d5a58f982acd89ffbb042e3ff37da3d1dd1642aae8562b",
+      "content": "sha256:9d3bdf3e7b75c5ada48cd4c675fef2ba935e190094293fa35c86141a70bd8bef",
       "title": "One budget for two errors"
     },
     {
@@ -42,14 +49,14 @@
       "path": "concepts/geometry.md",
       "role": "concept",
       "media_type": "text/markdown",
-      "content": "sha256:a6cd1e4379d4243491464fe0d28685876f508fdd31c8d655eaaf0aa1726d6955",
+      "content": "sha256:ea823ccc31685f8a93fcbcbd656c271769c77a062148645edd9fe94688cff48c",
       "title": "Projection, slopes and seed degrees"
     },
     {
       "path": "concepts/heights.md",
       "role": "concept",
       "media_type": "text/markdown",
-      "content": "sha256:9398b8bd389d6ddfc5e91ba312404f879a346b2a3b66c07b8a14ec49554a6e75",
+      "content": "sha256:50dede96f3b04aa92bc59b5852c1e740824da215a1a07779ced54a20391eadc2",
       "title": "Covering the overhead intervals"
     },
     {
@@ -63,7 +70,7 @@
       "path": "concepts/interpolation.md",
       "role": "concept",
       "media_type": "text/markdown",
-      "content": "sha256:13067f1184891aebbc7be8b77e578d4a4ada3ef3d4ad19f15c9864919c9dc858",
+      "content": "sha256:4d38158f3979c8face93d7a6a029b0deb42c558507916b01e9834714a9f80cbc",
       "title": "Interpolation and local rank"
     },
     {
@@ -77,14 +84,14 @@
       "path": "concepts/lists.md",
       "role": "concept",
       "media_type": "text/markdown",
-      "content": "sha256:ebf682cf660a681a6c7dbf5a231a847e0c2485821bd4513373b543a82aec4432",
+      "content": "sha256:cecf0dcd25e89e07dfd4c27d806708f185759bcfc59696faa99d6d0d32e14b17",
       "title": "Bounding the doubled list"
     },
     {
       "path": "concepts/multiplicity.md",
       "role": "concept",
       "media_type": "text/markdown",
-      "content": "sha256:eec147a55313ce029f7e0f6122aa72adecb01b1ad6821744e34f10c45f12fafb",
+      "content": "sha256:55af574564fd30c18fb0ea4f4cc38a3683949421e3168b29918b37ea470cf129",
       "title": "Multiplicity and common factors"
     },
     {
@@ -98,7 +105,7 @@
       "path": "concepts/replay.md",
       "role": "concept",
       "media_type": "text/markdown",
-      "content": "sha256:a70e9b695a8ad9c95debacc2b0275cc063b3f8577505dd6c22270a64a957808f",
+      "content": "sha256:a8ea6388ca2b400ef7792da9203b015bac575927de3bcf8fd70e9d482e66c4ed",
       "title": "Reading a verification result"
     },
     {
@@ -126,14 +133,14 @@
       "path": "data/accepted.csv",
       "role": "dataset",
       "media_type": "text/csv",
-      "content": "sha256:a1bad5f87908f878ca5679f660d3caf883d0926871bec2d2c76e67297e5853ce",
+      "content": "sha256:8c0c28018a5c80222fa5d04efb1301b662a051122f5d2da64860eaa8c96251f7",
       "title": "Accepted scores and exact radii"
     },
     {
       "path": "data/accepted.json",
       "role": "dataset",
       "media_type": "application/json",
-      "content": "sha256:acd696879234eb3a9957cb97423551c471b12667a285973cbcd973f53272fa6f",
+      "content": "sha256:08527fcd96f24dbe9d3667035df8ec05e27b467106e87553c1bd8a24ce8364d4",
       "title": "Accepted records by publication time"
     },
     {
@@ -154,7 +161,7 @@
       "path": "data/graph.jsonld",
       "role": "semantic-graph",
       "media_type": "application/ld+json",
-      "content": "sha256:9ba7fb9b5506b30009860d6ef863458b390125c6db2ddbededdf9a3d6e9841ca",
+      "content": "sha256:58e8067b9eb8e6564fb509d4fb0343e9a346aaeb1834da62560cfef1d46c02f6",
       "title": "Concepts, works, proof notes and their evidence"
     },
     {
@@ -168,7 +175,7 @@
       "path": "data/submissions.json",
       "role": "dataset",
       "media_type": "application/json",
-      "content": "sha256:77806c89a6c8d983fd55407519fa8089da73939944bda1573a3912d3420c0f7c",
+      "content": "sha256:f2a1ce2006c279940ea12ae184cefd65306f4c4e59c9d9fe3feec7d6ad64a89f",
       "title": "Selected submissions and comparisons"
     },
     {
@@ -189,7 +196,7 @@
       "path": "leads/degree-support.md",
       "role": "question",
       "media_type": "text/markdown",
-      "content": "sha256:522fe4b05445303e113f38aecd42bca9bb2c89db2f44129afe6efdef54a3665a",
+      "content": "sha256:4b290a4b2820789a1db91b0bc62614472e9050071e88dcc037f344cdcc769e8c",
       "title": "Charge attainable degrees together"
     },
     {
@@ -203,7 +210,7 @@
       "path": "leads/projection.md",
       "role": "question",
       "media_type": "text/markdown",
-      "content": "sha256:efa2eb57d465f9d1ebb2095a208492fac7ffde2d2af83c50621d08e412393e9a",
+      "content": "sha256:d0b1f7c5c47d36bb97a210e21928bb62dd1a91f10fa048c6b286082e44643684",
       "title": "Separate the two width reductions"
     },
     {
@@ -224,7 +231,7 @@
       "path": "methods.md",
       "role": "guide",
       "media_type": "text/markdown",
-      "content": "sha256:4f11f992531402c74199ac16b36232ae28ef4e9b47bd55ca6905752b74b00876",
+      "content": "sha256:4e81763c7aff2353b480e09c9fc3b3a1233b550bd9c7796e22b99d716326fe55",
       "title": "How this edition was checked"
     },
     {
@@ -413,15 +420,29 @@
       "path": "results.md",
       "role": "guide",
       "media_type": "text/markdown",
-      "content": "sha256:caa3ed6be9908a91deddcc22deb5c29eaf1f17decc1da3d0456bc17e00e9c5c3",
+      "content": "sha256:f0949379e8dc33e96fd8844b62c055150a85b0d0a0b10833dc80bdcadd2dc0d0",
       "title": "Accepted lower-track records"
     },
     {
       "path": "submissions/18a870ff.md",
       "role": "submission-note",
       "media_type": "text/markdown",
-      "content": "sha256:5a80a772334344bfb49d98c4d13696af2b75136f30e53e142d8e7fa6ee2a4bca",
+      "content": "sha256:3a323327b55f13a3f1907d0c0cd2ba435546e3acb28c93f96683d29f83578c3f",
       "title": "Reusing a four-jet descent across a new window boundary"
+    },
+    {
+      "path": "submissions/225ab0c1.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:421505f4847667faf4aecbef1f0f63f3e241e9ffa999d461af9337794597a20a",
+      "title": "Four-jet descent at agreement 179,633"
+    },
+    {
+      "path": "submissions/3ce55748.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:a38ea92fba7013d31eebec84ccc32dfabf5a9d53ab2e93798fddf09dc6cdbfe5",
+      "title": "Grouping factors by their first cut"
     },
     {
       "path": "submissions/3e5312a2.md",
@@ -429,6 +450,55 @@
       "media_type": "text/markdown",
       "content": "sha256:f0e837a1be8e7e11226c7aa73350de7d8ce8b4b682b02222f0ed8fc1c976291e",
       "title": "Interpolation by local contact blocks"
+    },
+    {
+      "path": "submissions/4c648bf4.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:1389f37ba22fc18bbe8fdd0ef1e40520f9320846c9a42d3d08ceab23d70244c1",
+      "title": "Comparing short and long transition windows"
+    },
+    {
+      "path": "submissions/4e0fab13.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:33d379c9105693be3de734311bd4fe5cb77f0ef7d79c867dfce56eb2a0e35f28",
+      "title": "Module grouping and gate search"
+    },
+    {
+      "path": "submissions/582e3790.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:5d60b61bde8e28cdad4be4ba0890c3c72da3d07fe07489e6c8a084d2b525ed89",
+      "title": "Quadratic maxima and scheduling large imports"
+    },
+    {
+      "path": "submissions/597caa19.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:9f6358d198c0922cb8e240ef5225835fdcbb1da6387466f0855c3bbd2b24ca0d",
+      "title": "Shrinking the quotient space at each multiplicity"
+    },
+    {
+      "path": "submissions/61206c71.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:d6ee7041dd161a8188828ff79f379dd9c12aacad212424b57830c953598790ba",
+      "title": "Joining the seed argument to a height-2,380 cutoff"
+    },
+    {
+      "path": "submissions/6230653b.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:427c61e7f36800c708fd97ce5ded2893a207624fa3613fd9b8615d4cefe08c56",
+      "title": "Four transitions before the merged 69.79 proof"
+    },
+    {
+      "path": "submissions/77f6590e.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:eb08266ad6a40ec2bdf089d64866711e37b90266dc34232bae76cb99d20593cc",
+      "title": "Common-divisor tests on the two seed coordinates"
     },
     {
       "path": "submissions/78870eea.md",
@@ -445,25 +515,81 @@
       "title": "Two coprime cuts on the low-height range"
     },
     {
+      "path": "submissions/951b57b7.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:8a5ddb84eaaae3d34a923ef7dff4e3c67c23e6bbc5f0ec5f2ac4f1601ab87086",
+      "title": "Paired lists and the same marked family"
+    },
+    {
       "path": "submissions/README.md",
       "role": "index",
       "media_type": "text/markdown",
-      "content": "sha256:244a7b7ba4c9c31fdee142b4bc8ffe1603d5ec3723d94b2b309e1a4426845dcf",
+      "content": "sha256:c98c6bdd76b5e2a0eb8b66998d0a6b499c5ecc877468b2c3da04f63137cdf3df",
       "title": "Proof notes from the competition"
+    },
+    {
+      "path": "submissions/a4fbcd5d.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:a95912cb199356ed01431a123da23505013c1228c52091dee36f6aa16209a9bf",
+      "title": "Height boundaries hidden by historical module names"
+    },
+    {
+      "path": "submissions/ba241ea9.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:6166e8b1b6eaa4cee825a2e9c3aaae6de2bb525e0a43606c04b1f33fcc75f0f5",
+      "title": "Extending the low window with a pole-polynomial power"
     },
     {
       "path": "submissions/be03bbed.md",
       "role": "submission-note",
       "media_type": "text/markdown",
-      "content": "sha256:36042eb92e658dcfeaa9a28c1be4d7a938e0dad4f07a04fc4f7215efa013eb2c",
+      "content": "sha256:dd3463569def96a0e0f6e938b186a3ecb96fd576f143060ca64803df8ba2c487",
       "title": "Extending the transition with a fixed low-height endpoint"
+    },
+    {
+      "path": "submissions/c106f49f.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:9244f34cdce5fbafa67ff54b6790dfd0084c67c25f7f4ec15c64968074ee14eb",
+      "title": "Separating proof reorganization from a mathematical gain"
+    },
+    {
+      "path": "submissions/c749f0dd.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:8fa31baca89b0245e2c51b100c1309b0ce9cad0917385e03e4fda8900369de24",
+      "title": "One four-jet source and a mixed-volume estimate"
+    },
+    {
+      "path": "submissions/c76a4242.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:366815ad05387f544b0f15308c03ee4d7538161e1cf830a1308974d44d1c1158",
+      "title": "Frontier comparisons and early termination"
+    },
+    {
+      "path": "submissions/c9571cd8.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:a72e6a25c42449f26aa9af68186f063aa97ef5f54fe5ea0cf79c2799e207050a",
+      "title": "Two transition bands and one rank reserve"
     },
     {
       "path": "submissions/d3c18418.md",
       "role": "submission-note",
       "media_type": "text/markdown",
-      "content": "sha256:9785adf13dfc43c0385612b33a421e622f73427100cf53284263fe5040c45fa7",
+      "content": "sha256:417bce8e9241a6bf315434d1c0a4fbd3a61e47c028d82bc2ab0d9f994052b406",
       "title": "Repairing multiplicity tables at a new agreement threshold"
+    },
+    {
+      "path": "submissions/d48e9844.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:d638af83548dfa497897ea3ab774c1781b41caf4f522eb2b7ac53fe4b65055f5",
+      "title": "Reducing repeated checking in a large multiplicity proof"
     },
     {
       "path": "submissions/efc37876.md",

@@ -24,6 +24,12 @@ A candidate list estimate can be rejected quickly if, after the extension-field 
 - [ACFY25](../papers/ACFY25.md) · WHIR: Reed–Solomon Proximity Testing with Super-Fast Verification
 - [GGR11](../papers/GGR11.md) · List Decoding Tensor Products and Interleaved Codes
 
+## Compare these submissions
+
+- [Paired lists and the same marked family](../submissions/951b57b7.md) · BitWonka · 69.69 bits · accepted
+- [Two transition bands and one rank reserve](../submissions/c9571cd8.md) · SinatrasC · 69.72 bits · accepted
+- [Joining the seed argument to a height-2,380 cutoff](../submissions/61206c71.md) · Mahmoud514 · failed · 69.81 claimed
+
 ## Concepts
 
 [Two interleaving arguments](../concepts/interleaving.md) · [Bounding the doubled list](../concepts/lists.md) · [Mutual correlated agreement](../concepts/agreement.md)

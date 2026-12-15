@@ -21,6 +21,12 @@ Trace the doubled alphabet through the Lean definition. If a proof starts with a
 - [CS25](../papers/CS25.md) · On Reed–Solomon Proximity Gaps Conjectures
 - [Man26](../papers/Man26.md) · Mutual Correlated Agreement and List-Decoding: Improvements and Separations
 
+## Competition examples
+
+- [Paired lists and the same marked family](../submissions/951b57b7.md) · BitWonka · 69.69 bits · accepted
+- [Two transition bands and one rank reserve](../submissions/c9571cd8.md) · SinatrasC · 69.72 bits · accepted
+- [Joining the seed argument to a height-2,380 cutoff](../submissions/61206c71.md) · Mahmoud514 · failed · 69.81 claimed
+
 ## Research questions
 
 - [Separate the two width reductions](../leads/projection.md)
