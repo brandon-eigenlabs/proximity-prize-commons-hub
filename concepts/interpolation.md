@@ -34,11 +34,13 @@ Try to identify the largest loss in the rank inequality at the first failing hei
 - [Shrinking the quotient space at each multiplicity](../submissions/597caa19.md) · Mahmoud514 · failed · 69.82 claimed
 - [Extending the low window with a pole-polynomial power](../submissions/ba241ea9.md) · gopikannappan · failed · 69.82 claimed
 - [Quadratic maxima and scheduling large imports](../submissions/582e3790.md) · Mahmoud514 · validating · 69.82 claimed
+- [Two restrictions on exceptional factors](../submissions/6cba90ab.md) · gunjoh001 · validating · 69.83 claimed
 
 ## Research questions
 
 - [Charge attainable degrees together](../leads/degree-support.md)
+- [What does a change of coordinates cost?](../leads/shift.md)
 
 ## Related concepts
 
-[Multiplicity and common factors](multiplicity.md) · [Covering the overhead intervals](heights.md) · [Projection, slopes and seed degrees](geometry.md) · [Bounding the doubled list](lists.md) · [Footprints and high-order zeros](footprint.md)
+[Multiplicity and common factors](multiplicity.md) · [Covering the overhead intervals](heights.md) · [Projection, slopes and seed degrees](geometry.md) · [Bounding the doubled list](lists.md) · [Footprints and high-order zeros](footprint.md) · [Polynomial translation in interpolation](shift.md)

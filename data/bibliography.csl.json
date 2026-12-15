@@ -791,5 +791,69 @@
     "archive": "arXiv",
     "archive_location": "1707.01354",
     "type": "article-journal"
+  },
+  {
+    "id": "KMV11",
+    "title": "The Re-Encoding Transformation in Algebraic List-Decoding of Reed–Solomon Codes",
+    "author": [
+      {
+        "given": "Ralf",
+        "family": "Koetter"
+      },
+      {
+        "given": "Jun",
+        "family": "Ma"
+      },
+      {
+        "given": "Alexander",
+        "family": "Vardy"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1109/TIT.2010.2096034",
+    "container-title": "IEEE Transactions on Information Theory",
+    "volume": "57",
+    "issue": "2",
+    "page": "633-647",
+    "DOI": "10.1109/TIT.2010.2096034",
+    "archive": "arXiv",
+    "archive_location": "1005.5734",
+    "type": "article-journal"
+  },
+  {
+    "id": "NZ14",
+    "title": "Multi-trial Guruswami–Sudan decoding for generalised Reed–Solomon codes",
+    "author": [
+      {
+        "given": "Johan S. R.",
+        "family": "Nielsen"
+      },
+      {
+        "given": "Alexander",
+        "family": "Zeh"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1007/s10623-014-9951-7",
+    "container-title": "Designs, Codes and Cryptography",
+    "volume": "73",
+    "issue": "2",
+    "page": "507-527",
+    "DOI": "10.1007/s10623-014-9951-7",
+    "archive": "arXiv",
+    "archive_location": "1301.6236",
+    "type": "article-journal"
   }
 ]

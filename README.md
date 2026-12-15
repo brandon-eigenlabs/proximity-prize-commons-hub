@@ -2,7 +2,7 @@
 
 A reading guide to the **KoalaBear lower track**. Follow a proof from the protocol statement to a specific Lean line, compare the published radii or find a research question with a concrete first test.
 
-**v0.3.0** · Snapshot at 2026-12-15 09:32 UTC · 25 papers · 4 primary references · 16 concepts · 24 proof notes · 124 accepted records
+**v0.4.0** · Snapshot at 2026-12-15 10:35 UTC · 27 papers · 4 primary references · 17 concepts · 25 proof notes · 124 accepted records
 
 The highest accepted result in this snapshot is **69.80 bits** at `305/969`, with **179,633 agreements**. [Open the source](https://github.com/proximity-prize/proximity-prize/tree/abfd53ebf9d686e3ec83832a383f3244ceb4244a/ProximityPrize/SubmissionLower) · [Check the live leaderboard](https://better.codes/)
 
@@ -17,6 +17,10 @@ The highest accepted result in this snapshot is **69.80 bits** at `305/969`, wit
 | Explore a better bound | [Centibit thresholds](targets.md) → [joint degrees](leads/degree-support.md) → [why direct shortening is expensive](leads/shortening.md) |
 | Inspect the evidence | [Accepted results](results.md) · [arithmetic and sources](methods.md) · [all concepts](concepts/README.md) · [research questions](leads/README.md) |
 
+## In this edition
+
+What happens to a double zero when you move a curve onto an axis? Work through [three points over the field of five elements](leads/shift.md), then compare the coefficient bounds with [gunjoh001’s joint degree and jet-index argument](submissions/6cba90ab.md). [Run a query](queries.md) to find other proof notes related to the same papers and check their status.
+
 ## What changed at 69.80?
 
 At 09:00 UTC on December 15, tianhanz’s [four-jet construction](submissions/c749f0dd.md) became the first accepted 69.80 result in the records. It uses a different argument from several submissions with nearby scores. [Compare the proofs and see where their interval boundaries move](comparison.md).
@@ -27,6 +31,6 @@ The exact fraction matters. Moving anywhere inside the 179,643-agreement cell st
 
 [BibTeX](data/bibliography.bib) · [CSL-JSON](data/bibliography.csl.json) · [Reading notes](data/literature.json) · [Proof notes](data/submissions.json) · [Results CSV](data/accepted.csv) · [JSON-LD graph](data/graph.jsonld)
 
-[Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.3.0) · [Research Commons repository](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub) · [Report a correction](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new)
+[Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.4.0) · [Research Commons repository](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub) · [Report a correction](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new)
 
 This independent reading guide uses AI-assisted curation. It carries no endorsement from the competition or the authors of the linked works. Cite the original proofs and papers for their results.

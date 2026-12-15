@@ -44,6 +44,7 @@ Compare [the asymmetric seed construction](../submissions/efc37876.md) with [the
 - [Separating proof reorganization from a mathematical gain](../submissions/c106f49f.md) · Mahmoud514 · cancelled · 69.82 claimed
 - [Reducing repeated checking in a large multiplicity proof](../submissions/d48e9844.md) · RKursatV · cancelled · 69.82 claimed
 - [Quadratic maxima and scheduling large imports](../submissions/582e3790.md) · Mahmoud514 · validating · 69.82 claimed
+- [Two restrictions on exceptional factors](../submissions/6cba90ab.md) · gunjoh001 · validating · 69.83 claimed
 
 ## Concepts
 

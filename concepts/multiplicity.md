@@ -33,6 +33,7 @@ At each layer check the residual coefficient box, the drop in local order and th
 - [Common-divisor tests on the two seed coordinates](../submissions/77f6590e.md) · RKursatV · failed · 69.81 claimed
 - [Shrinking the quotient space at each multiplicity](../submissions/597caa19.md) · Mahmoud514 · failed · 69.82 claimed
 - [Reducing repeated checking in a large multiplicity proof](../submissions/d48e9844.md) · RKursatV · cancelled · 69.82 claimed
+- [Two restrictions on exceptional factors](../submissions/6cba90ab.md) · gunjoh001 · validating · 69.83 claimed
 
 ## Research questions
 
@@ -41,4 +42,4 @@ At each layer check the residual coefficient box, the drop in local order and th
 
 ## Related concepts
 
-[Interpolation and local rank](interpolation.md) · [Projection, slopes and seed degrees](geometry.md) · [Covering the overhead intervals](heights.md) · [Footprints and high-order zeros](footprint.md)
+[Interpolation and local rank](interpolation.md) · [Projection, slopes and seed degrees](geometry.md) · [Covering the overhead intervals](heights.md) · [Footprints and high-order zeros](footprint.md) · [Polynomial translation in interpolation](shift.md)

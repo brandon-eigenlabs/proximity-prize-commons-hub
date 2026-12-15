@@ -41,6 +41,7 @@ Move one boundary by a single integer and compare the available margins on both 
 - [Shrinking the quotient space at each multiplicity](../submissions/597caa19.md) · Mahmoud514 · failed · 69.82 claimed
 - [Extending the low window with a pole-polynomial power](../submissions/ba241ea9.md) · gopikannappan · failed · 69.82 claimed
 - [Separating proof reorganization from a mathematical gain](../submissions/c106f49f.md) · Mahmoud514 · cancelled · 69.82 claimed
+- [Two restrictions on exceptional factors](../submissions/6cba90ab.md) · gunjoh001 · validating · 69.83 claimed
 
 ## Research questions
 

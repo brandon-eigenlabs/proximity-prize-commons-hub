@@ -1,13 +1,13 @@
 {
   "collection": "e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934bba79bb6d0a8c6",
-  "tag": "v0.3.0",
-  "snapshot": "2026-12-15T09:32:00Z",
+  "tag": "v0.4.0",
+  "snapshot": "2026-12-15T10:35:00Z",
   "files": [
     {
       "path": "README.md",
       "role": "guide",
       "media_type": "text/markdown",
-      "content": "sha256:5d91c06ddb6e7969e45652ff550e84758b4304cd58f9e59464444572fcfd3727",
+      "content": "sha256:30cd50b61c8571ef64b8ac4ff1430b243903fd2d96846a493be3cbb1567f28f5",
       "title": "Proximity Prize · Soundness"
     },
     {
@@ -21,7 +21,7 @@
       "path": "concepts/README.md",
       "role": "index",
       "media_type": "text/markdown",
-      "content": "sha256:dd42bcac4cb69e6e4e3bd585f50cbb7aaf7b974bd74767f2e4f6ca590d7fe414",
+      "content": "sha256:9a5f3121def820c00b7bb5fe1846d938b13d89d399a4ab20c801271e2aa5c5f4",
       "title": "Concepts"
     },
     {
@@ -56,14 +56,14 @@
       "path": "concepts/geometry.md",
       "role": "concept",
       "media_type": "text/markdown",
-      "content": "sha256:e8b35fbd4e358c65e78c3733a645ec27ea6b63cd4718bbfd396353d042527c5e",
+      "content": "sha256:2d372ed87dbf353becc3ed4137ec2eda9ab7257041e76244fca6bcf86aa0c35f",
       "title": "Projection, slopes and seed degrees"
     },
     {
       "path": "concepts/heights.md",
       "role": "concept",
       "media_type": "text/markdown",
-      "content": "sha256:50dede96f3b04aa92bc59b5852c1e740824da215a1a07779ced54a20391eadc2",
+      "content": "sha256:3b88d8c6295e869327725c4b7dc7448d317f92dc6ab6c2f46b72d278d4b01eac",
       "title": "Covering the overhead intervals"
     },
     {
@@ -77,7 +77,7 @@
       "path": "concepts/interpolation.md",
       "role": "concept",
       "media_type": "text/markdown",
-      "content": "sha256:efdd2cbf68b488fa2ea0c66da0a1c535dce1fd2f00e842563521aa1974174ef7",
+      "content": "sha256:8804f3c97d810d323f9cd22559087c4ddd7542658122ff3ae5b91b49d458d7b4",
       "title": "Interpolation and local rank"
     },
     {
@@ -98,7 +98,7 @@
       "path": "concepts/multiplicity.md",
       "role": "concept",
       "media_type": "text/markdown",
-      "content": "sha256:84f6b449a45f93aae51238ca94202fdf9d979e49c882b86e7187c8db83946f68",
+      "content": "sha256:fbd87291a2a739e677e974acad3aae73334b11c47fcd1c99ddcda6c22c806d0f",
       "title": "Multiplicity and common factors"
     },
     {
@@ -130,6 +130,13 @@
       "title": "What transfers to this instance?"
     },
     {
+      "path": "concepts/shift.md",
+      "role": "concept",
+      "media_type": "text/markdown",
+      "content": "sha256:e0996a28e5abdaf80f86b5e47a5e9394a497d9ac38f62f1ba179c9bfb3b4f212",
+      "title": "Polynomial translation in interpolation"
+    },
+    {
       "path": "concepts/shortening.md",
       "role": "concept",
       "media_type": "text/markdown",
@@ -154,35 +161,35 @@
       "path": "data/bibliography.bib",
       "role": "bibliography",
       "media_type": "application/x-bibtex",
-      "content": "sha256:eaa01b87653bcf6f258e94debbab95146be18805701566f33dfe5069f6d1baaf",
+      "content": "sha256:74b86dc22b7334013134c1d03b9eb5b2c80005480d391d52d692e2229f2f576f",
       "title": "BibTeX references"
     },
     {
       "path": "data/bibliography.csl.json",
       "role": "bibliography",
       "media_type": "application/json",
-      "content": "sha256:5729dc600455bd94cc477e616ee6895bf7113c6c90c31f1b1406d2d5e5e3f089",
+      "content": "sha256:62deabd6433eab910bd36fdf1a3adf1cc59d4388c50ac2ed360a97075ac48ef5",
       "title": "CSL-JSON references"
     },
     {
       "path": "data/graph.jsonld",
       "role": "semantic-graph",
       "media_type": "application/ld+json",
-      "content": "sha256:d8a974d5fc0e28e4fd5f471f3ca105036d4ea097fa440cb0c3dc1162fa302c17",
+      "content": "sha256:f7c3e2e01c4e6130c0dccd55eee687d631b89256cc6240745c226688ed42a747",
       "title": "Concepts, works, proof notes and their evidence"
     },
     {
       "path": "data/literature.json",
       "role": "bibliography",
       "media_type": "application/json",
-      "content": "sha256:c3abf9f86f665bb0fb1c1a7ff0132401c4a16b3145383f7936fecb2c3e6b99a1",
+      "content": "sha256:e353d5876d36bbad7d5c79c3906b3de320c55443c4a1b00f0548ee35b605d121",
       "title": "Reading records and source locations"
     },
     {
       "path": "data/submissions.json",
       "role": "dataset",
       "media_type": "application/json",
-      "content": "sha256:f2a1ce2006c279940ea12ae184cefd65306f4c4e59c9d9fe3feec7d6ad64a89f",
+      "content": "sha256:f9ce5275646aa3c56aad4553030cf03fb9f51db19ca3ace30914eda13a5f5019",
       "title": "Selected submissions and comparisons"
     },
     {
@@ -196,21 +203,21 @@
       "path": "leads/README.md",
       "role": "index",
       "media_type": "text/markdown",
-      "content": "sha256:8d618feeb2416db7663e4543666396d80974dee975e3627339bb69aa2af09bbe",
+      "content": "sha256:3fff30ff4a0e81965c673246404aaf2a92528a05625bc4045f85862b5cbeb72e",
       "title": "Research questions"
     },
     {
       "path": "leads/degree-support.md",
       "role": "question",
       "media_type": "text/markdown",
-      "content": "sha256:4b290a4b2820789a1db91b0bc62614472e9050071e88dcc037f344cdcc769e8c",
+      "content": "sha256:befb18aa2fe83bea090d1386d05528e0ea25fa294dfa39bbd1fd599aed7aa8c8",
       "title": "Charge attainable degrees together"
     },
     {
       "path": "leads/fibre-count.md",
       "role": "question",
       "media_type": "text/markdown",
-      "content": "sha256:7b22ea49906b670f6f4b079414d7411675b7ef93ea960469a6dbdc01ecc40f36",
+      "content": "sha256:23f4970ac8104014beeaec91cfe484fe59c8418e93a0c6c9f75afb5ab51c7af8",
       "title": "How many double zeros fit in nine points?"
     },
     {
@@ -235,6 +242,13 @@
       "title": "Test a transfer against the fixed profile"
     },
     {
+      "path": "leads/shift.md",
+      "role": "question",
+      "media_type": "text/markdown",
+      "content": "sha256:78737d3fd987718fe48135fc3c0b875c0400f64ba27c0513ca33eebc0a90caa0",
+      "title": "What does a change of coordinates cost?"
+    },
+    {
       "path": "leads/shortening.md",
       "role": "question",
       "media_type": "text/markdown",
@@ -245,7 +259,7 @@
       "path": "methods.md",
       "role": "guide",
       "media_type": "text/markdown",
-      "content": "sha256:4f729f868d1e1f7f57267d85ac0b6d69118419ebd1ee3866174473273e4c7bdf",
+      "content": "sha256:6884f63a2f62a32862d2c9690739a173d2c94675f7d2cdd21a1b0c323083fdf3",
       "title": "How this edition was checked"
     },
     {
@@ -371,7 +385,7 @@
       "path": "papers/GS99.md",
       "role": "source-note",
       "media_type": "text/markdown",
-      "content": "sha256:a6e790b2767a4800da7f855f5512aa0d58444133bdef561842396087f060f94f",
+      "content": "sha256:d5e7740a070e71d75f844ded66fcb7f17612c8952722f34bfcc944fabb11dfa5",
       "title": "Improved Decoding of Reed-Solomon and Algebraic-Geometry Codes"
     },
     {
@@ -417,6 +431,13 @@
       "title": "Failure of proximity gaps close to capacity"
     },
     {
+      "path": "papers/KMV11.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:01faabfebe3edb150333b83836ce81954dcf562238c3681a189a1c1184a7fe8b",
+      "title": "The Re-Encoding Transformation in Algebraic List-Decoding of Reed–Solomon Codes"
+    },
+    {
       "path": "papers/Man26.md",
       "role": "source-note",
       "media_type": "text/markdown",
@@ -424,10 +445,17 @@
       "title": "Mutual Correlated Agreement and List-Decoding: Improvements and Separations"
     },
     {
+      "path": "papers/NZ14.md",
+      "role": "source-note",
+      "media_type": "text/markdown",
+      "content": "sha256:ffb56249e6fd6999ab0ba7b8a2d0eeea3383a4b02aceab5e2a2e13c21be59819",
+      "title": "Multi-trial Guruswami–Sudan decoding for generalised Reed–Solomon codes"
+    },
+    {
       "path": "papers/README.md",
       "role": "index",
       "media_type": "text/markdown",
-      "content": "sha256:ee390b147f0179180b034052b835aa7c06a2dd85bd33e3254b6a722cff42bc95",
+      "content": "sha256:d582d3e3611a414ebe402ff7cd01d45571f389997b0e56542104e829fcac06a5",
       "title": "Annotated bibliography"
     },
     {
@@ -459,10 +487,17 @@
       "title": "The Proximity Prize"
     },
     {
+      "path": "queries.md",
+      "role": "guide",
+      "media_type": "text/markdown",
+      "content": "sha256:b734d5766c63177d890886fc10d2b3eb111764bf5dd98700885de8b75753b499",
+      "title": "Find proof notes by paper and status"
+    },
+    {
       "path": "results.md",
       "role": "guide",
       "media_type": "text/markdown",
-      "content": "sha256:b54006dc3001e0ac1f3980813ca2346ee2e6b38083bafd3e55b2a40afe91064a",
+      "content": "sha256:f3a8544c18200ed76b30178c76cc1bf97a5c8724f8db4dece79faefe42fc9006",
       "title": "Accepted lower-track records"
     },
     {
@@ -476,14 +511,14 @@
       "path": "submissions/225ab0c1.md",
       "role": "submission-note",
       "media_type": "text/markdown",
-      "content": "sha256:fc6ea8be35ff3883a5f26bbf32d87d4c4e4c3deb5e34978579391cd247045ac1",
+      "content": "sha256:3e92a02ea749e1a5942fc46bd2da10b7c970b743f9287cae296cca0bd916e67e",
       "title": "Four-jet descent at agreement 179,633"
     },
     {
       "path": "submissions/3ce55748.md",
       "role": "submission-note",
       "media_type": "text/markdown",
-      "content": "sha256:a38ea92fba7013d31eebec84ccc32dfabf5a9d53ab2e93798fddf09dc6cdbfe5",
+      "content": "sha256:72ec91617c60141e0c0fb71751ad0d3e5b6913e65065614ed0c7a72e20286315",
       "title": "Grouping factors by their first cut"
     },
     {
@@ -511,14 +546,14 @@
       "path": "submissions/582e3790.md",
       "role": "submission-note",
       "media_type": "text/markdown",
-      "content": "sha256:5d60b61bde8e28cdad4be4ba0890c3c72da3d07fe07489e6c8a084d2b525ed89",
+      "content": "sha256:59568a31bb7aed04e440bbad3a6801ab2276b7eafe44fddf26ff5986f047cf1c",
       "title": "Quadratic maxima and scheduling large imports"
     },
     {
       "path": "submissions/597caa19.md",
       "role": "submission-note",
       "media_type": "text/markdown",
-      "content": "sha256:bcf232454d775d0bf14763d16e1cd017288a82eaebc5935595cf7ef6896b240b",
+      "content": "sha256:5ff183b897e069fd5fca65d9fa8854808e91fa0f6c3fdbc81d174b99c6011b2c",
       "title": "Shrinking the quotient space at each multiplicity"
     },
     {
@@ -536,10 +571,17 @@
       "title": "Four transitions before the merged 69.79 proof"
     },
     {
+      "path": "submissions/6cba90ab.md",
+      "role": "submission-note",
+      "media_type": "text/markdown",
+      "content": "sha256:6c74606453c5f12acb6b997cd0dff8229c9ffba180a661409bc69b93977dcdb3",
+      "title": "Two restrictions on exceptional factors"
+    },
+    {
       "path": "submissions/77f6590e.md",
       "role": "submission-note",
       "media_type": "text/markdown",
-      "content": "sha256:911fb8ea514729a79fdcecd029717e3ed6d55fdd0404a706c71e71874e2fa8b8",
+      "content": "sha256:a3cccaf276874c37535f995779a06448939d0db1e8c0441ead54723758f33699",
       "title": "Common-divisor tests on the two seed coordinates"
     },
     {
@@ -567,7 +609,7 @@
       "path": "submissions/README.md",
       "role": "index",
       "media_type": "text/markdown",
-      "content": "sha256:c98c6bdd76b5e2a0eb8b66998d0a6b499c5ecc877468b2c3da04f63137cdf3df",
+      "content": "sha256:9e8ab6e557c5c4e9c8924b6b2f8df7e5e537ceac155cc877bf268342d92eb380",
       "title": "Proof notes from the competition"
     },
     {
@@ -581,7 +623,7 @@
       "path": "submissions/ba241ea9.md",
       "role": "submission-note",
       "media_type": "text/markdown",
-      "content": "sha256:6166e8b1b6eaa4cee825a2e9c3aaae6de2bb525e0a43606c04b1f33fcc75f0f5",
+      "content": "sha256:6bb5721ed2e805f39761b43f087adb3587329b3c8c10f2d3f1b8a439a61f8ad2",
       "title": "Extending the low window with a pole-polynomial power"
     },
     {
@@ -602,14 +644,14 @@
       "path": "submissions/c749f0dd.md",
       "role": "submission-note",
       "media_type": "text/markdown",
-      "content": "sha256:54f565e7bb95a901bcc2374ee91ae28ae72e14d7108150cf72e248d1d23ae2bc",
+      "content": "sha256:942e0abcb340eeb93155bd5bdfc6e7b96d53018037970852f0980c9c0269f705",
       "title": "One four-jet source and a mixed-volume estimate"
     },
     {
       "path": "submissions/c76a4242.md",
       "role": "submission-note",
       "media_type": "text/markdown",
-      "content": "sha256:366815ad05387f544b0f15308c03ee4d7538161e1cf830a1308974d44d1c1158",
+      "content": "sha256:344634ade9fc80ea76013a8d8c7fb8c3173a73a2e7132834d98ffbdf2ed2bb77",
       "title": "Frontier comparisons and early termination"
     },
     {
@@ -637,7 +679,7 @@
       "path": "submissions/efc37876.md",
       "role": "submission-note",
       "media_type": "text/markdown",
-      "content": "sha256:1d36c167625fd529cc9978096b6ed95de792c7cf08906649d797ec072388c7bb",
+      "content": "sha256:63b765de9304a6ba0190934bc7c7578f4a8fc1f66c3eea9e0061014aad23be62",
       "title": "Two auxiliary interpolation spaces at different seed degrees"
     },
     {

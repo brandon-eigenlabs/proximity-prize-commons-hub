@@ -40,13 +40,15 @@ Compare bounds computed on the full projection with the sum after splitting. Acc
 - [Separating proof reorganization from a mathematical gain](../submissions/c106f49f.md) · Mahmoud514 · cancelled · 69.82 claimed
 - [Reducing repeated checking in a large multiplicity proof](../submissions/d48e9844.md) · RKursatV · cancelled · 69.82 claimed
 - [Quadratic maxima and scheduling large imports](../submissions/582e3790.md) · Mahmoud514 · validating · 69.82 claimed
+- [Two restrictions on exceptional factors](../submissions/6cba90ab.md) · gunjoh001 · validating · 69.83 claimed
 - [Frontier comparisons and early termination](../submissions/c76a4242.md) · RKursatV · validating · 69.82 claimed
 
 ## Research questions
 
 - [Charge attainable degrees together](../leads/degree-support.md)
 - [How many double zeros fit in nine points?](../leads/fibre-count.md)
+- [What does a change of coordinates cost?](../leads/shift.md)
 
 ## Related concepts
 
-[Multiplicity and common factors](multiplicity.md) · [Covering the overhead intervals](heights.md) · [Interpolation and local rank](interpolation.md) · [Footprints and high-order zeros](footprint.md)
+[Multiplicity and common factors](multiplicity.md) · [Covering the overhead intervals](heights.md) · [Interpolation and local rank](interpolation.md) · [Footprints and high-order zeros](footprint.md) · [Polynomial translation in interpolation](shift.md)

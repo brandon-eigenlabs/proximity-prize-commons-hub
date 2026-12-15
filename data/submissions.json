@@ -730,6 +730,43 @@
     ]
   },
   {
+    "id": "6cba90ab-6219-4de3-80af-2e03c43cd7a6",
+    "author": "gunjoh001",
+    "title": "Two restrictions on exceptional factors",
+    "revision": "9c7c362a582c7106bd85640fba438f18586a3d84",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/Band78A1_Count.lean",
+      "ProximityPrize/SubmissionLower/Finish14Joint.lean",
+      "ProximityPrize/SubmissionLower/Finish14Window.lean",
+      "ProximityPrize/SubmissionLower/GradKernel.lean",
+      "ProximityPrize/SubmissionLower/GradSum.lean",
+      "ProximityPrize/SubmissionLower/Height2415.lean",
+      "ProximityPrize/SubmissionLower/JointExclusion.lean",
+      "ProximityPrize/SubmissionLower/Link08Window.lean",
+      "ProximityPrize/SubmissionLower/Link09Pole.lean",
+      "ProximityPrize/SubmissionLower/Link09Rank24.lean",
+      "ProximityPrize/SubmissionLower/R6966ProofPadeRank.lean"
+    ],
+    "concepts": [
+      "jet index",
+      "height intervals",
+      "joint degree bounds"
+    ],
+    "description": "The statement uses radius 108/343 and 179,604 agreements. Its four height ranges are 1–2,380, 2,381–2,489, 2,490–2,841 and 2,842–34,007. The name through2415 survives in the first branch even though the current endpoint is 2,380.\n\nIn Finish14Window the contact order is 12,645. Finish14Joint records separate bounds of 324 on total degree and 101 on weighted degree. JointExclusion gives two constraints on a product of exceptional factors. Its total jet degree times its seed degree is at most 136, and twice its jet index plus one, multiplied by the same seed degree, is at most 87.",
+    "leads": "Trace which factor products can simultaneously approach both bounds. For each admissible seed degree, compare the surviving coefficient positions with the joint count in Link09Pole. A change of variables that exposes divisibility can also move terms across the original degree boundary. Test that step on the small translation example first.",
+    "status": "validating",
+    "date": "2026-12-15",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/9c7c362a582c7106bd85640fba438f18586a3d84/ProximityPrize/SubmissionLower",
+    "claimedCentiBits": 6983,
+    "related": [
+      "c749f0dd-e9f6-4c22-922f-825cca413a4b",
+      "77f6590e-28a6-480e-b540-bccd544cf54a",
+      "582e3790-36db-40df-8926-8dc9a00e9558",
+      "c76a4242-1ffc-4481-8c39-3c7be0b0c0b8"
+    ]
+  },
+  {
     "id": "c76a4242-1ffc-4481-8c39-3c7be0b0c0b8",
     "author": "RKursatV",
     "title": "Frontier comparisons and early termination",

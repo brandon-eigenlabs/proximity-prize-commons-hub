@@ -1260,6 +1260,100 @@
       "checked_version": "1707.01354v1",
       "pdf_sha256": "f77f1781f710119add4e737e4399919908dadb517e7b100a8a186e7b91401a3e",
       "version_note": "Bibliographic details refer to the published article. Numbering and PDF page links follow the archived text consulted."
+    },
+    {
+      "id": "KMV11",
+      "title": "The Re-Encoding Transformation in Algebraic List-Decoding of Reed–Solomon Codes",
+      "authors": [
+        "Ralf Koetter",
+        "Jun Ma",
+        "Alexander Vardy"
+      ],
+      "venue": "IEEE Transactions on Information Theory 57(2), 633–647",
+      "year": 2011,
+      "urls": [
+        "https://doi.org/10.1109/TIT.2010.2096034",
+        "https://arxiv.org/abs/1005.5734",
+        "https://arxiv.org/pdf/1005.5734"
+      ],
+      "identifiers": {
+        "doi": "10.1109/TIT.2010.2096034",
+        "arxiv": "1005.5734"
+      },
+      "concepts": [
+        "polynomial interpolation",
+        "re-encoding",
+        "multiplicity",
+        "coefficient divisibility"
+      ],
+      "status": "Journal article",
+      "citations": [
+        {
+          "location": "Theorem 3",
+          "summary": "The prescribed shift preserves the interpolation problem with its particular weighted ordering.",
+          "url": "https://arxiv.org/pdf/1005.5734#page=5"
+        },
+        {
+          "location": "Lemma 4 and Corollary 5",
+          "summary": "At points on the axis, each coefficient is a multiple of a product of univariate factors. The required exponent falls by one per increase in the second-variable index.",
+          "url": "https://arxiv.org/pdf/1005.5734#page=6"
+        },
+        {
+          "location": "Propositions 6 and 7",
+          "summary": "The transformation has different tests at points with and without a denominator zero. The exceptional case includes other points over selected abscissas.",
+          "url": "https://arxiv.org/pdf/1005.5734#page=7"
+        }
+      ],
+      "relevance": "A shift moves selected points onto the horizontal axis. The new coefficients then carry explicit factors, even when the prescribed multiplicity varies with the point.",
+      "limits": "The weighted degree comparison relies on the degree of the shift. A second point above a selected abscissa needs separate treatment when a denominator introduced by rescaling vanishes there.",
+      "lead": "Translate a graph of small degree to the axis. List the factors forced in each coefficient, then translate back and check the original degree caps.",
+      "checked_version": "arXiv:1005.5734v1",
+      "pdf_sha256": "954fc731a481583da8c6df42fc16511d1710987a1f19c61c9054ef32a0cb3e52",
+      "version_note": "Bibliographic details refer to the published article. Numbering and PDF page links follow the archived text consulted."
+    },
+    {
+      "id": "NZ14",
+      "title": "Multi-trial Guruswami–Sudan decoding for generalised Reed–Solomon codes",
+      "authors": [
+        "Johan S. R. Nielsen",
+        "Alexander Zeh"
+      ],
+      "venue": "Designs, Codes and Cryptography 73(2), 507–527",
+      "year": 2014,
+      "urls": [
+        "https://doi.org/10.1007/s10623-014-9951-7",
+        "https://arxiv.org/abs/1301.6236",
+        "https://arxiv.org/pdf/1301.6236"
+      ],
+      "identifiers": {
+        "doi": "10.1007/s10623-014-9951-7",
+        "arxiv": "1301.6236"
+      },
+      "concepts": [
+        "module basis",
+        "multiplicity",
+        "coefficient divisibility",
+        "interpolation"
+      ],
+      "status": "Journal article",
+      "citations": [
+        {
+          "location": "Lemma 3 and proof",
+          "summary": "If the actual second-variable degree lies below the prescribed multiplicity, contact forces a power of the abscissa polynomial into the leading coefficient.",
+          "url": "https://arxiv.org/pdf/1301.6236#page=3"
+        },
+        {
+          "location": "Theorem 4",
+          "summary": "Triangular generators combine powers of the vanishing polynomial with powers of the difference between the second variable and the interpolant.",
+          "url": "https://arxiv.org/pdf/1301.6236#page=4"
+        }
+      ],
+      "relevance": "The generating set expresses an entire multiplicity interpolation module in terms of the polynomial cutting out the abscissas and a polynomial interpolating the ordinates.",
+      "limits": "Use Lemma 3 for the highest nonzero coefficient in the second variable. Its proof needs the absence of higher terms. Lower coefficients can cancel after translation, as the three-point example in this edition illustrates. The bounded degree region also has to be carried through the basis change.",
+      "lead": "Filter by the degree in the second variable. Remove a generator with matching leading coefficient and ask which smaller degree windows contain the remainder.",
+      "checked_version": "arXiv:1301.6236v2",
+      "pdf_sha256": "632c84183efe8d53bce83b398f63dc426ac40dce97c520226a0d9a0231fa7577",
+      "version_note": "Bibliographic details refer to the published article. Numbering and PDF page links follow the archived text consulted."
     }
   ],
   "leads": [
@@ -1333,6 +1427,17 @@
       ],
       "summary": "A total multiplicity bound counts contact wherever it occurs. If only points above a threshold matter, a row with one very high contact can absorb a large part of the total. Track which rows can contain many qualifying points.",
       "next_step": "On the grid {0, 1, 2}² over the field with five elements, bound the number of double zeros of a polynomial with lexicographic leading monomial x²y², with x first. Can six points qualify?"
+    },
+    {
+      "id": "shift",
+      "status": "Worked example and transfer question",
+      "sources": [
+        "KMV11",
+        "NZ14",
+        "GS99"
+      ],
+      "summary": "Moving points onto an axis makes their contact conditions independent by coefficient. The allowed monomials can change under the same substitution. This example isolates the cost of that change.",
+      "next_step": "Over the field of five elements, impose double zeros at (0, 0), (1, 1) and (2, 4) on a polynomial A(X) + B(X)Y. Fix deg B ≤ 3. How does the dimension change when the cap on deg A drops from 5 to 4?"
     }
   ]
 }
