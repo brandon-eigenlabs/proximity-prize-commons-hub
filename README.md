@@ -2,9 +2,9 @@
 
 A reading guide to the **KoalaBear lower track**. Follow a proof from the protocol statement to a specific Lean line, compare the published radii or find a research question with a concrete first test.
 
-**v0.10.0** · Competition results as of 2026-12-15 17:24 UTC · 38 papers · 4 primary references · 21 concepts · 29 proof notes · 127 accepted records
+**v0.11.0** · Competition results as of 2026-12-15 19:10 UTC · 40 papers · 4 primary references · 22 concepts · 30 proof notes · 128 accepted records
 
-The highest accepted result in this snapshot is **69.83 bits** at `108/343`, with **179,604 agreements**. [Open the source](https://github.com/proximity-prize/proximity-prize/tree/9c7c362a582c7106bd85640fba438f18586a3d84/ProximityPrize/SubmissionLower) · [Check the live leaderboard](https://better.codes/)
+The highest accepted result in this snapshot is **69.85 bits** at `314/997`, with **179,584 agreements**. [Open the source](https://github.com/proximity-prize/proximity-prize/tree/e6d6998a095b6453363715af2fca2a767473a893/ProximityPrize/SubmissionLower) · [Check the live leaderboard](https://better.codes/)
 
 [Proof contract](overview/00-contract-and-thresholds.md) · [Publication timeline](overview/01-frontier-chronicle.md) · [Credits and dependencies](overview/02-attribution.md) · [Collection and rights](COMMONS.md)
 
@@ -19,15 +19,20 @@ The highest accepted result in this snapshot is **69.83 bits** at `108/343`, wit
 | Explore a better bound | [Centibit thresholds](targets.md) → [joint degrees](leads/degree-support.md) → [why direct shortening is expensive](leads/shortening.md) |
 | Inspect the evidence | [Accepted results](results.md) · [arithmetic and sources](methods.md) · [all concepts](concepts/README.md) · [research questions](leads/README.md) |
 
-## Accepted proofs and two higher claims
+## What changed between 69.83 and 69.86?
 
 | Result | Radius | Required agreements | What to read |
 | --- | --- | ---: | --- |
 | 69.82 accepted | 295/937 | 179,613 | [RKursatV’s ordered tests](submissions/c76a4242.md) and [Mahmoud514’s quadratic checks](submissions/582e3790.md) |
 | 69.83 accepted | 108/343 | 179,604 | [gunjoh001’s two degree tests](submissions/6cba90ab.md) |
-| 69.84 validating | 319/1013 | 179,594 | [A saving in four Taylor counts](submissions/01382a78.md) |
+| 69.84 rejected | 319/1013 | 179,594 | [A saving in four Taylor counts](submissions/01382a78.md) |
 | 69.85 failed | 314/997 | 179,584 | [The first attempt](submissions/ea8ee432.md) |
-| 69.85 validating | 314/997 | 179,584 | [A second attempt with the same proof](submissions/5b6723c7.md) |
+| 69.85 accepted | 314/997 | 179,584 | [A second attempt with the same proof](submissions/5b6723c7.md) |
+| 69.86 validating | 246/781 | 179,574 | [Why the misses count](submissions/a8a6ea55.md) |
+
+**What is the gain from dividing by a graph?** In [six double points](leads/residual-rank.md), one division proves an exact dimension of nine. The example checks every one of 3,780 configurations over the field with seven elements. The [residual conditions guide](concepts/residuals.md) explains which requirements survive division.
+
+The 69.84 entry missed the required improvement after the leader changed. The two 69.85 runs have identical lower proof trees. [The second run](submissions/5b6723c7.md) was accepted and promoted. The 69.86 row records the status at capture.
 
 **When can four products span only two dimensions?** [Two planes in a finite field](leads/product-rank.md) compares every ordered pair over the binary field in extensions of degrees four and five. The [product space guide](concepts/product-spaces.md) explains what the calculation can and cannot tell us about the rank of interpolation constraints.
 
@@ -53,6 +58,6 @@ The exact fraction matters. Moving anywhere inside the 179,643-agreement cell st
 
 [Bibliography with locators](data/bibliography.json) · [Accepted snapshot](data/frontier.json) · [Lineage](data/submissions.json) · [Lead tests](data/leads.json) · [Typed graph](data/semantic-graph.jsonld) · [Inventory](inventory.json)
 
-[Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-010) · [Research Commons repository](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub) · [Report a correction](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new)
+[Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-011) · [Research Commons repository](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub) · [Report a correction](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new)
 
 This independent reading guide uses AI-assisted curation. It carries no endorsement from the competition or the authors of the linked works. Cite the original proofs and papers for their results.

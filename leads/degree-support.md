@@ -26,6 +26,7 @@ submissions:
 - 7c653bba-3e00-45cc-b35b-879422265b70
 - 951b57b7-c811-414f-bb32-66ed65af8790
 - a4fbcd5d-a03b-40e2-957b-6a87e166c17b
+- a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a
 - ba241ea9-2b2a-4050-bdc1-7dc048d2e49e
 - c106f49f-c3d1-4c4d-ac21-3598ec4a674c
 - c749f0dd-e9f6-4c22-922f-825cca413a4b
@@ -87,6 +88,7 @@ Prove coverage for each group and bound the sum of the actual case costs after r
 - [Repairing multiplicity tables at a new agreement threshold](../submissions/d3c18418.md) · Mahmoud514 · 69.77 bits · accepted
 - [Reusing a four-jet descent across a new window boundary](../submissions/18a870ff.md) · SinatrasC · 69.78 bits · accepted
 - [Quadratic maxima and scheduling large imports](../submissions/582e3790.md) · Mahmoud514 · 69.82 bits · accepted
+- [What changed between two 69.85 attempts?](../submissions/5b6723c7.md) · gunjoh001 · 69.85 bits · accepted
 - [Two restrictions on exceptional factors](../submissions/6cba90ab.md) · gunjoh001 · 69.83 bits · accepted
 - [One four-jet source and a mixed-volume estimate](../submissions/c749f0dd.md) · tianhanz · 69.80 bits · accepted
 - [Four-jet descent at agreement 179,633](../submissions/225ab0c1.md) · SinatrasC · failed · 69.80 claimed
@@ -97,8 +99,8 @@ Prove coverage for each group and bound the sum of the actual case costs after r
 - [Extending the low window with a pole-polynomial power](../submissions/ba241ea9.md) · gopikannappan · failed · 69.82 claimed
 - [Separating proof reorganization from a mathematical gain](../submissions/c106f49f.md) · Mahmoud514 · cancelled · 69.82 claimed
 - [Reducing repeated checking in a large multiplicity proof](../submissions/d48e9844.md) · RKursatV · cancelled · 69.82 claimed
-- [Which Taylor coefficients can be read directly?](../submissions/01382a78.md) · patternrecognition9-del · validating · 69.84 claimed
-- [What changed between two 69.85 attempts?](../submissions/5b6723c7.md) · gunjoh001 · validating · 69.85 claimed
+- [Which Taylor coefficients can be read directly?](../submissions/01382a78.md) · patternrecognition9-del · rejected · 69.84 claimed
+- [Why misses keep their full multiplicity](../submissions/a8a6ea55.md) · gunjoh001 · validating · 69.86 claimed
 - [Moving the first height boundary to 2,418](../submissions/ea8ee432.md) · gunjoh001 · failed · 69.85 claimed
 
 ## Concepts

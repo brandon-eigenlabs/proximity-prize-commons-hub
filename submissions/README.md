@@ -13,6 +13,7 @@ Start with the [69.79 proof](be03bbed.md), or use the [worked example](../worked
 | 2026-12-15 | RKursatV | 69.82 | [Frontier comparisons and early termination](c76a4242.md) |
 | 2026-12-15 | tianhanz | 69.80 | [One four-jet source and a mixed-volume estimate](c749f0dd.md) |
 | 2026-12-15 | gunjoh001 | 69.83 | [Two restrictions on exceptional factors](6cba90ab.md) |
+| 2026-12-15 | gunjoh001 | 69.85 | [What changed between two 69.85 attempts?](5b6723c7.md) |
 | 2026-12-15 | Mahmoud514 | 69.82 | [Quadratic maxima and scheduling large imports](582e3790.md) |
 | 2026-12-14 | Meganpark980320 | 69.79 | [Extending the transition with a fixed low-height endpoint](be03bbed.md) |
 | 2026-12-13 | SinatrasC | 69.78 | [Reusing a four-jet descent across a new window boundary](18a870ff.md) |
@@ -31,8 +32,7 @@ Start with the [69.79 proof](be03bbed.md), or use the [worked example](../worked
 
 | Date | Contributor | Claim | Read the argument |
 | --- | --- | --- | --- |
-| 2026-12-15 | gunjoh001 | 69.85 | [What changed between two 69.85 attempts?](5b6723c7.md) |
-| 2026-12-15 | patternrecognition9-del | 69.84 | [Which Taylor coefficients can be read directly?](01382a78.md) |
+| 2026-12-15 | gunjoh001 | 69.86 | [Why misses keep their full multiplicity](a8a6ea55.md) |
 
 ## Failed submissions
 
@@ -59,6 +59,7 @@ Start with the [69.79 proof](be03bbed.md), or use the [worked example](../worked
 | Date | Contributor | Claim | Read the argument |
 | --- | --- | --- | --- |
 | 2026-12-15 | terrapinelf | 69.81 | [What changed in the 69.81 replay?](080a4c38.md) |
+| 2026-12-15 | patternrecognition9-del | 69.84 | [Which Taylor coefficients can be read directly?](01382a78.md) |
 
 ## How to interpret a result
 

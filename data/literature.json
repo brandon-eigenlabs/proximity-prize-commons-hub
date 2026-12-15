@@ -1894,6 +1894,110 @@
       "checked_version": "arXiv:1501.00602v2, 14 January 2017",
       "pdf_sha256": "2db1298da4f9c42e365d2cbb94746ddac8d8970a9d7e5a5fc20e24d38d5982cc",
       "version_note": "The publication year refers to the journal issue. Page links and statement numbers refer to the cited arXiv version."
+    },
+    {
+      "id": "CHT11",
+      "title": "Combinatorial bounds on Hilbert functions of fat points in projective space",
+      "authors": [
+        "Susan Cooper",
+        "Brian Harbourne",
+        "Zach Teitler"
+      ],
+      "venue": "Journal of Pure and Applied Algebra 215 (9), 2165–2179",
+      "year": 2011,
+      "urls": [
+        "https://doi.org/10.1016/j.jpaa.2010.12.006",
+        "https://arxiv.org/abs/0912.1915v3",
+        "https://arxiv.org/pdf/0912.1915v3"
+      ],
+      "identifiers": {
+        "doi": "10.1016/j.jpaa.2010.12.006",
+        "arxiv": "0912.1915"
+      },
+      "concepts": [
+        "fat points",
+        "residuals",
+        "Hilbert functions",
+        "vanishing order"
+      ],
+      "status": "Journal article",
+      "citations": [
+        {
+          "location": "Theorem 1.1",
+          "summary": "A full reduction by lines in the projective plane bounds the Hilbert function from both sides. Under extra conditions the reduction vector determines it.",
+          "url": "https://arxiv.org/pdf/0912.1915v3#page=2"
+        },
+        {
+          "location": "Theorem 1.1.3",
+          "summary": "For a chain of short exact sequences, add the contributions of the restrictions and the last residual space to upper-bound the initial space of sections.",
+          "url": "https://arxiv.org/pdf/0912.1915v3#page=3"
+        },
+        {
+          "location": "Remark 1.2.6",
+          "summary": "Each entry of the plane reduction vector sums the current multiplicities on the selected line.",
+          "url": "https://arxiv.org/pdf/0912.1915v3#page=6"
+        },
+        {
+          "location": "Theorem 2.2.2",
+          "summary": "The specified separation condition on the entries of a full reduction vector suffices for equality of the two bounds.",
+          "url": "https://arxiv.org/pdf/0912.1915v3#page=8"
+        }
+      ],
+      "relevance": "Restricting forms to successive lines separates the contributions of points on each line from conditions still required elsewhere. It gives a model for keeping two groups of multiplicities through successive divisions.",
+      "limits": "The line reduction results use homogeneous forms and projective points. A weighted monomial region and a nonlinear graph require separate restriction and quotient estimates. Distinguish the dimension of the ideal from the Hilbert function of the points.",
+      "lead": "Choose six double points. Compare two line sequences and the two resulting bounds with a direct rank calculation.",
+      "checked_version": "arXiv:0912.1915v3, 11 December 2010",
+      "pdf_sha256": "09ec162c880e3a091db96cca40a439823190723417be8d75f1d39ebaa99fc59f",
+      "version_note": "The publication year refers to the journal issue. Page links and statement numbers refer to the cited arXiv version."
+    },
+    {
+      "id": "LO08",
+      "title": "List decoding of Reed–Solomon codes from a Gröbner basis perspective",
+      "authors": [
+        "Kwankyu Lee",
+        "Michael E. O’Sullivan"
+      ],
+      "venue": "Journal of Symbolic Computation 43 (9), 645–658",
+      "year": 2008,
+      "urls": [
+        "https://doi.org/10.1016/j.jsc.2008.01.002",
+        "https://arxiv.org/abs/math/0601022v3",
+        "https://arxiv.org/pdf/math/0601022v3"
+      ],
+      "identifiers": {
+        "doi": "10.1016/j.jsc.2008.01.002",
+        "arxiv": "math/0601022"
+      },
+      "concepts": [
+        "Reed–Solomon",
+        "interpolation ideals",
+        "Gröbner bases",
+        "vanishing order"
+      ],
+      "status": "Journal article",
+      "citations": [
+        {
+          "location": "Proposition 1",
+          "summary": "A weighted-degree inequality and sufficient agreement force a candidate message polynomial to give a root.",
+          "url": "https://arxiv.org/pdf/math/0601022v3#page=3"
+        },
+        {
+          "location": "Proposition 3",
+          "summary": "Two generators, the graph of the received interpolant and the product over all abscissas, generate an ideal whose power gives the uniform interpolation conditions.",
+          "url": "https://arxiv.org/pdf/math/0601022v3#page=4"
+        },
+        {
+          "location": "Corollary 4",
+          "summary": "With an ordinate-degree cap at least the multiplicity, a finite list generates the truncated space as a module over univariate polynomials.",
+          "url": "https://arxiv.org/pdf/math/0601022v3#page=5"
+        }
+      ],
+      "relevance": "Generators for a common-multiplicity interpolation ideal let a reader compare degree-bounded coefficient spaces with the constraints obtained by translating at each received point.",
+      "limits": "The displayed generators use one common multiplicity and distinct abscissas. Dividing by a graph that misses points leaves different orders on the two subsets, so these generators cannot simply be reused with a smaller common order.",
+      "lead": "For six distinct abscissas build the generator matrix and the matrix of translated coefficients. Use the same total-degree and ordinate-degree bounds in both computations.",
+      "checked_version": "arXiv:math/0601022v3, 11 December 2007",
+      "pdf_sha256": "23b20cfe5ccb2b4a42bab8e705968133363eefbd285cf93292c3603a32ad4554",
+      "version_note": "The publication year refers to the journal issue. Page links and statement numbers refer to the cited arXiv version."
     }
   ],
   "leads": [
@@ -2041,6 +2145,17 @@
       "status": "Two complete finite enumerations and an open transfer question",
       "summary": "Two binary planes have four basis products. Their span can have dimension two, three or four. Which maps in an interpolation argument retain a field multiplication structure, and which estimates improve if that structure is known?",
       "next_step": "Enumerate the 25,250 ordered pairs in the two examples. Then write the actual linear map in the proposed application and check which direction of the inequality would save a coefficient."
+    },
+    {
+      "id": "residual-rank",
+      "sources": [
+        "CHT11",
+        "LO08",
+        "KMV11"
+      ],
+      "status": "Exact on 3,780 quadratic examples, further graphs open",
+      "summary": "When a restriction to a graph has a kernel, dividing by the graph preserves every local condition at a miss. How many times should the restriction be applied?",
+      "next_step": "Compute the dimension of the six-point space by elimination. Compare one restriction with zero and two, then change just the orders at the misses."
     }
   ]
 }

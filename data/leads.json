@@ -5,6 +5,31 @@
   "as_of": "2026-12-15",
   "leads": [
     {
+      "id": "residual-rank",
+      "title": "What does one division by a graph save?",
+      "state": "active-lead",
+      "hypothesis": "The best number of graph restrictions for a slice may lie strictly between zero and the maximum admissible number.",
+      "test_protocol": "Compute the dimension of the six-point space by elimination. Compare one restriction with zero and two, then change just the orders at the misses.",
+      "proof_or_resource_obligation": "Prove that the restriction kernel is divisible by the primitive graph and that the quotient retains the required orders at every miss. Check the new supports, all slices and both interval endpoints.",
+      "stop_criteria": "Discard a proposed schedule if even its exact slice dimensions exceed the budget, or if denominators or vanished leading terms invalidate the claimed support bounds.",
+      "cites": [
+        "CHT11",
+        "KMV11",
+        "LO08"
+      ],
+      "submissions": [
+        "3e5312a2-8066-449b-8f84-e982aba4a916",
+        "78870eea-f2c7-46bf-990f-c2d7c9d44bfc",
+        "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
+        "c749f0dd-e9f6-4c22-922f-825cca413a4b"
+      ],
+      "concepts": [
+        "multiplicity",
+        "rank",
+        "residuals"
+      ]
+    },
+    {
       "id": "product-rank",
       "title": "How many independent products can two planes give?",
       "state": "active-lead",
@@ -19,6 +44,7 @@
       ],
       "submissions": [
         "3e5312a2-8066-449b-8f84-e982aba4a916",
+        "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
         "c749f0dd-e9f6-4c22-922f-825cca413a4b"
       ],
       "concepts": [
@@ -81,6 +107,7 @@
         "7c653bba-3e00-45cc-b35b-879422265b70",
         "951b57b7-c811-414f-bb32-66ed65af8790",
         "a4fbcd5d-a03b-40e2-957b-6a87e166c17b",
+        "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
         "ba241ea9-2b2a-4050-bdc1-7dc048d2e49e",
         "c106f49f-c3d1-4c4d-ac21-3598ec4a674c",
         "c749f0dd-e9f6-4c22-922f-825cca413a4b",
@@ -116,6 +143,7 @@
         "77f6590e-28a6-480e-b540-bccd544cf54a",
         "78870eea-f2c7-46bf-990f-c2d7c9d44bfc",
         "7c653bba-3e00-45cc-b35b-879422265b70",
+        "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
         "c749f0dd-e9f6-4c22-922f-825cca413a4b",
         "d48e9844-0958-4985-b7df-d5e0adb8992b",
         "ea8ee432-4524-45f7-b282-d931cf514264",
@@ -176,6 +204,7 @@
       ],
       "submissions": [
         "3e5312a2-8066-449b-8f84-e982aba4a916",
+        "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
         "c749f0dd-e9f6-4c22-922f-825cca413a4b"
       ],
       "concepts": [
@@ -229,6 +258,7 @@
         "6cba90ab-6219-4de3-80af-2e03c43cd7a6",
         "77f6590e-28a6-480e-b540-bccd544cf54a",
         "7c653bba-3e00-45cc-b35b-879422265b70",
+        "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
         "ba241ea9-2b2a-4050-bdc1-7dc048d2e49e",
         "c749f0dd-e9f6-4c22-922f-825cca413a4b",
         "d3c18418-814b-493e-ad03-baf29dad2120",

@@ -15,6 +15,7 @@ For $n=262144$, compute $A=n-\lfloor nP/Q\rfloor$. There are two distinct numeri
 | [69.80](../submissions/c749f0dd.md) | 305/969 | 179,633 | −10 |
 | [69.82](../submissions/c76a4242.md) | 295/937 | 179,613 | −20 |
 | [69.83](../submissions/6cba90ab.md) | 108/343 | 179,604 | −9 |
+| [69.85](../submissions/5b6723c7.md) | 314/997 | 179,584 | −20 |
 
 The [threshold table](../targets.md) tells you when the second test can pass for a given agreement count. [The worked example](../worked.md) shows how much more the first test requires. Changing a score file alone cannot produce the Lean witness.
 

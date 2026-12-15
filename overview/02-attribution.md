@@ -10,7 +10,9 @@ Start with the [69.83 revision](../submissions/6cba90ab.md). The solver identifi
 | What did Yukon confirm? | [Lineage](../data/submissions.json) | `verified_parents` contains only confirmed dependencies. It is empty in this snapshot. |
 | What should I compare? | [Proof reviews](../data/proof-notes.json) | `related` and `editorial_related` identify comparisons selected for their mathematical relevance. |
 
-Across 140 distinct records, 42 included declarations, 94 had none on file and 4 returned no public attribution record. The 160 proposals were all pending. An unavailable record carries no information about whether a solver used prior work.
+Across 141 distinct records, 43 included declarations, 94 had none on file and 4 returned no public attribution record. The 165 proposals were all pending. An unavailable record carries no information about whether a solver used prior work.
+
+The [69.85 submission](../submissions/5b6723c7.md) listed five prior sources. They include the 69.83 result and both 69.82 results. All five proposals were pending at capture. The comparison of the two 69.85 proof trees is a separate check of the source files.
 
 ## Revisions and status
 

@@ -8,6 +8,8 @@ cites: []
 submissions: []
 relations:
 - rel: motivates
+  target: leads/residual-rank.md
+- rel: motivates
   target: leads/shift.md
 ---
 
@@ -47,11 +49,12 @@ Translate a graph of small degree to the axis. List the factors forced in each c
 
 ## Connected concepts
 
-[Polynomial translation in interpolation](../concepts/shift.md)
+[Polynomial translation in interpolation](../concepts/shift.md) · [What survives division by a graph?](../concepts/residuals.md)
 
 ## Research questions
 
 - [What does a change of coordinates cost?](../leads/shift.md)
+- [What does one division by a graph save?](../leads/residual-rank.md)
 
 ## Text consulted
 

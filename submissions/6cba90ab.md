@@ -19,6 +19,7 @@ submissions:
 - 582e3790-36db-40df-8926-8dc9a00e9558
 - 5b6723c7-88c1-4778-9a21-06d1214ccc01
 - 77f6590e-28a6-480e-b540-bccd544cf54a
+- a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a
 - c749f0dd-e9f6-4c22-922f-825cca413a4b
 - c76a4242-1ffc-4481-8c39-3c7be0b0c0b8
 - ea8ee432-4524-45f7-b282-d931cf514264
@@ -82,11 +83,12 @@ Trace which factor products can simultaneously approach both bounds. For each ad
 ## Related proofs and attempts
 
 - [Quadratic maxima and scheduling large imports](582e3790.md) · Mahmoud514 · 69.82 bits · accepted
+- [What changed between two 69.85 attempts?](5b6723c7.md) · gunjoh001 · 69.85 bits · accepted
 - [One four-jet source and a mixed-volume estimate](c749f0dd.md) · tianhanz · 69.80 bits · accepted
 - [Frontier comparisons and early termination](c76a4242.md) · RKursatV · 69.82 bits · accepted
 - [Common-divisor tests on the two seed coordinates](77f6590e.md) · RKursatV · failed · 69.81 claimed
-- [Which Taylor coefficients can be read directly?](01382a78.md) · patternrecognition9-del · validating · 69.84 claimed
-- [What changed between two 69.85 attempts?](5b6723c7.md) · gunjoh001 · validating · 69.85 claimed
+- [Which Taylor coefficients can be read directly?](01382a78.md) · patternrecognition9-del · rejected · 69.84 claimed
+- [Why misses keep their full multiplicity](a8a6ea55.md) · gunjoh001 · validating · 69.86 claimed
 - [Moving the first height boundary to 2,418](ea8ee432.md) · gunjoh001 · failed · 69.85 claimed
 
 ## Literature for comparison

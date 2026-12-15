@@ -363,6 +363,38 @@
     ]
   },
   {
+    "id": "5b6723c7-88c1-4778-9a21-06d1214ccc01",
+    "author": "gunjoh001",
+    "title": "What changed between two 69.85 attempts?",
+    "revision": "e6d6998a095b6453363715af2fca2a767473a893",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/PanelCore85.lean",
+      "ProximityPrize/SubmissionLower/PanelFees85.lean",
+      "ProximityPrize/SubmissionLower/Panel85.lean",
+      "ProximityPrize/SubmissionLower/Finish14Window.lean",
+      "ProximityPrize/SubmissionLower/JointExclusion.lean",
+      "ProximityPrize/SubmissionLower/score.txt",
+      "ProximityPrize/SubmissionLower/radius.txt"
+    ],
+    "concepts": [
+      "four jets",
+      "quotient shapes",
+      "verification",
+      "chart selection"
+    ],
+    "description": "The second run was accepted at 18:22:44 UTC on 15 December 2026. Its official score is 69.85 bits. It lowered the agreement requirement by twenty positions compared with 69.83.\n\nThe lower proof tree stayed the same. I compared every relative path and Git blob ID under ProximityPrize/SubmissionLower in the public revisions for [the earlier attempt](ea8ee432.md) and this one. They agree on all 584 Lean files and both text files. This establishes which source was accepted. The public tree comparison alone cannot identify the cause of the earlier failed run.\n\nPanelCore85.lean offers a useful way to read the four-jet argument. The alternative in more85 is between an auxiliary chart and a condition called Free85. The latter says that each irreducible factor of the retained polynomial fails to divide at least one member of the prescribed layer. The witness can depend on the factor. In raw85 an avoidance argument then supplies one polynomial coprime to the product. PanelFees85.lean makes the choices explicit, including order 379 at the end.\n\n[Two overlapping boxes](../leads/two-boxes.md) gives a small arithmetic check relevant to the proposed subtraction of excluded quotient shapes. Its grid calculation has a separate set of hypotheses.",
+    "leads": "Trace one path through more85 and list the exclusions valid at its last layer. Before subtracting dimensions, check for overlap and prove the exclusions in one common polynomial space.",
+    "status": "accepted",
+    "date": "2026-12-15",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/e6d6998a095b6453363715af2fca2a767473a893/ProximityPrize/SubmissionLower",
+    "scoreCentiBits": 6985,
+    "related": [
+      "ea8ee432-4524-45f7-b282-d931cf514264",
+      "6cba90ab-6219-4de3-80af-2e03c43cd7a6"
+    ]
+  },
+  {
     "id": "6cba90ab-6219-4de3-80af-2e03c43cd7a6",
     "author": "gunjoh001",
     "title": "Two restrictions on exceptional factors",
@@ -818,9 +850,9 @@
       "interpolation",
       "finite sums"
     ],
-    "description": "At 319/1013 the required agreement is 179,594, ten below the [accepted 69.83 proof](6cba90ab.md). The first positive interval ends at 2,399. The middle intervals are 2,400 through 2,500 and 2,501 through 2,863. MidLink6984.lean records the join.\n\nThe order-two interpolation argument separates low Taylor indices from the rest. Write q for the sum of the three exponents and j for the first derivative exponent plus twice the second derivative exponent. For each triple with q at most B and j at most J, the untrimmed pole cost is (B + J − q)(B − q). Reading the first j Taylor indices directly saves j(B − q). These sums over exponent triples reproduce all four numerical lemmas in PoleMoment84.lean.\n\n| B | J | Untrimmed | Trimmed | Saving |\n| ---: | ---: | ---: | ---: | ---: |\n| 56 | 15 | 4,168,164 | 3,356,598 | 811,566 |\n| 60 | 17 | 6,367,440 | 5,071,956 | 1,295,484 |\n| 67 | 19 | 10,804,200 | 8,596,896 | 2,207,304 |\n| 72 | 21 | 16,022,930 | 12,675,135 | 3,347,795 |\n\nThe arithmetic checks the size of the saving once the Taylor restriction is justified. The kernel argument and the transfer to the interpolation space are separate proof obligations.",
+    "description": "The recorded rejection reason was the required improvement over the leader. The listing reports a [workflow cancellation request](https://github.com/proximity-prize/proximity-prize/actions/runs/49571959752). That decision leaves the mathematical validity of this candidate unresolved.\n\nAt 319/1013 the required agreement is 179,594, ten below the [accepted 69.83 proof](6cba90ab.md). The first positive interval ends at 2,399. The middle intervals are 2,400 through 2,500 and 2,501 through 2,863. MidLink6984.lean records the join.\n\nThe order-two interpolation argument separates low Taylor indices from the rest. Write q for the sum of the three exponents and j for the first derivative exponent plus twice the second derivative exponent. For each triple with q at most B and j at most J, the untrimmed pole cost is (B + J − q)(B − q). Reading the first j Taylor indices directly saves j(B − q). These sums over exponent triples reproduce all four numerical lemmas in PoleMoment84.lean.\n\n| B | J | Untrimmed | Trimmed | Saving |\n| ---: | ---: | ---: | ---: | ---: |\n| 56 | 15 | 4,168,164 | 3,356,598 | 811,566 |\n| 60 | 17 | 6,367,440 | 5,071,956 | 1,295,484 |\n| 67 | 19 | 10,804,200 | 8,596,896 | 2,207,304 |\n| 72 | 21 | 16,022,930 | 12,675,135 | 3,347,795 |\n\nThe arithmetic checks the size of the saving once the Taylor restriction is justified. The kernel argument and the transfer to the interpolation space are separate proof obligations.",
     "leads": "Check the boundary at Taylor indices j − 1 and j for one monomial with j positive. Verify that all shifted terms in the first computation stay within the allowed degree.",
-    "status": "validating",
+    "status": "rejected",
     "date": "2026-12-15",
     "url": "https://github.com/proximity-prize/proximity-prize/tree/a526abccfd78c11768950df12ab84d2c5f55717d/ProximityPrize/SubmissionLower",
     "claimedCentiBits": 6984,
@@ -858,34 +890,33 @@
     ]
   },
   {
-    "id": "5b6723c7-88c1-4778-9a21-06d1214ccc01",
+    "id": "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
     "author": "gunjoh001",
-    "title": "What changed between two 69.85 attempts?",
-    "revision": "e6d6998a095b6453363715af2fca2a767473a893",
+    "title": "Why misses keep their full multiplicity",
+    "revision": "d64add324f2aba9d24fc0a247d17fa39dd2a4211",
     "files": [
       "ProximityPrize/SubmissionLower/Solution.lean",
-      "ProximityPrize/SubmissionLower/PanelCore85.lean",
-      "ProximityPrize/SubmissionLower/PanelFees85.lean",
-      "ProximityPrize/SubmissionLower/Panel85.lean",
-      "ProximityPrize/SubmissionLower/Finish14Window.lean",
-      "ProximityPrize/SubmissionLower/JointExclusion.lean",
+      "ProximityPrize/SubmissionLower/Mix86Graph.lean",
+      "ProximityPrize/SubmissionLower/Mix86Rank.lean",
+      "ProximityPrize/SubmissionLower/Mix86Fast.lean",
+      "ProximityPrize/SubmissionLower/Mix86Cost.lean",
+      "ProximityPrize/SubmissionLower/Mix86Atlas.lean",
       "ProximityPrize/SubmissionLower/score.txt",
       "ProximityPrize/SubmissionLower/radius.txt"
     ],
     "concepts": [
-      "four jets",
-      "quotient shapes",
-      "verification",
-      "chart selection"
+      "graph restriction",
+      "residual ideals",
+      "coefficient filtration"
     ],
-    "description": "The lower proof tree stayed the same. I compared every relative path and Git blob ID under ProximityPrize/SubmissionLower in the public revisions for [the earlier attempt](ea8ee432.md) and this one. They agree on all 584 Lean files and both text files. A new run of this source gives evidence about verification. Counting both as separate mathematical advances would overstate the progress.\n\nPanelCore85.lean offers a useful way to read the four-jet argument. The alternative in more85 is between an auxiliary chart and a condition called Free85. The latter says that each irreducible factor of the retained polynomial fails to divide at least one member of the prescribed layer. The witness can depend on the factor. In raw85 an avoidance argument then supplies one polynomial coprime to the product. PanelFees85.lean makes the choices explicit, including order 379 at the end.\n\n[Two overlapping boxes](../leads/two-boxes.md) gives a small arithmetic check relevant to the proposed subtraction of excluded quotient shapes. Its grid calculation has a separate set of hypotheses.",
-    "leads": "Trace one path through more85 and list the exclusions valid at its last layer. Before subtracting dimensions, check for overlap and prove the exclusions in one common polynomial space.",
+    "description": "The fraction 246/781 requires 179,574 agreements. That is ten fewer than the accepted [69.85 entry](5b6723c7.md). For the interval from 2,416 to 2,539, Mix86Atlas.lean sets a common shape and a cost limit of 1,026,753,426.\n\n[graph_bound](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/Mix86Graph.lean#L117-L126) charges the image of a restriction separately from the remaining polynomial space. Only the kernel is divided by the graph. Each division uses one unit of ordinate degree and a graph-dependent amount of total degree. The local condition at every miss survives unchanged. The [coefficient estimate](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/Mix86Rank.lean#L113-L117) still includes that second group of points.\n\n[cut86](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/Mix86Cost.lean#L23-L32) reads ten bits for the proposed number of divisions and clips the choice to the local multiplicity, row count and total-degree limit. A poor proposal can yield a weaker bound. There is no need to prove optimality for a proposal that already fits the budget.\n\n[Six double points over the field with seven elements](../leads/residual-rank.md) give a small instance where the best of three bounds uses exactly one division.",
+    "leads": "Try three admissible division counts on a single slice. Compare each with the exact kernel dimension. Repeat after weakening the multiplicities only at the misses.",
     "status": "validating",
     "date": "2026-12-15",
-    "url": "https://github.com/proximity-prize/proximity-prize/tree/e6d6998a095b6453363715af2fca2a767473a893/ProximityPrize/SubmissionLower",
-    "claimedCentiBits": 6985,
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower",
+    "claimedCentiBits": 6986,
     "related": [
-      "ea8ee432-4524-45f7-b282-d931cf514264",
+      "5b6723c7-88c1-4778-9a21-06d1214ccc01",
       "6cba90ab-6219-4de3-80af-2e03c43cd7a6"
     ]
   },

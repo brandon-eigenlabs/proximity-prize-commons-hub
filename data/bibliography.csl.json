@@ -1184,5 +1184,69 @@
     "archive": "arXiv",
     "archive_location": "1501.00602",
     "type": "article-journal"
+  },
+  {
+    "id": "CHT11",
+    "title": "Combinatorial bounds on Hilbert functions of fat points in projective space",
+    "author": [
+      {
+        "given": "Susan",
+        "family": "Cooper"
+      },
+      {
+        "given": "Brian",
+        "family": "Harbourne"
+      },
+      {
+        "given": "Zach",
+        "family": "Teitler"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1016/j.jpaa.2010.12.006",
+    "container-title": "Journal of Pure and Applied Algebra",
+    "volume": "215",
+    "issue": "9",
+    "page": "2165-2179",
+    "DOI": "10.1016/j.jpaa.2010.12.006",
+    "archive": "arXiv",
+    "archive_location": "0912.1915",
+    "type": "article-journal"
+  },
+  {
+    "id": "LO08",
+    "title": "List decoding of Reed–Solomon codes from a Gröbner basis perspective",
+    "author": [
+      {
+        "given": "Kwankyu",
+        "family": "Lee"
+      },
+      {
+        "given": "Michael E.",
+        "family": "O’Sullivan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1016/j.jsc.2008.01.002",
+    "container-title": "Journal of Symbolic Computation",
+    "volume": "43",
+    "issue": "9",
+    "page": "645-658",
+    "DOI": "10.1016/j.jsc.2008.01.002",
+    "archive": "arXiv",
+    "archive_location": "math/0601022",
+    "type": "article-journal"
   }
 ]

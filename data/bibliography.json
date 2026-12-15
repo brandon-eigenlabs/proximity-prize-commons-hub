@@ -1021,6 +1021,7 @@
       ],
       "transfer_status": "foundational",
       "concepts": [
+        "residuals",
         "shift"
       ],
       "limitations": "The weighted degree comparison relies on the degree of the shift. A second point above a selected abscissa needs separate treatment when a denominator introduced by rescaling vanishes there."
@@ -1445,6 +1446,81 @@
         "product-spaces"
       ],
       "limitations": "Theorem 3 needs a finite base field, prime extension degree p, factor dimensions at least two and product dimension at most p minus two. These hypotheses exclude the degree-four example and many function field settings."
+    },
+    {
+      "id": "CHT11",
+      "authors": [
+        "Susan Cooper",
+        "Brian Harbourne",
+        "Zach Teitler"
+      ],
+      "title": "Combinatorial bounds on Hilbert functions of fat points in projective space",
+      "year": 2011,
+      "venue": "Journal of Pure and Applied Algebra 215 (9), 2165–2179",
+      "relevance": "Restricting forms to successive lines separates the contributions of points on each line from conditions still required elsewhere. It gives a model for keeping two groups of multiplicities through successive divisions.",
+      "identifiers": {
+        "doi": "10.1016/j.jpaa.2010.12.006",
+        "arxiv": "0912.1915",
+        "url": "https://doi.org/10.1016/j.jpaa.2010.12.006"
+      },
+      "locators": [
+        {
+          "location": "Theorem 1.1",
+          "claim": "A full reduction by lines in the projective plane bounds the Hilbert function from both sides. Under extra conditions the reduction vector determines it."
+        },
+        {
+          "location": "Theorem 1.1.3",
+          "claim": "For a chain of short exact sequences, add the contributions of the restrictions and the last residual space to upper-bound the initial space of sections."
+        },
+        {
+          "location": "Remark 1.2.6",
+          "claim": "Each entry of the plane reduction vector sums the current multiplicities on the selected line."
+        },
+        {
+          "location": "Theorem 2.2.2",
+          "claim": "The specified separation condition on the entries of a full reduction vector suffices for equality of the two bounds."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "residuals"
+      ],
+      "limitations": "The line reduction results use homogeneous forms and projective points. A weighted monomial region and a nonlinear graph require separate restriction and quotient estimates. Distinguish the dimension of the ideal from the Hilbert function of the points."
+    },
+    {
+      "id": "LO08",
+      "authors": [
+        "Kwankyu Lee",
+        "Michael E. O’Sullivan"
+      ],
+      "title": "List decoding of Reed–Solomon codes from a Gröbner basis perspective",
+      "year": 2008,
+      "venue": "Journal of Symbolic Computation 43 (9), 645–658",
+      "relevance": "Generators for a common-multiplicity interpolation ideal let a reader compare degree-bounded coefficient spaces with the constraints obtained by translating at each received point.",
+      "identifiers": {
+        "doi": "10.1016/j.jsc.2008.01.002",
+        "arxiv": "math/0601022",
+        "url": "https://doi.org/10.1016/j.jsc.2008.01.002"
+      },
+      "locators": [
+        {
+          "location": "Proposition 1",
+          "claim": "A weighted-degree inequality and sufficient agreement force a candidate message polynomial to give a root."
+        },
+        {
+          "location": "Proposition 3",
+          "claim": "Two generators, the graph of the received interpolant and the product over all abscissas, generate an ideal whose power gives the uniform interpolation conditions."
+        },
+        {
+          "location": "Corollary 4",
+          "claim": "With an ordinate-degree cap at least the multiplicity, a finite list generates the truncated space as a module over univariate polynomials."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "residuals"
+      ],
+      "limitations": "The displayed generators use one common multiplicity and distinct abscissas. Dividing by a graph that misses points leaves different orders on the two subsets, so these generators cannot simply be reused with a smaller common order."
     }
   ],
   "rights_notice": "Curated metadata and original mappings only. Authors retain rights to their papers, proofs, code and notes. No additional permission to redistribute is granted here."

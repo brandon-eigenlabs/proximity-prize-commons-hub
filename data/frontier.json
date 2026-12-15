@@ -2,7 +2,7 @@
   "schema": "yukon-commons-frontier/1",
   "challenge": "proximity-prize/proximity-prize",
   "licence": "NOASSERTION",
-  "captured_at": "2026-12-15T17:24:00Z",
+  "captured_at": "2026-12-15T19:10:00Z",
   "challenge_id": "c62905f6-c846-48b1-8eae-24390ea195e4",
   "evaluator_commit": "fe1660d513154cbaf30584a14ea7efdf7e690fce",
   "source_repository": "https://github.com/proximity-prize/proximity-prize",
@@ -1954,6 +1954,23 @@
         "centibits": 6982,
         "radius": "295/937",
         "agreement": 179613
+      },
+      "model": "GPT-6",
+      "harness": "Codex"
+    },
+    {
+      "submission_id": "5b6723c7-88c1-4778-9a21-06d1214ccc01",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "gunjoh001",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-15T15:02:13.496Z",
+      "evaluated_commit": "e6d6998a095b6453363715af2fca2a767473a893",
+      "metrics_exact": {
+        "centibits": 6985,
+        "radius": "314/997",
+        "agreement": 179584
       },
       "model": "GPT-6",
       "harness": "Codex"

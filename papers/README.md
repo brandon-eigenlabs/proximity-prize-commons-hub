@@ -50,6 +50,13 @@ Start with the protected [Lean target](benchmark.md) and the [reduction](ABF26.m
 | [GK16](GK16.md) | 2016 | Explicit subspace designs<br/>Venkatesan Guruswami, Swastik Kopparty | Evaluating at a progression of multiples of the variable gives a determinant test that can work when ordinary derivatives fail. |
 | [FG15](FG15.md) | 2015 | Dimension Expanders via Rank Condensers<br/>Michael A. Forbes, Venkatesan Guruswami | The degree of a determinant limits how many nonzero seeds lose rank. Extra output rows can improve the estimate when the evaluation windows are spaced appropriately. |
 
+## Interpolation ideals and residual conditions
+
+| Key | Year | Reference | Use |
+| --- | --- | --- | --- |
+| [CHT11](CHT11.md) | 2011 | Combinatorial bounds on Hilbert functions of fat points in projective space<br/>Susan Cooper, Brian Harbourne, Zach Teitler | Restricting forms to successive lines separates the contributions of points on each line from conditions still required elsewhere. It gives a model for keeping two groups of multiplicities through successive divisions. |
+| [LO08](LO08.md) | 2008 | List decoding of Reed–Solomon codes from a Gröbner basis perspective<br/>Kwankyu Lee, Michael E. O’Sullivan | Generators for a common-multiplicity interpolation ideal let a reader compare degree-bounded coefficient spaces with the constraints obtained by translating at each received point. |
+
 ## Multiplication, rank and intermediate fields
 
 | Key | Year | Reference | Use |

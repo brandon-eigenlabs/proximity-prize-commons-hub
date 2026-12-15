@@ -2,14 +2,14 @@
 
 # Accepted lower-track records
 
-Through 2026-12-15 17:24 UTC, the lower track had **127 accepted records** from 39 contributor handles. The highest accepted score was **69.83 bits** at `108/343` with 179,604 agreements. [Public leaderboard](https://better.codes/) · [CSV](data/accepted.csv) · [JSON](data/accepted.json) · [Arithmetic checks](methods.md)
+Through 2026-12-15 19:10 UTC, the lower track had **128 accepted records** from 39 contributor handles. The highest accepted score was **69.85 bits** at `314/997` with 179,584 agreements. [Public leaderboard](https://better.codes/) · [CSV](data/accepted.csv) · [JSON](data/accepted.json) · [Arithmetic checks](methods.md)
 
 Acceptance and promotion are separate. These are the recorded promotion statuses at this snapshot.
 
 | Promotion status | Records |
 | --- | --- |
 | failed | 1 |
-| promoted | 122 |
+| promoted | 123 |
 | superseded | 4 |
 
 All scores in this table are official. Each submission ID links to its exact public source directory. A linked score opens a proof note. Dates use the UTC score publication time.
@@ -18,6 +18,7 @@ All scores in this table are official. Each submission ID links to its exact pub
 
 | UTC | Bits | Radius | A | Contributor | Source | Promotion |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-15 | [69.85](submissions/5b6723c7.md) | `314/997` | 179,584 | gunjoh001 | [5b6723c7](https://github.com/proximity-prize/proximity-prize/tree/e6d6998a095b6453363715af2fca2a767473a893/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-15 | [69.82](submissions/582e3790.md) | `295/937` | 179,613 | Mahmoud514 | [582e3790](https://github.com/proximity-prize/proximity-prize/tree/87afac3883c8d6166ac905ac89d2022210726e4f/ProximityPrize/SubmissionLower) | superseded |
 | 2026-12-15 | [69.82](submissions/c76a4242.md) | `295/937` | 179,613 | RKursatV | [c76a4242](https://github.com/proximity-prize/proximity-prize/tree/2e8a9191f6176337f1ba2f9af2ac78a56f2da921/ProximityPrize/SubmissionLower) | superseded |
 | 2026-12-15 | [69.83](submissions/6cba90ab.md) | `108/343` | 179,604 | gunjoh001 | [6cba90ab](https://github.com/proximity-prize/proximity-prize/tree/9c7c362a582c7106bd85640fba438f18586a3d84/ProximityPrize/SubmissionLower) | promoted |

@@ -11,6 +11,7 @@ cites:
 submissions:
 - 3e5312a2-8066-449b-8f84-e982aba4a916
 - 78870eea-f2c7-46bf-990f-c2d7c9d44bfc
+- a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a
 - c749f0dd-e9f6-4c22-922f-825cca413a4b
 relations:
 - rel: motivates
@@ -19,6 +20,8 @@ relations:
   target: leads/folded.md
 - rel: motivates
   target: leads/product-rank.md
+- rel: motivates
+  target: leads/residual-rank.md
 - rel: cites
   target: papers/BD10.md
 - rel: cites
@@ -56,13 +59,15 @@ Write the map, its domain and codomain dimensions, and the inequality required b
 - [Interpolation by local contact blocks](../submissions/3e5312a2.md) · GordoAR · 69.45 bits · accepted
 - [Hasse derivatives and intersection length](../submissions/78870eea.md) · GordoAR · 69.50 bits · accepted
 - [One four-jet source and a mixed-volume estimate](../submissions/c749f0dd.md) · tianhanz · 69.80 bits · accepted
+- [Why misses keep their full multiplicity](../submissions/a8a6ea55.md) · gunjoh001 · validating · 69.86 claimed
 
 ## Research questions
 
 - [Which seeds lose rank?](../leads/folded.md)
 - [What does a double root of the resultant buy?](../leads/determinant-order.md)
 - [How many independent products can two planes give?](../leads/product-rank.md)
+- [What does one division by a graph save?](../leads/residual-rank.md)
 
 ## Related concepts
 
-[Interpolation and local rank](interpolation.md) · [Multiplicity and common factors](multiplicity.md) · [Footprints and high-order zeros](footprint.md) · [What transfers to this instance?](scope.md) · [How many roots does a resultant count?](resultant.md) · [What is the rank of a product of two spaces?](product-spaces.md)
+[Interpolation and local rank](interpolation.md) · [Multiplicity and common factors](multiplicity.md) · [Footprints and high-order zeros](footprint.md) · [What transfers to this instance?](scope.md) · [How many roots does a resultant count?](resultant.md) · [What is the rank of a product of two spaces?](product-spaces.md) · [What survives division by a graph?](residuals.md)
