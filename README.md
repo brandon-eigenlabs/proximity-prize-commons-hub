@@ -4,75 +4,68 @@
 
 This [Research Commons](https://github.com/research-common/research-commons/tree/next) hub follows the KoalaBear soundness lower track of the [Proximity Prize](https://proximityprize.org/). It connects particular theorem statements and proof revisions to concrete tests for improving the bound. The `wiki` branch is the reading copy. The default `next` branch holds the signed collection.
 
-### What changed at 69.83?
+### Where to start
 
-[gunjoh001’s accepted proof](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/submissions/6cba90ab.md) needs 179,604 agreements. That is nine fewer than the [69.82 result](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/submissions/c76a4242.md). [Count the 655 degree triples](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/leads/joint-caps.md) left by the joint restrictions, or [compare the new 69.85 proposal](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/submissions/ea8ee432.md) with the accepted proof. The 69.85 proposal was still validating at the snapshot.
-
-### Start with a calculation
-
-The [69.79 proof](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/worked.md) needs 179,643 agreements. At 69.80, even the best possible rounding requires at most 179,633. The [centibit table](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/targets.md) derives those integer thresholds. The [shortening example](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/leads/shortening.md) tests how far one proposed route gets.
-
-[Compare the accepted 69.79 and 69.80 proofs](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/comparison.md) to see how the four-jet filtration changes the height intervals.
+* **Read the proof.** The [contract and thresholds](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/overview/00-contract-and-thresholds.md) separate the extractor proof from the arithmetic score. [Compare the 69.79 and 69.80 arguments](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/comparison.md), then follow [the joint degree tests at 69.83](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/leads/joint-caps.md).
+* **Check a calculation.** [Three fibres of equal determinant order](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/leads/determinant-order.md) have two, one and zero finite roots. [The shortening test](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/negatives/direct-shortening.md) shows when the transfer cost alone rules out one approach.
+* **Trace a result.** Read [the publication timeline](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/overview/01-frontier-chronicle.md) and [the guide to attribution](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/overview/02-attribution.md) before interpreting a solver’s declared dependencies. [Run a graph query](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/queries.md) to find related proof notes.
 
 ### Current snapshot
 
-[Explore the rank of all 57 planes](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/leads/folded.md) in a three-dimensional polynomial space over the field of seven elements. The calculation explains [which rank bound helps interpolation](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/concepts/rank.md) and includes a reproducible Python example.
-
-[Count three torus roots and four affine points](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/leads/boundary.md), then follow a [69.81 replay proposal](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/submissions/080a4c38.md) that shortens 199 files. [Query the graph](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/queries.md) or see [Research Commons field notes](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/feedback/README.md).
-
-Try the [nine-point example](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/leads/fibre-count.md) to see how counting one row at a time changes a multiplicity estimate from six to five. A short Python check covers every six-point subset.
-
-**[v0.8.0](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.8.0)** · 2026-12-15 15:19 UTC · 38 references · 29 annotated submissions · 127 accepted results
+**[v0.9.0](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-009)** · 2026-12-15 16:07 UTC · 39 references · 29 annotated submissions · 127 accepted results
 
 The highest accepted result in this snapshot is [69.83 bits](https://github.com/proximity-prize/proximity-prize/tree/9c7c362a582c7106bd85640fba438f18586a3d84/ProximityPrize/SubmissionLower) at `108/343`. Its promotion status was `promoted`. [Live standings](https://better.codes/) and [methods](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/methods.md) explain which dates and statuses to compare. Unaccepted submissions are research leads only.
 
-[BibTeX](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/data/bibliography.bib) · [CSL-JSON](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/data/bibliography.csl.json) · [Reading records](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/data/literature.json) · [Proof metadata](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/data/submissions.json) · [CSV](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/data/accepted.csv) · [JSON-LD](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/data/graph.jsonld) · [Inventory](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/inventory.json)
+[BibTeX](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/data/bibliography.bib) · [CSL-JSON](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/data/bibliography.csl.json) · [Reading records](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/data/literature.json) · [Proof metadata](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/data/proof-notes.json) · [CSV](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/data/accepted.csv) · [Typed graph](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/data/semantic-graph.jsonld) · [Inventory](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/inventory.json)
+
+[Standings](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/data/frontier.json) · [Lineage](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/data/submissions.json) · [Lead tests](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/data/leads.json) · [Collection and rights](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/COMMONS.md) · [Tool reports](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/feedback/README.md) · [Contributing](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/next/docs/ISSUE-AND-PR-PROCESS.md)
 
 ### Editions
 
 | Store | Wiki | Members | Research Commons edition ID |
 | --- | --- | --- | --- |
-| [v0.8.0](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/v0.8.0) | [Read](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.8.0) | 118 | `82892dd63fe2ea28c0009d94690b43ce78fbfb496eb6dd12f570565305eda10f` |
-| [v0.7.0](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/v0.7.0) | [Read](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.7.0) | 114 | `a69479748975200fe7cdcf6f34ba1329667ce2b82ae1a5516b8e850912d4b378` |
-| [v0.6.0](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/v0.6.0) | [Read](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.6.0) | 111 | `95a4c8e13c5ef399b20bcc5bd5cec61ed4ad9667affeb81fae08675c9fcc58a6` |
-| [v0.5.0](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/v0.5.0) | [Read](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.5.0) | 106 | `8a3f536bb8e2e5a74c0f319ad76853905994c00d39696e183b203a0e30bdc8e7` |
-| [v0.4.0](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/v0.4.0) | [Read](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.4.0) | 100 | `2ad6a61cf3e82c33b3d24f8833ce2d1271c4478f07ef2945ab9ee81aa4f8e04d` |
-| [v0.3.0](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/v0.3.0) | [Read](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.3.0) | 94 | `2d9ce3748f8ed12d5eeb5b1111ec2a4c4c75cb95744416bcdd6f99bed6a19079` |
-| [v0.2.0](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/v0.2.0) | [Read](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.2.0) | 88 | `1182be26e81ced3ef5fb946fffea30be516262e2663098adb3699825b720ebe3` |
-| [v0.1.0](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/v0.1.0) | [Read](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-v0.1.0) | 70 | `5c8c42ea227c65512550d1453206a1fc5315a63d49c22b194ca10214f821ddf8` |
+| [edition-009](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/edition-009) | [wiki-009](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-009) | 132 | `074aa252efc791522bd7c397a3a7b04a8a3cde6212472abd301ac10e95b77e21` |
+| [edition-008](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/edition-008) | [wiki-008](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-008) | 118 | `82892dd63fe2ea28c0009d94690b43ce78fbfb496eb6dd12f570565305eda10f` |
+| [edition-007](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/edition-007) | [wiki-007](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-007) | 114 | `a69479748975200fe7cdcf6f34ba1329667ce2b82ae1a5516b8e850912d4b378` |
+| [edition-006](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/edition-006) | [wiki-006](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-006) | 111 | `95a4c8e13c5ef399b20bcc5bd5cec61ed4ad9667affeb81fae08675c9fcc58a6` |
+| [edition-005](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/edition-005) | [wiki-005](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-005) | 106 | `8a3f536bb8e2e5a74c0f319ad76853905994c00d39696e183b203a0e30bdc8e7` |
+| [edition-004](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/edition-004) | [wiki-004](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-004) | 100 | `2ad6a61cf3e82c33b3d24f8833ce2d1271c4478f07ef2945ab9ee81aa4f8e04d` |
+| [edition-003](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/edition-003) | [wiki-003](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-003) | 94 | `2d9ce3748f8ed12d5eeb5b1111ec2a4c4c75cb95744416bcdd6f99bed6a19079` |
+| [edition-002](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/edition-002) | [wiki-002](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-002) | 88 | `1182be26e81ced3ef5fb946fffea30be516262e2663098adb3699825b720ebe3` |
+| [edition-001](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/edition-001) | [wiki-001](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-001) | 70 | `5c8c42ea227c65512550d1453206a1fc5315a63d49c22b194ca10214f821ddf8` |
 
-The stable collection ID is `e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934bba79bb6d0a8c6`. Each edition selects a complete reading snapshot. The `inventory` member pairs paths with digests for every other member. All referenced bytes are in `blobs/sha256`. The edition ID differs from the approving statement ID.
+The stable collection ID is `e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934bba79bb6d0a8c6`. Each numbered pair pins the signed data commit and the byte-identical reading copy. The v0.x.0 tags also include the reader instructions. The `inventory` member pairs paths with digests for every other member. All referenced bytes are in `blobs/sha256`. The edition ID differs from the approving statement ID.
 
 ### Verify the snapshot
 
 These commands use the [Research Commons CLI](https://github.com/research-common/research-commons/tree/60eab7694d0139f4589a48de874fce1e8c75d974) at version 1.0.0-rc.1. Reading requires no signing key. Run in a fresh directory.
 
 ```sh
-git clone --branch v0.8.0 --single-branch https://github.com/brandon-eigenlabs/proximity-prize-commons-hub.git proximity-prize-commons-hub
+git clone --branch v0.9.0 --single-branch https://github.com/brandon-eigenlabs/proximity-prize-commons-hub.git proximity-prize-commons-hub
 cd proximity-prize-commons-hub
 commons hub check
 commons show e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934bba79bb6d0a8c6
-commons show 82892dd63fe2ea28c0009d94690b43ce78fbfb496eb6dd12f570565305eda10f
-commons verify c85a3124f9e486c131b85bea4b9b5af350d0a032a9a2d17e29b0308e6cd01e4c
-commons verify sha256:4472df8ff0970ec323ecfc44134011c0b389aa93f5cd4db8f96b7fd87f6744a3
+commons show 074aa252efc791522bd7c397a3a7b04a8a3cde6212472abd301ac10e95b77e21
+commons verify 0f3f764166677c0b1b973ebf681cbc87a76a6bfb0e978e2d244132a75391a827
+commons verify sha256:9738c8c7ee168eb464305e1cec7d41bfc2b033a15b0c25e8cdaa09a606c005b6
 ```
 
 For example, to check the reading copy against the signed digests, use the commands below from inside the checkout. They read the tagged Git tree and hash each file without executing its contents.
 
 ```sh
-git fetch origin refs/tags/wiki-v0.8.0:refs/tags/wiki-v0.8.0
+git fetch origin refs/tags/wiki-v0.9.0:refs/tags/wiki-v0.9.0
 python3 - <<'PY'
 import hashlib, json, pathlib, subprocess
-inventory = pathlib.Path("blobs/sha256/4472df8ff0970ec323ecfc44134011c0b389aa93f5cd4db8f96b7fd87f6744a3").read_bytes()
+inventory = pathlib.Path("blobs/sha256/9738c8c7ee168eb464305e1cec7d41bfc2b033a15b0c25e8cdaa09a606c005b6").read_bytes()
 def read(path):
-    return subprocess.check_output(["git", "show", "wiki-v0.8.0:" + path])
+    return subprocess.check_output(["git", "show", "wiki-v0.9.0:" + path])
 if read("inventory.json") != inventory:
     raise SystemExit("Inventory mismatch")
 for item in json.loads(inventory)["files"]:
     digest = "sha256:" + hashlib.sha256(read(item["path"])).hexdigest()
     if digest != item["content"]:
         raise SystemExit(item["path"])
-print("Verified all 118 reading files")
+print("Verified all 132 reading files")
 PY
 ```
 
