@@ -1,0 +1,67 @@
+---
+id: PS08
+title: A refinement of the Bernštein–Kušnirenko estimate
+role: paper-note
+status: verified
+licence: NOASSERTION
+cites: []
+submissions: []
+relations:
+- rel: motivates
+  target: leads/boundary.md
+- rel: motivates
+  target: leads/determinant-order.md
+---
+
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# A refinement of the Bernštein–Kušnirenko estimate
+
+**PS08 · 2008 · Journal article**
+
+Patrice Philippon, Martín Sombra  
+Advances in Mathematics 218(5), 1370–1418
+
+[DOI 10.1016/j.aim.2008.03.019](https://doi.org/10.1016/j.aim.2008.03.019) · [arXiv 0709.3306](https://arxiv.org/abs/0709.3306) · [arXiv 0709.3306 PDF](https://arxiv.org/pdf/0709.3306)
+
+## Why read it
+
+When coefficients depend on one parameter, their vanishing orders can refine a bound obtained from exponent sets alone.
+
+## Where to look
+
+**[Introduction](https://arxiv.org/pdf/0709.3306#page=1)**  
+The mixed-volume bound applies to isolated roots in a torus over an algebraically closed field.
+
+**[Roof functions and mixed integrals](https://arxiv.org/pdf/0709.3306#page=2)**  
+The valuations of the coefficients define concave functions over the projected Newton polytopes.
+
+**[Theorem 1.2 and Corollary 1.3](https://arxiv.org/pdf/0709.3306#page=3)**  
+A sum of mixed integrals gives an upper bound. A single concave majorant suffices for the stated unmixed estimate.
+
+## Scope
+
+Theorem 1.2 assumes primitivity in the parameter and counts isolated points with multiplicities. The Laurent coordinates are invertible. A common coefficient factor or a zero Laurent coordinate must be handled separately.
+
+## Test to run
+
+Keep a table of parameter valuations alongside the monomial support. Check whether the lower coefficient orders are forced by the construction or just an accident of one sample.
+
+## Connected concepts
+
+[Mixed volume and coordinate boundaries](../concepts/mixed.md) · [How many roots does a resultant count?](../concepts/resultant.md)
+
+## Research questions
+
+- [When is a torus count enough?](../leads/boundary.md)
+- [What does a double root of the resultant buy?](../leads/determinant-order.md)
+
+## Text consulted
+
+Bibliographic details refer to the published article. Numbering and PDF page links follow the archived text consulted.
+
+The cited PDF has SHA-256 `d7f4618d353f15131ae91a1f31be447173ea5aaded9c7a1ef34154090bd135d1`. The archive snapshot is `arXiv:0709.3306v2`.
+
+## Cite or inspect
+
+`PS08` · [BibTeX](../data/bibliography.bib) · [CSL-JSON](../data/bibliography.csl.json) · [Full reading record](../data/literature.json)

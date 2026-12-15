@@ -1,0 +1,67 @@
+---
+id: KV03
+title: Algebraic Soft-Decision Decoding of Reed–Solomon Codes
+role: paper-note
+status: verified
+licence: NOASSERTION
+cites: []
+submissions: []
+relations:
+- rel: motivates
+  target: leads/joint-caps.md
+---
+
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# Algebraic Soft-Decision Decoding of Reed–Solomon Codes
+
+**KV03 · 2003 · Journal article**
+
+Ralf Koetter, Alexander Vardy  
+IEEE Transactions on Information Theory 49(11), 2809–2825
+
+[DOI 10.1109/TIT.2003.819332](https://doi.org/10.1109/TIT.2003.819332) · [PDF](https://www.site.uottawa.ca/~zhcheng/RS_soft_decision.pdf)
+
+## Why read it
+
+This gives an explicit comparison between the number of interpolation conditions and the weighted degree of the polynomial one obtains. It is a useful model for checking finite counts before optimizing a smooth approximation.
+
+## Where to look
+
+**[Section II, Lemma 1](https://www.site.uottawa.ca/~zhcheng/RS_soft_decision.pdf#page=3)**  
+The weighted-degree restriction gives a lattice of allowed monomials. Its size controls when the interpolation problem has a nonzero solution.
+
+**[Definition 3](https://www.site.uottawa.ca/~zhcheng/RS_soft_decision.pdf#page=4)**  
+A bivariate point of multiplicity m contributes m(m + 1)/2 conditions. Sum these costs over the entries of a multiplicity matrix.
+
+**[Theorem 3](https://www.site.uottawa.ca/~zhcheng/RS_soft_decision.pdf#page=4)**  
+A sufficiently high score for a codeword forces its message polynomial to appear in a linear factor of the interpolant. The threshold is determined by interpolation cost.
+
+**[Theorem 7](https://www.site.uottawa.ca/~zhcheng/RS_soft_decision.pdf#page=6)**  
+The optimality statement compares expected scores at equal cost. Its input includes symbol reliabilities.
+
+## Scope
+
+Reliability scores refer to decoding with side information. The prize bound needs a worst-case statement for a prescribed finite field and point set. An expectation guarantee alone leaves that implication open.
+
+## Test to run
+
+For ten interpolation equations and weights 1 and 2, find the first degree with room for a nonzero polynomial. Then ask which equations are independent.
+
+## Connected concepts
+
+[Interpolation and local rank](../concepts/interpolation.md) · [Multiplicity and common factors](../concepts/multiplicity.md)
+
+## Research questions
+
+- [How many triples survive both degree tests?](../leads/joint-caps.md)
+
+## Text consulted
+
+The PDF is a university-hosted copy of the journal article. Printed page 2809 is page 1 of this file.
+
+The cited PDF has SHA-256 `dc76eee04ce771aee544f61bdbeb784877e6e20dbd482372bb49aae4b8656c33`. The archive snapshot is `IEEE Transactions on Information Theory, November 2003`.
+
+## Cite or inspect
+
+`KV03` · [BibTeX](../data/bibliography.bib) · [CSL-JSON](../data/bibliography.csl.json) · [Full reading record](../data/literature.json)

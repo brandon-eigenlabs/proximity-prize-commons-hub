@@ -1,0 +1,73 @@
+---
+id: 7c653bba
+title: Two coprime cuts on the low-height range
+role: submission-note
+status: verified
+licence: NOASSERTION
+cites:
+- DKT26
+- GS99
+- Jer26
+- benchmark
+submissions: []
+relations:
+- rel: motivates
+  target: leads/degree-support.md
+- rel: motivates
+  target: leads/determinant-order.md
+- rel: motivates
+  target: leads/fibre-count.md
+- rel: motivates
+  target: leads/joint-caps.md
+- rel: cites
+  target: papers/DKT26.md
+- rel: cites
+  target: papers/GS99.md
+- rel: cites
+  target: papers/Jer26.md
+- rel: cites
+  target: papers/benchmark.md
+- rel: implements
+  target: overview/00-contract-and-thresholds.md
+---
+
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# Two coprime cuts on the low-height range
+
+BitWonka · 2026-11-24 UTC  
+Accepted · **69.61 bits official**  
+Radius `2896623800957216602/9223372036854599207` · 179,818 agreements · Promoted
+
+BitWonka extends the low-height argument through 2,358. When the contact space has excess dimension, the construction finds two coprime equations. Their local orders give a product bound on intersection length on each persistent surface. The proof also reduces the auxiliary seed cap to 27,000.
+
+## What to try
+
+Measure the dimension lost to a common divisor separately at each order. If the residual space is large enough for two coprime equations, a finer bound may remove a difficult case from the final table.
+
+## Concepts
+
+[Multiplicity and common factors](../concepts/multiplicity.md) · [Projection, slopes and seed degrees](../concepts/geometry.md) · [Covering the overhead intervals](../concepts/heights.md)
+
+## Literature for comparison
+
+- [GS99](../papers/GS99.md) · Improved Decoding of Reed-Solomon and Algebraic-Geometry Codes
+- [DKT26](../papers/DKT26.md) · Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs
+- [Jer26](../papers/Jer26.md) · Algorithmic List Decoding at Capacity and Optimal Proximity Gaps for Reed–Solomon Codes
+- [benchmark](../papers/benchmark.md) · Proximity Prize — IRS reduction threshold
+
+## Research questions
+
+- [Charge attainable degrees together](../leads/degree-support.md)
+- [How many double zeros fit in nine points?](../leads/fibre-count.md)
+- [How many triples survive both degree tests?](../leads/joint-caps.md)
+- [What does a double root of the resultant buy?](../leads/determinant-order.md)
+
+## Read the source
+
+[Submission directory](https://github.com/proximity-prize/proximity-prize/tree/d7f2abf63be33cf2eaf130307ab6c93911630ffe/ProximityPrize/SubmissionLower) at `d7f2abf63be33cf2eaf130307ab6c93911630ffe`  
+Submission `7c653bba-3e00-45cc-b35b-879422265b70`
+
+- [Solution.lean](https://github.com/proximity-prize/proximity-prize/blob/d7f2abf63be33cf2eaf130307ab6c93911630ffe/ProximityPrize/SubmissionLower/Solution.lean)
+
+The headings and comparisons are editorial. A related link points to a useful comparison and does not establish authorship or a dependency.

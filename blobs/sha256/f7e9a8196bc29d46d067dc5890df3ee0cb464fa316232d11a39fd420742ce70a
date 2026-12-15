@@ -1,0 +1,105 @@
+---
+id: ea8ee432
+title: Moving the first height boundary to 2,418
+role: submission-note
+status: unaccepted-lead
+licence: NOASSERTION
+cites:
+- ABF26
+- DKT26
+- GS99
+- Jer26
+- KV03
+- ark-irs
+- benchmark
+submissions:
+- 5b6723c7-88c1-4778-9a21-06d1214ccc01
+- 6cba90ab-6219-4de3-80af-2e03c43cd7a6
+relations:
+- rel: motivates
+  target: leads/degree-support.md
+- rel: motivates
+  target: leads/determinant-order.md
+- rel: motivates
+  target: leads/fibre-count.md
+- rel: motivates
+  target: leads/joint-caps.md
+- rel: motivates
+  target: leads/shift.md
+- rel: motivates
+  target: leads/two-boxes.md
+- rel: cites
+  target: papers/ABF26.md
+- rel: cites
+  target: papers/DKT26.md
+- rel: cites
+  target: papers/GS99.md
+- rel: cites
+  target: papers/Jer26.md
+- rel: cites
+  target: papers/KV03.md
+- rel: cites
+  target: papers/ark-irs.md
+- rel: cites
+  target: papers/benchmark.md
+---
+
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# Moving the first height boundary to 2,418
+
+gunjoh001 · 2026-12-15 UTC  
+**Failed** · 69.85 claimed · no official score at this snapshot  
+This is a reading of the public proposal. Its mathematical claims require independent verification.
+
+The 69.85 proposal uses 314/997, giving 179,584 agreements and a last overhead of 34,047. The first positive interval ends at 2,418. The next three start at 2,419, 2,520 and 2,887. Those boundaries come from the case tests in Solution.lean. The name through2415 is inherited.
+
+In the [accepted 69.83 argument](6cba90ab.md), the first interval ends at 2,380 and family_contact uses order 12,645. The new order is 13,072. Both versions of Link09Pole put the same five upper bounds on the moving product. The [655-triple calculation](../leads/joint-caps.md) checks their joint effect. The higher contact order needs its own proof.
+
+The [workflow](https://github.com/proximity-prize/proximity-prize/actions/runs/49557586180) failed during submission to the independent verifier. This status leaves the mathematical claim unresolved. The [later attempt](5b6723c7.md) contains the same 586 files in the lower submission directory.
+
+## What to try
+
+Compare the proofs of family_contact and the next interval at heights 2,381 and 2,418. Identify the first estimate that fails if the earlier contact order is retained. Check that a change of height also reaches the anchor reserve.
+
+## Concepts
+
+[Covering the overhead intervals](../concepts/heights.md) · [Multiplicity and common factors](../concepts/multiplicity.md) · [Interpolation and local rank](../concepts/interpolation.md) · [Projection, slopes and seed degrees](../concepts/geometry.md) · [One budget for two errors](../concepts/budget.md)
+
+## Related proofs and attempts
+
+- [Two restrictions on exceptional factors](6cba90ab.md) · gunjoh001 · 69.83 bits · accepted
+- [What changed between two 69.85 attempts?](5b6723c7.md) · gunjoh001 · validating · 69.85 claimed
+
+## Literature for comparison
+
+- [KV03](../papers/KV03.md) · Algebraic Soft-Decision Decoding of Reed–Solomon Codes
+- [benchmark](../papers/benchmark.md) · Proximity Prize — IRS reduction threshold
+- [GS99](../papers/GS99.md) · Improved Decoding of Reed-Solomon and Algebraic-Geometry Codes
+- [DKT26](../papers/DKT26.md) · Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs
+- [Jer26](../papers/Jer26.md) · Algorithmic List Decoding at Capacity and Optimal Proximity Gaps for Reed–Solomon Codes
+- [ABF26](../papers/ABF26.md) · Open Problems in List Decoding and Correlated Agreement
+- [ark-irs](../papers/ark-irs.md) · ArkLib ToyProblem — IRS extractor and winning-set bounds
+
+## Research questions
+
+- [Charge attainable degrees together](../leads/degree-support.md)
+- [How many double zeros fit in nine points?](../leads/fibre-count.md)
+- [What does a change of coordinates cost?](../leads/shift.md)
+- [How many triples survive both degree tests?](../leads/joint-caps.md)
+- [How much do two excluded regions overlap?](../leads/two-boxes.md)
+- [What does a double root of the resultant buy?](../leads/determinant-order.md)
+
+## Read the source
+
+[Submission directory](https://github.com/proximity-prize/proximity-prize/tree/ab45f9e88d1366eb6e16debd34c497551f1600bf/ProximityPrize/SubmissionLower) at `ab45f9e88d1366eb6e16debd34c497551f1600bf`  
+Submission `ea8ee432-4524-45f7-b282-d931cf514264`
+
+- [Solution.lean](https://github.com/proximity-prize/proximity-prize/blob/ab45f9e88d1366eb6e16debd34c497551f1600bf/ProximityPrize/SubmissionLower/Solution.lean)
+- [Finish14Window.lean](https://github.com/proximity-prize/proximity-prize/blob/ab45f9e88d1366eb6e16debd34c497551f1600bf/ProximityPrize/SubmissionLower/Finish14Window.lean)
+- [JointExclusion.lean](https://github.com/proximity-prize/proximity-prize/blob/ab45f9e88d1366eb6e16debd34c497551f1600bf/ProximityPrize/SubmissionLower/JointExclusion.lean)
+- [Link09Pole.lean](https://github.com/proximity-prize/proximity-prize/blob/ab45f9e88d1366eb6e16debd34c497551f1600bf/ProximityPrize/SubmissionLower/Link09Pole.lean)
+- [score.txt](https://github.com/proximity-prize/proximity-prize/blob/ab45f9e88d1366eb6e16debd34c497551f1600bf/ProximityPrize/SubmissionLower/score.txt)
+- [radius.txt](https://github.com/proximity-prize/proximity-prize/blob/ab45f9e88d1366eb6e16debd34c497551f1600bf/ProximityPrize/SubmissionLower/radius.txt)
+
+The headings and comparisons are editorial. A related link points to a useful comparison and does not establish authorship or a dependency.

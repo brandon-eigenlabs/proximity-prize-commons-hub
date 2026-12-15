@@ -1,0 +1,64 @@
+---
+id: FG15
+title: Dimension Expanders via Rank Condensers
+role: paper-note
+status: verified
+licence: NOASSERTION
+cites: []
+submissions: []
+relations:
+- rel: motivates
+  target: leads/folded.md
+---
+
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# Dimension Expanders via Rank Condensers
+
+**FG15 · 2015 · Conference paper**
+
+Michael A. Forbes, Venkatesan Guruswami  
+APPROX/RANDOM 2015, LIPIcs 40, 800–814
+
+[DOI 10.4230/LIPIcs.APPROX-RANDOM.2015.800](https://doi.org/10.4230/LIPIcs.APPROX-RANDOM.2015.800) · [arXiv 1411.7455](https://arxiv.org/abs/1411.7455) · [arXiv 1411.7455 PDF](https://arxiv.org/pdf/1411.7455)
+
+## Why read it
+
+The degree of a determinant limits how many nonzero seeds lose rank. Extra output rows can improve the estimate when the evaluation windows are spaced appropriately.
+
+## Where to look
+
+**[Construction 2.7](https://arxiv.org/pdf/1411.7455#page=7)**  
+The linear map evaluates polynomials at successive multiples of a seed, with a multiplier of large multiplicative order.
+
+**[Proposition 6.2 and Corollary 6.3](https://arxiv.org/pdf/1411.7455#page=14)**  
+After removing the power of the variable, the determinant has degree at most r(n − r). For r rows this bounds the number of exceptional nonzero seeds.
+
+**[Theorem 2.8 and Corollary 6.4](https://arxiv.org/pdf/1411.7455#page=15)**  
+Multiplicity controls the total deficiency. For the stated finite-field construction with t rows the loss bound is r(n − r)/(t − r + 1).
+
+## Scope
+
+These bounds control the rank lost by a given full-rank input. To save interpolation conditions, identify the original linear map and prove a bound on its image dimension or exhibit a kernel.
+
+## Test to run
+
+For two columns with coefficients in three rows, compare the count of exceptional nonzero seeds with the upper bound 2(3 − 2). Count lost dimensions as well as bad seeds.
+
+## Connected concepts
+
+[Which way does a rank bound go?](../concepts/rank.md)
+
+## Research questions
+
+- [Which seeds lose rank?](../leads/folded.md)
+
+## Text consulted
+
+Bibliographic details refer to the published article. Numbering and PDF page links follow the archived text consulted.
+
+The cited PDF has SHA-256 `210a98c2c07b3b996bcf60907dabda2c6e8f2a82406b765df178eb1a4b025e94`. The archive snapshot is `arXiv:1411.7455v1`.
+
+## Cite or inspect
+
+`FG15` · [BibTeX](../data/bibliography.bib) · [CSL-JSON](../data/bibliography.csl.json) · [Full reading record](../data/literature.json)

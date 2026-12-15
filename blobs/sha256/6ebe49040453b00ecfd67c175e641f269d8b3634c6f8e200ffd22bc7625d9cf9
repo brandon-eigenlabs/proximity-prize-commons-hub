@@ -1,0 +1,61 @@
+---
+id: NZ14
+title: Multi-trial Guruswami–Sudan decoding for generalised Reed–Solomon codes
+role: paper-note
+status: verified
+licence: NOASSERTION
+cites: []
+submissions: []
+relations:
+- rel: motivates
+  target: leads/shift.md
+---
+
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# Multi-trial Guruswami–Sudan decoding for generalised Reed–Solomon codes
+
+**NZ14 · 2014 · Journal article**
+
+Johan S. R. Nielsen, Alexander Zeh  
+Designs, Codes and Cryptography 73(2), 507–527
+
+[DOI 10.1007/s10623-014-9951-7](https://doi.org/10.1007/s10623-014-9951-7) · [arXiv 1301.6236](https://arxiv.org/abs/1301.6236) · [arXiv 1301.6236 PDF](https://arxiv.org/pdf/1301.6236)
+
+## Why read it
+
+The generating set expresses an entire multiplicity interpolation module in terms of the polynomial cutting out the abscissas and a polynomial interpolating the ordinates.
+
+## Where to look
+
+**[Lemma 3 and proof](https://arxiv.org/pdf/1301.6236#page=3)**  
+If the actual second-variable degree lies below the prescribed multiplicity, contact forces a power of the abscissa polynomial into the leading coefficient.
+
+**[Theorem 4](https://arxiv.org/pdf/1301.6236#page=4)**  
+Triangular generators combine powers of the vanishing polynomial with powers of the difference between the second variable and the interpolant.
+
+## Scope
+
+Use Lemma 3 for the highest nonzero coefficient in the second variable. Its proof needs the absence of higher terms. Lower coefficients can cancel after translation, as the three-point example in this edition illustrates. The bounded degree region also has to be carried through the basis change.
+
+## Test to run
+
+Filter by the degree in the second variable. Remove a generator with matching leading coefficient and ask which smaller degree windows contain the remainder.
+
+## Connected concepts
+
+[Polynomial translation in interpolation](../concepts/shift.md)
+
+## Research questions
+
+- [What does a change of coordinates cost?](../leads/shift.md)
+
+## Text consulted
+
+Bibliographic details refer to the published article. Numbering and PDF page links follow the archived text consulted.
+
+The cited PDF has SHA-256 `632c84183efe8d53bce83b398f63dc426ac40dce97c520226a0d9a0231fa7577`. The archive snapshot is `arXiv:1301.6236v2`.
+
+## Cite or inspect
+
+`NZ14` · [BibTeX](../data/bibliography.bib) · [CSL-JSON](../data/bibliography.csl.json) · [Full reading record](../data/literature.json)

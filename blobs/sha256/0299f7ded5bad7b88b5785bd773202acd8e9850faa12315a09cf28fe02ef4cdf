@@ -1,0 +1,82 @@
+---
+id: c106f49f
+title: Separating proof reorganization from a mathematical gain
+role: submission-note
+status: unaccepted-lead
+licence: NOASSERTION
+cites:
+- DKT26
+- Jer26
+- benchmark
+submissions:
+- 582e3790-36db-40df-8926-8dc9a00e9558
+- 597caa19-0eab-456f-ace9-7b86d53d06c5
+relations:
+- rel: motivates
+  target: leads/degree-support.md
+- rel: cites
+  target: papers/DKT26.md
+- rel: cites
+  target: papers/Jer26.md
+- rel: cites
+  target: papers/benchmark.md
+---
+
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# Separating proof reorganization from a mathematical gain
+
+Mahmoud514 · 2026-12-14 UTC  
+**Cancelled** · 69.82 claimed · no official score at this snapshot  
+This is a reading of the public proposal. Its mathematical claims require independent verification.
+
+Mahmoud514’s cancelled 69.82 revision keeps the mathematical target of the earlier attempt. It groups modules to reduce load overhead, retaining the common-divisor argument and the low-to-middle transition. Yukon did not award an official score.
+
+## Another part of the argument
+
+This packaging experiment uses the same agreement and weighted section argument as the earlier Mahmoud514 candidate. It reduces the number of modules in the archived source from 648 to 593 while retaining the upper-window dispatch.
+
+## What to try
+
+When comparing proof layouts, keep the theorem statement, compiler version and cache state fixed. Frequent edits to a small numerical table may outweigh the benefit of merging it with a slow proof module.
+
+## A second test
+
+Compare the number of import loads, the slowest replay and peak memory on the same machine before adopting a larger merged file.
+
+## Concepts
+
+[Reading a verification result](../concepts/replay.md) · [Covering the overhead intervals](../concepts/heights.md) · [Projection, slopes and seed degrees](../concepts/geometry.md)
+
+## Related proofs and attempts
+
+- [Quadratic maxima and scheduling large imports](582e3790.md) · Mahmoud514 · 69.82 bits · accepted
+- [Shrinking the quotient space at each multiplicity](597caa19.md) · Mahmoud514 · failed · 69.82 claimed
+
+## Literature for comparison
+
+- [benchmark](../papers/benchmark.md) · Proximity Prize — IRS reduction threshold
+- [DKT26](../papers/DKT26.md) · Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs
+- [Jer26](../papers/Jer26.md) · Algorithmic List Decoding at Capacity and Optimal Proximity Gaps for Reed–Solomon Codes
+
+## Research questions
+
+- [Charge attainable degrees together](../leads/degree-support.md)
+
+## Read the source
+
+[Submission directory](https://github.com/proximity-prize/proximity-prize/tree/a8d273a0c63f3e590f7bea6594e80f8aac40c953/ProximityPrize/SubmissionLower) at `a8d273a0c63f3e590f7bea6594e80f8aac40c953`  
+Submission `c106f49f-c3d1-4c4d-ac21-3598ec4a674c`
+
+- [Seed6981Factors.lean](https://github.com/proximity-prize/proximity-prize/blob/a8d273a0c63f3e590f7bea6594e80f8aac40c953/ProximityPrize/SubmissionLower/Seed6981Factors.lean)
+- [Seed6981Height.lean](https://github.com/proximity-prize/proximity-prize/blob/a8d273a0c63f3e590f7bea6594e80f8aac40c953/ProximityPrize/SubmissionLower/Seed6981Height.lean)
+- [Jet4_LayerHull2387.lean](https://github.com/proximity-prize/proximity-prize/blob/a8d273a0c63f3e590f7bea6594e80f8aac40c953/ProximityPrize/SubmissionLower/Jet4_LayerHull2387.lean)
+- [Solution.lean](https://github.com/proximity-prize/proximity-prize/blob/a8d273a0c63f3e590f7bea6594e80f8aac40c953/ProximityPrize/SubmissionLower/Solution.lean)
+- [Upper2516.lean](https://github.com/proximity-prize/proximity-prize/blob/a8d273a0c63f3e590f7bea6594e80f8aac40c953/ProximityPrize/SubmissionLower/Upper2516.lean)
+- [UpperCover82.lean](https://github.com/proximity-prize/proximity-prize/blob/a8d273a0c63f3e590f7bea6594e80f8aac40c953/ProximityPrize/SubmissionLower/UpperCover82.lean)
+- [Weighted82.lean](https://github.com/proximity-prize/proximity-prize/blob/a8d273a0c63f3e590f7bea6594e80f8aac40c953/ProximityPrize/SubmissionLower/Weighted82.lean)
+- [Stage82.lean](https://github.com/proximity-prize/proximity-prize/blob/a8d273a0c63f3e590f7bea6594e80f8aac40c953/ProximityPrize/SubmissionLower/Stage82.lean)
+- [Band78A1_WideShrink.lean](https://github.com/proximity-prize/proximity-prize/blob/a8d273a0c63f3e590f7bea6594e80f8aac40c953/ProximityPrize/SubmissionLower/Band78A1_WideShrink.lean)
+- [Mid80_Replay6.lean](https://github.com/proximity-prize/proximity-prize/blob/a8d273a0c63f3e590f7bea6594e80f8aac40c953/ProximityPrize/SubmissionLower/Mid80_Replay6.lean)
+
+The headings and comparisons are editorial. A related link points to a useful comparison and does not establish authorship or a dependency.

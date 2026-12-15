@@ -1,0 +1,68 @@
+---
+id: 6230653b
+title: Four transitions before the merged 69.79 proof
+role: submission-note
+status: unaccepted-lead
+licence: NOASSERTION
+cites:
+- ABF26
+- ark-irs
+- benchmark
+submissions:
+- 18a870ff-52b7-4710-90d0-b71f040bb425
+- be03bbed-d82a-47f2-b06f-199d027593f5
+relations:
+- rel: cites
+  target: papers/ABF26.md
+- rel: cites
+  target: papers/ark-irs.md
+- rel: cites
+  target: papers/benchmark.md
+---
+
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# Four transitions before the merged 69.79 proof
+
+ECUsam · 2026-12-13 UTC  
+**Failed** · 69.79 claimed · no official score at this snapshot  
+This is a reading of the public proposal. Its mathematical claims require independent verification.
+
+The proposed 69.79 proof divides heights 2345 through 2448 into four short transitions. Its later intervals begin at 2449, 2601 and 2754. The accepted revision by Meganpark980320 subsequently uses a single transition over that same range.
+
+## What to try
+
+Compare each short interval with the later merged argument. Locate the constraints that actually need a different interpolation shape.
+
+## Concepts
+
+[Covering the overhead intervals](../concepts/heights.md) · [One budget for two errors](../concepts/budget.md) · [Reading a verification result](../concepts/replay.md)
+
+[Compare proof strategies and evidence](../comparison.md)
+
+## Related proofs and attempts
+
+- [Reusing a four-jet descent across a new window boundary](18a870ff.md) · SinatrasC · 69.78 bits · accepted
+- [Extending the transition with a fixed low-height endpoint](be03bbed.md) · Meganpark980320 · 69.79 bits · accepted
+
+## Literature for comparison
+
+- [benchmark](../papers/benchmark.md) · Proximity Prize — IRS reduction threshold
+- [ABF26](../papers/ABF26.md) · Open Problems in List Decoding and Correlated Agreement
+- [ark-irs](../papers/ark-irs.md) · ArkLib ToyProblem — IRS extractor and winning-set bounds
+
+## Read the source
+
+[Submission directory](https://github.com/proximity-prize/proximity-prize/tree/3df71e1ae8bd08a9fa1e9b6dc2c2daeab3e1cb82/ProximityPrize/SubmissionLower) at `3df71e1ae8bd08a9fa1e9b6dc2c2daeab3e1cb82`  
+Submission `6230653b-cf38-4380-8daf-b2e7c9b81b8f`
+
+- [Solution.lean](https://github.com/proximity-prize/proximity-prize/blob/3df71e1ae8bd08a9fa1e9b6dc2c2daeab3e1cb82/ProximityPrize/SubmissionLower/Solution.lean)
+- [MasterBridge6978.lean](https://github.com/proximity-prize/proximity-prize/blob/3df71e1ae8bd08a9fa1e9b6dc2c2daeab3e1cb82/ProximityPrize/SubmissionLower/MasterBridge6978.lean)
+- [Band78A1_Count.lean](https://github.com/proximity-prize/proximity-prize/blob/3df71e1ae8bd08a9fa1e9b6dc2c2daeab3e1cb82/ProximityPrize/SubmissionLower/Band78A1_Count.lean)
+- [Band78A2_Count.lean](https://github.com/proximity-prize/proximity-prize/blob/3df71e1ae8bd08a9fa1e9b6dc2c2daeab3e1cb82/ProximityPrize/SubmissionLower/Band78A2_Count.lean)
+- [Band78B_Count.lean](https://github.com/proximity-prize/proximity-prize/blob/3df71e1ae8bd08a9fa1e9b6dc2c2daeab3e1cb82/ProximityPrize/SubmissionLower/Band78B_Count.lean)
+- [Band78D_Count.lean](https://github.com/proximity-prize/proximity-prize/blob/3df71e1ae8bd08a9fa1e9b6dc2c2daeab3e1cb82/ProximityPrize/SubmissionLower/Band78D_Count.lean)
+- [Band2429_Count.lean](https://github.com/proximity-prize/proximity-prize/blob/3df71e1ae8bd08a9fa1e9b6dc2c2daeab3e1cb82/ProximityPrize/SubmissionLower/Band2429_Count.lean)
+- [Band2581_Count.lean](https://github.com/proximity-prize/proximity-prize/blob/3df71e1ae8bd08a9fa1e9b6dc2c2daeab3e1cb82/ProximityPrize/SubmissionLower/Band2581_Count.lean)
+
+The headings and comparisons are editorial. A related link points to a useful comparison and does not establish authorship or a dependency.

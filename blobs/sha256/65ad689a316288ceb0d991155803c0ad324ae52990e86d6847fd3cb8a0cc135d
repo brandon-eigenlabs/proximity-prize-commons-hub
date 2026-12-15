@@ -1,0 +1,120 @@
+---
+id: 77f6590e
+title: Common-divisor tests on the two seed coordinates
+role: submission-note
+status: unaccepted-lead
+licence: NOASSERTION
+cites:
+- ABF26
+- DKT26
+- GS99
+- Jer26
+- KMV11
+- NZ14
+- ark-irs
+- benchmark
+submissions:
+- 080a4c38-8d64-4eee-bebb-7e271db33e91
+- 18a870ff-52b7-4710-90d0-b71f040bb425
+- 4c648bf4-da57-4806-a1fd-ad1c8ca1b6c8
+- 6cba90ab-6219-4de3-80af-2e03c43cd7a6
+relations:
+- rel: motivates
+  target: leads/degree-support.md
+- rel: motivates
+  target: leads/determinant-order.md
+- rel: motivates
+  target: leads/fibre-count.md
+- rel: motivates
+  target: leads/joint-caps.md
+- rel: motivates
+  target: leads/shift.md
+- rel: cites
+  target: papers/ABF26.md
+- rel: cites
+  target: papers/DKT26.md
+- rel: cites
+  target: papers/GS99.md
+- rel: cites
+  target: papers/Jer26.md
+- rel: cites
+  target: papers/KMV11.md
+- rel: cites
+  target: papers/NZ14.md
+- rel: cites
+  target: papers/ark-irs.md
+- rel: cites
+  target: papers/benchmark.md
+---
+
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# Common-divisor tests on the two seed coordinates
+
+RKursatV · 2026-12-13 UTC  
+**Failed** · 69.81 claimed · no official score at this snapshot  
+This is a reading of the public proposal. Its mathematical claims require independent verification.
+
+RKursatV’s 69.81 construction uses linear independence after dividing all rows by one common factor. In Seed6981Factors, the residual coordinate bounds limit how many independent quotients fit. The resulting axis estimate constrains which families of factors can persist.
+
+## Another part of the argument
+
+This 69.81 candidate uses a sequence of specialized transitions starting at 2381, 2385, 2388 and 2407. It moves to the upper estimates at 2487 and 2642. The closing file checks a separate budget at each starting height.
+
+## What to try
+
+Track the degrees consumed on both seed coordinates by the same divisor. A support count respecting both constraints can rule out cases that survive either one separately.
+
+## A second test
+
+Compare the arithmetic advantage of the late Band78D interval with its extra imports and replay work. Use the per-height budget when calculating the available margin.
+
+## Concepts
+
+[Projection, slopes and seed degrees](../concepts/geometry.md) · [Multiplicity and common factors](../concepts/multiplicity.md) · [Covering the overhead intervals](../concepts/heights.md) · [One budget for two errors](../concepts/budget.md) · [Polynomial translation in interpolation](../concepts/shift.md)
+
+## Related proofs and attempts
+
+- [Reusing a four-jet descent across a new window boundary](18a870ff.md) · SinatrasC · 69.78 bits · accepted
+- [Two restrictions on exceptional factors](6cba90ab.md) · gunjoh001 · 69.83 bits · accepted
+- [Comparing short and long transition windows](4c648bf4.md) · RKursatV · failed · 69.82 claimed
+- [What changed in the 69.81 replay?](080a4c38.md) · terrapinelf · rejected · 69.81 claimed
+
+## Literature for comparison
+
+- [DKT26](../papers/DKT26.md) · Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs
+- [Jer26](../papers/Jer26.md) · Algorithmic List Decoding at Capacity and Optimal Proximity Gaps for Reed–Solomon Codes
+- [GS99](../papers/GS99.md) · Improved Decoding of Reed-Solomon and Algebraic-Geometry Codes
+- [benchmark](../papers/benchmark.md) · Proximity Prize — IRS reduction threshold
+- [ABF26](../papers/ABF26.md) · Open Problems in List Decoding and Correlated Agreement
+- [ark-irs](../papers/ark-irs.md) · ArkLib ToyProblem — IRS extractor and winning-set bounds
+- [KMV11](../papers/KMV11.md) · The Re-Encoding Transformation in Algebraic List-Decoding of Reed–Solomon Codes
+- [NZ14](../papers/NZ14.md) · Multi-trial Guruswami–Sudan decoding for generalised Reed–Solomon codes
+
+## Research questions
+
+- [Charge attainable degrees together](../leads/degree-support.md)
+- [How many double zeros fit in nine points?](../leads/fibre-count.md)
+- [What does a change of coordinates cost?](../leads/shift.md)
+- [How many triples survive both degree tests?](../leads/joint-caps.md)
+- [What does a double root of the resultant buy?](../leads/determinant-order.md)
+
+## Read the source
+
+[Submission directory](https://github.com/proximity-prize/proximity-prize/tree/e3cdf02171fe2d11c6ef3fce5801bd989d929b80/ProximityPrize/SubmissionLower) at `e3cdf02171fe2d11c6ef3fce5801bd989d929b80`  
+Submission `77f6590e-28a6-480e-b540-bccd544cf54a`
+
+- [Seed6981Factors.lean](https://github.com/proximity-prize/proximity-prize/blob/e3cdf02171fe2d11c6ef3fce5801bd989d929b80/ProximityPrize/SubmissionLower/Seed6981Factors.lean)
+- [Seed6981Height.lean](https://github.com/proximity-prize/proximity-prize/blob/e3cdf02171fe2d11c6ef3fce5801bd989d929b80/ProximityPrize/SubmissionLower/Seed6981Height.lean)
+- [Seed6981Contact.lean](https://github.com/proximity-prize/proximity-prize/blob/e3cdf02171fe2d11c6ef3fce5801bd989d929b80/ProximityPrize/SubmissionLower/Seed6981Contact.lean)
+- [Jet4_LayerHull2387.lean](https://github.com/proximity-prize/proximity-prize/blob/e3cdf02171fe2d11c6ef3fce5801bd989d929b80/ProximityPrize/SubmissionLower/Jet4_LayerHull2387.lean)
+- [Solution.lean](https://github.com/proximity-prize/proximity-prize/blob/e3cdf02171fe2d11c6ef3fce5801bd989d929b80/ProximityPrize/SubmissionLower/Solution.lean)
+- [MasterBridge6978.lean](https://github.com/proximity-prize/proximity-prize/blob/e3cdf02171fe2d11c6ef3fce5801bd989d929b80/ProximityPrize/SubmissionLower/MasterBridge6978.lean)
+- [Band78A1_Count.lean](https://github.com/proximity-prize/proximity-prize/blob/e3cdf02171fe2d11c6ef3fce5801bd989d929b80/ProximityPrize/SubmissionLower/Band78A1_Count.lean)
+- [Band78A2_Count.lean](https://github.com/proximity-prize/proximity-prize/blob/e3cdf02171fe2d11c6ef3fce5801bd989d929b80/ProximityPrize/SubmissionLower/Band78A2_Count.lean)
+- [Band78B_Count.lean](https://github.com/proximity-prize/proximity-prize/blob/e3cdf02171fe2d11c6ef3fce5801bd989d929b80/ProximityPrize/SubmissionLower/Band78B_Count.lean)
+- [Band78D_Count.lean](https://github.com/proximity-prize/proximity-prize/blob/e3cdf02171fe2d11c6ef3fce5801bd989d929b80/ProximityPrize/SubmissionLower/Band78D_Count.lean)
+- [Band2429_Count.lean](https://github.com/proximity-prize/proximity-prize/blob/e3cdf02171fe2d11c6ef3fce5801bd989d929b80/ProximityPrize/SubmissionLower/Band2429_Count.lean)
+- [Band2581_Count.lean](https://github.com/proximity-prize/proximity-prize/blob/e3cdf02171fe2d11c6ef3fce5801bd989d929b80/ProximityPrize/SubmissionLower/Band2581_Count.lean)
+
+The headings and comparisons are editorial. A related link points to a useful comparison and does not establish authorship or a dependency.
