@@ -1,0 +1,348 @@
+@misc{prize,
+  author = {{Proximity Prize organizers}},
+  title = {{The Proximity Prize}},
+  year = {2026},
+  url = {https://proximityprize.org/},
+  howpublished = {Official prize statement}
+}
+
+@misc{benchmark,
+  author = {{Proximity Prize benchmark contributors}},
+  title = {{Proximity Prize — IRS reduction threshold}},
+  year = {2026},
+  url = {https://github.com/proximity-prize/proximity-prize/blob/8c47b284a04af36952bd7e4cdd90063ee1e0a503/README.md},
+  howpublished = {Public benchmark and Lean declarations}
+}
+
+@misc{ark-irs,
+  author = {{ArkLib contributors}},
+  title = {{ArkLib ToyProblem — IRS extractor and winning-set bounds}},
+  year = {2026},
+  url = {https://github.com/Verified-zkEVM/ArkLib/blob/151fd2944b7b7948d73e6d06cc738db5a5660aa0/ArkLib/ProofSystem/ToyProblem/Impl/IRS.lean},
+  howpublished = {Verified-zkEVM/ArkLib, Lean source}
+}
+
+@misc{ark-transfer,
+  author = {{ArkLib contributors}},
+  title = {{ArkLib — interleaving and Reed–Solomon controls}},
+  year = {2026},
+  url = {https://github.com/Verified-zkEVM/ArkLib/blob/151fd2944b7b7948d73e6d06cc738db5a5660aa0/ArkLib/Data/CodingTheory/ProximityGenerator/Interleaving.lean},
+  howpublished = {Verified-zkEVM/ArkLib, Lean source}
+}
+
+@misc{ABF26,
+  author = {Arnon, Gal and Boneh, Dan and Fenzi, Giacomo},
+  title = {{Open Problems in List Decoding and Correlated Agreement}},
+  year = {2026},
+  url = {https://eprint.iacr.org/2026/680},
+  howpublished = {IACR Cryptology ePrint Archive, preprint},
+  note = {IACR Cryptology ePrint Archive, Report 2026/680}
+}
+
+@misc{DKT26,
+  author = {Dao, Quang and Kominers, Scott Duke and Thaler, Justin},
+  title = {{Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs}},
+  year = {2026},
+  url = {https://eprint.iacr.org/2026/2056},
+  howpublished = {IACR Cryptology ePrint Archive, preprint},
+  note = {IACR Cryptology ePrint Archive, Report 2026/2056}
+}
+
+@misc{Jo26-IRS,
+  author = {Jo, Sunghyeon},
+  title = {{Interleaving Stability for Mutual Correlated Agreement and Curve Decodability}},
+  year = {2026},
+  url = {https://eprint.iacr.org/2026/891},
+  howpublished = {IACR Cryptology ePrint Archive, preprint},
+  note = {IACR Cryptology ePrint Archive, Report 2026/891}
+}
+
+@misc{Jo26-shortening,
+  author = {Jo, Sunghyeon},
+  title = {{Reed–Solomon Mutual Correlated Agreement Beyond the Johnson Radius}},
+  year = {2026},
+  url = {https://eprint.iacr.org/2026/1432},
+  howpublished = {IACR Cryptology ePrint Archive, preprint},
+  note = {IACR Cryptology ePrint Archive, Report 2026/1432}
+}
+
+@misc{Cho26,
+  author = {Chojecki, Przemek},
+  title = {{Shortening Bounds for Reed-Solomon MCA}},
+  year = {2026},
+  url = {https://eprint.iacr.org/2026/1463},
+  howpublished = {IACR Cryptology ePrint Archive, preprint},
+  note = {IACR Cryptology ePrint Archive, Report 2026/1463}
+}
+
+@inproceedings{BCHKS25,
+  author = {Ben-Sasson, Eli and Carmon, Dan and Haböck, Ulrich and Kopparty, Swastik and Saraf, Shubhangi},
+  title = {{On Proximity Gaps for Reed–Solomon Codes}},
+  year = {2026},
+  url = {https://eprint.iacr.org/2025/2055},
+  booktitle = {STOC 2026},
+  doi = {10.1145/3798129.3800827},
+  note = {IACR Cryptology ePrint Archive, Report 2025/2055}
+}
+
+@inproceedings{ACFY25,
+  author = {Arnon, Gal and Chiesa, Alessandro and Fenzi, Giacomo and Yogev, Eylon},
+  title = {{WHIR: Reed–Solomon Proximity Testing with Super-Fast Verification}},
+  year = {2025},
+  url = {https://eprint.iacr.org/2024/1586},
+  booktitle = {EUROCRYPT 2025},
+  doi = {10.1007/978-3-031-91134-7\_8},
+  note = {IACR Cryptology ePrint Archive, Report 2024/1586}
+}
+
+@article{BCIKS20,
+  author = {Ben-Sasson, Eli and Carmon, Dan and Ishai, Yuval and Kopparty, Swastik and Saraf, Shubhangi},
+  title = {{Proximity Gaps for Reed-Solomon Codes}},
+  year = {2023},
+  url = {https://eprint.iacr.org/2020/654},
+  journal = {Journal of the ACM},
+  volume = {70},
+  number = {5},
+  doi = {10.1145/3614423},
+  note = {IACR Cryptology ePrint Archive, Report 2020/654}
+}
+
+@misc{Hab25,
+  author = {Haböck, Ulrich},
+  title = {{A note on mutual correlated agreement for Reed-Solomon codes}},
+  year = {2025},
+  url = {https://eprint.iacr.org/2025/2110},
+  howpublished = {IACR Cryptology ePrint Archive, preprint},
+  note = {IACR Cryptology ePrint Archive, Report 2025/2110}
+}
+
+@article{GGR11,
+  author = {Gopalan, Parikshit and Guruswami, Venkatesan and Raghavendra, Prasad},
+  title = {{List Decoding Tensor Products and Interleaved Codes}},
+  year = {2011},
+  url = {https://arxiv.org/abs/0811.4395v1},
+  journal = {SIAM Journal on Computing},
+  volume = {40},
+  number = {5},
+  pages = {1432--1462},
+  doi = {10.1137/090778274},
+  archivePrefix = {arXiv},
+  eprint = {0811.4395v1}
+}
+
+@article{GS99,
+  author = {Guruswami, Venkatesan and Sudan, Madhu},
+  title = {{Improved Decoding of Reed-Solomon and Algebraic-Geometry Codes}},
+  year = {1999},
+  url = {https://doi.org/10.1109/18.782097},
+  journal = {IEEE Transactions on Information Theory},
+  volume = {45},
+  number = {6},
+  pages = {1757--1767},
+  doi = {10.1109/18.782097}
+}
+
+@inproceedings{BKS18,
+  author = {Ben-Sasson, Eli and Kopparty, Swastik and Saraf, Shubhangi},
+  title = {{Worst-Case to Average Case Reductions for the Distance to a Code}},
+  year = {2018},
+  url = {https://doi.org/10.4230/LIPIcs.CCC.2018.24},
+  booktitle = {CCC 2018},
+  doi = {10.4230/LIPIcs.CCC.2018.24}
+}
+
+@misc{GKL24,
+  author = {Gao, Yiwen and Kan, Haibin and Li, Yuan},
+  title = {{Linear Proximity Gap for Linear Codes within the 1.5 Johnson Bound}},
+  year = {2024},
+  url = {https://eprint.iacr.org/2024/1810},
+  howpublished = {IACR Cryptology ePrint Archive, preprint},
+  note = {IACR Cryptology ePrint Archive, Report 2024/1810}
+}
+
+@inproceedings{GG25,
+  author = {Goyal, Rohan and Guruswami, Venkatesan},
+  title = {{Optimal Proximity Gaps for Subspace-Design Codes and (Random) Reed-Solomon Codes}},
+  year = {2026},
+  url = {https://eprint.iacr.org/2025/2054},
+  booktitle = {STOC 2026},
+  doi = {10.1145/3798129.3800864},
+  note = {IACR Cryptology ePrint Archive, Report 2025/2054}
+}
+
+@inproceedings{BCGM25,
+  author = {Bordage, Sarah and Chiesa, Alessandro and Guan, Ziyi and Manzur, Ignacio},
+  title = {{All Polynomial Generators Preserve Distance with Mutual Correlated Agreement}},
+  year = {2026},
+  url = {https://eprint.iacr.org/2025/2051},
+  booktitle = {CCC 2026},
+  doi = {10.4230/LIPIcs.CCC.2026.24},
+  note = {IACR Cryptology ePrint Archive, Report 2025/2051}
+}
+
+@misc{Jer26,
+  author = {Jeronimo, Fernando Granha},
+  title = {{Algorithmic List Decoding at Capacity and Optimal Proximity Gaps for Reed–Solomon Codes}},
+  year = {2026},
+  url = {https://arxiv.org/abs/2609.05870v1},
+  howpublished = {Electronic Colloquium on Computational Complexity and arXiv, preprint},
+  archivePrefix = {arXiv},
+  eprint = {2609.05870v1}
+}
+
+@misc{CS25,
+  author = {Crites, Elizabeth and Stewart, Alistair},
+  title = {{On Reed–Solomon Proximity Gaps Conjectures}},
+  year = {2025},
+  url = {https://eprint.iacr.org/2025/2046},
+  howpublished = {IACR Cryptology ePrint Archive, preprint},
+  note = {IACR Cryptology ePrint Archive, Report 2025/2046}
+}
+
+@misc{DG25,
+  author = {Diamond, Benjamin E. and Gruen, Angus},
+  title = {{On the Distribution of the Distances of Random Words}},
+  year = {2025},
+  url = {https://eprint.iacr.org/2025/2010},
+  howpublished = {IACR Cryptology ePrint Archive, preprint},
+  note = {IACR Cryptology ePrint Archive, Report 2025/2010}
+}
+
+@misc{KKH26,
+  author = {Krachun, Dmitry and Kazanin, Stepan and Haböck, Ulrich},
+  title = {{Failure of proximity gaps close to capacity}},
+  year = {2026},
+  url = {https://eprint.iacr.org/2026/782},
+  howpublished = {IACR Cryptology ePrint Archive, preprint},
+  note = {IACR Cryptology ePrint Archive, Report 2026/782}
+}
+
+@misc{Man26,
+  author = {Manzur, Ignacio},
+  title = {{Mutual Correlated Agreement and List-Decoding: Improvements and Separations}},
+  year = {2026},
+  url = {https://eprint.iacr.org/2026/2617},
+  howpublished = {IACR Cryptology ePrint Archive, preprint},
+  note = {IACR Cryptology ePrint Archive, Report 2026/2617}
+}
+
+@misc{CWYZ26,
+  author = {Chiesa, Alessandro and Weissenberg, Guy and Yogev, Eylon and Zheng, Kai Zhe},
+  title = {{Affine Combiners for Reed–Solomon Proximity Gaps}},
+  year = {2026},
+  url = {https://arxiv.org/abs/2611.15128v2},
+  howpublished = {arXiv and IACR ePrint, preprint},
+  archivePrefix = {arXiv},
+  eprint = {2611.15128v2},
+  note = {IACR Cryptology ePrint Archive, Report 2026/2863}
+}
+
+@article{DG25-IRS,
+  author = {Diamond, Benjamin E. and Gruen, Angus},
+  title = {{Proximity Gaps in Interleaved Codes}},
+  year = {2025},
+  url = {https://doi.org/10.62056/a0ljbkrz},
+  journal = {IACR Communications in Cryptology},
+  volume = {1},
+  number = {4},
+  doi = {10.62056/a0ljbkrz},
+  note = {IACR Cryptology ePrint Archive, Report 2024/1351}
+}
+
+@article{DKSS13,
+  author = {Dvir, Zeev and Kopparty, Swastik and Saraf, Shubhangi and Sudan, Madhu},
+  title = {{Extensions to the Method of Multiplicities, with Applications to Kakeya Sets and Mergers}},
+  year = {2013},
+  url = {https://doi.org/10.1137/100783704},
+  journal = {SIAM Journal on Computing},
+  volume = {42},
+  number = {6},
+  pages = {2305--2328},
+  doi = {10.1137/100783704},
+  archivePrefix = {arXiv},
+  eprint = {0901.2529}
+}
+
+@article{GT17,
+  author = {Geil, Olav and Thomsen, Casper},
+  title = {{More results on the number of zeros of multiplicity at least r}},
+  year = {2017},
+  url = {https://doi.org/10.1016/j.disc.2017.01.004},
+  journal = {Discrete Mathematics},
+  volume = {340},
+  number = {5},
+  pages = {1028--1038},
+  doi = {10.1016/j.disc.2017.01.004},
+  archivePrefix = {arXiv},
+  eprint = {1410.7084}
+}
+
+@article{GMP19,
+  author = {Geil, Olav and Martínez-Peñas, Umberto},
+  title = {{Bounding the Number of Common Zeros of Multivariate Polynomials and Their Consecutive Derivatives}},
+  year = {2019},
+  url = {https://doi.org/10.1017/S0963548318000342},
+  journal = {Combinatorics, Probability and Computing},
+  volume = {28},
+  number = {2},
+  pages = {253--279},
+  doi = {10.1017/S0963548318000342},
+  archivePrefix = {arXiv},
+  eprint = {1707.01354}
+}
+
+@article{KMV11,
+  author = {Koetter, Ralf and Ma, Jun and Vardy, Alexander},
+  title = {{The Re-Encoding Transformation in Algebraic List-Decoding of Reed–Solomon Codes}},
+  year = {2011},
+  url = {https://doi.org/10.1109/TIT.2010.2096034},
+  journal = {IEEE Transactions on Information Theory},
+  volume = {57},
+  number = {2},
+  pages = {633--647},
+  doi = {10.1109/TIT.2010.2096034},
+  archivePrefix = {arXiv},
+  eprint = {1005.5734}
+}
+
+@article{NZ14,
+  author = {Nielsen, Johan S. R. and Zeh, Alexander},
+  title = {{Multi-trial Guruswami–Sudan decoding for generalised Reed–Solomon codes}},
+  year = {2014},
+  url = {https://doi.org/10.1007/s10623-014-9951-7},
+  journal = {Designs, Codes and Cryptography},
+  volume = {73},
+  number = {2},
+  pages = {507--527},
+  doi = {10.1007/s10623-014-9951-7},
+  archivePrefix = {arXiv},
+  eprint = {1301.6236}
+}
+
+@article{Roj99,
+  author = {Rojas, J. Maurice},
+  title = {{Toric intersection theory for affine root counting}},
+  year = {1999},
+  url = {https://doi.org/10.1016/S0022-4049(98)00023-1},
+  journal = {Journal of Pure and Applied Algebra},
+  volume = {136},
+  number = {1},
+  pages = {67--100},
+  doi = {10.1016/S0022-4049(98)00023-1},
+  archivePrefix = {arXiv},
+  eprint = {math/9606215}
+}
+
+@article{PS08,
+  author = {Philippon, Patrice and Sombra, Martín},
+  title = {{A refinement of the Bernštein–Kušnirenko estimate}},
+  year = {2008},
+  url = {https://doi.org/10.1016/j.aim.2008.03.019},
+  journal = {Advances in Mathematics},
+  volume = {218},
+  number = {5},
+  pages = {1370--1418},
+  doi = {10.1016/j.aim.2008.03.019},
+  archivePrefix = {arXiv},
+  eprint = {0709.3306}
+}
