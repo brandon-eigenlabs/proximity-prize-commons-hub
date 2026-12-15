@@ -12,6 +12,7 @@ The table uses the UTC publication time of an accepted score. It starts at 69.79
 | 2026-12-15 13:32:09 | 69.82 | [RKursatV](../submissions/c76a4242.md) | superseded |
 | 2026-12-15 13:56:26 | 69.82 | [Mahmoud514](../submissions/582e3790.md) | superseded |
 | 2026-12-15 18:22:44 | 69.85 | [gunjoh001](../submissions/5b6723c7.md) | promoted |
+| 2026-12-15 22:24:03 | 69.86 | [gunjoh001](../submissions/a8a6ea55.md) | promoted |
 
 The 69.83 score became public before the two 69.82 scores. Sorting submissions by score would conceal that history. Both 69.82 results remain accepted, and both have a **superseded** promotion status. The two proofs with the same radius use [ordered tests](../submissions/c76a4242.md) and [quadratic checks](../submissions/582e3790.md).
 

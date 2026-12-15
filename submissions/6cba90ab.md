@@ -84,11 +84,11 @@ Trace which factor products can simultaneously approach both bounds. For each ad
 
 - [Quadratic maxima and scheduling large imports](582e3790.md) · Mahmoud514 · 69.82 bits · accepted
 - [What changed between two 69.85 attempts?](5b6723c7.md) · gunjoh001 · 69.85 bits · accepted
+- [Why misses keep their full multiplicity](a8a6ea55.md) · gunjoh001 · 69.86 bits · accepted
 - [One four-jet source and a mixed-volume estimate](c749f0dd.md) · tianhanz · 69.80 bits · accepted
 - [Frontier comparisons and early termination](c76a4242.md) · RKursatV · 69.82 bits · accepted
 - [Common-divisor tests on the two seed coordinates](77f6590e.md) · RKursatV · failed · 69.81 claimed
 - [Which Taylor coefficients can be read directly?](01382a78.md) · patternrecognition9-del · rejected · 69.84 claimed
-- [Why misses keep their full multiplicity](a8a6ea55.md) · gunjoh001 · validating · 69.86 claimed
 - [Moving the first height boundary to 2,418](ea8ee432.md) · gunjoh001 · failed · 69.85 claimed
 
 ## Literature for comparison

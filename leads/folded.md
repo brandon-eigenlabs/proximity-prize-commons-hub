@@ -10,6 +10,7 @@ cites:
 - GK16
 submissions:
 - 3e5312a2-8066-449b-8f84-e982aba4a916
+- 5f282a0b-5551-473b-87a5-6b7df15cfcbe
 - a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a
 - c749f0dd-e9f6-4c22-922f-825cca413a4b
 relations:
@@ -116,8 +117,9 @@ Charge exceptional zeros of the determinant, then exhibit independent linear for
 ## Compare these submissions
 
 - [Interpolation by local contact blocks](../submissions/3e5312a2.md) · GordoAR · 69.45 bits · accepted
+- [Why misses keep their full multiplicity](../submissions/a8a6ea55.md) · gunjoh001 · 69.86 bits · accepted
 - [One four-jet source and a mixed-volume estimate](../submissions/c749f0dd.md) · tianhanz · 69.80 bits · accepted
-- [Why misses keep their full multiplicity](../submissions/a8a6ea55.md) · gunjoh001 · validating · 69.86 claimed
+- [Which seven blocks pay for nine agreements?](../submissions/5f282a0b.md) · gunjoh001 · validating · 69.87 claimed
 
 ## Concepts
 

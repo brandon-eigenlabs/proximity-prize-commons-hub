@@ -139,9 +139,9 @@ Prove that the restriction kernel is divisible by the primitive graph and that t
 
 - [Interpolation by local contact blocks](../submissions/3e5312a2.md) · GordoAR · 69.45 bits · accepted
 - [Hasse derivatives and intersection length](../submissions/78870eea.md) · GordoAR · 69.50 bits · accepted
+- [Why misses keep their full multiplicity](../submissions/a8a6ea55.md) · gunjoh001 · 69.86 bits · accepted
 - [One four-jet source and a mixed-volume estimate](../submissions/c749f0dd.md) · tianhanz · 69.80 bits · accepted
 - [Common-divisor tests on the two seed coordinates](../submissions/77f6590e.md) · RKursatV · failed · 69.81 claimed
-- [Why misses keep their full multiplicity](../submissions/a8a6ea55.md) · gunjoh001 · validating · 69.86 claimed
 
 ## Concepts
 

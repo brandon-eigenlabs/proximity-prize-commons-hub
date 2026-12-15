@@ -8,7 +8,7 @@ Each row is a **reading suggestion**. A shared concept alone says nothing about 
 
 ## Run it locally
 
-Download a [tagged reading copy](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tags) such as `wiki-013`. In its top directory, install `rdflib` with `python -m pip install rdflib` in a Python environment. Save the next block as `find_notes.py` and run `python find_notes.py`. The graph has its own JSON-LD context and needs no query server.
+Download a [tagged reading copy](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tags) such as `wiki-014`. In its top directory, install `rdflib` with `python -m pip install rdflib` in a Python environment. Save the next block as `find_notes.py` and run `python find_notes.py`. The graph has its own JSON-LD context and needs no query server.
 
 ```python
 from rdflib import Graph

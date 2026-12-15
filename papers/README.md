@@ -50,6 +50,13 @@ Start with the protected [Lean target](benchmark.md) and the [reduction](ABF26.m
 | [GK16](GK16.md) | 2016 | Explicit subspace designs<br/>Venkatesan Guruswami, Swastik Kopparty | Evaluating at a progression of multiples of the variable gives a determinant test that can work when ordinary derivatives fail. |
 | [FG15](FG15.md) | 2015 | Dimension Expanders via Rank Condensers<br/>Michael A. Forbes, Venkatesan Guruswami | The degree of a determinant limits how many nonzero seeds lose rank. Extra output rows can improve the estimate when the evaluation windows are spaced appropriately. |
 
+## Rank certificates
+
+| Key | Year | Reference | Use |
+| --- | --- | --- | --- |
+| [DK14](DK14.md) | 2014 | Essentially optimal interactive certificates in linear algebra<br/>Jean-Guillaume Dumas, Erich Kaltofen | A rank bound saves scalar interpolation constraints. This paper asks what evidence a verifier needs when the matrix is too expensive to reduce again. |
+| [DKLP20](DKLP20.md) | 2020 | Elimination-based certificates for triangular equivalence and rank profiles<br/>Jean-Guillaume Dumas, Erich Kaltofen, David Lucas, Clément Pernet | A choice of independent columns determines which coefficients of a right null vector can be free. Different choices can change the size of an explicit witness. |
+
 ## Automorphisms and independence
 
 | Key | Year | Reference | Use |

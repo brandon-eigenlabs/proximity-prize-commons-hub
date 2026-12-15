@@ -13,6 +13,7 @@ submissions:
 - 01382a78-ddad-4a13-bb42-db685f3a572c
 - 3ce55748-4ef8-495d-9ea9-4e0a0a980b3e
 - 4c648bf4-da57-4806-a1fd-ad1c8ca1b6c8
+- 5f282a0b-5551-473b-87a5-6b7df15cfcbe
 - 61206c71-82cd-45b9-92da-808fe3282bc1
 - 6230653b-cf38-4380-8daf-b2e7c9b81b8f
 - 77f6590e-28a6-480e-b540-bccd544cf54a
@@ -23,6 +24,8 @@ submissions:
 relations:
 - rel: motivates
   target: leads/integer-budget.md
+- rel: motivates
+  target: leads/scalar-blocks.md
 - rel: cites
   target: papers/ABF26.md
 - rel: cites
@@ -72,11 +75,13 @@ Recompute the sum before spending a gain on a difficult height interval. Anchor 
 - [Common-divisor tests on the two seed coordinates](../submissions/77f6590e.md) · RKursatV · failed · 69.81 claimed
 - [Comparing short and long transition windows](../submissions/4c648bf4.md) · RKursatV · failed · 69.82 claimed
 - [Which Taylor coefficients can be read directly?](../submissions/01382a78.md) · patternrecognition9-del · rejected · 69.84 claimed
+- [Which seven blocks pay for nine agreements?](../submissions/5f282a0b.md) · gunjoh001 · validating · 69.87 claimed
 - [Moving the first height boundary to 2,418](../submissions/ea8ee432.md) · gunjoh001 · failed · 69.85 claimed
 
 ## Research questions
 
 - [Balancing the certified errors](../leads/integer-budget.md)
+- [Which blocks cover ten fewer agreements?](../leads/scalar-blocks.md)
 
 ## Related concepts
 

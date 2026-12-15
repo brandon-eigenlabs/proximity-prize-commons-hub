@@ -1374,5 +1374,71 @@
     "archive": "arXiv",
     "archive_location": "1703.09125",
     "type": "article-journal"
+  },
+  {
+    "id": "DK14",
+    "title": "Essentially optimal interactive certificates in linear algebra",
+    "author": [
+      {
+        "given": "Jean-Guillaume",
+        "family": "Dumas"
+      },
+      {
+        "given": "Erich",
+        "family": "Kaltofen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1145/2608628.2608644",
+    "page": "146-153",
+    "publisher": "Association for Computing Machinery",
+    "container-title": "Proceedings of the 39th International Symposium on Symbolic and Algebraic Computation",
+    "DOI": "10.1145/2608628.2608644",
+    "archive": "arXiv",
+    "archive_location": "1401.4567",
+    "type": "paper-conference"
+  },
+  {
+    "id": "DKLP20",
+    "title": "Elimination-based certificates for triangular equivalence and rank profiles",
+    "author": [
+      {
+        "given": "Jean-Guillaume",
+        "family": "Dumas"
+      },
+      {
+        "given": "Erich",
+        "family": "Kaltofen"
+      },
+      {
+        "given": "David",
+        "family": "Lucas"
+      },
+      {
+        "given": "Clément",
+        "family": "Pernet"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1016/j.jsc.2019.07.013",
+    "container-title": "Journal of Symbolic Computation",
+    "volume": "98",
+    "page": "246-269",
+    "DOI": "10.1016/j.jsc.2019.07.013",
+    "archive": "arXiv",
+    "archive_location": "1909.05692",
+    "type": "article-journal"
   }
 ]

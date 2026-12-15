@@ -12,6 +12,7 @@ submissions:
 - 4e0fab13-ad15-4c6c-b8e7-06cd58d62a53
 - 582e3790-36db-40df-8926-8dc9a00e9558
 - 5b6723c7-88c1-4778-9a21-06d1214ccc01
+- 5f282a0b-5551-473b-87a5-6b7df15cfcbe
 - 6230653b-cf38-4380-8daf-b2e7c9b81b8f
 - a4fbcd5d-a03b-40e2-957b-6a87e166c17b
 - ba241ea9-2b2a-4050-bdc1-7dc048d2e49e
@@ -65,7 +66,8 @@ Compare submission ID, revision, score files and validation status. When a run f
 - [Separating proof reorganization from a mathematical gain](../submissions/c106f49f.md) · Mahmoud514 · cancelled · 69.82 claimed
 - [Reducing repeated checking in a large multiplicity proof](../submissions/d48e9844.md) · RKursatV · cancelled · 69.82 claimed
 - [What changed in the 69.81 replay?](../submissions/080a4c38.md) · terrapinelf · rejected · 69.81 claimed
+- [Which seven blocks pay for nine agreements?](../submissions/5f282a0b.md) · gunjoh001 · validating · 69.87 claimed
 
 ## Related concepts
 
-[What the certificate proves](contract.md) · [Covering the overhead intervals](heights.md) · [One budget for two errors](budget.md)
+[What the certificate proves](contract.md) · [Covering the overhead intervals](heights.md) · [One budget for two errors](budget.md) · [Rank bounds from null vectors](nullspace.md)

@@ -432,6 +432,37 @@
     ]
   },
   {
+    "id": "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
+    "author": "gunjoh001",
+    "title": "Why misses keep their full multiplicity",
+    "revision": "d64add324f2aba9d24fc0a247d17fa39dd2a4211",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/Mix86Graph.lean",
+      "ProximityPrize/SubmissionLower/Mix86Rank.lean",
+      "ProximityPrize/SubmissionLower/Mix86Fast.lean",
+      "ProximityPrize/SubmissionLower/Mix86Cost.lean",
+      "ProximityPrize/SubmissionLower/Mix86Atlas.lean",
+      "ProximityPrize/SubmissionLower/score.txt",
+      "ProximityPrize/SubmissionLower/radius.txt"
+    ],
+    "concepts": [
+      "graph restriction",
+      "residual ideals",
+      "coefficient filtration"
+    ],
+    "description": "Yukon published the official 69.86 score on 15 December 2026 at 22:24:03 UTC and recorded promotion. The fraction 246/781 requires 179,574 agreements. That is ten fewer than the accepted [69.85 entry](5b6723c7.md). For the interval from 2,416 to 2,539, Mix86Atlas.lean sets a common shape and a cost limit of 1,026,753,426.\n\n[graph_bound](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/Mix86Graph.lean#L117-L126) charges the image of a restriction separately from the remaining polynomial space. Only the kernel is divided by the graph. Each division uses one unit of ordinate degree and a graph-dependent amount of total degree. The local condition at every miss survives unchanged. The [coefficient estimate](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/Mix86Rank.lean#L113-L117) still includes that second group of points.\n\n[cut86](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/Mix86Cost.lean#L23-L32) reads ten bits for the proposed number of divisions and clips the choice to the local multiplicity, row count and total-degree limit. A poor proposal can yield a weaker bound. There is no need to prove optimality for a proposal that already fits the budget.\n\n[Six double points over the field with seven elements](../leads/residual-rank.md) give a small instance where the best of three bounds uses exactly one division.",
+    "leads": "Try three admissible division counts on a single slice. Compare each with the exact kernel dimension. Repeat after weakening the multiplicities only at the misses.",
+    "status": "accepted",
+    "date": "2026-12-15",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower",
+    "scoreCentiBits": 6986,
+    "related": [
+      "5b6723c7-88c1-4778-9a21-06d1214ccc01",
+      "6cba90ab-6219-4de3-80af-2e03c43cd7a6"
+    ]
+  },
+  {
     "id": "c749f0dd-e9f6-4c22-922f-825cca413a4b",
     "author": "tianhanz",
     "title": "One four-jet source and a mixed-volume estimate",
@@ -890,34 +921,46 @@
     ]
   },
   {
-    "id": "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
+    "id": "5f282a0b-5551-473b-87a5-6b7df15cfcbe",
     "author": "gunjoh001",
-    "title": "Why misses keep their full multiplicity",
-    "revision": "d64add324f2aba9d24fc0a247d17fa39dd2a4211",
+    "title": "Which seven blocks pay for nine agreements?",
+    "revision": "30f6cea9f729d98393a08bd5c4e77d5e91a79d31",
     "files": [
       "ProximityPrize/SubmissionLower/Solution.lean",
-      "ProximityPrize/SubmissionLower/Mix86Graph.lean",
-      "ProximityPrize/SubmissionLower/Mix86Rank.lean",
-      "ProximityPrize/SubmissionLower/Mix86Fast.lean",
-      "ProximityPrize/SubmissionLower/Mix86Cost.lean",
-      "ProximityPrize/SubmissionLower/Mix86Atlas.lean",
+      "ProximityPrize/SubmissionLower/Rank87Core.lean",
+      "ProximityPrize/SubmissionLower/ScalarCore6978.lean",
+      "ProximityPrize/SubmissionLower/ScalarGrade6978.lean",
+      "ProximityPrize/SubmissionLower/ScalarSource6978.lean",
+      "ProximityPrize/SubmissionLower/PortFoundation.lean",
+      "ProximityPrize/SubmissionLower/Mix87HCore.lean",
+      "ProximityPrize/SubmissionLower/Mix87OctCharge.lean",
+      "ProximityPrize/SubmissionLower/Order2OctSupply87.lean",
+      "ProximityPrize/SubmissionLower/MasterBridge6978.lean",
+      "ProximityPrize/SubmissionLower/Rank87E62_18.lean",
+      "ProximityPrize/SubmissionLower/Rank87E63_17.lean",
+      "ProximityPrize/SubmissionLower/Rank87E65_16.lean",
+      "ProximityPrize/SubmissionLower/Rank87E66_15.lean",
+      "ProximityPrize/SubmissionLower/Rank87E67_15.lean",
+      "ProximityPrize/SubmissionLower/Rank87E68_14.lean",
+      "ProximityPrize/SubmissionLower/Rank87E70_13.lean",
       "ProximityPrize/SubmissionLower/score.txt",
       "ProximityPrize/SubmissionLower/radius.txt"
     ],
     "concepts": [
-      "graph restriction",
-      "residual ideals",
-      "coefficient filtration"
+      "left and right kernels",
+      "prefix rank",
+      "scalar interpolation",
+      "clipped supports"
     ],
-    "description": "The fraction 246/781 requires 179,574 agreements. That is ten fewer than the accepted [69.85 entry](5b6723c7.md). For the interval from 2,416 to 2,539, Mix86Atlas.lean sets a common shape and a cost limit of 1,026,753,426.\n\n[graph_bound](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/Mix86Graph.lean#L117-L126) charges the image of a restriction separately from the remaining polynomial space. Only the kernel is divided by the graph. Each division uses one unit of ordinate degree and a graph-dependent amount of total degree. The local condition at every miss survives unchanged. The [coefficient estimate](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/Mix86Rank.lean#L113-L117) still includes that second group of points.\n\n[cut86](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/Mix86Cost.lean#L23-L32) reads ten bits for the proposed number of divisions and clips the choice to the local multiplicity, row count and total-degree limit. A poor proposal can yield a weaker bound. There is no need to prove optimality for a proposal that already fits the budget.\n\n[Six double points over the field with seven elements](../leads/residual-rank.md) give a small instance where the best of three bounds uses exactly one division.",
-    "leads": "Try three admissible division counts on a single slice. Compare each with the exact kernel dimension. Repeat after weakening the multiplicities only at the misses.",
+    "description": "The radius 751/2384 needs 179,565 agreements, nine fewer than the [accepted 69.86 proof](a8a6ea55.md). The entry keeps 25,580 terms. At that cut the previous prefix bound of 580,407 misses the scalar dimension target by 17,533,963.\n\nThe [rank lemma](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/Rank87Core.lean#L62-L84) orients a block, checks the product with a matrix of proposed kernel directions, and reads an identity matrix at designated free coordinates. The [grade table](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/ScalarGrade6978.lean#L23-L135) saves 12, 12, 12, 10, 1, 11 and 9 units in order of increasing q. The total of 67 multiplied by 262,144 leaves [29,685 units](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/ScalarSource6978.lean#L30-L45). Losing just one rank unit would break this inequality.\n\nI checked the 14,129 modular dot products in the seven submitted blocks and the free-coordinate identities using integer arithmetic. A [separate elimination test](../leads/scalar-blocks.md) finds a further 76 units, enough for the scalar step at 179,555 agreements. This is a computational lead for another target. It does not change the submitted claim.\n\nThe other arguments still matter. For example, [horizontal_bound](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/Mix87HCore.lean#L99) tracks the loss along horizontal fibres. The [slice calculation](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/Mix87OctCharge.lean#L46) also takes account of a bound on total degree inside a rectangle with two axis caps.",
+    "leads": "Reconstruct block (67,15) at its actual grade. Confirm that one null vector is sufficient for the submitted target. Then find eight additional directions independent of it.",
     "status": "validating",
     "date": "2026-12-15",
-    "url": "https://github.com/proximity-prize/proximity-prize/tree/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower",
-    "claimedCentiBits": 6986,
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower",
+    "claimedCentiBits": 6987,
     "related": [
-      "5b6723c7-88c1-4778-9a21-06d1214ccc01",
-      "6cba90ab-6219-4de3-80af-2e03c43cd7a6"
+      "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
+      "5b6723c7-88c1-4778-9a21-06d1214ccc01"
     ]
   },
   {

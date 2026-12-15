@@ -45,7 +45,7 @@ At order three, keep only X³ and XY². Compare evaluations at slopes 1 and −1
 
 ## Competition examples
 
-- [Why misses keep their full multiplicity](../submissions/a8a6ea55.md) · gunjoh001 · validating · 69.86 claimed
+- [Why misses keep their full multiplicity](../submissions/a8a6ea55.md) · gunjoh001 · 69.86 bits · accepted
 
 ## Research questions
 

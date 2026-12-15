@@ -19,6 +19,7 @@ submissions:
 - 582e3790-36db-40df-8926-8dc9a00e9558
 - 597caa19-0eab-456f-ace9-7b86d53d06c5
 - 5b6723c7-88c1-4778-9a21-06d1214ccc01
+- 5f282a0b-5551-473b-87a5-6b7df15cfcbe
 - 61206c71-82cd-45b9-92da-808fe3282bc1
 - 6cba90ab-6219-4de3-80af-2e03c43cd7a6
 - 77f6590e-28a6-480e-b540-bccd544cf54a
@@ -90,6 +91,7 @@ Prove coverage for each group and bound the sum of the actual case costs after r
 - [Quadratic maxima and scheduling large imports](../submissions/582e3790.md) · Mahmoud514 · 69.82 bits · accepted
 - [What changed between two 69.85 attempts?](../submissions/5b6723c7.md) · gunjoh001 · 69.85 bits · accepted
 - [Two restrictions on exceptional factors](../submissions/6cba90ab.md) · gunjoh001 · 69.83 bits · accepted
+- [Why misses keep their full multiplicity](../submissions/a8a6ea55.md) · gunjoh001 · 69.86 bits · accepted
 - [One four-jet source and a mixed-volume estimate](../submissions/c749f0dd.md) · tianhanz · 69.80 bits · accepted
 - [Four-jet descent at agreement 179,633](../submissions/225ab0c1.md) · SinatrasC · failed · 69.80 claimed
 - [Joining the seed argument to a height-2,380 cutoff](../submissions/61206c71.md) · Mahmoud514 · failed · 69.81 claimed
@@ -100,7 +102,7 @@ Prove coverage for each group and bound the sum of the actual case costs after r
 - [Separating proof reorganization from a mathematical gain](../submissions/c106f49f.md) · Mahmoud514 · cancelled · 69.82 claimed
 - [Reducing repeated checking in a large multiplicity proof](../submissions/d48e9844.md) · RKursatV · cancelled · 69.82 claimed
 - [Which Taylor coefficients can be read directly?](../submissions/01382a78.md) · patternrecognition9-del · rejected · 69.84 claimed
-- [Why misses keep their full multiplicity](../submissions/a8a6ea55.md) · gunjoh001 · validating · 69.86 claimed
+- [Which seven blocks pay for nine agreements?](../submissions/5f282a0b.md) · gunjoh001 · validating · 69.87 claimed
 - [Moving the first height boundary to 2,418](../submissions/ea8ee432.md) · gunjoh001 · failed · 69.85 claimed
 
 ## Concepts

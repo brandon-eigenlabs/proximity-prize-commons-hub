@@ -1660,6 +1660,74 @@
         "fixed-field"
       ],
       "limitations": "The calculation is over a finite-degree field extension. Counting independent specialized rows for the prize requires a separate argument about the evaluation domain."
+    },
+    {
+      "id": "DK14",
+      "authors": [
+        "Jean-Guillaume Dumas",
+        "Erich Kaltofen"
+      ],
+      "title": "Essentially optimal interactive certificates in linear algebra",
+      "year": 2014,
+      "venue": "Proceedings of the 39th International Symposium on Symbolic and Algebraic Computation, 146–153",
+      "relevance": "A rank bound saves scalar interpolation constraints. This paper asks what evidence a verifier needs when the matrix is too expensive to reduce again.",
+      "identifiers": {
+        "doi": "10.1145/2608628.2608644",
+        "arxiv": "1401.4567",
+        "url": "https://doi.org/10.1145/2608628.2608644"
+      },
+      "locators": [
+        {
+          "location": "Section 4.2 and Figure 3",
+          "claim": "For an upper rank claim, the verifier chooses two mixing transformations. The prover supplies a nonzero kernel vector for the resulting leading square block."
+        },
+        {
+          "location": "Theorem 4 and proof",
+          "claim": "For a sufficiently large challenge set the protocol has perfect completeness. The soundness calculation controls the chance that mixing hides a larger rank."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "nullspace"
+      ],
+      "limitations": "The soundness analysis uses a random challenge. The benchmark needs a closed theorem for a particular matrix. A fixed list of null vectors can supply deterministic evidence."
+    },
+    {
+      "id": "DKLP20",
+      "authors": [
+        "Jean-Guillaume Dumas",
+        "Erich Kaltofen",
+        "David Lucas",
+        "Clément Pernet"
+      ],
+      "title": "Elimination-based certificates for triangular equivalence and rank profiles",
+      "year": 2020,
+      "venue": "Journal of Symbolic Computation 98, 246–269",
+      "relevance": "A choice of independent columns determines which coefficients of a right null vector can be free. Different choices can change the size of an explicit witness.",
+      "identifiers": {
+        "doi": "10.1016/j.jsc.2019.07.013",
+        "arxiv": "1909.05692",
+        "url": "https://doi.org/10.1016/j.jsc.2019.07.013"
+      },
+      "locators": [
+        {
+          "location": "Protocol 2 and Theorem 1, PDF pages 5–6",
+          "claim": "The elimination certificate proposes a permuted triangular factorization. Checking the echelon structure fixes the claimed column order."
+        },
+        {
+          "location": "Theorem 1, proof",
+          "claim": "The verifier checks the matrix product by a randomized identity test and the echelon condition separately."
+        },
+        {
+          "location": "Section 4.2, Theorem 8 and Protocol 9, PDF pages 17–18",
+          "claim": "The interactive approach checks independence of the proposed columns together with a triangular constraint on how the remaining columns depend on them."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "nullspace"
+      ],
+      "limitations": "The benchmark needs only an upper bound. A rank profile asks for the first independent positions in a fixed order and can require substantially more evidence."
     }
   ],
   "rights_notice": "Curated metadata and original mappings only. Authors retain rights to their papers, proofs, code and notes. No additional permission to redistribute is granted here."

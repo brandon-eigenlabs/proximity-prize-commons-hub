@@ -5,6 +5,29 @@
   "as_of": "2026-12-15",
   "leads": [
     {
+      "id": "scalar-blocks",
+      "title": "Which blocks cover ten fewer agreements?",
+      "state": "active-lead",
+      "hypothesis": "Eight tighter caps can cover the scalar dimension inequality at 179,555 agreements with the same scalar source.",
+      "test_protocol": "Start with block (67,15). Compute the rank and compare the nine-dimensional left nullspace with the single direction already used. Then check all eight proposed changes to the prefix sum.",
+      "proof_or_resource_obligation": "Exhibit full-rank matrices of null vectors for the eight blocks. Verify their products, their pivot submatrices and the new prefix sum over the specified prime. Account separately for every interval of the extraction proof.",
+      "stop_criteria": "If any cap changes, recompute the total. A net gain of 75 rank units fails by 6,115 at this cut with these parameters.",
+      "cites": [
+        "DK14",
+        "DKLP20",
+        "benchmark"
+      ],
+      "submissions": [
+        "5f282a0b-5551-473b-87a5-6b7df15cfcbe",
+        "77f6590e-28a6-480e-b540-bccd544cf54a"
+      ],
+      "concepts": [
+        "budget",
+        "nullspace",
+        "rank"
+      ]
+    },
+    {
       "id": "fixed-rank",
       "title": "Which field does an orbit test see?",
       "state": "active-lead",
@@ -19,6 +42,7 @@
       ],
       "submissions": [
         "3e5312a2-8066-449b-8f84-e982aba4a916",
+        "5f282a0b-5551-473b-87a5-6b7df15cfcbe",
         "77f6590e-28a6-480e-b540-bccd544cf54a",
         "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
         "c749f0dd-e9f6-4c22-922f-825cca413a4b"
@@ -96,6 +120,7 @@
       ],
       "submissions": [
         "3e5312a2-8066-449b-8f84-e982aba4a916",
+        "5f282a0b-5551-473b-87a5-6b7df15cfcbe",
         "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
         "c749f0dd-e9f6-4c22-922f-825cca413a4b"
       ],
@@ -152,6 +177,7 @@
         "582e3790-36db-40df-8926-8dc9a00e9558",
         "597caa19-0eab-456f-ace9-7b86d53d06c5",
         "5b6723c7-88c1-4778-9a21-06d1214ccc01",
+        "5f282a0b-5551-473b-87a5-6b7df15cfcbe",
         "61206c71-82cd-45b9-92da-808fe3282bc1",
         "6cba90ab-6219-4de3-80af-2e03c43cd7a6",
         "77f6590e-28a6-480e-b540-bccd544cf54a",
@@ -256,6 +282,7 @@
       ],
       "submissions": [
         "3e5312a2-8066-449b-8f84-e982aba4a916",
+        "5f282a0b-5551-473b-87a5-6b7df15cfcbe",
         "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
         "c749f0dd-e9f6-4c22-922f-825cca413a4b"
       ],
@@ -306,6 +333,7 @@
         "3e5312a2-8066-449b-8f84-e982aba4a916",
         "597caa19-0eab-456f-ace9-7b86d53d06c5",
         "5b6723c7-88c1-4778-9a21-06d1214ccc01",
+        "5f282a0b-5551-473b-87a5-6b7df15cfcbe",
         "61206c71-82cd-45b9-92da-808fe3282bc1",
         "6cba90ab-6219-4de3-80af-2e03c43cd7a6",
         "77f6590e-28a6-480e-b540-bccd544cf54a",

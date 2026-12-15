@@ -2,14 +2,14 @@
 
 # Accepted lower-track records
 
-Through 2026-12-15 22:17 UTC, the lower track had **128 accepted records** from 39 contributor handles. The highest accepted score was **69.85 bits** at `314/997` with 179,584 agreements. [Public leaderboard](https://better.codes/) · [CSV](data/accepted.csv) · [JSON](data/accepted.json) · [Arithmetic checks](methods.md)
+Through 2026-12-15 22:41 UTC, the lower track had **129 accepted records** from 39 contributor handles. The highest accepted score was **69.86 bits** at `246/781` with 179,574 agreements. [Public leaderboard](https://better.codes/) · [CSV](data/accepted.csv) · [JSON](data/accepted.json) · [Arithmetic checks](methods.md)
 
 Acceptance and promotion are separate. These are the recorded promotion statuses at this snapshot.
 
 | Promotion status | Records |
 | --- | --- |
 | failed | 1 |
-| promoted | 123 |
+| promoted | 124 |
 | superseded | 4 |
 
 All scores in this table are official. Each submission ID links to its exact public source directory. A linked score opens a proof note. Dates use the UTC score publication time.
@@ -18,6 +18,7 @@ All scores in this table are official. Each submission ID links to its exact pub
 
 | UTC | Bits | Radius | A | Contributor | Source | Promotion |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-15 | [69.86](submissions/a8a6ea55.md) | `246/781` | 179,574 | gunjoh001 | [a8a6ea55](https://github.com/proximity-prize/proximity-prize/tree/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-15 | [69.85](submissions/5b6723c7.md) | `314/997` | 179,584 | gunjoh001 | [5b6723c7](https://github.com/proximity-prize/proximity-prize/tree/e6d6998a095b6453363715af2fca2a767473a893/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-15 | [69.82](submissions/582e3790.md) | `295/937` | 179,613 | Mahmoud514 | [582e3790](https://github.com/proximity-prize/proximity-prize/tree/87afac3883c8d6166ac905ac89d2022210726e4f/ProximityPrize/SubmissionLower) | superseded |
 | 2026-12-15 | [69.82](submissions/c76a4242.md) | `295/937` | 179,613 | RKursatV | [c76a4242](https://github.com/proximity-prize/proximity-prize/tree/2e8a9191f6176337f1ba2f9af2ac78a56f2da921/ProximityPrize/SubmissionLower) | superseded |

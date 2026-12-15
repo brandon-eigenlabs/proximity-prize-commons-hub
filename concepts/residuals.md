@@ -45,7 +45,7 @@ Track the ordinate degree and total degree after division by Y − X². Compare 
 
 ## Competition examples
 
-- [Why misses keep their full multiplicity](../submissions/a8a6ea55.md) · gunjoh001 · validating · 69.86 claimed
+- [Why misses keep their full multiplicity](../submissions/a8a6ea55.md) · gunjoh001 · 69.86 bits · accepted
 
 ## Research questions
 

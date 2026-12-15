@@ -2186,6 +2186,99 @@
       "checked_version": "arXiv:1703.09125v1, 27 Mar 2017",
       "pdf_sha256": "150d13af63f983764e9553dbc797fda8840026af6bbd00738aa577b132a0fbf4",
       "version_note": "The year is the journal issue year. The page numbers and labels follow the linked 2017 preprint."
+    },
+    {
+      "id": "DK14",
+      "title": "Essentially optimal interactive certificates in linear algebra",
+      "authors": [
+        "Jean-Guillaume Dumas",
+        "Erich Kaltofen"
+      ],
+      "year": 2014,
+      "venue": "Proceedings of the 39th International Symposium on Symbolic and Algebraic Computation, 146–153",
+      "status": "Conference paper",
+      "urls": [
+        "https://doi.org/10.1145/2608628.2608644",
+        "https://arxiv.org/abs/1401.4567v4",
+        "https://arxiv.org/pdf/1401.4567v4"
+      ],
+      "identifiers": {
+        "doi": "10.1145/2608628.2608644",
+        "arxiv": "1401.4567"
+      },
+      "concepts": [
+        "rank certificate",
+        "nullspace",
+        "random preconditioning"
+      ],
+      "citations": [
+        {
+          "location": "Section 4.2 and Figure 3",
+          "summary": "For an upper rank claim, the verifier chooses two mixing transformations. The prover supplies a nonzero kernel vector for the resulting leading square block.",
+          "url": "https://arxiv.org/pdf/1401.4567v4#page=12"
+        },
+        {
+          "location": "Theorem 4 and proof",
+          "summary": "For a sufficiently large challenge set the protocol has perfect completeness. The soundness calculation controls the chance that mixing hides a larger rank.",
+          "url": "https://arxiv.org/pdf/1401.4567v4#page=13"
+        }
+      ],
+      "relevance": "A rank bound saves scalar interpolation constraints. This paper asks what evidence a verifier needs when the matrix is too expensive to reduce again.",
+      "limits": "The soundness analysis uses a random challenge. The benchmark needs a closed theorem for a particular matrix. A fixed list of null vectors can supply deterministic evidence.",
+      "lead": "Construct a rank-two 3 × 3 matrix with a zero upper-left 2 × 2 minor. Explain why that minor alone fails to certify rank at most one.",
+      "checked_version": "arXiv:1401.4567v4, 8 Jan 2020",
+      "pdf_sha256": "6b3b735726bfd9d51e3384f0aa24befd61a024cdc8ad50e067be3fc7d74ca8b8",
+      "version_note": "The year follows the published record. The locators and PDF digest refer to the linked arXiv version."
+    },
+    {
+      "id": "DKLP20",
+      "title": "Elimination-based certificates for triangular equivalence and rank profiles",
+      "authors": [
+        "Jean-Guillaume Dumas",
+        "Erich Kaltofen",
+        "David Lucas",
+        "Clément Pernet"
+      ],
+      "year": 2020,
+      "venue": "Journal of Symbolic Computation 98, 246–269",
+      "status": "Journal article",
+      "urls": [
+        "https://doi.org/10.1016/j.jsc.2019.07.013",
+        "https://arxiv.org/abs/1909.05692v1",
+        "https://arxiv.org/pdf/1909.05692v1"
+      ],
+      "identifiers": {
+        "doi": "10.1016/j.jsc.2019.07.013",
+        "arxiv": "1909.05692"
+      },
+      "concepts": [
+        "rank profile",
+        "triangular factorization",
+        "column basis"
+      ],
+      "citations": [
+        {
+          "location": "Protocol 2 and Theorem 1, PDF pages 5–6",
+          "summary": "The elimination certificate proposes a permuted triangular factorization. Checking the echelon structure fixes the claimed column order.",
+          "url": "https://arxiv.org/pdf/1909.05692v1#page=5"
+        },
+        {
+          "location": "Theorem 1, proof",
+          "summary": "The verifier checks the matrix product by a randomized identity test and the echelon condition separately.",
+          "url": "https://arxiv.org/pdf/1909.05692v1#page=6"
+        },
+        {
+          "location": "Section 4.2, Theorem 8 and Protocol 9, PDF pages 17–18",
+          "summary": "The interactive approach checks independence of the proposed columns together with a triangular constraint on how the remaining columns depend on them.",
+          "url": "https://arxiv.org/pdf/1909.05692v1#page=17"
+        }
+      ],
+      "relevance": "A choice of independent columns determines which coefficients of a right null vector can be free. Different choices can change the size of an explicit witness.",
+      "limits": "The benchmark needs only an upper bound. A rank profile asks for the first independent positions in a fixed order and can require substantially more evidence.",
+      "lead": "Compute two bases for a small kernel by changing the pivot order. Compare nonzero counts after normalizing on the selected free coordinates.",
+      "checked_version": "arXiv:1909.05692v1, 11 Sep 2019",
+      "pdf_sha256": "dfe106013d71b2f5f066002aa07479f6183fb6ed521203396cee9c1798220711",
+      "version_note": "The year follows the published record. The locators and PDF digest refer to the linked arXiv version."
     }
   ],
   "leads": [
@@ -2366,6 +2459,17 @@
       "status": "Sharp in the example, open for the benchmark",
       "summary": "When does evaluating a family on complete orbits detect symbolic independence? The answer depends on the scalar field, the automorphism and the supported degrees.",
       "next_step": "Take the scaling X ↦ 2X over the seven-element field. For the columns 1 and f, find the lowest degree at which both nonzero orbits lose rank although f lies outside the fixed field."
+    },
+    {
+      "id": "scalar-blocks",
+      "sources": [
+        "DK14",
+        "DKLP20",
+        "benchmark"
+      ],
+      "status": "Exact finite-field computation, Lean certificates open",
+      "summary": "Which individual scalar blocks can pay for ten fewer agreements? Compare the caps in the 69.87 submission with the ranks over the challenge field. Account for an existing witness before adding its replacement.",
+      "next_step": "Start with block (67,15). Compute the rank and compare the nine-dimensional left nullspace with the single direction already used. Then check all eight proposed changes to the prefix sum."
     }
   ]
 }
