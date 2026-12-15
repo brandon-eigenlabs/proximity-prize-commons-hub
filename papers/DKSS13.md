@@ -9,6 +9,8 @@ submissions: []
 relations:
 - rel: motivates
   target: leads/fibre-count.md
+- rel: motivates
+  target: leads/line-rank.md
 ---
 
 [Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
@@ -47,11 +49,12 @@ For a proposed cut, record the derivative order, order of the parametrization at
 
 ## Connected concepts
 
-[Multiplicity and common factors](../concepts/multiplicity.md) · [Footprints and high-order zeros](../concepts/footprint.md)
+[Multiplicity and common factors](../concepts/multiplicity.md) · [Footprints and high-order zeros](../concepts/footprint.md) · [Directional derivatives and rank](../concepts/directions.md)
 
 ## Research questions
 
 - [How many double zeros fit in nine points?](../leads/fibre-count.md)
+- [Which line coefficients add information?](../leads/line-rank.md)
 
 ## Text consulted
 

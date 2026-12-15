@@ -2,7 +2,7 @@
 
 A reading guide to the **KoalaBear lower track**. Follow a proof from the protocol statement to a specific Lean line, compare the published radii or find a research question with a concrete first test.
 
-**v0.11.0** · Competition results as of 2026-12-15 19:10 UTC · 40 papers · 4 primary references · 22 concepts · 30 proof notes · 128 accepted records
+**v0.12.0** · Competition results as of 2026-12-15 21:08 UTC · 42 papers · 4 primary references · 23 concepts · 30 proof notes · 128 accepted records
 
 The highest accepted result in this snapshot is **69.85 bits** at `314/997`, with **179,584 agreements**. [Open the source](https://github.com/proximity-prize/proximity-prize/tree/e6d6998a095b6453363715af2fca2a767473a893/ProximityPrize/SubmissionLower) · [Check the live leaderboard](https://better.codes/)
 
@@ -29,6 +29,8 @@ The highest accepted result in this snapshot is **69.85 bits** at `314/997`, wit
 | 69.85 failed | 314/997 | 179,584 | [The first attempt](submissions/ea8ee432.md) |
 | 69.85 accepted | 314/997 | 179,584 | [A second attempt with the same proof](submissions/5b6723c7.md) |
 | 69.86 validating | 246/781 | 179,574 | [Why the misses count](submissions/a8a6ea55.md) |
+
+**How many line coefficients are independent?** [Four directions through a point](leads/line-rank.md) can give seven to ten independent conditions for the same thirteen observations. The example includes a rank formula, a sparse counterexample and an exhaustive calculation.
 
 **What is the gain from dividing by a graph?** In [six double points](leads/residual-rank.md), one division proves an exact dimension of nine. The example checks every one of 3,780 configurations over the field with seven elements. The [residual conditions guide](concepts/residuals.md) explains which requirements survive division.
 
@@ -58,6 +60,6 @@ The exact fraction matters. Moving anywhere inside the 179,643-agreement cell st
 
 [Bibliography with locators](data/bibliography.json) · [Accepted snapshot](data/frontier.json) · [Lineage](data/submissions.json) · [Lead tests](data/leads.json) · [Typed graph](data/semantic-graph.jsonld) · [Inventory](inventory.json)
 
-[Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-011) · [Research Commons repository](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub) · [Report a correction](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new)
+[Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-012) · [Research Commons repository](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub) · [Report a correction](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new)
 
 This independent reading guide uses AI-assisted curation. It carries no endorsement from the competition or the authors of the linked works. Cite the original proofs and papers for their results.

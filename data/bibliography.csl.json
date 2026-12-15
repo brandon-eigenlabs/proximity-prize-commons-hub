@@ -1248,5 +1248,63 @@
     "archive": "arXiv",
     "archive_location": "math/0601022",
     "type": "article-journal"
+  },
+  {
+    "id": "Kop14",
+    "title": "Some remarks on multiplicity codes",
+    "author": [
+      {
+        "given": "Swastik",
+        "family": "Kopparty"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1090/conm/625/12497",
+    "container-title": "Discrete Geometry and Algebraic Combinatorics",
+    "collection-title": "Contemporary Mathematics",
+    "volume": "625",
+    "page": "155-176",
+    "publisher": "American Mathematical Society",
+    "DOI": "10.1090/conm/625/12497",
+    "archive": "arXiv",
+    "archive_location": "1505.07547",
+    "type": "chapter"
+  },
+  {
+    "id": "LW19",
+    "title": "Lifted Multiplicity Codes and the Disjoint Repair Group Property",
+    "author": [
+      {
+        "given": "Ray",
+        "family": "Li"
+      },
+      {
+        "given": "Mary",
+        "family": "Wootters"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.4230/LIPIcs.APPROX-RANDOM.2019.38",
+    "volume": "145",
+    "page": "38:1-38:18",
+    "publisher": "Schloss Dagstuhl – Leibniz-Zentrum für Informatik",
+    "collection-title": "Leibniz International Proceedings in Informatics",
+    "container-title": "APPROX/RANDOM 2019",
+    "DOI": "10.4230/LIPIcs.APPROX-RANDOM.2019.38",
+    "archive": "arXiv",
+    "archive_location": "1905.02270",
+    "type": "paper-conference"
   }
 ]

@@ -50,6 +50,13 @@ Start with the protected [Lean target](benchmark.md) and the [reduction](ABF26.m
 | [GK16](GK16.md) | 2016 | Explicit subspace designs<br/>Venkatesan Guruswami, Swastik Kopparty | Evaluating at a progression of multiples of the variable gives a determinant test that can work when ordinary derivatives fail. |
 | [FG15](FG15.md) | 2015 | Dimension Expanders via Rank Condensers<br/>Michael A. Forbes, Venkatesan Guruswami | The degree of a determinant limits how many nonzero seeds lose rank. Extra output rows can improve the estimate when the evaluation windows are spaced appropriately. |
 
+## Line restrictions and Hasse derivatives
+
+| Key | Year | Reference | Use |
+| --- | --- | --- | --- |
+| [Kop14](Kop14.md) | 2014 | Some remarks on multiplicity codes<br/>Swastik Kopparty | Each coefficient in the restriction to a line measures a whole group of multivariate derivatives at the same point. This identifies the matrix whose rank matters when several directions are used together. |
+| [LW19](LW19.md) | 2019 | Lifted Multiplicity Codes and the Disjoint Repair Group Property<br/>Ray Li, Mary Wootters | A small Vandermonde system turns derivatives on lines into multivariate derivatives at their common point. It also shows why multiple directions give only one constant coefficient. |
+
 ## Interpolation ideals and residual conditions
 
 | Key | Year | Reference | Use |

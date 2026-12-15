@@ -5,6 +5,31 @@
   "as_of": "2026-12-15",
   "leads": [
     {
+      "id": "line-rank",
+      "title": "Which line coefficients add information?",
+      "state": "active-lead",
+      "hypothesis": "Separating the homogeneous orders may reduce the upper bound on the number of distinct local conditions in a restricted interpolation space.",
+      "test_protocol": "Over the field of three elements, take all monomials of total degree at most four. Compare the rank of depths (5, 4, 2, 2) with (5, 4, 4, 0) along the four directions through one point.",
+      "proof_or_resource_obligation": "For the intended monomial support, identify the image of translation at each order. Bound the rank of the actual restrictions and show where that bound enters the global count. If reconstruction is required, establish the corresponding lower bound independently.",
+      "stop_criteria": "Stop if the available directions do not determine the required coefficients, or if the existing dimension estimate already counts only independent rows.",
+      "cites": [
+        "DKSS13",
+        "Kop14",
+        "LW19"
+      ],
+      "submissions": [
+        "3e5312a2-8066-449b-8f84-e982aba4a916",
+        "78870eea-f2c7-46bf-990f-c2d7c9d44bfc",
+        "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
+        "c749f0dd-e9f6-4c22-922f-825cca413a4b"
+      ],
+      "concepts": [
+        "directions",
+        "multiplicity",
+        "rank"
+      ]
+    },
+    {
       "id": "residual-rank",
       "title": "What does one division by a graph save?",
       "state": "active-lead",

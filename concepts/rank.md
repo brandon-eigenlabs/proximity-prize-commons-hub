@@ -19,6 +19,8 @@ relations:
 - rel: motivates
   target: leads/folded.md
 - rel: motivates
+  target: leads/line-rank.md
+- rel: motivates
   target: leads/product-rank.md
 - rel: motivates
   target: leads/residual-rank.md
@@ -67,7 +69,8 @@ Write the map, its domain and codomain dimensions, and the inequality required b
 - [What does a double root of the resultant buy?](../leads/determinant-order.md)
 - [How many independent products can two planes give?](../leads/product-rank.md)
 - [What does one division by a graph save?](../leads/residual-rank.md)
+- [Which line coefficients add information?](../leads/line-rank.md)
 
 ## Related concepts
 
-[Interpolation and local rank](interpolation.md) · [Multiplicity and common factors](multiplicity.md) · [Footprints and high-order zeros](footprint.md) · [What transfers to this instance?](scope.md) · [How many roots does a resultant count?](resultant.md) · [What is the rank of a product of two spaces?](product-spaces.md) · [What survives division by a graph?](residuals.md)
+[Interpolation and local rank](interpolation.md) · [Multiplicity and common factors](multiplicity.md) · [Footprints and high-order zeros](footprint.md) · [What transfers to this instance?](scope.md) · [How many roots does a resultant count?](resultant.md) · [What is the rank of a product of two spaces?](product-spaces.md) · [What survives division by a graph?](residuals.md) · [Directional derivatives and rank](directions.md)

@@ -916,6 +916,7 @@
       ],
       "transfer_status": "foundational",
       "concepts": [
+        "directions",
         "footprint",
         "multiplicity"
       ],
@@ -1521,6 +1522,71 @@
         "residuals"
       ],
       "limitations": "The displayed generators use one common multiplicity and distinct abscissas. Dividing by a graph that misses points leaves different orders on the two subsets, so these generators cannot simply be reused with a smaller common order."
+    },
+    {
+      "id": "Kop14",
+      "authors": [
+        "Swastik Kopparty"
+      ],
+      "title": "Some remarks on multiplicity codes",
+      "year": 2014,
+      "venue": "Discrete Geometry and Algebraic Combinatorics, Contemporary Mathematics 625, 155–176",
+      "relevance": "Each coefficient in the restriction to a line measures a whole group of multivariate derivatives at the same point. This identifies the matrix whose rank matters when several directions are used together.",
+      "identifiers": {
+        "doi": "10.1090/conm/625/12497",
+        "arxiv": "1505.07547",
+        "url": "https://doi.org/10.1090/conm/625/12497"
+      },
+      "locators": [
+        {
+          "location": "Equation (1)",
+          "claim": "The coefficient of a translation monomial is the Hasse derivative of that multi-index."
+        },
+        {
+          "location": "Section 4.1.1, equation (3)",
+          "claim": "The order-j coefficient on a line through the point is a homogeneous form of degree j in its direction."
+        },
+        {
+          "location": "Section 4.1.1, equation (4)",
+          "claim": "At another parameter on the same line, the univariate Hasse derivative uses the multivariate derivatives of matching total order at the translated point."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "directions"
+      ],
+      "limitations": "The identities are local and hold over finite fields. The decoding algorithm needs separate control of which lines are good. Evaluating a restricted polynomial as a function can also lose information about its formal coefficients."
+    },
+    {
+      "id": "LW19",
+      "authors": [
+        "Ray Li",
+        "Mary Wootters"
+      ],
+      "title": "Lifted Multiplicity Codes and the Disjoint Repair Group Property",
+      "year": 2019,
+      "venue": "APPROX/RANDOM 2019, LIPIcs 145, 38:1–38:18",
+      "relevance": "A small Vandermonde system turns derivatives on lines into multivariate derivatives at their common point. It also shows why multiple directions give only one constant coefficient.",
+      "identifiers": {
+        "doi": "10.4230/LIPIcs.APPROX-RANDOM.2019.38",
+        "arxiv": "1905.02270",
+        "url": "https://doi.org/10.4230/LIPIcs.APPROX-RANDOM.2019.38"
+      },
+      "locators": [
+        {
+          "location": "Lemma 2.5, equation (1)",
+          "claim": "At order i each finite slope yields a row of powers from zero to i, applied to the i+1 mixed derivatives."
+        },
+        {
+          "location": "Corollary 2.6",
+          "claim": "The restrictions to r distinct lines with finite slopes determine all derivatives of total order strictly below r at the common point."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "directions"
+      ],
+      "limitations": "The matrix in Lemma 2.5 uses distinct finite slopes through a fixed point. The full code construction has further field and degree assumptions. The equalities concern formal line data, so a proof using only function values must first justify recovery of that data."
     }
   ],
   "rights_notice": "Curated metadata and original mappings only. Authors retain rights to their papers, proofs, code and notes. No additional permission to redistribute is granted here."

@@ -371,7 +371,7 @@
           "@id": "urn:rc:sha256:4399efb9b3a049aeccfe841d0b48167c91c07702fd48049886801666aa8ea8b1"
         },
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
           "@id": "urn:rc:sha256:a233982860d1b2386bbab96ad2ea2acefdee4cf739e4c1b8fbe77fdae5c202d3"
@@ -499,7 +499,7 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a",
+      "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91",
       "@type": "skos:Concept",
       "dct:title": "Interpolation and local rank",
       "dct:isVersionOf": {
@@ -512,7 +512,7 @@
       "skos:definition": "An interpolation space supplies unknown coefficients. Local vanishing requirements impose linear conditions. Count the rank of these conditions tightly enough and there is a nonzero auxiliary equation. A separate degree or divisibility argument must then force the intended messages to satisfy it identically.\n\nDependencies among local constraints matter. Jet coordinates record derivative information. Monomials carrying different derivative orders may have different usable degrees. One uniform rectangular support can discard the margin needed at the last admissible height.",
       "skos:related": [
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
           "@id": "urn:rc:sha256:00fce4b909f1ae1a33d49e852f6872cb0f9fef71650609bbf1346d5102477d44"
@@ -524,7 +524,7 @@
           "@id": "urn:rc:sha256:51bfde7f3c4df7a0377943f335275351a598d74ceaff28851353d005e194e8b5"
         },
         {
-          "@id": "urn:rc:sha256:2b312de75462c0f0b16408808cfaa47a96caa4f92ffb4a9531b192c9f0ba5bea"
+          "@id": "urn:rc:sha256:6367dbf2f3a0a46fec5a1d6573884f52202802c1e24f77bf1ec3cf5ed6eee55f"
         },
         {
           "@id": "urn:rc:sha256:c8798ab111eb45edc2d3225ffa1aeb2fe3d5698ddddc4b5b2ef2f5ead62aea08"
@@ -533,13 +533,16 @@
           "@id": "urn:rc:sha256:4d5f75e20317fca051c0a8e868cf29d45bccee7cddabe69e2274eb5b7b5b3639"
         },
         {
-          "@id": "urn:rc:sha256:406071757ee069f038293628e99d1d4769f380b8857e54cc543c53dd3ff07af7"
+          "@id": "urn:rc:sha256:71c1e258a93af3a25b760d9d97ef8c63f77d43c8fa33ed5e71776247804a255d"
         },
         {
           "@id": "urn:rc:sha256:ebd10161f4e92b6283480286ca9f1e7ff12be166a7ae32c00bbdb4169c352170"
         },
         {
           "@id": "urn:rc:sha256:02f95e7a92a29455ccb333fe5534f3d5366c7f441ae41a0b7be50d25aea86eba"
+        },
+        {
+          "@id": "urn:rc:sha256:d60a4c48d492d1cc41393a9c8fe18cfb3511650e051fbd1661d196f7c263ecc6"
         }
       ],
       "dct:source": [
@@ -564,7 +567,7 @@
       ],
       "schema:subjectOf": [
         {
-          "@id": "urn:rc:sha256:60f452e4416db879ff42e2fb8615b105414d5f6593511024a3831c6fec50eec2"
+          "@id": "urn:rc:sha256:7b46ada53dffbb74b8c0c48d85b594fb6676a1b47421fffdc5fd14b16bf3cbc3"
         },
         {
           "@id": "urn:rc:sha256:b4adf8598f6d599ceb6ba9a229ce2e917b2f061d392d7a681d4b6b726e18b079"
@@ -591,7 +594,7 @@
           "@id": "urn:rc:sha256:ef097a81547c736bfc93fea983edfa8c3d6f83b1040e97fa7e4b0d45a171f614"
         },
         {
-          "@id": "urn:rc:sha256:e7c17a955ba93c1812e66739ea51c8d6eacf35f6e066ff6e888a09d0e5b2f7ae"
+          "@id": "urn:rc:sha256:ca46dd4034fdabfac9bcf03d530d775de96503e723c0fd0fdb988301e0c42a95"
         },
         {
           "@id": "urn:rc:sha256:575f836ee0e5090c2f9fa92e3f4de5decb211be8097b219c4bce6fc5745f0252"
@@ -609,7 +612,7 @@
           "@id": "urn:rc:sha256:6ea8cc19452b8e6b23c077eea3b866f79c50aa2958a43618aeae43c7d3f7fdbc"
         },
         {
-          "@id": "urn:rc:sha256:e1ffd543e4a62e010d82f6f218803a90ba4a5ff0a0d3feb5d847c9d300e83e69"
+          "@id": "urn:rc:sha256:01682675e4169c48e55609fb4e5e47f0fd66d885cea94742eba9d93fb3cbf068"
         },
         {
           "@id": "urn:rc:sha256:1da8f86690b2e4000bdf56111df556611d825e9f2afe89848ee626e5f9766ad1"
@@ -635,7 +638,7 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd",
+      "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f",
       "@type": "skos:Concept",
       "dct:title": "Multiplicity and common factors",
       "dct:isVersionOf": {
@@ -648,7 +651,7 @@
       "skos:definition": "Local contact controls how often a component can occur. Hasse derivatives express multiplicity without dividing by factorials. A useful second cut must still impose a condition after common factors are removed. Otherwise both equations can vanish on the same component without providing two independent pieces of information.\n\nTracking the residual support after division can save much more than subtracting the final degree once. In a power filtration the available width changes at each layer, and different seed axes can have different costs.",
       "skos:related": [
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
           "@id": "urn:rc:sha256:ceb74ccba704c1c99b4562fe4bb873161aee225a694aa78342555ac032be10e8"
@@ -657,19 +660,22 @@
           "@id": "urn:rc:sha256:00fce4b909f1ae1a33d49e852f6872cb0f9fef71650609bbf1346d5102477d44"
         },
         {
-          "@id": "urn:rc:sha256:2b312de75462c0f0b16408808cfaa47a96caa4f92ffb4a9531b192c9f0ba5bea"
+          "@id": "urn:rc:sha256:6367dbf2f3a0a46fec5a1d6573884f52202802c1e24f77bf1ec3cf5ed6eee55f"
         },
         {
           "@id": "urn:rc:sha256:c8798ab111eb45edc2d3225ffa1aeb2fe3d5698ddddc4b5b2ef2f5ead62aea08"
         },
         {
-          "@id": "urn:rc:sha256:406071757ee069f038293628e99d1d4769f380b8857e54cc543c53dd3ff07af7"
+          "@id": "urn:rc:sha256:71c1e258a93af3a25b760d9d97ef8c63f77d43c8fa33ed5e71776247804a255d"
         },
         {
           "@id": "urn:rc:sha256:1131e8e8f77a50fad607b5039616e5700350bb4c87d457c864acc9af70163f82"
         },
         {
           "@id": "urn:rc:sha256:02f95e7a92a29455ccb333fe5534f3d5366c7f441ae41a0b7be50d25aea86eba"
+        },
+        {
+          "@id": "urn:rc:sha256:d60a4c48d492d1cc41393a9c8fe18cfb3511650e051fbd1661d196f7c263ecc6"
         }
       ],
       "dct:source": [
@@ -686,7 +692,7 @@
           "@id": "urn:rc:sha256:4babb45d3dc01924ae1d7e86aa66704672e8d0bacbd7319dd04a577900daa180"
         },
         {
-          "@id": "urn:rc:sha256:93eff87f602aa9fb4f63185a882e55f1d6c91c6f528005ec3eee66c4d3f6a554"
+          "@id": "urn:rc:sha256:e54509e09a66324e7b070063827a59f687c3905abb078c2abb1a8dfe977ec2f5"
         },
         {
           "@id": "urn:rc:sha256:3ee0cffaea9c556c0c6af13e048740357b9dc55ef4e98c201a339169eaa244e9"
@@ -694,10 +700,10 @@
       ],
       "schema:subjectOf": [
         {
-          "@id": "urn:rc:sha256:60f452e4416db879ff42e2fb8615b105414d5f6593511024a3831c6fec50eec2"
+          "@id": "urn:rc:sha256:7b46ada53dffbb74b8c0c48d85b594fb6676a1b47421fffdc5fd14b16bf3cbc3"
         },
         {
-          "@id": "urn:rc:sha256:c702e025252076ab165c53348b051b7c454c2047b0e754f54427849148a642cf"
+          "@id": "urn:rc:sha256:dbccc633c89657b94504b61d6e437479f56dfdecc2a198ed471c07f0f62d5dfa"
         },
         {
           "@id": "urn:rc:sha256:d80ca2b2378f474bf17d3c5347236ca70831049b6aa87e21edac5935b5de374d"
@@ -715,7 +721,7 @@
           "@id": "urn:rc:sha256:ef097a81547c736bfc93fea983edfa8c3d6f83b1040e97fa7e4b0d45a171f614"
         },
         {
-          "@id": "urn:rc:sha256:e7c17a955ba93c1812e66739ea51c8d6eacf35f6e066ff6e888a09d0e5b2f7ae"
+          "@id": "urn:rc:sha256:ca46dd4034fdabfac9bcf03d530d775de96503e723c0fd0fdb988301e0c42a95"
         },
         {
           "@id": "urn:rc:sha256:575f836ee0e5090c2f9fa92e3f4de5decb211be8097b219c4bce6fc5745f0252"
@@ -733,7 +739,7 @@
           "@id": "urn:rc:sha256:6ea8cc19452b8e6b23c077eea3b866f79c50aa2958a43618aeae43c7d3f7fdbc"
         },
         {
-          "@id": "urn:rc:sha256:e1ffd543e4a62e010d82f6f218803a90ba4a5ff0a0d3feb5d847c9d300e83e69"
+          "@id": "urn:rc:sha256:01682675e4169c48e55609fb4e5e47f0fd66d885cea94742eba9d93fb3cbf068"
         },
         {
           "@id": "urn:rc:sha256:1da8f86690b2e4000bdf56111df556611d825e9f2afe89848ee626e5f9766ad1"
@@ -752,6 +758,9 @@
         },
         {
           "@id": "urn:rc:sha256:18723032656a8f6b2b97fa0a90cb8b1e3e416ae53ac51b3143567955d77120ee"
+        },
+        {
+          "@id": "urn:rc:sha256:254c348d6039f6579340523f094cdb29be2d45872eb26c18b7c06331761aa3e5"
         }
       ]
     },
@@ -769,16 +778,16 @@
       "skos:definition": "A projected ordinate may have a unique slope, several slopes or a special fibre. A graph argument needs a reason a single slope suffices. Multiple slopes can also help. Higher contact at distinct points over one ordinate restricts the polynomial’s leading coefficient more strongly.\n\nKeep ordinate degree and the two seed widths separate. The largest degree and the largest width may belong to different irreducible factors. Replacing each by its independent maximum can produce a combination no actual component attains.",
       "skos:related": [
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
           "@id": "urn:rc:sha256:00fce4b909f1ae1a33d49e852f6872cb0f9fef71650609bbf1346d5102477d44"
         },
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
-          "@id": "urn:rc:sha256:2b312de75462c0f0b16408808cfaa47a96caa4f92ffb4a9531b192c9f0ba5bea"
+          "@id": "urn:rc:sha256:6367dbf2f3a0a46fec5a1d6573884f52202802c1e24f77bf1ec3cf5ed6eee55f"
         },
         {
           "@id": "urn:rc:sha256:c8798ab111eb45edc2d3225ffa1aeb2fe3d5698ddddc4b5b2ef2f5ead62aea08"
@@ -809,7 +818,7 @@
       ],
       "schema:subjectOf": [
         {
-          "@id": "urn:rc:sha256:c702e025252076ab165c53348b051b7c454c2047b0e754f54427849148a642cf"
+          "@id": "urn:rc:sha256:dbccc633c89657b94504b61d6e437479f56dfdecc2a198ed471c07f0f62d5dfa"
         },
         {
           "@id": "urn:rc:sha256:d80ca2b2378f474bf17d3c5347236ca70831049b6aa87e21edac5935b5de374d"
@@ -836,7 +845,7 @@
           "@id": "urn:rc:sha256:ef097a81547c736bfc93fea983edfa8c3d6f83b1040e97fa7e4b0d45a171f614"
         },
         {
-          "@id": "urn:rc:sha256:e7c17a955ba93c1812e66739ea51c8d6eacf35f6e066ff6e888a09d0e5b2f7ae"
+          "@id": "urn:rc:sha256:ca46dd4034fdabfac9bcf03d530d775de96503e723c0fd0fdb988301e0c42a95"
         },
         {
           "@id": "urn:rc:sha256:287562372be0e08ced4ae7a6579dc2c4269e9541490c92e5aa5a3e8f62b7b84e"
@@ -902,7 +911,7 @@
           "@id": "urn:rc:sha256:ceb74ccba704c1c99b4562fe4bb873161aee225a694aa78342555ac032be10e8"
         },
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
           "@id": "urn:rc:sha256:7d243fb2cc21b4c27330c31d4361750f4c6f73a54b1ce99ec77fbbff4ec1d502"
@@ -914,7 +923,7 @@
           "@id": "urn:rc:sha256:a233982860d1b2386bbab96ad2ea2acefdee4cf739e4c1b8fbe77fdae5c202d3"
         },
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         }
       ],
       "dct:source": [
@@ -927,7 +936,7 @@
       ],
       "schema:subjectOf": [
         {
-          "@id": "urn:rc:sha256:60f452e4416db879ff42e2fb8615b105414d5f6593511024a3831c6fec50eec2"
+          "@id": "urn:rc:sha256:7b46ada53dffbb74b8c0c48d85b594fb6676a1b47421fffdc5fd14b16bf3cbc3"
         },
         {
           "@id": "urn:rc:sha256:d80ca2b2378f474bf17d3c5347236ca70831049b6aa87e21edac5935b5de374d"
@@ -957,7 +966,7 @@
           "@id": "urn:rc:sha256:ef097a81547c736bfc93fea983edfa8c3d6f83b1040e97fa7e4b0d45a171f614"
         },
         {
-          "@id": "urn:rc:sha256:e7c17a955ba93c1812e66739ea51c8d6eacf35f6e066ff6e888a09d0e5b2f7ae"
+          "@id": "urn:rc:sha256:ca46dd4034fdabfac9bcf03d530d775de96503e723c0fd0fdb988301e0c42a95"
         },
         {
           "@id": "urn:rc:sha256:575f836ee0e5090c2f9fa92e3f4de5decb211be8097b219c4bce6fc5745f0252"
@@ -990,7 +999,7 @@
           "@id": "urn:rc:sha256:80daddd0da391ba7a3ebce03c4df898289469bd308ab9ef7231dbb85446754cc"
         },
         {
-          "@id": "urn:rc:sha256:e1ffd543e4a62e010d82f6f218803a90ba4a5ff0a0d3feb5d847c9d300e83e69"
+          "@id": "urn:rc:sha256:01682675e4169c48e55609fb4e5e47f0fd66d885cea94742eba9d93fb3cbf068"
         },
         {
           "@id": "urn:rc:sha256:1da8f86690b2e4000bdf56111df556611d825e9f2afe89848ee626e5f9766ad1"
@@ -1026,7 +1035,7 @@
           "@id": "urn:rc:sha256:29305d397e859382ae424388e03bf88e91f73c0760d21e7de1fbf2c2ea215a97"
         },
         {
-          "@id": "urn:rc:sha256:406071757ee069f038293628e99d1d4769f380b8857e54cc543c53dd3ff07af7"
+          "@id": "urn:rc:sha256:71c1e258a93af3a25b760d9d97ef8c63f77d43c8fa33ed5e71776247804a255d"
         },
         {
           "@id": "urn:rc:sha256:ebd10161f4e92b6283480286ca9f1e7ff12be166a7ae32c00bbdb4169c352170"
@@ -1138,7 +1147,7 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:2b312de75462c0f0b16408808cfaa47a96caa4f92ffb4a9531b192c9f0ba5bea",
+      "@id": "urn:rc:sha256:6367dbf2f3a0a46fec5a1d6573884f52202802c1e24f77bf1ec3cf5ed6eee55f",
       "@type": "skos:Concept",
       "dct:title": "Footprints and high-order zeros",
       "dct:isVersionOf": {
@@ -1151,19 +1160,22 @@
       "skos:definition": "Choose a monomial order. In a polynomial ideal, every monomial divisible by the leading monomial of a relation can be eliminated in favour of smaller terms. The monomials left outside the leading ideal form the *footprint*. A few known relations already give an upper bound on its size. Their excluded sets can overlap.\n\nFor a finite grid, one can encode the selected derivative tests by enlarging the ideal with products of the grid polynomials. The derivative orders should form a lower set. For example, asking for Hasse derivatives of orders (0, 0), (1, 0) and (0, 1) to vanish tests for a double zero. Requiring (2, 0) while omitting (1, 0) would leave a gap.\n\nThe footprint estimate and the row recursion answer related questions. A footprint concerns the space of residues. The recursion uses how orders can be distributed across the grid. [A nine-point example](../leads/fibre-count.md) shows when keeping the rows separate saves a point.",
       "skos:related": [
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
           "@id": "urn:rc:sha256:ceb74ccba704c1c99b4562fe4bb873161aee225a694aa78342555ac032be10e8"
         },
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
           "@id": "urn:rc:sha256:4d5f75e20317fca051c0a8e868cf29d45bccee7cddabe69e2274eb5b7b5b3639"
         },
         {
-          "@id": "urn:rc:sha256:406071757ee069f038293628e99d1d4769f380b8857e54cc543c53dd3ff07af7"
+          "@id": "urn:rc:sha256:71c1e258a93af3a25b760d9d97ef8c63f77d43c8fa33ed5e71776247804a255d"
+        },
+        {
+          "@id": "urn:rc:sha256:d60a4c48d492d1cc41393a9c8fe18cfb3511650e051fbd1661d196f7c263ecc6"
         }
       ],
       "dct:source": [
@@ -1174,7 +1186,7 @@
           "@id": "urn:rc:sha256:3ee0cffaea9c556c0c6af13e048740357b9dc55ef4e98c201a339169eaa244e9"
         },
         {
-          "@id": "urn:rc:sha256:93eff87f602aa9fb4f63185a882e55f1d6c91c6f528005ec3eee66c4d3f6a554"
+          "@id": "urn:rc:sha256:e54509e09a66324e7b070063827a59f687c3905abb078c2abb1a8dfe977ec2f5"
         },
         {
           "@id": "urn:rc:sha256:914bd9b2d48aec5c40f791688b823c37762a9943800e6671655f3648402b9ccc"
@@ -1182,7 +1194,7 @@
       ],
       "schema:subjectOf": [
         {
-          "@id": "urn:rc:sha256:c702e025252076ab165c53348b051b7c454c2047b0e754f54427849148a642cf"
+          "@id": "urn:rc:sha256:dbccc633c89657b94504b61d6e437479f56dfdecc2a198ed471c07f0f62d5dfa"
         },
         {
           "@id": "urn:rc:sha256:b4adf8598f6d599ceb6ba9a229ce2e917b2f061d392d7a681d4b6b726e18b079"
@@ -1191,7 +1203,7 @@
           "@id": "urn:rc:sha256:fd28c1089d78244cd9e7a75de5f0cf61f3c18038afce32cf4cd9a03c0e43127d"
         },
         {
-          "@id": "urn:rc:sha256:e7c17a955ba93c1812e66739ea51c8d6eacf35f6e066ff6e888a09d0e5b2f7ae"
+          "@id": "urn:rc:sha256:ca46dd4034fdabfac9bcf03d530d775de96503e723c0fd0fdb988301e0c42a95"
         },
         {
           "@id": "urn:rc:sha256:bba0677b5ab0548c4c714dbe1431549f171b532c7fe80efcfe875542e17e7a34"
@@ -1215,10 +1227,10 @@
       "skos:definition": "Suppose a set of points has distinct first coordinates. Interpolate a polynomial R through the points. The substitution Y = Z + R(X) places all of them on the Z = 0 axis. The inverse subtracts R(X), so the order of vanishing at each corresponding point is preserved.\n\nAfter translation, a zero of order m at (a, 0) forces the coefficient of each Zʲ with j < m to contain (X − a) to exponent at least m − j. For different a these factors are coprime. The divisibility conditions on the translated coefficients therefore separate.\n\nThe shape of the original coefficient space still matters. When Y has weight w and X has weight one, a shift of degree at most w preserves every weighted degree bound in both directions. A rectangular bound on the two exponents can change under the same shift. The [three-point calculation](../leads/shift.md) exhibits the lost dimension. A separate check is needed for rescaling by a polynomial that vanishes at some abscissas.",
       "skos:related": [
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
           "@id": "urn:rc:sha256:ceb74ccba704c1c99b4562fe4bb873161aee225a694aa78342555ac032be10e8"
@@ -1270,10 +1282,10 @@
           "@id": "urn:rc:sha256:ceb74ccba704c1c99b4562fe4bb873161aee225a694aa78342555ac032be10e8"
         },
         {
-          "@id": "urn:rc:sha256:2b312de75462c0f0b16408808cfaa47a96caa4f92ffb4a9531b192c9f0ba5bea"
+          "@id": "urn:rc:sha256:6367dbf2f3a0a46fec5a1d6573884f52202802c1e24f77bf1ec3cf5ed6eee55f"
         },
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
           "@id": "urn:rc:sha256:c8798ab111eb45edc2d3225ffa1aeb2fe3d5698ddddc4b5b2ef2f5ead62aea08"
@@ -1292,7 +1304,7 @@
       ],
       "schema:subjectOf": [
         {
-          "@id": "urn:rc:sha256:c702e025252076ab165c53348b051b7c454c2047b0e754f54427849148a642cf"
+          "@id": "urn:rc:sha256:dbccc633c89657b94504b61d6e437479f56dfdecc2a198ed471c07f0f62d5dfa"
         },
         {
           "@id": "urn:rc:sha256:b4adf8598f6d599ceb6ba9a229ce2e917b2f061d392d7a681d4b6b726e18b079"
@@ -1301,7 +1313,7 @@
           "@id": "urn:rc:sha256:ef097a81547c736bfc93fea983edfa8c3d6f83b1040e97fa7e4b0d45a171f614"
         },
         {
-          "@id": "urn:rc:sha256:e7c17a955ba93c1812e66739ea51c8d6eacf35f6e066ff6e888a09d0e5b2f7ae"
+          "@id": "urn:rc:sha256:ca46dd4034fdabfac9bcf03d530d775de96503e723c0fd0fdb988301e0c42a95"
         },
         {
           "@id": "urn:rc:sha256:6fc3a843adfcd21ea9b794e405283ec7981fa34f74474394a657949592e3ccf9"
@@ -1312,7 +1324,7 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:406071757ee069f038293628e99d1d4769f380b8857e54cc543c53dd3ff07af7",
+      "@id": "urn:rc:sha256:71c1e258a93af3a25b760d9d97ef8c63f77d43c8fa33ed5e71776247804a255d",
       "@type": "skos:Concept",
       "dct:title": "Which way does a rank bound go?",
       "dct:isVersionOf": {
@@ -1325,13 +1337,13 @@
       "skos:definition": "Let L map polynomial coefficients to the list of conditions at some nodes. Its rank is the number of independent constraints. If the number of coefficients exceeds an upper bound on rank, the kernel contains a nonzero polynomial. A nonzero minor certifies a lower bound on rank. That is useful for ruling out a proposed saving, or for proving that a chosen family has no hidden redundancy.\n\n**Ordinary derivatives.** Over a field of characteristic p the derivative of Xᵖ is zero. The ordinary Wronskian of 1 and Xᵖ therefore vanishes, although these formal polynomials are independent. The coefficient of Tᵖ in (X + T)ᵖ is 1. A Hasse derivative of order p finds that coefficient. A system limited to lower orders does not get the extra row for free.\n\n**Multiplicative shifts.** A folded Wronskian uses evaluations at X, γX, γ²X and so on. Check the order of γ before applying the criterion. For example, at γ = −1 the columns from 1 and X² are dependent after evaluating at any pair X and −X. Over the field of seven elements the multiplier 3 has order six and separates those two columns at every nonzero seed.\n\n**Specialization.** A formal determinant can be a nonzero polynomial and vanish at a particular seed. Count these failures over the actual domain. For rectangular matrices distinguish the number of exceptional seeds from the total number of lost dimensions. The [57-plane experiment](../leads/folded.md) computes both in a case where they agree.",
       "skos:related": [
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
-          "@id": "urn:rc:sha256:2b312de75462c0f0b16408808cfaa47a96caa4f92ffb4a9531b192c9f0ba5bea"
+          "@id": "urn:rc:sha256:6367dbf2f3a0a46fec5a1d6573884f52202802c1e24f77bf1ec3cf5ed6eee55f"
         },
         {
           "@id": "urn:rc:sha256:4d6894b7be66f158375b4154bffb18378ea6ff9865ebcd859713f657a15207af"
@@ -1344,6 +1356,9 @@
         },
         {
           "@id": "urn:rc:sha256:02f95e7a92a29455ccb333fe5534f3d5366c7f441ae41a0b7be50d25aea86eba"
+        },
+        {
+          "@id": "urn:rc:sha256:d60a4c48d492d1cc41393a9c8fe18cfb3511650e051fbd1661d196f7c263ecc6"
         }
       ],
       "dct:source": [
@@ -1359,16 +1374,16 @@
       ],
       "schema:subjectOf": [
         {
-          "@id": "urn:rc:sha256:60f452e4416db879ff42e2fb8615b105414d5f6593511024a3831c6fec50eec2"
+          "@id": "urn:rc:sha256:7b46ada53dffbb74b8c0c48d85b594fb6676a1b47421fffdc5fd14b16bf3cbc3"
         },
         {
-          "@id": "urn:rc:sha256:c702e025252076ab165c53348b051b7c454c2047b0e754f54427849148a642cf"
+          "@id": "urn:rc:sha256:dbccc633c89657b94504b61d6e437479f56dfdecc2a198ed471c07f0f62d5dfa"
         },
         {
-          "@id": "urn:rc:sha256:e7c17a955ba93c1812e66739ea51c8d6eacf35f6e066ff6e888a09d0e5b2f7ae"
+          "@id": "urn:rc:sha256:ca46dd4034fdabfac9bcf03d530d775de96503e723c0fd0fdb988301e0c42a95"
         },
         {
-          "@id": "urn:rc:sha256:e1ffd543e4a62e010d82f6f218803a90ba4a5ff0a0d3feb5d847c9d300e83e69"
+          "@id": "urn:rc:sha256:01682675e4169c48e55609fb4e5e47f0fd66d885cea94742eba9d93fb3cbf068"
         },
         {
           "@id": "urn:rc:sha256:5dd41512e9986b8ce224994aba099b2c35b468eea0175f167a3a93fc829fa5c2"
@@ -1381,6 +1396,9 @@
         },
         {
           "@id": "urn:rc:sha256:18723032656a8f6b2b97fa0a90cb8b1e3e416ae53ac51b3143567955d77120ee"
+        },
+        {
+          "@id": "urn:rc:sha256:254c348d6039f6579340523f094cdb29be2d45872eb26c18b7c06331761aa3e5"
         }
       ]
     },
@@ -1404,10 +1422,10 @@
           "@id": "urn:rc:sha256:ceb74ccba704c1c99b4562fe4bb873161aee225a694aa78342555ac032be10e8"
         },
         {
-          "@id": "urn:rc:sha256:406071757ee069f038293628e99d1d4769f380b8857e54cc543c53dd3ff07af7"
+          "@id": "urn:rc:sha256:71c1e258a93af3a25b760d9d97ef8c63f77d43c8fa33ed5e71776247804a255d"
         },
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         }
       ],
       "dct:source": [
@@ -1438,10 +1456,10 @@
       "skos:definition": "Take two nonzero finite-dimensional vector spaces A and B inside one extension field L of F. The product space is the F-linear span of all ab. It is the image of multiplication on the tensor product of A and B. For dimensions r and s, at most rs basis products are needed. Fixing a nonzero multiplier gives the elementary lower bound max(r,s).\n\nThe stabilizer H of the product space V consists of those elements x of L for which xV lies in V. It contains F. It is closed under addition and multiplication, and a nonzero x in H maps V injectively to itself. In finite dimension this action is onto, so the inverse also preserves V. Thus H is a field. Since V is an H-vector space, the degree of H over F divides the dimension of V over F. In a finite extension it also divides the ambient degree.\n\nLinear Kneser gives a lower bound of r+s minus the dimension of H over F. The stabilizer can account for a deficit relative to r+s−1. If that deficit is positive, test all feasible stabilizer degrees before assuming independent products. In the other direction, an upper bound on a condition rank requires a separate inclusion or relation.",
       "skos:related": [
         {
-          "@id": "urn:rc:sha256:406071757ee069f038293628e99d1d4769f380b8857e54cc543c53dd3ff07af7"
+          "@id": "urn:rc:sha256:71c1e258a93af3a25b760d9d97ef8c63f77d43c8fa33ed5e71776247804a255d"
         },
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
           "@id": "urn:rc:sha256:4d6894b7be66f158375b4154bffb18378ea6ff9865ebcd859713f657a15207af"
@@ -1478,13 +1496,13 @@
       "skos:definition": "Suppose a polynomial F has a zero of order at least m at a point P. In local coordinates this means that all translated terms of total degree below m vanish. Such a condition is often represented by a fat point. If F = GQ, the first nonzero homogeneous parts of G and Q multiply to a nonzero polynomial over a field. Hence their orders add. At a simple point of G the quotient Q must still vanish to order at least m−1. At a point missed by G, its order must still be at least m.\n\nOnly elements in the kernel of restriction to the graph can be divided this way. Bound the dimension of the restriction image separately. Rank and nullity then give the cost of both parts. After each division, update the allowed monomials as well as the orders.\n\nIn projective language the corresponding residual ideal is a colon ideal. If the divisor has a singularity at a point, check its local order before lowering the required order there. A product of divisors may lower the same point more than once.",
       "skos:related": [
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
-          "@id": "urn:rc:sha256:406071757ee069f038293628e99d1d4769f380b8857e54cc543c53dd3ff07af7"
+          "@id": "urn:rc:sha256:71c1e258a93af3a25b760d9d97ef8c63f77d43c8fa33ed5e71776247804a255d"
         },
         {
           "@id": "urn:rc:sha256:c8798ab111eb45edc2d3225ffa1aeb2fe3d5698ddddc4b5b2ef2f5ead62aea08"
@@ -1506,10 +1524,56 @@
       ],
       "schema:subjectOf": [
         {
-          "@id": "urn:rc:sha256:e1ffd543e4a62e010d82f6f218803a90ba4a5ff0a0d3feb5d847c9d300e83e69"
+          "@id": "urn:rc:sha256:01682675e4169c48e55609fb4e5e47f0fd66d885cea94742eba9d93fb3cbf068"
         },
         {
           "@id": "urn:rc:sha256:18723032656a8f6b2b97fa0a90cb8b1e3e416ae53ac51b3143567955d77120ee"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:d60a4c48d492d1cc41393a9c8fe18cfb3511650e051fbd1661d196f7c263ecc6",
+      "@type": "skos:Concept",
+      "dct:title": "Directional derivatives and rank",
+      "dct:isVersionOf": {
+        "@id": "urn:rc:yukon:proximity-prize:concepts:directions"
+      },
+      "skos:prefLabel": {
+        "@value": "Directional derivatives and rank",
+        "@language": "en"
+      },
+      "skos:definition": "Fix a point and expand the polynomial there. The terms of degree k in the displacement form a homogeneous polynomial in the direction variables. Its value on a direction is exactly the coefficient of order k on the corresponding line. That coefficient is a directional Hasse derivative.\n\nIn two variables, the full degree-k part has k+1 coefficients. Different finite slopes give rows of a Vandermonde matrix. Consequently the first k+1 distinct directions each contribute one dimension at this order. Repeating a direction after rescaling the parameter only rescales its row. At order zero every line through the point supplies the same value.\n\nA degree bound alone does not guarantee that all k+1 coefficients can vary independently. Discarding monomials, imposing prior conditions or using only function values can change the rank. To check a proposed saving, specify the actual space on which the rows act.",
+      "skos:related": [
+        {
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
+        },
+        {
+          "@id": "urn:rc:sha256:71c1e258a93af3a25b760d9d97ef8c63f77d43c8fa33ed5e71776247804a255d"
+        },
+        {
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
+        },
+        {
+          "@id": "urn:rc:sha256:6367dbf2f3a0a46fec5a1d6573884f52202802c1e24f77bf1ec3cf5ed6eee55f"
+        }
+      ],
+      "dct:source": [
+        {
+          "@id": "urn:rc:sha256:5c5eb7051e8df5feb308663fa782bf4fdfa29813c905c230c8f23acab0e3ad19"
+        },
+        {
+          "@id": "urn:rc:sha256:2eae5512acc1b7a9c0236bc8f818a6771dcdc24fd963395d8c0e75ab428ac1c1"
+        },
+        {
+          "@id": "urn:rc:sha256:e54509e09a66324e7b070063827a59f687c3905abb078c2abb1a8dfe977ec2f5"
+        }
+      ],
+      "schema:subjectOf": [
+        {
+          "@id": "urn:rc:sha256:01682675e4169c48e55609fb4e5e47f0fd66d885cea94742eba9d93fb3cbf068"
+        },
+        {
+          "@id": "urn:rc:sha256:254c348d6039f6579340523f094cdb29be2d45872eb26c18b7c06331761aa3e5"
         }
       ]
     },
@@ -1826,10 +1890,10 @@
           "@id": "urn:rc:sha256:4399efb9b3a049aeccfe841d0b48167c91c07702fd48049886801666aa8ea8b1"
         },
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
           "@id": "urn:rc:sha256:ceb74ccba704c1c99b4562fe4bb873161aee225a694aa78342555ac032be10e8"
@@ -2168,7 +2232,7 @@
           "@id": "urn:rc:sha256:4399efb9b3a049aeccfe841d0b48167c91c07702fd48049886801666aa8ea8b1"
         },
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         }
       ],
       "dct:identifier": "BCIKS20",
@@ -2330,10 +2394,10 @@
           "@id": "urn:rc:sha256:4399efb9b3a049aeccfe841d0b48167c91c07702fd48049886801666aa8ea8b1"
         },
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
           "@id": "urn:rc:sha256:c8798ab111eb45edc2d3225ffa1aeb2fe3d5698ddddc4b5b2ef2f5ead62aea08"
@@ -2602,10 +2666,10 @@
       },
       "schema:about": [
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
           "@id": "urn:rc:sha256:ceb74ccba704c1c99b4562fe4bb873161aee225a694aa78342555ac032be10e8"
@@ -2951,7 +3015,7 @@
       }
     },
     {
-      "@id": "urn:rc:sha256:93eff87f602aa9fb4f63185a882e55f1d6c91c6f528005ec3eee66c4d3f6a554",
+      "@id": "urn:rc:sha256:e54509e09a66324e7b070063827a59f687c3905abb078c2abb1a8dfe977ec2f5",
       "@type": "schema:Article",
       "dct:title": "Extensions to the Method of Multiplicities, with Applications to Kakeya Sets and Mergers",
       "dct:isVersionOf": {
@@ -2959,10 +3023,13 @@
       },
       "schema:about": [
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
-          "@id": "urn:rc:sha256:2b312de75462c0f0b16408808cfaa47a96caa4f92ffb4a9531b192c9f0ba5bea"
+          "@id": "urn:rc:sha256:6367dbf2f3a0a46fec5a1d6573884f52202802c1e24f77bf1ec3cf5ed6eee55f"
+        },
+        {
+          "@id": "urn:rc:sha256:d60a4c48d492d1cc41393a9c8fe18cfb3511650e051fbd1661d196f7c263ecc6"
         }
       ],
       "dct:identifier": "DKSS13",
@@ -3020,10 +3087,10 @@
       },
       "schema:about": [
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
-          "@id": "urn:rc:sha256:2b312de75462c0f0b16408808cfaa47a96caa4f92ffb4a9531b192c9f0ba5bea"
+          "@id": "urn:rc:sha256:6367dbf2f3a0a46fec5a1d6573884f52202802c1e24f77bf1ec3cf5ed6eee55f"
         }
       ],
       "dct:identifier": "GT17",
@@ -3073,10 +3140,10 @@
       },
       "schema:about": [
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
-          "@id": "urn:rc:sha256:2b312de75462c0f0b16408808cfaa47a96caa4f92ffb4a9531b192c9f0ba5bea"
+          "@id": "urn:rc:sha256:6367dbf2f3a0a46fec5a1d6573884f52202802c1e24f77bf1ec3cf5ed6eee55f"
         }
       ],
       "dct:identifier": "GMP19",
@@ -3344,7 +3411,7 @@
       },
       "schema:about": [
         {
-          "@id": "urn:rc:sha256:406071757ee069f038293628e99d1d4769f380b8857e54cc543c53dd3ff07af7"
+          "@id": "urn:rc:sha256:71c1e258a93af3a25b760d9d97ef8c63f77d43c8fa33ed5e71776247804a255d"
         }
       ],
       "dct:identifier": "BD10",
@@ -3391,7 +3458,7 @@
       },
       "schema:about": [
         {
-          "@id": "urn:rc:sha256:406071757ee069f038293628e99d1d4769f380b8857e54cc543c53dd3ff07af7"
+          "@id": "urn:rc:sha256:71c1e258a93af3a25b760d9d97ef8c63f77d43c8fa33ed5e71776247804a255d"
         }
       ],
       "dct:identifier": "GK16",
@@ -3441,7 +3508,7 @@
       },
       "schema:about": [
         {
-          "@id": "urn:rc:sha256:406071757ee069f038293628e99d1d4769f380b8857e54cc543c53dd3ff07af7"
+          "@id": "urn:rc:sha256:71c1e258a93af3a25b760d9d97ef8c63f77d43c8fa33ed5e71776247804a255d"
         }
       ],
       "dct:identifier": "FG15",
@@ -3494,10 +3561,10 @@
       },
       "schema:about": [
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         }
       ],
       "dct:identifier": "KV03",
@@ -3547,7 +3614,7 @@
       },
       "schema:about": [
         {
-          "@id": "urn:rc:sha256:2b312de75462c0f0b16408808cfaa47a96caa4f92ffb4a9531b192c9f0ba5bea"
+          "@id": "urn:rc:sha256:6367dbf2f3a0a46fec5a1d6573884f52202802c1e24f77bf1ec3cf5ed6eee55f"
         }
       ],
       "dct:identifier": "BD18",
@@ -3923,6 +3990,102 @@
       }
     },
     {
+      "@id": "urn:rc:sha256:5c5eb7051e8df5feb308663fa782bf4fdfa29813c905c230c8f23acab0e3ad19",
+      "@type": "schema:Article",
+      "dct:title": "Some remarks on multiplicity codes",
+      "dct:isVersionOf": {
+        "@id": "urn:rc:yukon:proximity-prize:papers:Kop14"
+      },
+      "schema:about": [
+        {
+          "@id": "urn:rc:sha256:d60a4c48d492d1cc41393a9c8fe18cfb3511650e051fbd1661d196f7c263ecc6"
+        }
+      ],
+      "dct:identifier": "Kop14",
+      "schema:abstract": "Each coefficient in the restriction to a line measures a whole group of multivariate derivatives at the same point. This identifies the matrix whose rank matters when several directions are used together.",
+      "dct:source": [
+        {
+          "@id": "https://arxiv.org/pdf/1505.07547v1#page=4"
+        },
+        {
+          "@id": "https://arxiv.org/pdf/1505.07547v1#page=8"
+        },
+        {
+          "@id": "https://arxiv.org/pdf/1505.07547v1#page=9"
+        }
+      ],
+      "schema:mainEntity": {
+        "@id": "https://doi.org/10.1090/conm/625/12497",
+        "@type": "schema:ScholarlyArticle",
+        "schema:name": "Some remarks on multiplicity codes",
+        "schema:author": [
+          {
+            "@type": "schema:Person",
+            "schema:name": "Swastik Kopparty"
+          }
+        ],
+        "schema:datePublished": "2014",
+        "schema:url": [
+          {
+            "@id": "https://doi.org/10.1090/conm/625/12497"
+          },
+          {
+            "@id": "https://arxiv.org/abs/1505.07547v1"
+          },
+          {
+            "@id": "https://arxiv.org/pdf/1505.07547v1"
+          }
+        ]
+      }
+    },
+    {
+      "@id": "urn:rc:sha256:2eae5512acc1b7a9c0236bc8f818a6771dcdc24fd963395d8c0e75ab428ac1c1",
+      "@type": "schema:Article",
+      "dct:title": "Lifted Multiplicity Codes and the Disjoint Repair Group Property",
+      "dct:isVersionOf": {
+        "@id": "urn:rc:yukon:proximity-prize:papers:LW19"
+      },
+      "schema:about": [
+        {
+          "@id": "urn:rc:sha256:d60a4c48d492d1cc41393a9c8fe18cfb3511650e051fbd1661d196f7c263ecc6"
+        }
+      ],
+      "dct:identifier": "LW19",
+      "schema:abstract": "A small Vandermonde system turns derivatives on lines into multivariate derivatives at their common point. It also shows why multiple directions give only one constant coefficient.",
+      "dct:source": [
+        {
+          "@id": "https://arxiv.org/pdf/1905.02270v4#page=10"
+        }
+      ],
+      "schema:mainEntity": {
+        "@id": "https://doi.org/10.4230/LIPIcs.APPROX-RANDOM.2019.38",
+        "@type": "schema:ScholarlyArticle",
+        "schema:name": "Lifted Multiplicity Codes and the Disjoint Repair Group Property",
+        "schema:author": [
+          {
+            "@type": "schema:Person",
+            "schema:name": "Ray Li"
+          },
+          {
+            "@type": "schema:Person",
+            "schema:name": "Mary Wootters"
+          }
+        ],
+        "schema:datePublished": "2019",
+        "schema:url": [
+          {
+            "@id": "https://doi.org/10.4230/LIPIcs.APPROX-RANDOM.2019.38"
+          },
+          {
+            "@id": "https://arxiv.org/abs/1905.02270v4"
+          },
+          {
+            "@id": "https://arxiv.org/pdf/1905.02270v4"
+          }
+        ]
+      }
+    },
+    {
       "@id": "urn:rc:sha256:1176de9add266f70093f81aef48bc0b55ca43c7490fa52a867de21d2f1e61b90",
       "@type": "schema:Question",
       "dct:title": "Balancing the certified errors",
@@ -4003,10 +4166,10 @@
           "@id": "urn:rc:sha256:ceb74ccba704c1c99b4562fe4bb873161aee225a694aa78342555ac032be10e8"
         },
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
           "@id": "urn:rc:sha256:00fce4b909f1ae1a33d49e852f6872cb0f9fef71650609bbf1346d5102477d44"
@@ -4102,10 +4265,10 @@
       "schema:text": "A total multiplicity bound counts contact wherever it occurs. If only points above a threshold matter, a row with one very high contact can absorb a large part of the total. Track which rows can contain many qualifying points.",
       "schema:about": [
         {
-          "@id": "urn:rc:sha256:2b312de75462c0f0b16408808cfaa47a96caa4f92ffb4a9531b192c9f0ba5bea"
+          "@id": "urn:rc:sha256:6367dbf2f3a0a46fec5a1d6573884f52202802c1e24f77bf1ec3cf5ed6eee55f"
         },
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
           "@id": "urn:rc:sha256:ceb74ccba704c1c99b4562fe4bb873161aee225a694aa78342555ac032be10e8"
@@ -4119,7 +4282,7 @@
           "@id": "urn:rc:sha256:3ee0cffaea9c556c0c6af13e048740357b9dc55ef4e98c201a339169eaa244e9"
         },
         {
-          "@id": "urn:rc:sha256:93eff87f602aa9fb4f63185a882e55f1d6c91c6f528005ec3eee66c4d3f6a554"
+          "@id": "urn:rc:sha256:e54509e09a66324e7b070063827a59f687c3905abb078c2abb1a8dfe977ec2f5"
         }
       ]
     },
@@ -4139,7 +4302,7 @@
           "@id": "urn:rc:sha256:ceb74ccba704c1c99b4562fe4bb873161aee225a694aa78342555ac032be10e8"
         },
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         }
       ],
       "dct:references": [
@@ -4189,10 +4352,10 @@
       "schema:text": "A folded determinant can show independence over a rational function field. The interpolation proof needs a count of conditions across all nodes. Find where the direction of the inequality changes.",
       "schema:about": [
         {
-          "@id": "urn:rc:sha256:406071757ee069f038293628e99d1d4769f380b8857e54cc543c53dd3ff07af7"
+          "@id": "urn:rc:sha256:71c1e258a93af3a25b760d9d97ef8c63f77d43c8fa33ed5e71776247804a255d"
         },
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         }
       ],
       "dct:references": [
@@ -4217,10 +4380,10 @@
       "schema:text": "The accepted 69.83 proof bounds three degrees of one product. Two extra inequalities sharply reduce the number of triples allowed by the individual bounds.",
       "schema:about": [
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
           "@id": "urn:rc:sha256:00fce4b909f1ae1a33d49e852f6872cb0f9fef71650609bbf1346d5102477d44"
@@ -4248,10 +4411,10 @@
       "schema:text": "Two independent cubics have at most 13 common zeros on a 5 by 6 grid. Inclusion and exclusion make the overlap visible. A similar issue arises when two restrictions eliminate possible quotient shapes.",
       "schema:about": [
         {
-          "@id": "urn:rc:sha256:2b312de75462c0f0b16408808cfaa47a96caa4f92ffb4a9531b192c9f0ba5bea"
+          "@id": "urn:rc:sha256:6367dbf2f3a0a46fec5a1d6573884f52202802c1e24f77bf1ec3cf5ed6eee55f"
         },
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
           "@id": "urn:rc:sha256:ceb74ccba704c1c99b4562fe4bb873161aee225a694aa78342555ac032be10e8"
@@ -4285,10 +4448,10 @@
           "@id": "urn:rc:sha256:ceb74ccba704c1c99b4562fe4bb873161aee225a694aa78342555ac032be10e8"
         },
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
-          "@id": "urn:rc:sha256:406071757ee069f038293628e99d1d4769f380b8857e54cc543c53dd3ff07af7"
+          "@id": "urn:rc:sha256:71c1e258a93af3a25b760d9d97ef8c63f77d43c8fa33ed5e71776247804a255d"
         }
       ],
       "dct:references": [
@@ -4313,10 +4476,10 @@
           "@id": "urn:rc:sha256:ebd10161f4e92b6283480286ca9f1e7ff12be166a7ae32c00bbdb4169c352170"
         },
         {
-          "@id": "urn:rc:sha256:406071757ee069f038293628e99d1d4769f380b8857e54cc543c53dd3ff07af7"
+          "@id": "urn:rc:sha256:71c1e258a93af3a25b760d9d97ef8c63f77d43c8fa33ed5e71776247804a255d"
         },
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         }
       ],
       "dct:references": [
@@ -4344,10 +4507,10 @@
           "@id": "urn:rc:sha256:02f95e7a92a29455ccb333fe5534f3d5366c7f441ae41a0b7be50d25aea86eba"
         },
         {
-          "@id": "urn:rc:sha256:406071757ee069f038293628e99d1d4769f380b8857e54cc543c53dd3ff07af7"
+          "@id": "urn:rc:sha256:71c1e258a93af3a25b760d9d97ef8c63f77d43c8fa33ed5e71776247804a255d"
         },
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         }
       ],
       "dct:references": [
@@ -4363,7 +4526,38 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:60f452e4416db879ff42e2fb8615b105414d5f6593511024a3831c6fec50eec2",
+      "@id": "urn:rc:sha256:254c348d6039f6579340523f094cdb29be2d45872eb26c18b7c06331761aa3e5",
+      "@type": "schema:Question",
+      "dct:title": "Which line coefficients add information?",
+      "dct:isVersionOf": {
+        "@id": "urn:rc:yukon:proximity-prize:leads:line-rank"
+      },
+      "schema:text": "Reading directional derivatives at one point can repeat the same constraint. For a fixed number of line coefficients, which assignment of derivative orders reveals the most independent information?",
+      "schema:about": [
+        {
+          "@id": "urn:rc:sha256:d60a4c48d492d1cc41393a9c8fe18cfb3511650e051fbd1661d196f7c263ecc6"
+        },
+        {
+          "@id": "urn:rc:sha256:71c1e258a93af3a25b760d9d97ef8c63f77d43c8fa33ed5e71776247804a255d"
+        },
+        {
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
+        }
+      ],
+      "dct:references": [
+        {
+          "@id": "urn:rc:sha256:5c5eb7051e8df5feb308663fa782bf4fdfa29813c905c230c8f23acab0e3ad19"
+        },
+        {
+          "@id": "urn:rc:sha256:2eae5512acc1b7a9c0236bc8f818a6771dcdc24fd963395d8c0e75ab428ac1c1"
+        },
+        {
+          "@id": "urn:rc:sha256:e54509e09a66324e7b070063827a59f687c3905abb078c2abb1a8dfe977ec2f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:7b46ada53dffbb74b8c0c48d85b594fb6676a1b47421fffdc5fd14b16bf3cbc3",
       "@type": "schema:TechArticle",
       "dct:title": "Interpolation by local contact blocks",
       "dct:isVersionOf": {
@@ -4371,16 +4565,16 @@
       },
       "schema:about": [
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
           "@id": "urn:rc:sha256:00fce4b909f1ae1a33d49e852f6872cb0f9fef71650609bbf1346d5102477d44"
         },
         {
-          "@id": "urn:rc:sha256:406071757ee069f038293628e99d1d4769f380b8857e54cc543c53dd3ff07af7"
+          "@id": "urn:rc:sha256:71c1e258a93af3a25b760d9d97ef8c63f77d43c8fa33ed5e71776247804a255d"
         }
       ],
       "schema:abstract": "GordoAR’s accepted proof builds an order-90 interpolation polynomial for message degree at most 133,367. The local constraint rank can be bounded separately on derivative blocks. After charging all 262,144 nodes, the certified dimension surplus is 49,153,058.",
@@ -4418,7 +4612,7 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:c702e025252076ab165c53348b051b7c454c2047b0e754f54427849148a642cf",
+      "@id": "urn:rc:sha256:dbccc633c89657b94504b61d6e437479f56dfdecc2a198ed471c07f0f62d5dfa",
       "@type": "schema:TechArticle",
       "dct:title": "Hasse derivatives and intersection length",
       "dct:isVersionOf": {
@@ -4426,19 +4620,19 @@
       },
       "schema:about": [
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
           "@id": "urn:rc:sha256:ceb74ccba704c1c99b4562fe4bb873161aee225a694aa78342555ac032be10e8"
         },
         {
-          "@id": "urn:rc:sha256:406071757ee069f038293628e99d1d4769f380b8857e54cc543c53dd3ff07af7"
+          "@id": "urn:rc:sha256:71c1e258a93af3a25b760d9d97ef8c63f77d43c8fa33ed5e71776247804a255d"
         },
         {
           "@id": "urn:rc:sha256:4d5f75e20317fca051c0a8e868cf29d45bccee7cddabe69e2274eb5b7b5b3639"
         },
         {
-          "@id": "urn:rc:sha256:2b312de75462c0f0b16408808cfaa47a96caa4f92ffb4a9531b192c9f0ba5bea"
+          "@id": "urn:rc:sha256:6367dbf2f3a0a46fec5a1d6573884f52202802c1e24f77bf1ec3cf5ed6eee55f"
         }
       ],
       "schema:abstract": "For a surface that persists through the cuts, the lower Hasse derivatives still vanish on the chosen messages and remain within the width budget. Their membership in the surface ideal certifies a local order. The proof multiplies the two vanishing orders when charging the intersection.",
@@ -4490,7 +4684,7 @@
       },
       "schema:about": [
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
           "@id": "urn:rc:sha256:ceb74ccba704c1c99b4562fe4bb873161aee225a694aa78342555ac032be10e8"
@@ -4533,10 +4727,10 @@
       },
       "schema:about": [
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
           "@id": "urn:rc:sha256:ceb74ccba704c1c99b4562fe4bb873161aee225a694aa78342555ac032be10e8"
@@ -4545,7 +4739,7 @@
           "@id": "urn:rc:sha256:4d5f75e20317fca051c0a8e868cf29d45bccee7cddabe69e2274eb5b7b5b3639"
         },
         {
-          "@id": "urn:rc:sha256:2b312de75462c0f0b16408808cfaa47a96caa4f92ffb4a9531b192c9f0ba5bea"
+          "@id": "urn:rc:sha256:6367dbf2f3a0a46fec5a1d6573884f52202802c1e24f77bf1ec3cf5ed6eee55f"
         }
       ],
       "schema:abstract": "The accepted 69.66 proof uses seed caps of 24,000 and 32,000 through height 2,329. After common factors are removed, the two residual spaces supply different orders. The allocation distinguishes a factor consuming more than half of the derivative index, since two such factors cannot coexist.",
@@ -4653,7 +4847,7 @@
           "@id": "urn:rc:sha256:7d243fb2cc21b4c27330c31d4361750f4c6f73a54b1ce99ec77fbbff4ec1d502"
         },
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         }
       ],
       "schema:abstract": "This version packages the 69.70 argument by grouping modules with a single importer. The grouping takes account of how long independent compilations would be forced to wait. It also reduces the work of checking gate choices.",
@@ -4777,7 +4971,7 @@
           "@id": "urn:rc:sha256:ceb74ccba704c1c99b4562fe4bb873161aee225a694aa78342555ac032be10e8"
         },
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
           "@id": "urn:rc:sha256:a233982860d1b2386bbab96ad2ea2acefdee4cf739e4c1b8fbe77fdae5c202d3"
@@ -4910,10 +5104,10 @@
       },
       "schema:about": [
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
           "@id": "urn:rc:sha256:00fce4b909f1ae1a33d49e852f6872cb0f9fef71650609bbf1346d5102477d44"
@@ -4978,13 +5172,13 @@
       },
       "schema:about": [
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
           "@id": "urn:rc:sha256:00fce4b909f1ae1a33d49e852f6872cb0f9fef71650609bbf1346d5102477d44"
         },
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         }
       ],
       "schema:abstract": "SinatrasC’s accepted proof uses message degree 133,421 through height 2,350. It keeps the 32 multiplicity-24,000 certificate modules and changes the rank estimates that connect them to the new agreement threshold. A separate count covers heights 2,351 through 2,428.",
@@ -5034,7 +5228,7 @@
           "@id": "urn:rc:sha256:87c1e29fca6210017a5e48e6acac193be6e07418dae75d49d17ae67673c2072e"
         },
         {
-          "@id": "urn:rc:sha256:e7c17a955ba93c1812e66739ea51c8d6eacf35f6e066ff6e888a09d0e5b2f7ae"
+          "@id": "urn:rc:sha256:ca46dd4034fdabfac9bcf03d530d775de96503e723c0fd0fdb988301e0c42a95"
         },
         {
           "@id": "urn:rc:sha256:575f836ee0e5090c2f9fa92e3f4de5decb211be8097b219c4bce6fc5745f0252"
@@ -5144,7 +5338,7 @@
           "@id": "urn:rc:sha256:7d243fb2cc21b4c27330c31d4361750f4c6f73a54b1ce99ec77fbbff4ec1d502"
         },
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
           "@id": "urn:rc:sha256:ceb74ccba704c1c99b4562fe4bb873161aee225a694aa78342555ac032be10e8"
@@ -5218,7 +5412,7 @@
           "@id": "urn:rc:sha256:00fce4b909f1ae1a33d49e852f6872cb0f9fef71650609bbf1346d5102477d44"
         },
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
           "@id": "urn:rc:sha256:ceb74ccba704c1c99b4562fe4bb873161aee225a694aa78342555ac032be10e8"
@@ -5227,7 +5421,7 @@
           "@id": "urn:rc:sha256:7d243fb2cc21b4c27330c31d4361750f4c6f73a54b1ce99ec77fbbff4ec1d502"
         },
         {
-          "@id": "urn:rc:sha256:2b312de75462c0f0b16408808cfaa47a96caa4f92ffb4a9531b192c9f0ba5bea"
+          "@id": "urn:rc:sha256:6367dbf2f3a0a46fec5a1d6573884f52202802c1e24f77bf1ec3cf5ed6eee55f"
         }
       ],
       "schema:abstract": "The second run was accepted at 18:22:44 UTC on 15 December 2026. Its official score is 69.85 bits. It lowered the agreement requirement by twenty positions compared with 69.83.\n\nThe lower proof tree stayed the same. I compared every relative path and Git blob ID under ProximityPrize/SubmissionLower in the public revisions for [the earlier attempt](ea8ee432.md) and this one. They agree on all 584 Lean files and both text files. This establishes which source was accepted. The public tree comparison alone cannot identify the cause of the earlier failed run.\n\nPanelCore85.lean offers a useful way to read the four-jet argument. The alternative in more85 is between an auxiliary chart and a condition called Free85. The latter says that each irreducible factor of the retained polynomial fails to divide at least one member of the prescribed layer. The witness can depend on the factor. In raw85 an avoidance argument then supplies one polynomial coprime to the product. PanelFees85.lean makes the choices explicit, including order 379 at the end.\n\n[Two overlapping boxes](../leads/two-boxes.md) gives a small arithmetic check relevant to the proposed subtraction of excluded quotient shapes. Its grid calculation has a separate set of hypotheses.",
@@ -5268,7 +5462,7 @@
           "@id": "urn:rc:sha256:6ea8cc19452b8e6b23c077eea3b866f79c50aa2958a43618aeae43c7d3f7fdbc"
         },
         {
-          "@id": "urn:rc:sha256:e1ffd543e4a62e010d82f6f218803a90ba4a5ff0a0d3feb5d847c9d300e83e69"
+          "@id": "urn:rc:sha256:01682675e4169c48e55609fb4e5e47f0fd66d885cea94742eba9d93fb3cbf068"
         },
         {
           "@id": "urn:rc:sha256:1da8f86690b2e4000bdf56111df556611d825e9f2afe89848ee626e5f9766ad1"
@@ -5301,10 +5495,10 @@
           "@id": "urn:rc:sha256:00fce4b909f1ae1a33d49e852f6872cb0f9fef71650609bbf1346d5102477d44"
         },
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
           "@id": "urn:rc:sha256:ceb74ccba704c1c99b4562fe4bb873161aee225a694aa78342555ac032be10e8"
@@ -5366,7 +5560,7 @@
           "@id": "urn:rc:sha256:fd28c1089d78244cd9e7a75de5f0cf61f3c18038afce32cf4cd9a03c0e43127d"
         },
         {
-          "@id": "urn:rc:sha256:e7c17a955ba93c1812e66739ea51c8d6eacf35f6e066ff6e888a09d0e5b2f7ae"
+          "@id": "urn:rc:sha256:ca46dd4034fdabfac9bcf03d530d775de96503e723c0fd0fdb988301e0c42a95"
         },
         {
           "@id": "urn:rc:sha256:287562372be0e08ced4ae7a6579dc2c4269e9541490c92e5aa5a3e8f62b7b84e"
@@ -5378,7 +5572,7 @@
           "@id": "urn:rc:sha256:6ea8cc19452b8e6b23c077eea3b866f79c50aa2958a43618aeae43c7d3f7fdbc"
         },
         {
-          "@id": "urn:rc:sha256:e1ffd543e4a62e010d82f6f218803a90ba4a5ff0a0d3feb5d847c9d300e83e69"
+          "@id": "urn:rc:sha256:01682675e4169c48e55609fb4e5e47f0fd66d885cea94742eba9d93fb3cbf068"
         },
         {
           "@id": "urn:rc:sha256:1da8f86690b2e4000bdf56111df556611d825e9f2afe89848ee626e5f9766ad1"
@@ -5415,7 +5609,7 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:e7c17a955ba93c1812e66739ea51c8d6eacf35f6e066ff6e888a09d0e5b2f7ae",
+      "@id": "urn:rc:sha256:ca46dd4034fdabfac9bcf03d530d775de96503e723c0fd0fdb988301e0c42a95",
       "@type": "schema:TechArticle",
       "dct:title": "One four-jet source and a mixed-volume estimate",
       "dct:isVersionOf": {
@@ -5423,10 +5617,10 @@
       },
       "schema:about": [
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
           "@id": "urn:rc:sha256:ceb74ccba704c1c99b4562fe4bb873161aee225a694aa78342555ac032be10e8"
@@ -5435,13 +5629,13 @@
           "@id": "urn:rc:sha256:00fce4b909f1ae1a33d49e852f6872cb0f9fef71650609bbf1346d5102477d44"
         },
         {
-          "@id": "urn:rc:sha256:406071757ee069f038293628e99d1d4769f380b8857e54cc543c53dd3ff07af7"
+          "@id": "urn:rc:sha256:71c1e258a93af3a25b760d9d97ef8c63f77d43c8fa33ed5e71776247804a255d"
         },
         {
           "@id": "urn:rc:sha256:4d5f75e20317fca051c0a8e868cf29d45bccee7cddabe69e2274eb5b7b5b3639"
         },
         {
-          "@id": "urn:rc:sha256:2b312de75462c0f0b16408808cfaa47a96caa4f92ffb4a9531b192c9f0ba5bea"
+          "@id": "urn:rc:sha256:6367dbf2f3a0a46fec5a1d6573884f52202802c1e24f77bf1ec3cf5ed6eee55f"
         }
       ],
       "schema:abstract": "The accepted 69.80 proof takes a different route to the low and middle estimates. A single multiplicity-24000 source supplies a filtration, and a dimension estimate on its point layers gives order 413. A separate contact calculation enters a mixed-volume price. The next three intervals start at 2416, 2734 and 33600.",
@@ -5592,10 +5786,10 @@
       },
       "schema:about": [
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
           "@id": "urn:rc:sha256:00fce4b909f1ae1a33d49e852f6872cb0f9fef71650609bbf1346d5102477d44"
@@ -5693,7 +5887,7 @@
           "@id": "urn:rc:sha256:a233982860d1b2386bbab96ad2ea2acefdee4cf739e4c1b8fbe77fdae5c202d3"
         },
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         }
       ],
       "schema:abstract": "Mahmoud514’s unapproved 69.81 submission connects the low seed and divisor estimates to a bound through height 2,380. The outer accounting deducts a scalar-list charge, rank exceptions and an anchor reserve. The active low interval appears in the result type of lowWindow2324.",
@@ -5847,7 +6041,7 @@
           "@id": "urn:rc:sha256:ceb74ccba704c1c99b4562fe4bb873161aee225a694aa78342555ac032be10e8"
         },
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
           "@id": "urn:rc:sha256:00fce4b909f1ae1a33d49e852f6872cb0f9fef71650609bbf1346d5102477d44"
@@ -6028,10 +6222,10 @@
       },
       "schema:about": [
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
           "@id": "urn:rc:sha256:ceb74ccba704c1c99b4562fe4bb873161aee225a694aa78342555ac032be10e8"
@@ -6123,7 +6317,7 @@
       },
       "schema:about": [
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
           "@id": "urn:rc:sha256:ceb74ccba704c1c99b4562fe4bb873161aee225a694aa78342555ac032be10e8"
@@ -6277,7 +6471,7 @@
           "@id": "urn:rc:sha256:7d243fb2cc21b4c27330c31d4361750f4c6f73a54b1ce99ec77fbbff4ec1d502"
         },
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
           "@id": "urn:rc:sha256:ceb74ccba704c1c99b4562fe4bb873161aee225a694aa78342555ac032be10e8"
@@ -6351,10 +6545,10 @@
           "@id": "urn:rc:sha256:00fce4b909f1ae1a33d49e852f6872cb0f9fef71650609bbf1346d5102477d44"
         },
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
           "@id": "urn:rc:sha256:a233982860d1b2386bbab96ad2ea2acefdee4cf739e4c1b8fbe77fdae5c202d3"
@@ -6473,7 +6667,7 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:e1ffd543e4a62e010d82f6f218803a90ba4a5ff0a0d3feb5d847c9d300e83e69",
+      "@id": "urn:rc:sha256:01682675e4169c48e55609fb4e5e47f0fd66d885cea94742eba9d93fb3cbf068",
       "@type": "schema:TechArticle",
       "dct:title": "Why misses keep their full multiplicity",
       "dct:isVersionOf": {
@@ -6484,16 +6678,19 @@
           "@id": "urn:rc:sha256:02f95e7a92a29455ccb333fe5534f3d5366c7f441ae41a0b7be50d25aea86eba"
         },
         {
-          "@id": "urn:rc:sha256:406071757ee069f038293628e99d1d4769f380b8857e54cc543c53dd3ff07af7"
+          "@id": "urn:rc:sha256:71c1e258a93af3a25b760d9d97ef8c63f77d43c8fa33ed5e71776247804a255d"
         },
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
           "@id": "urn:rc:sha256:00fce4b909f1ae1a33d49e852f6872cb0f9fef71650609bbf1346d5102477d44"
+        },
+        {
+          "@id": "urn:rc:sha256:d60a4c48d492d1cc41393a9c8fe18cfb3511650e051fbd1661d196f7c263ecc6"
         }
       ],
       "schema:abstract": "The fraction 246/781 requires 179,574 agreements. That is ten fewer than the accepted [69.85 entry](5b6723c7.md). For the interval from 2,416 to 2,539, Mix86Atlas.lean sets a common shape and a cost limit of 1,026,753,426.\n\n[graph_bound](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/Mix86Graph.lean#L117-L126) charges the image of a restriction separately from the remaining polynomial space. Only the kernel is divided by the graph. Each division uses one unit of ordinate degree and a graph-dependent amount of total degree. The local condition at every miss survives unchanged. The [coefficient estimate](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/Mix86Rank.lean#L113-L117) still includes that second group of points.\n\n[cut86](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/Mix86Cost.lean#L23-L32) reads ten bits for the proposed number of divisions and clips the choice to the local multiplicity, row count and total-degree limit. A poor proposal can yield a weaker bound. There is no need to prove optimality for a proposal that already fits the budget.\n\n[Six double points over the field with seven elements](../leads/residual-rank.md) give a small instance where the best of three bounds uses exactly one division.",
@@ -6573,10 +6770,10 @@
           "@id": "urn:rc:sha256:00fce4b909f1ae1a33d49e852f6872cb0f9fef71650609bbf1346d5102477d44"
         },
         {
-          "@id": "urn:rc:sha256:4e51142f2088506cb2bdb7788607909ba8123e4517b07b0d42723ac4deb620cd"
+          "@id": "urn:rc:sha256:622bd1dbd249ba516f354ac2f34782aa7882b0ed938d922d4a0e30852b82dd0f"
         },
         {
-          "@id": "urn:rc:sha256:1924e816ded95506c33a2d1e14a8f217e54d862d7632fc0fd015b922eac8787a"
+          "@id": "urn:rc:sha256:02b1052b79ed294419b8ce928a26c1fd00ab5e6caed5496ae956e9dd6feb0f91"
         },
         {
           "@id": "urn:rc:sha256:ceb74ccba704c1c99b4562fe4bb873161aee225a694aa78342555ac032be10e8"

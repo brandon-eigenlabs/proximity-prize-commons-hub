@@ -66,4 +66,4 @@ Draw the allowed exponent pairs. Cross out all multiples of the first leading mo
 
 ## Related concepts
 
-[Multiplicity and common factors](multiplicity.md) · [Projection, slopes and seed degrees](geometry.md) · [Interpolation and local rank](interpolation.md) · [Mixed volume and coordinate boundaries](mixed.md) · [Which way does a rank bound go?](rank.md)
+[Multiplicity and common factors](multiplicity.md) · [Projection, slopes and seed degrees](geometry.md) · [Interpolation and local rank](interpolation.md) · [Mixed volume and coordinate boundaries](mixed.md) · [Which way does a rank bound go?](rank.md) · [Directional derivatives and rank](directions.md)

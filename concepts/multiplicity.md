@@ -37,6 +37,8 @@ relations:
 - rel: motivates
   target: leads/joint-caps.md
 - rel: motivates
+  target: leads/line-rank.md
+- rel: motivates
   target: leads/residual-rank.md
 - rel: cites
   target: papers/DKSS13.md
@@ -100,7 +102,8 @@ At each layer check the residual coefficient box, the drop in local order and th
 - [How many triples survive both degree tests?](../leads/joint-caps.md)
 - [What does a double root of the resultant buy?](../leads/determinant-order.md)
 - [What does one division by a graph save?](../leads/residual-rank.md)
+- [Which line coefficients add information?](../leads/line-rank.md)
 
 ## Related concepts
 
-[Interpolation and local rank](interpolation.md) · [Projection, slopes and seed degrees](geometry.md) · [Covering the overhead intervals](heights.md) · [Footprints and high-order zeros](footprint.md) · [Polynomial translation in interpolation](shift.md) · [Which way does a rank bound go?](rank.md) · [How many roots does a resultant count?](resultant.md) · [What survives division by a graph?](residuals.md)
+[Interpolation and local rank](interpolation.md) · [Projection, slopes and seed degrees](geometry.md) · [Covering the overhead intervals](heights.md) · [Footprints and high-order zeros](footprint.md) · [Polynomial translation in interpolation](shift.md) · [Which way does a rank bound go?](rank.md) · [How many roots does a resultant count?](resultant.md) · [What survives division by a graph?](residuals.md) · [Directional derivatives and rank](directions.md)
