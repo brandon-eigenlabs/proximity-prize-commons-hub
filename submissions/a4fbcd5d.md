@@ -4,7 +4,7 @@
 
 SinatrasC · 2026-12-11 UTC  
 Accepted · **69.76 bits official**  
-Radius `1277/4059` · 179,672 agreements · promotion promoted
+Radius `1277/4059` · 179,672 agreements · Promoted
 
 The lower proof meets one transition certificate at height 2351. The two subsequent height bands start at 2429 and 2581. Some imported modules already carry the suffix 6978 even though the accepted claim here is 69.76.
 

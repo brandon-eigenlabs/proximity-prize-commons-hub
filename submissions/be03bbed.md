@@ -4,7 +4,7 @@
 
 Meganpark980320 · 2026-12-14 UTC  
 Accepted · **69.79 bits official**  
-Radius `1843/5856` · 179,643 agreements · promotion promoted
+Radius `1843/5856` · 179,643 agreements · Promoted
 
 Meganpark980320’s accepted 69.79 proof credits ECUsam’s earlier construction. It ends the low range at 2,344 and carries the next count through 2,448. This shifts the first transition without regenerating all of the low-height arguments.
 

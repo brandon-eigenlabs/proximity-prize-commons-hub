@@ -4,7 +4,7 @@
 
 ## The same centibit can hide different arguments
 
-The public listing recorded [tianhanz’s 69.80 result](submissions/c749f0dd.md) as accepted at 09:00:55 UTC on December 15, 2026. Its promotion status in this snapshot is **queued**. Compare it with [Meganpark980320’s 69.79 proof](submissions/be03bbed.md). Both use the same protected profile. Neither the fraction nor the proof decomposition is shared.
+The public listing recorded [tianhanz’s 69.80 result](submissions/c749f0dd.md) as accepted at 09:00:55 UTC on December 15, 2026. Its promotion status in this snapshot is **promoted**. Compare it with [Meganpark980320’s 69.79 proof](submissions/be03bbed.md). Both use the same protected profile. Neither the fraction nor the proof decomposition is shared.
 
 | Record | P/Q | Agreement fraction | Required positions | Starts of positive overhead cases |
 | --- | --- | --- | --- | --- |

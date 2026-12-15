@@ -34,6 +34,7 @@ Recompute the sum before spending a gain on a difficult height interval. Anchor 
 - [Four transitions before the merged 69.79 proof](../submissions/6230653b.md) · ECUsam · failed · 69.79 claimed
 - [Common-divisor tests on the two seed coordinates](../submissions/77f6590e.md) · RKursatV · failed · 69.81 claimed
 - [Comparing short and long transition windows](../submissions/4c648bf4.md) · RKursatV · failed · 69.82 claimed
+- [Moving the first height boundary to 2,418](../submissions/ea8ee432.md) · gunjoh001 · validating · 69.85 claimed
 
 ## Research questions
 

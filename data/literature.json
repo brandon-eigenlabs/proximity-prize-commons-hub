@@ -1596,6 +1596,58 @@
       "checked_version": "arXiv:1411.7455v1",
       "pdf_sha256": "210a98c2c07b3b996bcf60907dabda2c6e8f2a82406b765df178eb1a4b025e94",
       "version_note": "Bibliographic details refer to the published article. Numbering and PDF page links follow the archived text consulted."
+    },
+    {
+      "id": "KV03",
+      "title": "Algebraic Soft-Decision Decoding of Reed–Solomon Codes",
+      "authors": [
+        "Ralf Koetter",
+        "Alexander Vardy"
+      ],
+      "venue": "IEEE Transactions on Information Theory 49(11), 2809–2825",
+      "year": 2003,
+      "urls": [
+        "https://doi.org/10.1109/TIT.2003.819332",
+        "https://www.site.uottawa.ca/~zhcheng/RS_soft_decision.pdf"
+      ],
+      "identifiers": {
+        "doi": "10.1109/TIT.2003.819332"
+      },
+      "concepts": [
+        "multiplicity assignment",
+        "interpolation",
+        "weighted degree",
+        "Reed–Solomon codes"
+      ],
+      "status": "Journal article",
+      "citations": [
+        {
+          "location": "Section II, Lemma 1",
+          "summary": "The weighted-degree restriction gives a lattice of allowed monomials. Its size controls when the interpolation problem has a nonzero solution.",
+          "url": "https://www.site.uottawa.ca/~zhcheng/RS_soft_decision.pdf#page=3"
+        },
+        {
+          "location": "Definition 3",
+          "summary": "A bivariate point of multiplicity m contributes m(m + 1)/2 conditions. Sum these costs over the entries of a multiplicity matrix.",
+          "url": "https://www.site.uottawa.ca/~zhcheng/RS_soft_decision.pdf#page=4"
+        },
+        {
+          "location": "Theorem 3",
+          "summary": "A sufficiently high score for a codeword forces its message polynomial to appear in a linear factor of the interpolant. The threshold is determined by interpolation cost.",
+          "url": "https://www.site.uottawa.ca/~zhcheng/RS_soft_decision.pdf#page=4"
+        },
+        {
+          "location": "Theorem 7",
+          "summary": "The optimality statement compares expected scores at equal cost. Its input includes symbol reliabilities.",
+          "url": "https://www.site.uottawa.ca/~zhcheng/RS_soft_decision.pdf#page=6"
+        }
+      ],
+      "relevance": "This gives an explicit comparison between the number of interpolation conditions and the weighted degree of the polynomial one obtains. It is a useful model for checking finite counts before optimizing a smooth approximation.",
+      "limits": "Reliability scores refer to decoding with side information. The prize bound needs a worst-case statement for a prescribed finite field and point set. An expectation guarantee alone leaves that implication open.",
+      "lead": "For ten interpolation equations and weights 1 and 2, find the first degree with room for a nonzero polynomial. Then ask which equations are independent.",
+      "checked_version": "IEEE Transactions on Information Theory, November 2003",
+      "pdf_sha256": "dc76eee04ce771aee544f61bdbeb784877e6e20dbd482372bb49aae4b8656c33",
+      "version_note": "The PDF is a university-hosted copy of the journal article. Printed page 2809 is page 1 of this file."
     }
   ],
   "leads": [
@@ -1701,6 +1753,17 @@
       ],
       "summary": "A folded determinant can show independence over a rational function field. The interpolation proof needs a count of conditions across all nodes. Find where the direction of the inequality changes.",
       "next_step": "Work over the field of seven elements. Evaluate 1 and X² + 2X at α, 3α and 9α. Which nonzero seeds lose rank with two rows? Does the third row recover it?"
+    },
+    {
+      "id": "joint-caps",
+      "status": "Checked arithmetic and an open rank question",
+      "sources": [
+        "KV03",
+        "GS99",
+        "GMP19"
+      ],
+      "summary": "The accepted 69.83 proof bounds three degrees of one product. Two extra inequalities sharply reduce the number of triples allowed by the individual bounds.",
+      "next_step": "Count the triples that survive each inequality. Can the remaining products force additional independent restrictions on a single interpolation space?"
     }
   ]
 }

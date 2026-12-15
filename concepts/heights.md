@@ -32,6 +32,7 @@ Move one boundary by a single integer and compare the available margins on both 
 - [Repairing multiplicity tables at a new agreement threshold](../submissions/d3c18418.md) · Mahmoud514 · 69.77 bits · accepted
 - [Reusing a four-jet descent across a new window boundary](../submissions/18a870ff.md) · SinatrasC · 69.78 bits · accepted
 - [Extending the transition with a fixed low-height endpoint](../submissions/be03bbed.md) · Meganpark980320 · 69.79 bits · accepted
+- [Two restrictions on exceptional factors](../submissions/6cba90ab.md) · gunjoh001 · 69.83 bits · accepted
 - [One four-jet source and a mixed-volume estimate](../submissions/c749f0dd.md) · tianhanz · 69.80 bits · accepted
 - [Four-jet descent at agreement 179,633](../submissions/225ab0c1.md) · SinatrasC · failed · 69.80 claimed
 - [Joining the seed argument to a height-2,380 cutoff](../submissions/61206c71.md) · Mahmoud514 · failed · 69.81 claimed
@@ -41,12 +42,13 @@ Move one boundary by a single integer and compare the available margins on both 
 - [Shrinking the quotient space at each multiplicity](../submissions/597caa19.md) · Mahmoud514 · failed · 69.82 claimed
 - [Extending the low window with a pole-polynomial power](../submissions/ba241ea9.md) · gopikannappan · failed · 69.82 claimed
 - [Separating proof reorganization from a mathematical gain](../submissions/c106f49f.md) · Mahmoud514 · cancelled · 69.82 claimed
-- [What changed in the 69.81 replay?](../submissions/080a4c38.md) · terrapinelf · validating · 69.81 claimed
-- [Two restrictions on exceptional factors](../submissions/6cba90ab.md) · gunjoh001 · validating · 69.83 claimed
+- [What changed in the 69.81 replay?](../submissions/080a4c38.md) · terrapinelf · rejected · 69.81 claimed
+- [Moving the first height boundary to 2,418](../submissions/ea8ee432.md) · gunjoh001 · validating · 69.85 claimed
 
 ## Research questions
 
 - [Charge attainable degrees together](../leads/degree-support.md)
+- [How many triples survive both degree tests?](../leads/joint-caps.md)
 
 ## Related concepts
 

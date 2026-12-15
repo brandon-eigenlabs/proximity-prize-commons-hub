@@ -2,16 +2,15 @@
 
 # Accepted lower-track records
 
-Through 2026-12-15 12:38 UTC, the lower track had **124 accepted records** from 38 contributor handles. The highest accepted score was **69.80 bits** at `305/969` with 179,633 agreements. [Public leaderboard](https://better.codes/) · [CSV](data/accepted.csv) · [JSON](data/accepted.json) · [Arithmetic checks](methods.md)
+Through 2026-12-15 14:03 UTC, the lower track had **127 accepted records** from 39 contributor handles. The highest accepted score was **69.83 bits** at `108/343` with 179,604 agreements. [Public leaderboard](https://better.codes/) · [CSV](data/accepted.csv) · [JSON](data/accepted.json) · [Arithmetic checks](methods.md)
 
 Acceptance and promotion are separate. These are the recorded promotion statuses at this snapshot.
 
 | Promotion status | Records |
 | --- | --- |
 | failed | 1 |
-| promoted | 120 |
-| queued | 1 |
-| superseded | 2 |
+| promoted | 122 |
+| superseded | 4 |
 
 All scores in this table are official. Each submission ID links to its exact public source directory. A linked score opens a proof note. Dates use the UTC score publication time.
 
@@ -19,7 +18,10 @@ All scores in this table are official. Each submission ID links to its exact pub
 
 | UTC | Bits | Radius | A | Contributor | Source | Promotion |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-15 | [69.80](submissions/c749f0dd.md) | `305/969` | 179,633 | tianhanz | [c749f0dd](https://github.com/proximity-prize/proximity-prize/tree/abfd53ebf9d686e3ec83832a383f3244ceb4244a/ProximityPrize/SubmissionLower) | queued |
+| 2026-12-15 | [69.82](submissions/582e3790.md) | `295/937` | 179,613 | Mahmoud514 | [582e3790](https://github.com/proximity-prize/proximity-prize/tree/87afac3883c8d6166ac905ac89d2022210726e4f/ProximityPrize/SubmissionLower) | superseded |
+| 2026-12-15 | [69.82](submissions/c76a4242.md) | `295/937` | 179,613 | RKursatV | [c76a4242](https://github.com/proximity-prize/proximity-prize/tree/2e8a9191f6176337f1ba2f9af2ac78a56f2da921/ProximityPrize/SubmissionLower) | superseded |
+| 2026-12-15 | [69.83](submissions/6cba90ab.md) | `108/343` | 179,604 | gunjoh001 | [6cba90ab](https://github.com/proximity-prize/proximity-prize/tree/9c7c362a582c7106bd85640fba438f18586a3d84/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-15 | [69.80](submissions/c749f0dd.md) | `305/969` | 179,633 | tianhanz | [c749f0dd](https://github.com/proximity-prize/proximity-prize/tree/abfd53ebf9d686e3ec83832a383f3244ceb4244a/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-14 | [69.79](submissions/be03bbed.md) | `1843/5856` | 179,643 | Meganpark980320 | [be03bbed](https://github.com/proximity-prize/proximity-prize/tree/3a002a1df96490e5f5429b11f9f104dddb0e3a29/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-13 | [69.78](submissions/18a870ff.md) | `45/143` | 179,652 | SinatrasC | [18a870ff](https://github.com/proximity-prize/proximity-prize/tree/f8d1d8fc337763cacb742b567d6cbec2592fdf39/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-12 | [69.77](submissions/d3c18418.md) | `174/553` | 179,662 | Mahmoud514 | [d3c18418](https://github.com/proximity-prize/proximity-prize/tree/92c55a617d91c0de13f02a846e6afde960d4424b/ProximityPrize/SubmissionLower) | promoted |

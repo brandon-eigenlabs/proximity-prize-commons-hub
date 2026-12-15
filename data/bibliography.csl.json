@@ -999,5 +999,33 @@
     "archive": "arXiv",
     "archive_location": "1411.7455",
     "type": "paper-conference"
+  },
+  {
+    "id": "KV03",
+    "title": "Algebraic Soft-Decision Decoding of Reed–Solomon Codes",
+    "author": [
+      {
+        "given": "Ralf",
+        "family": "Koetter"
+      },
+      {
+        "given": "Alexander",
+        "family": "Vardy"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1109/TIT.2003.819332",
+    "container-title": "IEEE Transactions on Information Theory",
+    "volume": "49",
+    "issue": "11",
+    "page": "2809-2825",
+    "DOI": "10.1109/TIT.2003.819332",
+    "type": "article-journal"
   }
 ]

@@ -3,8 +3,8 @@
 # Two restrictions on exceptional factors
 
 gunjoh001 · 2026-12-15 UTC  
-**Validating** · 69.83 claimed · no official score at this snapshot  
-This is a reading of the public proposal. Its mathematical claims require independent verification.
+Accepted · **69.83 bits official**  
+Radius `108/343` · 179,604 agreements · Promoted
 
 The statement uses radius 108/343 and 179,604 agreements. Its four height ranges are 1–2,380, 2,381–2,489, 2,490–2,841 and 2,842–34,007. The name through2415 survives in the first branch even though the current endpoint is 2,380.
 
@@ -20,13 +20,15 @@ Trace which factor products can simultaneously approach both bounds. For each ad
 
 ## Related proofs and attempts
 
+- [Quadratic maxima and scheduling large imports](582e3790.md) · Mahmoud514 · 69.82 bits · accepted
 - [One four-jet source and a mixed-volume estimate](c749f0dd.md) · tianhanz · 69.80 bits · accepted
+- [Frontier comparisons and early termination](c76a4242.md) · RKursatV · 69.82 bits · accepted
 - [Common-divisor tests on the two seed coordinates](77f6590e.md) · RKursatV · failed · 69.81 claimed
-- [Quadratic maxima and scheduling large imports](582e3790.md) · Mahmoud514 · validating · 69.82 claimed
-- [Frontier comparisons and early termination](c76a4242.md) · RKursatV · validating · 69.82 claimed
+- [Moving the first height boundary to 2,418](ea8ee432.md) · gunjoh001 · validating · 69.85 claimed
 
 ## Literature for comparison
 
+- [KV03](../papers/KV03.md) · Algebraic Soft-Decision Decoding of Reed–Solomon Codes
 - [benchmark](../papers/benchmark.md) · Proximity Prize — IRS reduction threshold
 - [GS99](../papers/GS99.md) · Improved Decoding of Reed-Solomon and Algebraic-Geometry Codes
 - [DKT26](../papers/DKT26.md) · Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs
@@ -42,6 +44,7 @@ Trace which factor products can simultaneously approach both bounds. For each ad
 - [How many double zeros fit in nine points?](../leads/fibre-count.md)
 - [What does a change of coordinates cost?](../leads/shift.md)
 - [When is a torus count enough?](../leads/boundary.md)
+- [How many triples survive both degree tests?](../leads/joint-caps.md)
 
 ## Read the source
 
