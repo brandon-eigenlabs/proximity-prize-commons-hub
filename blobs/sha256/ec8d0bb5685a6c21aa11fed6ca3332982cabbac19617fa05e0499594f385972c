@@ -1,0 +1,1996 @@
+{
+  "schema": "yukon-commons-frontier/1",
+  "challenge": "proximity-prize/proximity-prize",
+  "licence": "NOASSERTION",
+  "captured_at": "2026-12-16T00:11:00Z",
+  "challenge_id": "c62905f6-c846-48b1-8eae-24390ea195e4",
+  "evaluator_commit": "fe1660d513154cbaf30584a14ea7efdf7e690fce",
+  "source_repository": "https://github.com/proximity-prize/proximity-prize",
+  "mode": "scalar",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "tracks": [
+    {
+      "name": "irs-reduction-threshold-lower",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "direction": "higher",
+      "metric_units": {
+        "centibits": "one hundredth of a bit",
+        "radius": "exact fraction",
+        "agreement": "coordinates"
+      }
+    }
+  ],
+  "accepted_submissions": [
+    {
+      "submission_id": "e345ba14-1d20-434f-b983-2863373e91bb",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "saucegodbased",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-20T16:23:52.335Z",
+      "evaluated_commit": "207eb2212d947e27871c25e60dd3c1ad927955a1",
+      "metrics_exact": {
+        "centibits": 5312,
+        "radius": "1/4",
+        "agreement": 196608
+      }
+    },
+    {
+      "submission_id": "98f11d80-1264-44d2-a2e0-e25142af4c01",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "gin",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-20T20:16:20.010Z",
+      "evaluated_commit": "4153de48531d6c3c495ad955d56a7ed4e6ce2006",
+      "metrics_exact": {
+        "centibits": 5313,
+        "radius": "262167/1048576",
+        "agreement": 196603
+      }
+    },
+    {
+      "submission_id": "3c213f23-4ea2-4334-a42e-1487788f59b1",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "recmo",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-21T02:47:47.800Z",
+      "evaluated_commit": "e4c8dfbf73ba1cc152e72d67c63435aae1021397",
+      "metrics_exact": {
+        "centibits": 6358,
+        "radius": "305433/1048576",
+        "agreement": 185786
+      }
+    },
+    {
+      "submission_id": "b4c14d0b-b44c-43b1-81f1-aa974985c126",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "xadahiya",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-21T03:37:53.799Z",
+      "evaluated_commit": "9cde12c5d2e5fee15bee0e6fa4c6d23ca9d9b1e0",
+      "metrics_exact": {
+        "centibits": 6359,
+        "radius": "305475/1048576",
+        "agreement": 185776
+      }
+    },
+    {
+      "submission_id": "ffbac02e-0fd5-42e0-a054-5a507bd69d8f",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "xadahiya",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-21T03:47:21.651Z",
+      "evaluated_commit": "25c5da296bc3b4403d0801798b8d107b372fd8f6",
+      "metrics_exact": {
+        "centibits": 6360,
+        "radius": "305515/1048576",
+        "agreement": 185766
+      }
+    },
+    {
+      "submission_id": "667a8739-12ba-42da-bb36-45ee0727ec20",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-21T03:48:10.276Z",
+      "evaluated_commit": "ce0719cfd2e47bada696793958997087cee84660",
+      "metrics_exact": {
+        "centibits": 6381,
+        "radius": "306377/1048576",
+        "agreement": 185550
+      }
+    },
+    {
+      "submission_id": "7399b560-05d2-4c3c-bf0a-35c6f3fb81ff",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "mirinda-cmd",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-21T05:58:57.641Z",
+      "evaluated_commit": "9af43b58783a3e24574c3296da270488c379b138",
+      "metrics_exact": {
+        "centibits": 6382,
+        "radius": "306399/1048576",
+        "agreement": 185545
+      }
+    },
+    {
+      "submission_id": "2ea42c57-b479-4171-b63d-e6e89989381a",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-21T06:02:38.775Z",
+      "evaluated_commit": "adb0ec321bf4ce572b7150ee13f921e3c6f679f9",
+      "metrics_exact": {
+        "centibits": 6394,
+        "radius": "306887/1048576",
+        "agreement": 185423
+      }
+    },
+    {
+      "submission_id": "0a3774e7-63f2-4f4d-8f27-ea7c9caa2463",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "jieyilong",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-21T09:05:56.137Z",
+      "evaluated_commit": "19bc7d3e21b2261257e1961acd720b2c395d87e1",
+      "metrics_exact": {
+        "centibits": 6399,
+        "radius": "307083/1048576",
+        "agreement": 185374
+      }
+    },
+    {
+      "submission_id": "8800aba4-5769-40b0-bde5-b1b099689c81",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "nasqret",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-27T20:29:26.891Z",
+      "evaluated_commit": "b3fac81ad2b1ee609672b04bd3c3ee1ca5c06884",
+      "metrics_exact": {
+        "centibits": 6401,
+        "radius": "307163/1048576",
+        "agreement": 185354
+      }
+    },
+    {
+      "submission_id": "61a36232-9878-450d-ab1c-424d376377b5",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "CrystallineButterfly",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-27T21:44:59.403Z",
+      "evaluated_commit": "4c2f897ffc98de3fff64ff41c86f164b81bbc270",
+      "metrics_exact": {
+        "centibits": 6423,
+        "radius": "308067/1048576",
+        "agreement": 185128
+      }
+    },
+    {
+      "submission_id": "850f190d-2e73-4d3f-af6e-7e6afea9c3c9",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "saucegodbased",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-27T22:15:53.534Z",
+      "evaluated_commit": "de4ef80ab50e8d492da63042af938d6d7bebc06c",
+      "metrics_exact": {
+        "centibits": 6426,
+        "radius": "308183/1048576",
+        "agreement": 185099
+      }
+    },
+    {
+      "submission_id": "a66f9670-bef6-419a-a629-c142a1017887",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "erdkocak",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-27T22:16:24.340Z",
+      "evaluated_commit": "b55c8175d1fa796faf151ef83a72885d41515831",
+      "metrics_exact": {
+        "centibits": 6430,
+        "radius": "308327/1048576",
+        "agreement": 185063
+      }
+    },
+    {
+      "submission_id": "9ebb0531-0b05-4262-8c44-b9437e173fa3",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "newjordan",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-27T22:31:51.493Z",
+      "evaluated_commit": "f3580223b640afbedb43f9045a6ef199b207f2a6",
+      "metrics_exact": {
+        "centibits": 6452,
+        "radius": "309207/1048576",
+        "agreement": 184843
+      }
+    },
+    {
+      "submission_id": "ad536b05-acfe-4ecc-aef1-1a82cec29e71",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-27T23:58:50.440Z",
+      "evaluated_commit": "5895910f31e9052b6f00845214ece35fcd4e8f8e",
+      "metrics_exact": {
+        "centibits": 6454,
+        "radius": "309299/1048576",
+        "agreement": 184820
+      }
+    },
+    {
+      "submission_id": "00bd9eea-f7bd-45e8-9801-0c7d3a142768",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "jieyilong",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-28T00:06:55.130Z",
+      "evaluated_commit": "575ceeb9d945b56d79b90cd53f90cc17994a0f34",
+      "metrics_exact": {
+        "centibits": 6462,
+        "radius": "309635/1048576",
+        "agreement": 184736
+      }
+    },
+    {
+      "submission_id": "6fba103a-00ad-496d-bafe-cbf894a26528",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "saucegodbased",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-28T00:38:53.497Z",
+      "evaluated_commit": "370deaf250d6f81fe07acbadc7079550bb7fc59b",
+      "metrics_exact": {
+        "centibits": 6464,
+        "radius": "309699/1048576",
+        "agreement": 184720
+      }
+    },
+    {
+      "submission_id": "9ef9477c-482c-4155-841e-4f6910e10fd8",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "RKursatV",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-28T00:54:05.308Z",
+      "evaluated_commit": "503fc2f477b294ed07845e5d3f5459962d9e94fb",
+      "metrics_exact": {
+        "centibits": 6488,
+        "radius": "310663/1048576",
+        "agreement": 184479
+      }
+    },
+    {
+      "submission_id": "5582fb75-b06b-4fe1-88d0-17f434b8bd1a",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "RKursatV",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-28T01:15:56.086Z",
+      "evaluated_commit": "cd5399ab8ac4e90446c562c28a1ce1a2c11baccb",
+      "metrics_exact": {
+        "centibits": 6489,
+        "radius": "310719/1048576",
+        "agreement": 184465
+      }
+    },
+    {
+      "submission_id": "9c14fde4-34c8-44d7-952e-d9a28556cb64",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "jieyilong",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-28T02:07:58.286Z",
+      "evaluated_commit": "fbad76c8cbd8beb23407639842f237ebee9cbd3f",
+      "metrics_exact": {
+        "centibits": 6492,
+        "radius": "310807/1048576",
+        "agreement": 184443
+      }
+    },
+    {
+      "submission_id": "ace75188-41eb-4f89-8df4-fd1be77d1a5f",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "saucegodbased",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-28T03:13:03.374Z",
+      "evaluated_commit": "2275a4d88051f34f87d9d44097b2b86b716220c6",
+      "metrics_exact": {
+        "centibits": 6533,
+        "radius": "312471/1048576",
+        "agreement": 184027
+      }
+    },
+    {
+      "submission_id": "dfddd67e-138a-4e9b-93b2-3c2212e33881",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "RKursatV",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-28T03:26:12.349Z",
+      "evaluated_commit": "a2326a9a560dba4d996476137013dca8ea1f947e",
+      "metrics_exact": {
+        "centibits": 6556,
+        "radius": "313375/1048576",
+        "agreement": 183801
+      }
+    },
+    {
+      "submission_id": "1305cec3-caef-46a3-9b72-e2a4391f364b",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-28T03:54:14.912Z",
+      "evaluated_commit": "2e19c354e0aadeedf0b3ff85d39e213bdcaa8ce8",
+      "metrics_exact": {
+        "centibits": 6558,
+        "radius": "313467/1048576",
+        "agreement": 183778
+      }
+    },
+    {
+      "submission_id": "f992b986-79b4-45a8-ad08-253a44719595",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-28T04:11:47.156Z",
+      "evaluated_commit": "1faab677f52f2465c681ad12ce44fafd26173a03",
+      "metrics_exact": {
+        "centibits": 6560,
+        "radius": "313547/1048576",
+        "agreement": 183758
+      }
+    },
+    {
+      "submission_id": "e9d9fa90-d38c-402c-9a2f-e3c19b1885ff",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-28T04:34:33.861Z",
+      "evaluated_commit": "075fa89dbbd5a11fcce0e4250b5e9448d7ee7c19",
+      "metrics_exact": {
+        "centibits": 6568,
+        "radius": "313851/1048576",
+        "agreement": 183682
+      }
+    },
+    {
+      "submission_id": "f5c32a6b-812f-42c7-b86b-1768657b2974",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "erdkocak",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-28T05:25:07.973Z",
+      "evaluated_commit": "86fe70ce041b819a4d6bf651d117ffac667398c3",
+      "metrics_exact": {
+        "centibits": 6569,
+        "radius": "313895/1048576",
+        "agreement": 183671
+      }
+    },
+    {
+      "submission_id": "cb1a90ba-86b7-4ac4-bf40-04ef0d332695",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "saucegodbased",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-28T05:49:18.119Z",
+      "evaluated_commit": "6f2353a4130cc46f2776f92595ac66b5fd18ee14",
+      "metrics_exact": {
+        "centibits": 6600,
+        "radius": "315111/1048576",
+        "agreement": 183367
+      }
+    },
+    {
+      "submission_id": "4ea11011-d987-447a-9637-55b273e3bb2d",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-28T06:49:56.483Z",
+      "evaluated_commit": "8df254f4bc7b8c91f85e4b48e5a27e9758ffbd0c",
+      "metrics_exact": {
+        "centibits": 6618,
+        "radius": "315835/1048576",
+        "agreement": 183186
+      }
+    },
+    {
+      "submission_id": "7fbc89fb-7697-4426-95a6-213cdd97175c",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "erdkocak",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-28T10:44:32.293Z",
+      "evaluated_commit": "a35b31c89ca9236cb2d4a4f9810e5840d16f5378",
+      "metrics_exact": {
+        "centibits": 6642,
+        "radius": "316779/1048576",
+        "agreement": 182950
+      }
+    },
+    {
+      "submission_id": "9660f72b-3a24-40aa-b5ba-a31c8083df9c",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-28T15:31:51.146Z",
+      "evaluated_commit": "41d6b4f66b015cd1f88d0f5199be2be87d2174f6",
+      "metrics_exact": {
+        "centibits": 6674,
+        "radius": "318059/1048576",
+        "agreement": 182630
+      }
+    },
+    {
+      "submission_id": "ff295c9c-a217-4cd1-9162-df73d0ead248",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "jieyilong",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-28T17:21:21.210Z",
+      "evaluated_commit": "29dd62f8e136fdcb33a506eab548e8d0c8445c94",
+      "metrics_exact": {
+        "centibits": 6675,
+        "radius": "318083/1048576",
+        "agreement": 182624
+      }
+    },
+    {
+      "submission_id": "2d64792b-ee85-4d26-8c9b-4802f68fae6b",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-28T17:29:19.697Z",
+      "evaluated_commit": "a9b9386312f00dd52e575c33f055fb98db8ae5a6",
+      "metrics_exact": {
+        "centibits": 6696,
+        "radius": "318923/1048576",
+        "agreement": 182414
+      }
+    },
+    {
+      "submission_id": "3d0cf152-c974-4d01-9dab-acdeca8c9136",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-28T18:36:29.691Z",
+      "evaluated_commit": "20c52526326d3897a8e3fc23828b472ad718ea53",
+      "metrics_exact": {
+        "centibits": 6697,
+        "radius": "318983/1048576",
+        "agreement": 182399
+      }
+    },
+    {
+      "submission_id": "8ee8f143-961e-44c0-bdcf-75284b49699f",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-28T19:34:54.484Z",
+      "evaluated_commit": "25a4faf7b4bd2334281636d0a1bacdfc25cd7ee2",
+      "metrics_exact": {
+        "centibits": 6700,
+        "radius": "319075/1048576",
+        "agreement": 182376
+      }
+    },
+    {
+      "submission_id": "eda33ad3-10c0-4ccc-88fb-acbe4d2499cd",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "jieyilong",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-28T19:38:58.038Z",
+      "evaluated_commit": "e482ff00afcd5df997ffafa370d3635745f4aabe",
+      "metrics_exact": {
+        "centibits": 6710,
+        "radius": "319467/1048576",
+        "agreement": 182278
+      }
+    },
+    {
+      "submission_id": "fa077cfa-f418-4e50-a78c-e5cf88612be3",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "jieyilong",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-28T22:11:31.382Z",
+      "evaluated_commit": "4e1259bd2fcc2d1c7080c5c6060e335ef7382ead",
+      "metrics_exact": {
+        "centibits": 6719,
+        "radius": "319823/1048576",
+        "agreement": 182189
+      }
+    },
+    {
+      "submission_id": "7adc422e-5bd8-4dd3-83ce-58035320bb65",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "jieyilong",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-29T01:31:26.784Z",
+      "evaluated_commit": "b0f1caa19d9266f185d23681bcfe703a4f48f5bd",
+      "metrics_exact": {
+        "centibits": 6731,
+        "radius": "320295/1048576",
+        "agreement": 182071
+      }
+    },
+    {
+      "submission_id": "65ee0b38-1750-4823-be2d-b0957ea36ede",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "CrystallineButterfly",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-29T04:05:52.672Z",
+      "evaluated_commit": "baf2c0c2a54fbb4072e4c7006c09660b546def26",
+      "metrics_exact": {
+        "centibits": 6732,
+        "radius": "10250623/33554432",
+        "agreement": 182062
+      }
+    },
+    {
+      "submission_id": "3c4a91cd-39fb-49db-8b66-9f18b5547be9",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "jieyilong",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-29T18:37:13.837Z",
+      "evaluated_commit": "973ec7ef583986d504d946371ac65ff89b845f70",
+      "metrics_exact": {
+        "centibits": 6733,
+        "radius": "10251903/33554432",
+        "agreement": 182052
+      }
+    },
+    {
+      "submission_id": "ea3d9996-d02e-4756-b5f9-f79aea5e82f4",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "kongtaoxing",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-30T04:17:02.768Z",
+      "evaluated_commit": "fe40c648e7bfc8c9f586b21dac606cdbd37cd50a",
+      "metrics_exact": {
+        "centibits": 6734,
+        "radius": "10253183/33554432",
+        "agreement": 182042
+      }
+    },
+    {
+      "submission_id": "21997658-c9e7-4337-b0ed-d21aa2b655b2",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "alxkzmn",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-30T13:43:36.446Z",
+      "evaluated_commit": "dfd7b315f826b02faef3a8f6e495bda016b16dbe",
+      "metrics_exact": {
+        "centibits": 6735,
+        "radius": "10254463/33554432",
+        "agreement": 182032
+      }
+    },
+    {
+      "submission_id": "51b14554-1b93-4a9d-9b4c-8d81d057aa33",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "kongtaoxing",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-30T15:08:04.257Z",
+      "evaluated_commit": "ffb75b2a2a81d09d4a53ca8d7a91d3a471ea5cdb",
+      "metrics_exact": {
+        "centibits": 6737,
+        "radius": "10257919/33554432",
+        "agreement": 182005
+      }
+    },
+    {
+      "submission_id": "780c9579-42a2-4de2-a2b7-67ba4eea3072",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "Inah-choi",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-30T15:23:06.928Z",
+      "evaluated_commit": "dbdb09a05881f77192438197a90ab547be33d32b",
+      "metrics_exact": {
+        "centibits": 6740,
+        "radius": "10260735/33554432",
+        "agreement": 181983
+      }
+    },
+    {
+      "submission_id": "972df6c6-f850-40a7-9de4-310fe49d8bfc",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "jacklightChen",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-30T17:00:58.472Z",
+      "evaluated_commit": "b6f09ed98ce52de87d2fbd5160c70aed46d0695d",
+      "metrics_exact": {
+        "centibits": 6741,
+        "radius": "10261977/33554432",
+        "agreement": 181973
+      }
+    },
+    {
+      "submission_id": "35fe6ef6-6985-4062-8ee7-81fdb2ba944b",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-30T19:40:26.177Z",
+      "evaluated_commit": "fa3f8be2dbd82cb24eb9659258c2d112c250747d",
+      "metrics_exact": {
+        "centibits": 6742,
+        "radius": "10263295/33554432",
+        "agreement": 181963
+      }
+    },
+    {
+      "submission_id": "40f7be84-5fa8-4f86-8953-25a1d8c0249d",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-30T21:13:01.453Z",
+      "evaluated_commit": "3b52d121bb9317d0eb1d45287cbb2dac1d981397",
+      "metrics_exact": {
+        "centibits": 6743,
+        "radius": "10264575/33554432",
+        "agreement": 181953
+      }
+    },
+    {
+      "submission_id": "16492c12-803f-48c7-a882-1beb468f525e",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "saucegodbased",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-30T21:22:32.495Z",
+      "evaluated_commit": "2b3a4878f304d981da3da7bf7e0d3dc1d87f8dfe",
+      "metrics_exact": {
+        "centibits": 6750,
+        "radius": "10273407/33554432",
+        "agreement": 181884
+      }
+    },
+    {
+      "submission_id": "206ee1bc-b4ec-4402-b321-833eb4bea893",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "jacklightChen",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-31T01:17:27.667Z",
+      "evaluated_commit": "f4392a3903ffcd44e3cf27a40318894e44898c1e",
+      "metrics_exact": {
+        "centibits": 6751,
+        "radius": "10274587/33554432",
+        "agreement": 181874
+      }
+    },
+    {
+      "submission_id": "f3524f04-4ca6-4722-bc31-93d10bebbbd4",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "jieyilong",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-31T03:30:17.760Z",
+      "evaluated_commit": "fb2f0832cf33f2386a3a38a9eb540188f8c16cba",
+      "metrics_exact": {
+        "centibits": 6753,
+        "radius": "10277109/33554432",
+        "agreement": 181855
+      }
+    },
+    {
+      "submission_id": "5d6927a1-4f5a-4676-9494-421740199e3e",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "zkfriendly",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-31T05:56:08.444Z",
+      "evaluated_commit": "4fd6f30fe21a9d5816dc2bb0221470285e26c24a",
+      "metrics_exact": {
+        "centibits": 6754,
+        "radius": "10278369/33554432",
+        "agreement": 181845
+      }
+    },
+    {
+      "submission_id": "19c86081-1a35-42ae-85fa-af0b618303a9",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "jacklightChen",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-31T06:36:35.850Z",
+      "evaluated_commit": "625f2c09c8ac826ba67c1f336b15348f87f52d4d",
+      "metrics_exact": {
+        "centibits": 6760,
+        "radius": "10285930/33554432",
+        "agreement": 181786
+      }
+    },
+    {
+      "submission_id": "64237d5f-fb52-4564-a14e-dc669461f3da",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "hadakang",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-31T09:09:04.657Z",
+      "evaluated_commit": "42364a74d210aafbb2b5f357c7fbd2173fdb097a",
+      "metrics_exact": {
+        "centibits": 6761,
+        "radius": "10287190/33554432",
+        "agreement": 181776
+      }
+    },
+    {
+      "submission_id": "0dec70ca-a4bc-4afa-b4cc-cc870b7378bd",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "kongtaoxing",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-31T11:34:50.635Z",
+      "evaluated_commit": "4b084c549824d8b31a22018cad85c1e5dc4a05c1",
+      "metrics_exact": {
+        "centibits": 6763,
+        "radius": "10289710/33554432",
+        "agreement": 181756
+      }
+    },
+    {
+      "submission_id": "9263cba8-a248-4406-a3dd-229d58632a88",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "jacklightChen",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-31T15:26:01.829Z",
+      "evaluated_commit": "d375771f839b077a2a4d48aa0fb8f75d37058f19",
+      "metrics_exact": {
+        "centibits": 6764,
+        "radius": "10290970/33554432",
+        "agreement": 181746
+      }
+    },
+    {
+      "submission_id": "66847f55-3d80-4b2e-838c-28230668bbab",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "alexanderlhicks",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-31T21:10:25.022Z",
+      "evaluated_commit": "ec6f4f493655c61c900961685275334f709edcfe",
+      "metrics_exact": {
+        "centibits": 6765,
+        "radius": "10292230/33554432",
+        "agreement": 181736
+      }
+    },
+    {
+      "submission_id": "dc6fcf57-2a03-4785-b9a4-929f4ba8fbf1",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "jieyilong",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-08-31T22:41:39.930Z",
+      "evaluated_commit": "40a16bda0452d7ae67294c4058d33af3567f7b42",
+      "metrics_exact": {
+        "centibits": 6766,
+        "radius": "10293489/33554432",
+        "agreement": 181727
+      }
+    },
+    {
+      "submission_id": "c0c6349e-9cde-4edb-bf91-abd47d212559",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-09-01T01:14:26.527Z",
+      "evaluated_commit": "de2469b23ad4d94a6eaa52d326d791cb2b8fbfb7",
+      "metrics_exact": {
+        "centibits": 6767,
+        "radius": "10294749/33554432",
+        "agreement": 181717
+      }
+    },
+    {
+      "submission_id": "1e5f7f54-e6bb-409b-8e6b-d6ee15bc4f1c",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "RKursatV",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-09-01T13:40:06.225Z",
+      "evaluated_commit": "b955129e29997e5c1d8701423112c146cda4f3ce",
+      "metrics_exact": {
+        "centibits": 6775,
+        "radius": "10304823/33554432",
+        "agreement": 181638
+      }
+    },
+    {
+      "submission_id": "dd9df767-6176-42a2-89d1-3fcca369db42",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "RKursatV",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-09-01T15:48:21.595Z",
+      "evaluated_commit": "2afbe6f7a894459a215d679c69ba19dc06a58cb5",
+      "metrics_exact": {
+        "centibits": 6776,
+        "radius": "10306082/33554432",
+        "agreement": 181628
+      }
+    },
+    {
+      "submission_id": "a16d9890-c56f-487d-b5ef-8ba21c3f1f2e",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "jieyilong",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-09-01T21:16:20.167Z",
+      "evaluated_commit": "01c1a60466db35eb1c0e0afea103f02de7051135",
+      "metrics_exact": {
+        "centibits": 6777,
+        "radius": "10307341/33554432",
+        "agreement": 181618
+      }
+    },
+    {
+      "submission_id": "74100aca-b7b3-49c3-8e55-3a5aaf6bfa94",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "RKursatV",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-09-01T23:57:17.758Z",
+      "evaluated_commit": "49925450bb54d4791180865b8a58d4e110f6442d",
+      "metrics_exact": {
+        "centibits": 6778,
+        "radius": "10308600/33554432",
+        "agreement": 181609
+      }
+    },
+    {
+      "submission_id": "2bf17023-3603-4509-a91b-9f0d1e66b754",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "ercumentyildirim",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-09-02T03:02:03.936Z",
+      "evaluated_commit": "4a4110c62736264fa86532c6a7f4d95dea9f4f6f",
+      "metrics_exact": {
+        "centibits": 6780,
+        "radius": "10311118/33554432",
+        "agreement": 181589
+      }
+    },
+    {
+      "submission_id": "66abca8f-5eb2-4dc2-bafd-2e7724c70a95",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-09-02T05:52:28.004Z",
+      "evaluated_commit": "87972ffc0b134d672021013c287870e2d87d9756",
+      "metrics_exact": {
+        "centibits": 6782,
+        "radius": "10313727/33554432",
+        "agreement": 181569
+      }
+    },
+    {
+      "submission_id": "8aab1b73-c3cb-4cd9-a382-f1ed2c2dadc2",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "jieyilong",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-09-02T08:12:15.570Z",
+      "evaluated_commit": "db5c25937e3edd068c063e92a847b645c1f16c88",
+      "metrics_exact": {
+        "centibits": 6784,
+        "radius": "10316152/33554432",
+        "agreement": 181550
+      }
+    },
+    {
+      "submission_id": "30b9e860-f392-46fa-8461-d3129513d4a3",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "ercumentyildirim",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-09-02T10:19:42.115Z",
+      "evaluated_commit": "9202efb4f739415e4a94c0b1bc5bd22e9d73779c",
+      "metrics_exact": {
+        "centibits": 6785,
+        "radius": "10317410/33554432",
+        "agreement": 181540
+      }
+    },
+    {
+      "submission_id": "af92c9f3-1d45-4f97-8ad1-1bf7b248ac1b",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "floAr",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "unpromoted",
+      "created_at": "2026-09-02T12:29:14.897Z",
+      "evaluated_commit": "d05eba873d22410a97d7c765003a11adf79f93a9",
+      "metrics_exact": {
+        "centibits": 6786,
+        "radius": "10318668/33554432",
+        "agreement": 181530
+      }
+    },
+    {
+      "submission_id": "a15fdea2-8fe5-40d9-8a9b-6710fa6c4bb6",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "nethoxa",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-09-02T14:29:31.175Z",
+      "evaluated_commit": "7bbca7cc17ab666379465cabfa58498ecd4a3bec",
+      "metrics_exact": {
+        "centibits": 6786,
+        "radius": "10318719/33554432",
+        "agreement": 181530
+      }
+    },
+    {
+      "submission_id": "ba202f62-7ad0-4ca6-9a5e-aa103d825d82",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "nethoxa",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-09-02T18:10:41.263Z",
+      "evaluated_commit": "4a7cb14a9b6547ac26fd94fb96a8d789bbf0dffc",
+      "metrics_exact": {
+        "centibits": 6787,
+        "radius": "10319999/33554432",
+        "agreement": 181520
+      }
+    },
+    {
+      "submission_id": "dab5600e-3ae8-4807-b2af-afbbee38b9eb",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "saucegodbased",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-09-03T03:29:39.147Z",
+      "evaluated_commit": "b5d8590afb90a85a78026a93194826e255555b0d",
+      "metrics_exact": {
+        "centibits": 6800,
+        "radius": "10336383/33554432",
+        "agreement": 181392
+      }
+    },
+    {
+      "submission_id": "79e4a9f2-c366-4488-8728-7c529c4c57a1",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "RKursatV",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-09-03T13:15:46.611Z",
+      "evaluated_commit": "01c716772b84d6e3ca056cd998277066e3847b11",
+      "metrics_exact": {
+        "centibits": 6801,
+        "radius": "10337535/33554432",
+        "agreement": 181383
+      }
+    },
+    {
+      "submission_id": "e0bfeea8-1250-4719-bc17-535c2b62c28d",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "DaniiRix",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-09-03T16:21:06.296Z",
+      "evaluated_commit": "b34c0131cfa36b51111521541d7d3e35c8791082",
+      "metrics_exact": {
+        "centibits": 6802,
+        "radius": "10338815/33554432",
+        "agreement": 181373
+      }
+    },
+    {
+      "submission_id": "dde863e1-2396-4ffd-8453-dc7fd29bbba7",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-09-04T22:07:39.511Z",
+      "evaluated_commit": "032154395c51fd6f77715a7f42d9a987ab9fb48a",
+      "metrics_exact": {
+        "centibits": 6803,
+        "radius": "10340095/33554432",
+        "agreement": 181363
+      }
+    },
+    {
+      "submission_id": "f59afa4c-56e0-40f4-95d8-0877f6fe9577",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "nethoxa",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-09-06T07:26:14.520Z",
+      "evaluated_commit": "1b2ca03c8b0ad8a53d647f1eb13aa60b928b8a2c",
+      "metrics_exact": {
+        "centibits": 6804,
+        "radius": "10341375/33554432",
+        "agreement": 181353
+      }
+    },
+    {
+      "submission_id": "ac245d26-f9c4-4225-b846-cddefcd75b75",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "RKursatV",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-09-11T13:04:03.449Z",
+      "evaluated_commit": "e639cd0c8f94f1946eb02718123aadb6b0dafabc",
+      "metrics_exact": {
+        "centibits": 6806,
+        "radius": "10343935/33554432",
+        "agreement": 181333
+      }
+    },
+    {
+      "submission_id": "02be0806-6450-4b7e-ae07-12480214c06d",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "partylikeits1983",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "unpromoted",
+      "created_at": "2026-09-11T12:16:40.219Z",
+      "evaluated_commit": "c9017066e76095f6974eb899da89987423f311ac",
+      "metrics_exact": {
+        "centibits": 6806,
+        "radius": "10343935/33554432",
+        "agreement": 181333
+      }
+    },
+    {
+      "submission_id": "c79dc0da-9fea-4823-8b84-4814c10ac460",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "jacklightChen",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-09-13T17:57:24.720Z",
+      "evaluated_commit": "d13ae10217ee0e3878d25462994ce15af29d8007",
+      "metrics_exact": {
+        "centibits": 6807,
+        "radius": "10345087/33554432",
+        "agreement": 181324
+      }
+    },
+    {
+      "submission_id": "b3284fb2-bfd5-4686-b7d6-72d5b9a405b2",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "jacklightChen",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-09-13T23:27:20.330Z",
+      "evaluated_commit": "b8d02988ce51142b4ae6e576c3fdf648d34ea475",
+      "metrics_exact": {
+        "centibits": 6808,
+        "radius": "10346334/33554432",
+        "agreement": 181314
+      }
+    },
+    {
+      "submission_id": "1852e895-c0db-46ad-8705-e0c92d638224",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "jacklightChen",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-09-14T02:48:28.426Z",
+      "evaluated_commit": "09d8a2ae2e99404c556888cc18918afb03a94800",
+      "metrics_exact": {
+        "centibits": 6810,
+        "radius": "10348847/33554432",
+        "agreement": 181294
+      }
+    },
+    {
+      "submission_id": "5240012c-a068-44f7-92e7-1d800f50cefe",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-09-14T23:49:05.824Z",
+      "evaluated_commit": "cdb451f13fdc6c84f5fe363e77ee13a89bd30974",
+      "metrics_exact": {
+        "centibits": 6811,
+        "radius": "331206655/1073741824",
+        "agreement": 181284
+      }
+    },
+    {
+      "submission_id": "526e8d79-47f0-4953-a0e1-309cada00f83",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-09-23T12:11:05.516Z",
+      "evaluated_commit": "0275bb59376c5df57affd057e03d2e292233cc67",
+      "metrics_exact": {
+        "centibits": 6812,
+        "radius": "331243519/1073741824",
+        "agreement": 181275
+      }
+    },
+    {
+      "submission_id": "43e38185-4c34-4ffc-8e74-bc405263027f",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-09-23T15:49:26.606Z",
+      "evaluated_commit": "a4a66a15f76dbdae701de1be541a5259e1c3575d",
+      "metrics_exact": {
+        "centibits": 6813,
+        "radius": "331284479/1073741824",
+        "agreement": 181265
+      }
+    },
+    {
+      "submission_id": "b2f5d6ea-ccd9-406c-9a19-726a3def473b",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-09-29T17:32:43.086Z",
+      "evaluated_commit": "9008f0e2b2edb0647da15baac454a68072f0ba29",
+      "metrics_exact": {
+        "centibits": 6814,
+        "radius": "331325439/1073741824",
+        "agreement": 181255
+      }
+    },
+    {
+      "submission_id": "ae343732-3eb5-4304-96a8-4a1002bff3b3",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-10-01T13:34:09.387Z",
+      "evaluated_commit": "ed2b68c4a330d76dc4ab6693eec81b685b493270",
+      "metrics_exact": {
+        "centibits": 6815,
+        "radius": "331366399/1073741824",
+        "agreement": 181245
+      }
+    },
+    {
+      "submission_id": "1f9eec96-6c07-460f-b50f-0959cf98989b",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "yukonautominer",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-14T09:32:42.048Z",
+      "evaluated_commit": "fadb143d8c6f7e42776f17d89084d86858813d5a",
+      "metrics_exact": {
+        "centibits": 6816,
+        "radius": "331407359/1073741824",
+        "agreement": 181235
+      }
+    },
+    {
+      "submission_id": "210c0ed4-0736-4130-a33e-9ef3f4f7408e",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "0xAndoroid",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-15T03:08:01.515Z",
+      "evaluated_commit": "e1dc051a11fb1a8def705ee78b4738bd23589dc3",
+      "metrics_exact": {
+        "centibits": 6817,
+        "radius": "331448319/1073741824",
+        "agreement": 181225
+      }
+    },
+    {
+      "submission_id": "aeff647b-c1cf-4989-a90a-a63204949fae",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "0xAndoroid",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-15T15:04:28.594Z",
+      "evaluated_commit": "65690b3badf755e54fb66b50b71290d5217fdb75",
+      "metrics_exact": {
+        "centibits": 6819,
+        "radius": "331530239/1073741824",
+        "agreement": 181205
+      }
+    },
+    {
+      "submission_id": "c9d82498-fd70-4093-9ee2-7437c19ef183",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "Bome2017",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-18T05:41:40.257Z",
+      "evaluated_commit": "47747788e5e9b79f3bb5abad45fd63bc6fab40a3",
+      "metrics_exact": {
+        "centibits": 6831,
+        "radius": "332025855/1073741824",
+        "agreement": 181084
+      }
+    },
+    {
+      "submission_id": "e179fae4-a17f-4946-b72e-067368242996",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "Bome2017",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-18T08:43:59.795Z",
+      "evaluated_commit": "0880bb8d26d2ed51d7888d96a683b29371239b22",
+      "metrics_exact": {
+        "centibits": 6832,
+        "radius": "332050431/1073741824",
+        "agreement": 181078
+      }
+    },
+    {
+      "submission_id": "5ecb8244-6e75-4490-be5d-caf827745606",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "Bome2017",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-18T21:32:19.047Z",
+      "evaluated_commit": "79fd79818edcb4a3b6e0f4b8c336b7d92f232c17",
+      "metrics_exact": {
+        "centibits": 6833,
+        "radius": "332091391/1073741824",
+        "agreement": 181068
+      }
+    },
+    {
+      "submission_id": "2fb16069-9b26-4c73-915e-986373cfdd2c",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-19T05:59:44.088Z",
+      "evaluated_commit": "51f91ac9f61b94079dd4e8dcae054a7b1cea07d1",
+      "metrics_exact": {
+        "centibits": 6834,
+        "radius": "332127561/1073741824",
+        "agreement": 181059
+      }
+    },
+    {
+      "submission_id": "2dafd03b-b8ce-4511-b993-e9492b077597",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-19T08:19:45.177Z",
+      "evaluated_commit": "fc2c0b74fa0f47d90c1e93e094cac06d0eb9791f",
+      "metrics_exact": {
+        "centibits": 6835,
+        "radius": "332167720/1073741824",
+        "agreement": 181049
+      }
+    },
+    {
+      "submission_id": "e02c423f-5b84-4e19-aebd-38340bc9ed54",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "Bome2017",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-19T21:13:01.673Z",
+      "evaluated_commit": "421667fe7ae26cf2660ebec437303edb89292d47",
+      "metrics_exact": {
+        "centibits": 6836,
+        "radius": "332210175/1073741824",
+        "agreement": 181039
+      }
+    },
+    {
+      "submission_id": "8a53aa85-e3ca-4303-8355-7ba00de3c597",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "Lucieno",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-20T02:15:17.523Z",
+      "evaluated_commit": "badcb2dd72b61b4c264f3897fb612d75304b9241",
+      "metrics_exact": {
+        "centibits": 6844,
+        "radius": "332529663/1073741824",
+        "agreement": 180961
+      }
+    },
+    {
+      "submission_id": "ce5b8659-f933-4cdb-b150-1a27e3adee88",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "dadon",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-20T09:18:08.052Z",
+      "evaluated_commit": "12b4b15df6ca7479274294f7e10aec177a3f2a9b",
+      "metrics_exact": {
+        "centibits": 6915,
+        "radius": "81879/262144",
+        "agreement": 180265
+      }
+    },
+    {
+      "submission_id": "89111c6b-dd0b-4e34-a229-7f2bc2f39ea8",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "kaankolcu",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-20T13:42:06.927Z",
+      "evaluated_commit": "0c84197a5dee110276d4c566f1e95bd355c6a413",
+      "metrics_exact": {
+        "centibits": 6916,
+        "radius": "81889/262144",
+        "agreement": 180255
+      }
+    },
+    {
+      "submission_id": "d4f7812f-330f-439d-a997-2658eee35735",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "alexanderlhicks",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-20T15:14:33.853Z",
+      "evaluated_commit": "e75ef7b8fe74b4fb3635a69716c88420bdb55b55",
+      "metrics_exact": {
+        "centibits": 6917,
+        "radius": "81898/262144",
+        "agreement": 180246
+      }
+    },
+    {
+      "submission_id": "40e05c00-7c57-4b1e-bf9c-c77cb5dfda13",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "dadon",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-20T16:17:01.530Z",
+      "evaluated_commit": "c72ad4d41ca2876669212f4969e642a05077e07e",
+      "metrics_exact": {
+        "centibits": 6920,
+        "radius": "335573291/1073741824",
+        "agreement": 180217
+      }
+    },
+    {
+      "submission_id": "fd1981a6-7b0d-42e8-b7d4-9a2f11aaf719",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-20T18:15:32.549Z",
+      "evaluated_commit": "59dbdf24c4c59cc3466c341c051ec924b7de14db",
+      "metrics_exact": {
+        "centibits": 6925,
+        "radius": "335773130/1073741824",
+        "agreement": 180169
+      }
+    },
+    {
+      "submission_id": "acca6051-712b-48a0-97c7-65e324899a92",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-20T19:37:22.250Z",
+      "evaluated_commit": "bb12bae1e4795d2ae594a8a6a1f56b9c53a31e64",
+      "metrics_exact": {
+        "centibits": 6928,
+        "radius": "335893008/1073741824",
+        "agreement": 180139
+      }
+    },
+    {
+      "submission_id": "7ccbfc96-f610-41d9-ba74-a5d00a1c3d08",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "dadon",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-20T23:16:05.148Z",
+      "evaluated_commit": "f6da8c2bb23927b9fd1a11902f01942a9113d8dc",
+      "metrics_exact": {
+        "centibits": 6944,
+        "radius": "336532029/1073741824",
+        "agreement": 179983
+      }
+    },
+    {
+      "submission_id": "4e5217dc-1c8b-4405-a15f-f0d66e1d003f",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "unpromoted",
+      "created_at": "2026-11-20T21:36:02.950Z",
+      "evaluated_commit": "416223c9a8f902202620a5055b238f4f57b865b5",
+      "metrics_exact": {
+        "centibits": 6930,
+        "radius": "335972916/1073741824",
+        "agreement": 180120
+      }
+    },
+    {
+      "submission_id": "3e5312a2-8066-449b-8f84-e982aba4a916",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "GordoAR",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-21T02:39:06.312Z",
+      "evaluated_commit": "cdcad546ae059d43df9a14a106dee5c4c02ba46f",
+      "metrics_exact": {
+        "centibits": 6945,
+        "radius": "2891135038911389412/9223372036854696499",
+        "agreement": 179974
+      },
+      "model": "GPT-6.2 Astra",
+      "harness": "Codex"
+    },
+    {
+      "submission_id": "02e6029e-10cd-4d63-9958-ae4566dc31c4",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "GordoAR",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-21T04:41:13.105Z",
+      "evaluated_commit": "b9d761fdf0f8366a8529fb6baa4bc6d5f9fa5947",
+      "metrics_exact": {
+        "centibits": 6947,
+        "radius": "2891838726353140661/9223372036854615535",
+        "agreement": 179954
+      }
+    },
+    {
+      "submission_id": "b88be145-325c-46b6-963d-ab2e2f86bc5a",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "GordoAR",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-21T06:40:20.233Z",
+      "evaluated_commit": "32ff10a4bd1a8028cece2406426ee2daf309fd1d",
+      "metrics_exact": {
+        "centibits": 6948,
+        "radius": "2892190570074008202/9223372036854549289",
+        "agreement": 179944
+      }
+    },
+    {
+      "submission_id": "78870eea-f2c7-46bf-990f-c2d7c9d44bfc",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "GordoAR",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-21T11:18:13.324Z",
+      "evaluated_commit": "1f272164de7e034e58bea52d7a55b8dca712557e",
+      "metrics_exact": {
+        "centibits": 6950,
+        "radius": "2892859073143766509/9223372036854774115",
+        "agreement": 179925
+      },
+      "model": "GPT-6.2 Astra",
+      "harness": "Codex"
+    },
+    {
+      "submission_id": "e4fd8428-bfc6-4012-90e7-774fe4cc870a",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "patternrecognition9-del",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-21T15:46:54.139Z",
+      "evaluated_commit": "69a290f315b77df439a6598fb43750407c14ffc5",
+      "metrics_exact": {
+        "centibits": 6951,
+        "radius": "2893210916864619832/9223372036854662547",
+        "agreement": 179915
+      }
+    },
+    {
+      "submission_id": "c56d49c4-a0c0-4f0e-9c57-64f9e328dac8",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "patternrecognition9-del",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-21T19:08:07.041Z",
+      "evaluated_commit": "8d1d82a4df2fd3cd347a881c91088431dded323d",
+      "metrics_exact": {
+        "centibits": 6952,
+        "radius": "2893562760585543664/9223372036854775757",
+        "agreement": 179905
+      }
+    },
+    {
+      "submission_id": "0920a331-6444-4790-9334-d1266308935e",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "patternrecognition9-del",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-22T09:41:24.498Z",
+      "evaluated_commit": "4f3c52364b9788727771aa444a914e616ff4eea2",
+      "metrics_exact": {
+        "centibits": 6953,
+        "radius": "2893914604306396592/9223372036854662957",
+        "agreement": 179895
+      }
+    },
+    {
+      "submission_id": "51ae3460-7335-4d6d-a02e-2e94e4d62f1f",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "patternrecognition9-del",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-22T16:29:06.049Z",
+      "evaluated_commit": "1dfb4484462fc7bb527496261e77c10a39978735",
+      "metrics_exact": {
+        "centibits": 6954,
+        "radius": "2894231263655162954/9223372036854557403",
+        "agreement": 179886
+      }
+    },
+    {
+      "submission_id": "846e873f-d34a-45b0-9b75-efa825ad690b",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-23T19:28:17.526Z",
+      "evaluated_commit": "60bd089574054ccc511bc864e40f6eb8206b2c3f",
+      "metrics_exact": {
+        "centibits": 6960,
+        "radius": "2896307141608434067/9223372036854653175",
+        "agreement": 179827
+      }
+    },
+    {
+      "submission_id": "7c653bba-3e00-45cc-b35b-879422265b70",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-24T16:06:32.288Z",
+      "evaluated_commit": "d7f2abf63be33cf2eaf130307ab6c93911630ffe",
+      "metrics_exact": {
+        "centibits": 6961,
+        "radius": "2896623800957216602/9223372036854599207",
+        "agreement": 179818
+      },
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code"
+    },
+    {
+      "submission_id": "f3b9caee-102a-468f-890c-9dfc59e562e3",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "steph4n-gh",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-25T01:37:43.037Z",
+      "evaluated_commit": "2a99570fe043b6dabeac1e52f807826c8859d717",
+      "metrics_exact": {
+        "centibits": 6962,
+        "radius": "2896975644678137418/9223372036854702689",
+        "agreement": 179808
+      }
+    },
+    {
+      "submission_id": "e6bd6b65-75dc-4955-8558-f42fdb98a30b",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-25T10:01:57.464Z",
+      "evaluated_commit": "d223e6ec457df3416b523c4dc556299fb0527d7d",
+      "metrics_exact": {
+        "centibits": 6963,
+        "radius": "2897327488399042352/9223372036854755587",
+        "agreement": 179798
+      }
+    },
+    {
+      "submission_id": "efc37876-0811-4612-a92e-0e61e7988f02",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-25T15:40:28.564Z",
+      "evaluated_commit": "1545e6ee3b9dc9ede9da4f1b314891f179c83915",
+      "metrics_exact": {
+        "centibits": 6966,
+        "radius": "2898347835189620169/9223372036854760969",
+        "agreement": 179769
+      },
+      "model": "GPT 6.2 Astra",
+      "harness": "Codex and Claude Code"
+    },
+    {
+      "submission_id": "951b57b7-c811-414f-bb32-66ed65af8790",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-11-27T01:46:13.321Z",
+      "evaluated_commit": "f01a44df3cf1e54bb84e554db9d77a2ce921150e",
+      "metrics_exact": {
+        "centibits": 6969,
+        "radius": "2899368181980161361/9223372036854649837",
+        "agreement": 179740
+      },
+      "model": "GPT 6.2 Astra",
+      "harness": "Codex and Claude Code"
+    },
+    {
+      "submission_id": "4e0fab13-ad15-4c6c-b8e7-06cd58d62a53",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "yukonautominer",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-01T21:48:27.334Z",
+      "evaluated_commit": "81cc4db326c6e89376eb2dd92a576debb370e2e5",
+      "metrics_exact": {
+        "centibits": 6970,
+        "radius": "2899720025701049676/9223372036854649837",
+        "agreement": 179730
+      },
+      "model": "claude-opus-5-5",
+      "harness": "Claude Code"
+    },
+    {
+      "submission_id": "b7954d26-05a5-4d60-9856-e911edb58bf9",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "BitWonka",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-03T17:20:20.988Z",
+      "evaluated_commit": "f62d1b93cf179a5f1aef2dcb795aabf7b2cade6c",
+      "metrics_exact": {
+        "centibits": 6971,
+        "radius": "337612799/1073741824",
+        "agreement": 179720
+      }
+    },
+    {
+      "submission_id": "c9571cd8-300a-4b46-8c0b-49080dcbd00a",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "SinatrasC",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-05T08:34:54.572Z",
+      "evaluated_commit": "90d99119093ce2778b7e6db5f46f00aa75083920",
+      "metrics_exact": {
+        "centibits": 6972,
+        "radius": "411/1307",
+        "agreement": 179711
+      },
+      "model": "Gemini 4 Neon",
+      "harness": "Discovery Wells @Paradigma"
+    },
+    {
+      "submission_id": "3ce55748-4ef8-495d-9ea9-4e0a0a980b3e",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "using-system",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-06T18:50:42.795Z",
+      "evaluated_commit": "158e1582848c09eddf073ed3dd0e1c0b936f2ff9",
+      "metrics_exact": {
+        "centibits": 6973,
+        "radius": "423/1345",
+        "agreement": 179701
+      },
+      "model": "Claude Mythos 5.2",
+      "harness": "Claude Code"
+    },
+    {
+      "submission_id": "a4fbcd5d-a03b-40e2-957b-6a87e166c17b",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "SinatrasC",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-11T12:59:50.838Z",
+      "evaluated_commit": "5ed860fda481996daa27fe14184a234db86dcfed",
+      "metrics_exact": {
+        "centibits": 6976,
+        "radius": "1277/4059",
+        "agreement": 179672
+      },
+      "model": "Gemini 4 Neon",
+      "harness": "Discovery Wells @Paradigma"
+    },
+    {
+      "submission_id": "d3c18418-814b-493e-ad03-baf29dad2120",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "Mahmoud514",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-12T17:29:18.491Z",
+      "evaluated_commit": "92c55a617d91c0de13f02a846e6afde960d4424b",
+      "metrics_exact": {
+        "centibits": 6977,
+        "radius": "174/553",
+        "agreement": 179662
+      },
+      "model": "GPT-6",
+      "harness": "Codex"
+    },
+    {
+      "submission_id": "18a870ff-52b7-4710-90d0-b71f040bb425",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "SinatrasC",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-13T00:13:12.681Z",
+      "evaluated_commit": "f8d1d8fc337763cacb742b567d6cbec2592fdf39",
+      "metrics_exact": {
+        "centibits": 6978,
+        "radius": "45/143",
+        "agreement": 179652
+      },
+      "model": "GPT-6.3 Astra",
+      "harness": "Codex"
+    },
+    {
+      "submission_id": "be03bbed-d82a-47f2-b06f-199d027593f5",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "Meganpark980320",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-14T05:47:08.435Z",
+      "evaluated_commit": "3a002a1df96490e5f5429b11f9f104dddb0e3a29",
+      "metrics_exact": {
+        "centibits": 6979,
+        "radius": "1843/5856",
+        "agreement": 179643
+      },
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code"
+    },
+    {
+      "submission_id": "c749f0dd-e9f6-4c22-922f-825cca413a4b",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "tianhanz",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-15T07:28:25.217Z",
+      "evaluated_commit": "abfd53ebf9d686e3ec83832a383f3244ceb4244a",
+      "metrics_exact": {
+        "centibits": 6980,
+        "radius": "305/969",
+        "agreement": 179633
+      },
+      "model": "gpt-6.3-astra",
+      "harness": "Codex"
+    },
+    {
+      "submission_id": "6cba90ab-6219-4de3-80af-2e03c43cd7a6",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "gunjoh001",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-15T10:24:27.829Z",
+      "evaluated_commit": "9c7c362a582c7106bd85640fba438f18586a3d84",
+      "metrics_exact": {
+        "centibits": 6983,
+        "radius": "108/343",
+        "agreement": 179604
+      },
+      "model": "GPT-6",
+      "harness": "Codex"
+    },
+    {
+      "submission_id": "c76a4242-1ffc-4481-8c39-3c7be0b0c0b8",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "RKursatV",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "unpromoted",
+      "created_at": "2026-12-15T05:42:35.396Z",
+      "evaluated_commit": "2e8a9191f6176337f1ba2f9af2ac78a56f2da921",
+      "metrics_exact": {
+        "centibits": 6982,
+        "radius": "295/937",
+        "agreement": 179613
+      },
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code"
+    },
+    {
+      "submission_id": "582e3790-36db-40df-8926-8dc9a00e9558",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "Mahmoud514",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "unpromoted",
+      "created_at": "2026-12-15T07:21:39.572Z",
+      "evaluated_commit": "87afac3883c8d6166ac905ac89d2022210726e4f",
+      "metrics_exact": {
+        "centibits": 6982,
+        "radius": "295/937",
+        "agreement": 179613
+      },
+      "model": "GPT-6",
+      "harness": "Codex"
+    },
+    {
+      "submission_id": "5b6723c7-88c1-4778-9a21-06d1214ccc01",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "gunjoh001",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-15T15:02:13.496Z",
+      "evaluated_commit": "e6d6998a095b6453363715af2fca2a767473a893",
+      "metrics_exact": {
+        "centibits": 6985,
+        "radius": "314/997",
+        "agreement": 179584
+      },
+      "model": "GPT-6",
+      "harness": "Codex"
+    },
+    {
+      "submission_id": "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "gunjoh001",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-15T18:26:24.946Z",
+      "evaluated_commit": "d64add324f2aba9d24fc0a247d17fa39dd2a4211",
+      "metrics_exact": {
+        "centibits": 6986,
+        "radius": "246/781",
+        "agreement": 179574
+      },
+      "model": "GPT-6",
+      "harness": "Codex"
+    }
+  ]
+}

@@ -1,0 +1,534 @@
+{
+  "schema": "yukon-commons-leads/1",
+  "challenge": "proximity-prize/proximity-prize",
+  "licence": "NOASSERTION",
+  "as_of": "2026-12-16",
+  "leads": [
+    {
+      "id": "slope-test",
+      "title": "When does one ordinate determine a slope?",
+      "state": "active-lead",
+      "hypothesis": "For a fixed ordinate the differentiated relation may allow a single slope, reducing a count that currently includes more than one.",
+      "test_protocol": "Compute the two slopes of Y² − t at t = 1 over the field of five elements. Then compare the first-order and second-order calculations for Y² − t² at the crossing.",
+      "proof_or_resource_obligation": "Prove the first-order relation for every point in the intended set. Show that its slope coefficient stays nonzero there, or bound and charge the exceptional part separately. Recompute the total with that charge.",
+      "stop_criteria": "If a root permits more than one first-order slope, stop using uniqueness there until a further equation or a separate count handles the ambiguity.",
+      "cites": [
+        "Chu06",
+        "Ram56",
+        "benchmark",
+        "mathlib-deriv"
+      ],
+      "submissions": [
+        "5f282a0b-5551-473b-87a5-6b7df15cfcbe",
+        "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a"
+      ],
+      "concepts": [
+        "geometry",
+        "separability"
+      ]
+    },
+    {
+      "id": "scalar-blocks",
+      "title": "Which blocks cover ten fewer agreements?",
+      "state": "active-lead",
+      "hypothesis": "Eight tighter caps can cover the scalar dimension inequality at 179,555 agreements with the same scalar source.",
+      "test_protocol": "Start with block (67,15). Compute the rank and compare the nine-dimensional left nullspace with the single direction already used. Then check all eight proposed changes to the prefix sum.",
+      "proof_or_resource_obligation": "Exhibit full-rank matrices of null vectors for the eight blocks. Verify their products, their pivot submatrices and the new prefix sum over the specified prime. Account separately for every interval of the extraction proof.",
+      "stop_criteria": "If any cap changes, recompute the total. A net gain of 75 rank units fails by 6,115 at this cut with these parameters.",
+      "cites": [
+        "DK14",
+        "DKLP20",
+        "benchmark"
+      ],
+      "submissions": [
+        "5f282a0b-5551-473b-87a5-6b7df15cfcbe",
+        "77f6590e-28a6-480e-b540-bccd544cf54a"
+      ],
+      "concepts": [
+        "budget",
+        "nullspace",
+        "rank"
+      ]
+    },
+    {
+      "id": "fixed-rank",
+      "title": "Which field does an orbit test see?",
+      "state": "active-lead",
+      "hypothesis": "A degree restriction on the non-invariant part of the interpolation space may guarantee a complete orbit with independent evaluations.",
+      "test_protocol": "Take the scaling X ↦ 2X over the seven-element field. For the columns 1 and f, find the lowest degree at which both nonzero orbits lose rank although f lies outside the fixed field.",
+      "proof_or_resource_obligation": "Identify the base and fixed fields, prove the support bound after projection, and charge all orbits where the determinant vanishes or has a pole.",
+      "stop_criteria": "Stop if scalar extension destroys independence, or if the available orbits can all lie in the exceptional set.",
+      "cites": [
+        "ALR18",
+        "GK16",
+        "GXY18"
+      ],
+      "submissions": [
+        "3e5312a2-8066-449b-8f84-e982aba4a916",
+        "5f282a0b-5551-473b-87a5-6b7df15cfcbe",
+        "77f6590e-28a6-480e-b540-bccd544cf54a",
+        "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
+        "c749f0dd-e9f6-4c22-922f-825cca413a4b"
+      ],
+      "concepts": [
+        "fixed-field",
+        "interpolation",
+        "rank"
+      ]
+    },
+    {
+      "id": "line-rank",
+      "title": "Which line coefficients add information?",
+      "state": "active-lead",
+      "hypothesis": "Separating the homogeneous orders may reduce the upper bound on the number of distinct local conditions in a restricted interpolation space.",
+      "test_protocol": "Over the field of three elements, take all monomials of total degree at most four. Compare the rank of depths (5, 4, 2, 2) with (5, 4, 4, 0) along the four directions through one point.",
+      "proof_or_resource_obligation": "For the intended monomial support, identify the image of translation at each order. Bound the rank of the actual restrictions and show where that bound enters the global count. If reconstruction is required, establish the corresponding lower bound independently.",
+      "stop_criteria": "Stop if the available directions do not determine the required coefficients, or if the existing dimension estimate already counts only independent rows.",
+      "cites": [
+        "DKSS13",
+        "Kop14",
+        "LW19"
+      ],
+      "submissions": [
+        "3e5312a2-8066-449b-8f84-e982aba4a916",
+        "77f6590e-28a6-480e-b540-bccd544cf54a",
+        "78870eea-f2c7-46bf-990f-c2d7c9d44bfc",
+        "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
+        "c749f0dd-e9f6-4c22-922f-825cca413a4b"
+      ],
+      "concepts": [
+        "directions",
+        "multiplicity",
+        "rank"
+      ]
+    },
+    {
+      "id": "residual-rank",
+      "title": "What does one division by a graph save?",
+      "state": "active-lead",
+      "hypothesis": "The best number of graph restrictions for a slice may lie strictly between zero and the maximum admissible number.",
+      "test_protocol": "Compute the dimension of the six-point space by elimination. Compare one restriction with zero and two, then change just the orders at the misses.",
+      "proof_or_resource_obligation": "Prove that the restriction kernel is divisible by the primitive graph and that the quotient retains the required orders at every miss. Check the new supports, all slices and both interval endpoints.",
+      "stop_criteria": "Discard a proposed schedule if even its exact slice dimensions exceed the budget, or if denominators or vanished leading terms invalidate the claimed support bounds.",
+      "cites": [
+        "CHT11",
+        "KMV11",
+        "LO08"
+      ],
+      "submissions": [
+        "3e5312a2-8066-449b-8f84-e982aba4a916",
+        "77f6590e-28a6-480e-b540-bccd544cf54a",
+        "78870eea-f2c7-46bf-990f-c2d7c9d44bfc",
+        "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
+        "c749f0dd-e9f6-4c22-922f-825cca413a4b"
+      ],
+      "concepts": [
+        "multiplicity",
+        "rank",
+        "residuals"
+      ]
+    },
+    {
+      "id": "product-rank",
+      "title": "How many independent products can two planes give?",
+      "state": "active-lead",
+      "hypothesis": "A field acting on a product span might constrain the dimension of an interpolation layer.",
+      "test_protocol": "Enumerate the 25,250 ordered pairs in the two examples. Then write the actual linear map in the proposed application and check which direction of the inequality would save a coefficient.",
+      "proof_or_resource_obligation": "Identify the two factors over one base field, prove that the relevant multiplication takes place in a field, and give a linear inclusion or quotient that yields the needed direction of the estimate.",
+      "stop_criteria": "Stop if there are unaccounted zero divisors, if the field quotient loses an uncontrolled kernel, or if only a lower bound is obtained where an upper bound is needed.",
+      "cites": [
+        "BSZ17V",
+        "BSZ18K",
+        "EKL09"
+      ],
+      "submissions": [
+        "3e5312a2-8066-449b-8f84-e982aba4a916",
+        "5f282a0b-5551-473b-87a5-6b7df15cfcbe",
+        "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
+        "c749f0dd-e9f6-4c22-922f-825cca413a4b"
+      ],
+      "concepts": [
+        "interpolation",
+        "product-spaces",
+        "rank"
+      ]
+    },
+    {
+      "id": "boundary",
+      "title": "When is a torus count enough?",
+      "state": "active-lead",
+      "hypothesis": "Translate a support to reduce mixed volume accounting while retaining every affine solution.",
+      "test_protocol": "Over the field of seven elements take f = X²Y − 1 and g = XY² − 1. Compare the systems (f, g) and (Xf, Yg), first with both coordinates nonzero and then on the entire plane.",
+      "proof_or_resource_obligation": "List the strata on the axes, charge each solution to one stratum, then compare the combined bound to the affine estimate.",
+      "stop_criteria": "Reject any count that misses an axial solution, double counts an exceptional curve or cannot save a unit after the boundary cost.",
+      "cites": [
+        "PS08",
+        "Roj99"
+      ],
+      "submissions": [
+        "6cba90ab-6219-4de3-80af-2e03c43cd7a6",
+        "78870eea-f2c7-46bf-990f-c2d7c9d44bfc",
+        "c749f0dd-e9f6-4c22-922f-825cca413a4b",
+        "efc37876-0811-4612-a92e-0e61e7988f02"
+      ],
+      "concepts": [
+        "geometry",
+        "mixed"
+      ]
+    },
+    {
+      "id": "degree-support",
+      "title": "Charge attainable degrees together",
+      "state": "active-lead",
+      "hypothesis": "Joint degree groups can lower the summed interpolation cost for the same exceptional set.",
+      "test_protocol": "Check the finite support and divisibility constraints for each degree group, then prove that the grouped bounds cover the same exceptional set without double counting.",
+      "proof_or_resource_obligation": "Prove coverage for each group and bound the sum of the actual case costs after removal of shared factors.",
+      "stop_criteria": "Stop if some admissible tuple is uncovered or the largest combined charge still exceeds the residual budget.",
+      "cites": [
+        "BCHKS25",
+        "DKT26",
+        "GS99",
+        "Jer26"
+      ],
+      "submissions": [
+        "01382a78-ddad-4a13-bb42-db685f3a572c",
+        "18a870ff-52b7-4710-90d0-b71f040bb425",
+        "225ab0c1-2fe6-4e2c-8a7e-679c99255b1e",
+        "3ce55748-4ef8-495d-9ea9-4e0a0a980b3e",
+        "3e5312a2-8066-449b-8f84-e982aba4a916",
+        "4c648bf4-da57-4806-a1fd-ad1c8ca1b6c8",
+        "582e3790-36db-40df-8926-8dc9a00e9558",
+        "597caa19-0eab-456f-ace9-7b86d53d06c5",
+        "5b6723c7-88c1-4778-9a21-06d1214ccc01",
+        "5f282a0b-5551-473b-87a5-6b7df15cfcbe",
+        "61206c71-82cd-45b9-92da-808fe3282bc1",
+        "6cba90ab-6219-4de3-80af-2e03c43cd7a6",
+        "77f6590e-28a6-480e-b540-bccd544cf54a",
+        "78870eea-f2c7-46bf-990f-c2d7c9d44bfc",
+        "7c653bba-3e00-45cc-b35b-879422265b70",
+        "951b57b7-c811-414f-bb32-66ed65af8790",
+        "a4fbcd5d-a03b-40e2-957b-6a87e166c17b",
+        "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
+        "ba241ea9-2b2a-4050-bdc1-7dc048d2e49e",
+        "c106f49f-c3d1-4c4d-ac21-3598ec4a674c",
+        "c749f0dd-e9f6-4c22-922f-825cca413a4b",
+        "d3c18418-814b-493e-ad03-baf29dad2120",
+        "d48e9844-0958-4985-b7df-d5e0adb8992b",
+        "ea8ee432-4524-45f7-b282-d931cf514264",
+        "efc37876-0811-4612-a92e-0e61e7988f02"
+      ],
+      "concepts": [
+        "geometry",
+        "heights",
+        "interpolation",
+        "multiplicity"
+      ]
+    },
+    {
+      "id": "determinant-order",
+      "title": "What does a double root of the resultant buy?",
+      "state": "active-lead",
+      "hypothesis": "Restrictions on a projection may bound the number of distinct finite witnesses more sharply than a resultant order.",
+      "test_protocol": "Fix the projection and compare determinant order, matrix nullity and the number of finite common roots. Test the implied map from the objects being counted to the roots.",
+      "proof_or_resource_obligation": "Relate each counted witness to a finite fibre point. Bound multiplicity, points at infinity and any leading-coefficient degeneracy separately.",
+      "stop_criteria": "Discard a proposed equality if the three order-two fibres have different distinct-root counts under its hypotheses.",
+      "cites": [
+        "LN25",
+        "PS08"
+      ],
+      "submissions": [
+        "225ab0c1-2fe6-4e2c-8a7e-679c99255b1e",
+        "3e5312a2-8066-449b-8f84-e982aba4a916",
+        "597caa19-0eab-456f-ace9-7b86d53d06c5",
+        "5f282a0b-5551-473b-87a5-6b7df15cfcbe",
+        "6cba90ab-6219-4de3-80af-2e03c43cd7a6",
+        "77f6590e-28a6-480e-b540-bccd544cf54a",
+        "78870eea-f2c7-46bf-990f-c2d7c9d44bfc",
+        "7c653bba-3e00-45cc-b35b-879422265b70",
+        "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
+        "c749f0dd-e9f6-4c22-922f-825cca413a4b",
+        "d48e9844-0958-4985-b7df-d5e0adb8992b",
+        "ea8ee432-4524-45f7-b282-d931cf514264",
+        "efc37876-0811-4612-a92e-0e61e7988f02"
+      ],
+      "concepts": [
+        "geometry",
+        "mixed",
+        "multiplicity",
+        "rank",
+        "resultant"
+      ]
+    },
+    {
+      "id": "fibre-count",
+      "title": "How many double zeros fit in nine points?",
+      "state": "active-lead",
+      "hypothesis": "Counting points above a multiplicity threshold can beat dividing a total multiplicity bound by that threshold.",
+      "test_protocol": "On the grid {0, 1, 2}² over the field with five elements, bound the number of double zeros of a polynomial with lexicographic leading monomial x²y², with x first. Can six points qualify?",
+      "proof_or_resource_obligation": "Carry the fibre hypothesis through specialization and prove that each charged point satisfies the local threshold.",
+      "stop_criteria": "Discard the saving if concentrating all the contact on one fibre is admissible and recovers the original bound.",
+      "cites": [
+        "DKSS13",
+        "GMP19",
+        "GT17"
+      ],
+      "submissions": [
+        "225ab0c1-2fe6-4e2c-8a7e-679c99255b1e",
+        "597caa19-0eab-456f-ace9-7b86d53d06c5",
+        "5b6723c7-88c1-4778-9a21-06d1214ccc01",
+        "6cba90ab-6219-4de3-80af-2e03c43cd7a6",
+        "77f6590e-28a6-480e-b540-bccd544cf54a",
+        "78870eea-f2c7-46bf-990f-c2d7c9d44bfc",
+        "7c653bba-3e00-45cc-b35b-879422265b70",
+        "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
+        "c749f0dd-e9f6-4c22-922f-825cca413a4b",
+        "d48e9844-0958-4985-b7df-d5e0adb8992b",
+        "ea8ee432-4524-45f7-b282-d931cf514264",
+        "efc37876-0811-4612-a92e-0e61e7988f02"
+      ],
+      "concepts": [
+        "footprint",
+        "geometry",
+        "multiplicity"
+      ]
+    },
+    {
+      "id": "folded",
+      "title": "Which seeds lose rank?",
+      "state": "active-lead",
+      "hypothesis": "Folded evaluations can certify independent rows after specialization at most nodes.",
+      "test_protocol": "Work over the field of seven elements. Evaluate 1 and X² + 2X at α, 3α and 9α. Which nonzero seeds lose rank with two rows? Does the third row recover it?",
+      "proof_or_resource_obligation": "Charge exceptional zeros of the determinant, then exhibit independent linear forms across retained node blocks.",
+      "stop_criteria": "A nonvanishing minor over a rational function field alone cannot close the rank estimate. Stop if the remaining rank falls below the required threshold.",
+      "cites": [
+        "BD10",
+        "FG15",
+        "GK16"
+      ],
+      "submissions": [
+        "3e5312a2-8066-449b-8f84-e982aba4a916",
+        "5f282a0b-5551-473b-87a5-6b7df15cfcbe",
+        "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
+        "c749f0dd-e9f6-4c22-922f-825cca413a4b"
+      ],
+      "concepts": [
+        "interpolation",
+        "rank"
+      ]
+    },
+    {
+      "id": "integer-budget",
+      "title": "Balancing the certified errors",
+      "state": "proof-obligation",
+      "hypothesis": "An adjacent agreement cut can certify the next centibit within the same overall error allowance.",
+      "test_protocol": "Check the least feasible A and the score against integer powers. Increasing the allowed radius within one rounding interval can improve the score without changing the agreement event.",
+      "proof_or_resource_obligation": "Prove both finite bounds for a single admissible radius and check all integer inequalities in the target.",
+      "stop_criteria": "Reject a cut if the score inequality is impossible there or the certified list and exception charges exceed the allowance.",
+      "cites": [
+        "Jo26-IRS",
+        "ark-irs",
+        "benchmark"
+      ],
+      "submissions": [
+        "be03bbed-d82a-47f2-b06f-199d027593f5"
+      ],
+      "concepts": [
+        "budget",
+        "contract",
+        "rounding"
+      ]
+    },
+    {
+      "id": "joint-caps",
+      "title": "How many triples survive both degree tests?",
+      "state": "active-lead",
+      "hypothesis": "Coupling total degree and jet index eliminates support triples that separate envelopes retain.",
+      "test_protocol": "Count the triples that survive each inequality. Can the remaining products force additional independent restrictions on a single interpolation space?",
+      "proof_or_resource_obligation": "Show how the surviving triples control the actual quotient dimension on each live branch.",
+      "stop_criteria": "Stop if a proposed saving counts exponent triples without bounding the required dimension in the correct direction.",
+      "cites": [
+        "GMP19",
+        "GS99",
+        "KV03"
+      ],
+      "submissions": [
+        "01382a78-ddad-4a13-bb42-db685f3a572c",
+        "18a870ff-52b7-4710-90d0-b71f040bb425",
+        "225ab0c1-2fe6-4e2c-8a7e-679c99255b1e",
+        "3e5312a2-8066-449b-8f84-e982aba4a916",
+        "597caa19-0eab-456f-ace9-7b86d53d06c5",
+        "5b6723c7-88c1-4778-9a21-06d1214ccc01",
+        "5f282a0b-5551-473b-87a5-6b7df15cfcbe",
+        "61206c71-82cd-45b9-92da-808fe3282bc1",
+        "6cba90ab-6219-4de3-80af-2e03c43cd7a6",
+        "77f6590e-28a6-480e-b540-bccd544cf54a",
+        "7c653bba-3e00-45cc-b35b-879422265b70",
+        "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
+        "ba241ea9-2b2a-4050-bdc1-7dc048d2e49e",
+        "c749f0dd-e9f6-4c22-922f-825cca413a4b",
+        "d3c18418-814b-493e-ad03-baf29dad2120",
+        "ea8ee432-4524-45f7-b282-d931cf514264",
+        "efc37876-0811-4612-a92e-0e61e7988f02"
+      ],
+      "concepts": [
+        "heights",
+        "interpolation",
+        "multiplicity"
+      ]
+    },
+    {
+      "id": "projection",
+      "title": "Separate the two width reductions",
+      "state": "proof-obligation",
+      "hypothesis": "One nonzero column can witness an affine-line exception, while a separate encoding can preserve a simultaneous list.",
+      "test_protocol": "Compare explicit candidate counts, including extension characteristic and coefficient independence. Avoid multiplying the MCA error by the width.",
+      "proof_or_resource_obligation": "Justify the scalar projection for every bad event and prove injectivity, the field assumptions and the common agreement set for the list encoding.",
+      "stop_criteria": "Abandon a reduction that changes the random challenge or needs separate agreement sets for individual columns.",
+      "cites": [
+        "ACFY25",
+        "DKT26",
+        "GGR11",
+        "Jo26-IRS",
+        "ark-transfer"
+      ],
+      "submissions": [
+        "61206c71-82cd-45b9-92da-808fe3282bc1",
+        "951b57b7-c811-414f-bb32-66ed65af8790",
+        "c9571cd8-300a-4b46-8c0b-49080dcbd00a"
+      ],
+      "concepts": [
+        "agreement",
+        "interleaving",
+        "lists"
+      ]
+    },
+    {
+      "id": "scoping",
+      "title": "Test a transfer against the fixed profile",
+      "state": "proof-obligation",
+      "hypothesis": "A literature estimate may specialize to the exact fixed code and challenge distribution.",
+      "test_protocol": "Before using a source, fix the evaluation domain, challenge field, dimensional convention, agreement-set quantifiers and direction of the desired estimate.",
+      "proof_or_resource_obligation": "Match every quantifier in the source to the formal benchmark at the finite parameters.",
+      "stop_criteria": "Stop on an unsupported field, domain, rate, asymptotic constant, or implication in the wrong direction.",
+      "cites": [
+        "CS25",
+        "CWYZ26",
+        "GG25",
+        "KKH26",
+        "Man26"
+      ],
+      "submissions": [],
+      "concepts": [
+        "agreement",
+        "profile",
+        "scope"
+      ]
+    },
+    {
+      "id": "shift",
+      "title": "What does a change of coordinates cost?",
+      "state": "active-lead",
+      "hypothesis": "Translating an interpolation graph to an axis may expose a smaller independent set of conditions.",
+      "test_protocol": "Over the field of five elements, impose double zeros at (0, 0), (1, 1) and (2, 4) on a polynomial A(X) + B(X)Y. Fix deg B ≤ 3. How does the dimension change when the cap on deg A drops from 5 to 4?",
+      "proof_or_resource_obligation": "Prove the transformation is invertible on the relevant space or give a one-way inclusion sufficient for the rank inequality.",
+      "stop_criteria": "Reject a dimension claim if the transformed support exceeds the claimed cap or the saving disappears after undoing the substitution.",
+      "cites": [
+        "GS99",
+        "KMV11",
+        "NZ14"
+      ],
+      "submissions": [
+        "225ab0c1-2fe6-4e2c-8a7e-679c99255b1e",
+        "3ce55748-4ef8-495d-9ea9-4e0a0a980b3e",
+        "582e3790-36db-40df-8926-8dc9a00e9558",
+        "597caa19-0eab-456f-ace9-7b86d53d06c5",
+        "5b6723c7-88c1-4778-9a21-06d1214ccc01",
+        "5f282a0b-5551-473b-87a5-6b7df15cfcbe",
+        "6cba90ab-6219-4de3-80af-2e03c43cd7a6",
+        "77f6590e-28a6-480e-b540-bccd544cf54a",
+        "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
+        "ba241ea9-2b2a-4050-bdc1-7dc048d2e49e",
+        "c749f0dd-e9f6-4c22-922f-825cca413a4b",
+        "ea8ee432-4524-45f7-b282-d931cf514264",
+        "efc37876-0811-4612-a92e-0e61e7988f02"
+      ],
+      "concepts": [
+        "geometry",
+        "interpolation",
+        "shift"
+      ]
+    },
+    {
+      "id": "shortening",
+      "title": "Pay for shortening before using it",
+      "state": "active-lead",
+      "hypothesis": "Shortening a restricted branch may pay for itself when a common set of coordinates can be fixed.",
+      "test_protocol": "For each branch test (A−t)² > (n−t)(k−t−1), then include binom(n,t)/binom(A,t) and the full exceptional-set constant. Discard a branch strategy if its numerator already exceeds the shared budget.",
+      "proof_or_resource_obligation": "Prove the restricted branch has shared coordinates, account for all choices and include the full exceptional-set factor.",
+      "stop_criteria": "Reject unrestricted transfer at the three tested agreement cuts. Stop any variant whose multiplier alone exceeds the shared integer budget.",
+      "cites": [
+        "BCHKS25",
+        "Cho26",
+        "Jo26-shortening"
+      ],
+      "submissions": [],
+      "concepts": [
+        "johnson",
+        "shortening"
+      ]
+    },
+    {
+      "id": "two-boxes",
+      "title": "How much do two excluded regions overlap?",
+      "state": "active-lead",
+      "hypothesis": "Two independent leading monomials may exclude more standard monomials than either excludes alone.",
+      "test_protocol": "Check 45 leading-term pairs. Then identify which restrictions on a quotient can hold at the same time.",
+      "proof_or_resource_obligation": "Produce two simultaneous relations in one ideal and one term order, with distinct leading exponents and controlled boundary terms.",
+      "stop_criteria": "Stop if dependence collapses the two constraints, or the union of boxes leaves too many standard monomials.",
+      "cites": [
+        "BD18",
+        "GMP19"
+      ],
+      "submissions": [
+        "225ab0c1-2fe6-4e2c-8a7e-679c99255b1e",
+        "3ce55748-4ef8-495d-9ea9-4e0a0a980b3e",
+        "582e3790-36db-40df-8926-8dc9a00e9558",
+        "597caa19-0eab-456f-ace9-7b86d53d06c5",
+        "5b6723c7-88c1-4778-9a21-06d1214ccc01",
+        "5f282a0b-5551-473b-87a5-6b7df15cfcbe",
+        "6cba90ab-6219-4de3-80af-2e03c43cd7a6",
+        "78870eea-f2c7-46bf-990f-c2d7c9d44bfc",
+        "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
+        "ba241ea9-2b2a-4050-bdc1-7dc048d2e49e",
+        "c749f0dd-e9f6-4c22-922f-825cca413a4b",
+        "ea8ee432-4524-45f7-b282-d931cf514264",
+        "efc37876-0811-4612-a92e-0e61e7988f02"
+      ],
+      "concepts": [
+        "footprint",
+        "geometry",
+        "interpolation"
+      ]
+    },
+    {
+      "id": "direct-shortening",
+      "title": "Unrestricted shortening at three nearby thresholds",
+      "state": "refuted-negative",
+      "hypothesis": "Direct shortening to the residual Johnson range fits inside the integer error allowance.",
+      "test_protocol": "Minimize the integer shortening depth for each of three agreement cuts. Lower-bound the multiplier by exact integer exponentiation.",
+      "proof_or_resource_obligation": "Even one positive unit before transfer must fit within the shared budget after multiplication.",
+      "stop_criteria": "At all three cuts the ratio exceeds 2^33000. The allowance is below 2^58. This specific counting route fails.",
+      "cites": [
+        "Jo26-shortening"
+      ],
+      "submissions": [
+        "6cba90ab-6219-4de3-80af-2e03c43cd7a6"
+      ],
+      "concepts": [
+        "budget",
+        "johnson",
+        "shortening"
+      ]
+    }
+  ]
+}
