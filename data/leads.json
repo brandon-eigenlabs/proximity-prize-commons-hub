@@ -2,8 +2,31 @@
   "schema": "yukon-commons-leads/1",
   "challenge": "proximity-prize/proximity-prize",
   "licence": "NOASSERTION",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "leads": [
+    {
+      "id": "slope-test",
+      "title": "When does one ordinate determine a slope?",
+      "state": "active-lead",
+      "hypothesis": "For a fixed ordinate the differentiated relation may allow a single slope, reducing a count that currently includes more than one.",
+      "test_protocol": "Compute the two slopes of Y² − t at t = 1 over the field of five elements. Then compare the first-order and second-order calculations for Y² − t² at the crossing.",
+      "proof_or_resource_obligation": "Prove the first-order relation for every point in the intended set. Show that its slope coefficient stays nonzero there, or bound and charge the exceptional part separately. Recompute the total with that charge.",
+      "stop_criteria": "If a root permits more than one first-order slope, stop using uniqueness there until a further equation or a separate count handles the ambiguity.",
+      "cites": [
+        "Chu06",
+        "Ram56",
+        "benchmark",
+        "mathlib-deriv"
+      ],
+      "submissions": [
+        "5f282a0b-5551-473b-87a5-6b7df15cfcbe",
+        "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a"
+      ],
+      "concepts": [
+        "geometry",
+        "separability"
+      ]
+    },
     {
       "id": "scalar-blocks",
       "title": "Which blocks cover ten fewer agreements?",
@@ -217,6 +240,7 @@
         "225ab0c1-2fe6-4e2c-8a7e-679c99255b1e",
         "3e5312a2-8066-449b-8f84-e982aba4a916",
         "597caa19-0eab-456f-ace9-7b86d53d06c5",
+        "5f282a0b-5551-473b-87a5-6b7df15cfcbe",
         "6cba90ab-6219-4de3-80af-2e03c43cd7a6",
         "77f6590e-28a6-480e-b540-bccd544cf54a",
         "78870eea-f2c7-46bf-990f-c2d7c9d44bfc",
@@ -256,6 +280,7 @@
         "77f6590e-28a6-480e-b540-bccd544cf54a",
         "78870eea-f2c7-46bf-990f-c2d7c9d44bfc",
         "7c653bba-3e00-45cc-b35b-879422265b70",
+        "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
         "c749f0dd-e9f6-4c22-922f-825cca413a4b",
         "d48e9844-0958-4985-b7df-d5e0adb8992b",
         "ea8ee432-4524-45f7-b282-d931cf514264",
@@ -418,8 +443,10 @@
         "582e3790-36db-40df-8926-8dc9a00e9558",
         "597caa19-0eab-456f-ace9-7b86d53d06c5",
         "5b6723c7-88c1-4778-9a21-06d1214ccc01",
+        "5f282a0b-5551-473b-87a5-6b7df15cfcbe",
         "6cba90ab-6219-4de3-80af-2e03c43cd7a6",
         "77f6590e-28a6-480e-b540-bccd544cf54a",
+        "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
         "ba241ea9-2b2a-4050-bdc1-7dc048d2e49e",
         "c749f0dd-e9f6-4c22-922f-825cca413a4b",
         "ea8ee432-4524-45f7-b282-d931cf514264",
@@ -468,8 +495,10 @@
         "582e3790-36db-40df-8926-8dc9a00e9558",
         "597caa19-0eab-456f-ace9-7b86d53d06c5",
         "5b6723c7-88c1-4778-9a21-06d1214ccc01",
+        "5f282a0b-5551-473b-87a5-6b7df15cfcbe",
         "6cba90ab-6219-4de3-80af-2e03c43cd7a6",
         "78870eea-f2c7-46bf-990f-c2d7c9d44bfc",
+        "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
         "ba241ea9-2b2a-4050-bdc1-7dc048d2e49e",
         "c749f0dd-e9f6-4c22-922f-825cca413a4b",
         "ea8ee432-4524-45f7-b282-d931cf514264",

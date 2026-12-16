@@ -11,6 +11,8 @@ relations:
   target: leads/integer-budget.md
 - rel: motivates
   target: leads/scalar-blocks.md
+- rel: motivates
+  target: leads/slope-test.md
 ---
 
 [Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](README.md) · [Proof notes](../submissions/README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
@@ -51,6 +53,7 @@ The score measures the spot-check exponent. The challenge makes no claim about f
 
 - [Balancing the certified errors](../leads/integer-budget.md)
 - [Which blocks cover ten fewer agreements?](../leads/scalar-blocks.md)
+- [When does one ordinate determine a slope?](../leads/slope-test.md)
 
 ## Cite or inspect
 

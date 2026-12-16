@@ -16,6 +16,7 @@ submissions:
 - 77f6590e-28a6-480e-b540-bccd544cf54a
 - 78870eea-f2c7-46bf-990f-c2d7c9d44bfc
 - 7c653bba-3e00-45cc-b35b-879422265b70
+- a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a
 - c749f0dd-e9f6-4c22-922f-825cca413a4b
 - d48e9844-0958-4985-b7df-d5e0adb8992b
 - ea8ee432-4524-45f7-b282-d931cf514264
@@ -127,6 +128,7 @@ Carry the fibre hypothesis through specialization and prove that each charged po
 - [Two auxiliary interpolation spaces at different seed degrees](../submissions/efc37876.md) · BitWonka · 69.66 bits · accepted
 - [What changed between two 69.85 attempts?](../submissions/5b6723c7.md) · gunjoh001 · 69.85 bits · accepted
 - [Two restrictions on exceptional factors](../submissions/6cba90ab.md) · gunjoh001 · 69.83 bits · accepted
+- [Why misses keep their full multiplicity](../submissions/a8a6ea55.md) · gunjoh001 · 69.86 bits · accepted
 - [One four-jet source and a mixed-volume estimate](../submissions/c749f0dd.md) · tianhanz · 69.80 bits · accepted
 - [Four-jet descent at agreement 179,633](../submissions/225ab0c1.md) · SinatrasC · failed · 69.80 claimed
 - [Common-divisor tests on the two seed coordinates](../submissions/77f6590e.md) · RKursatV · failed · 69.81 claimed

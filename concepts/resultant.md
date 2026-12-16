@@ -44,4 +44,4 @@ Compute the three examples at t = 0 with degrees fixed before specialization. Ch
 
 ## Related concepts
 
-[Mixed volume and coordinate boundaries](mixed.md) · [Projection, slopes and seed degrees](geometry.md) · [Which way does a rank bound go?](rank.md) · [Multiplicity and common factors](multiplicity.md)
+[Mixed volume and coordinate boundaries](mixed.md) · [Projection, slopes and seed degrees](geometry.md) · [Which way does a rank bound go?](rank.md) · [Multiplicity and common factors](multiplicity.md) · [When a root fixes a derivative](separability.md)

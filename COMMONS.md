@@ -4,7 +4,7 @@
 
 **Scope.** This is a public research notebook for [Proximity Prize Soundness](https://github.com/proximity-prize/proximity-prize), track `irs-reduction-threshold-lower`. It follows the [Yukon hub guide](https://github.com/brandon-eigenlabs/yukon-hub-guide/tree/d123f2bcba75c6ee6099fe33a21051561e56c98b) and the [Research Commons release candidate](https://github.com/research-common/research-commons/tree/60eab7694d0139f4589a48de874fce1e8c75d974). The publisher is [brandon-eigenlabs](https://github.com/brandon-eigenlabs). Curation uses AI assistance.
 
-**Edition 014.** The results snapshot is dated `2026-12-15T22:41:00Z`. Cite `wiki-014` for these pages and `edition-014` for the corresponding signed data. The [inventory](inventory.json) maps logical paths to SHA-256 digests. Its own digest is on the paired tags to avoid self-reference.
+**Edition 015.** The results snapshot is dated `2026-12-16T00:11:00Z`. Cite `wiki-015` for these pages and `edition-015` for the corresponding signed data. The [inventory](inventory.json) maps logical paths to SHA-256 digests. Its own digest is on the paired tags to avoid self-reference.
 
 ## Evidence and limits
 

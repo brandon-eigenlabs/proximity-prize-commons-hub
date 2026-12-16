@@ -53,4 +53,4 @@ For the scaling X ↦ 2X over the seven-element field, compare the pair 1, X³ w
 
 ## Related concepts
 
-[Which way does a rank bound go?](rank.md) · [What is the rank of a product of two spaces?](product-spaces.md) · [Interpolation and local rank](interpolation.md)
+[Which way does a rank bound go?](rank.md) · [What is the rank of a product of two spaces?](product-spaces.md) · [Interpolation and local rank](interpolation.md) · [When a root fixes a derivative](separability.md)

@@ -1440,5 +1440,64 @@
     "archive": "arXiv",
     "archive_location": "1909.05692",
     "type": "article-journal"
+  },
+  {
+    "id": "Ram56",
+    "title": "Lectures on the Algebraic Theory of Fields",
+    "author": [
+      {
+        "given": "K. G.",
+        "family": "Ramanathan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1956
+        ]
+      ]
+    },
+    "URL": "https://mathweb.tifr.res.in/Documents/Publications/Lectures/05.pdf",
+    "publisher": "Tata Institute of Fundamental Research, Bombay",
+    "type": "manuscript"
+  },
+  {
+    "id": "Chu06",
+    "title": "Liouville’s Theorem on Integration in Terms of Elementary Functions",
+    "author": [
+      {
+        "given": "R. C.",
+        "family": "Churchill"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "URL": "https://ksda.ccny.cuny.edu/postedpapers/liouv06.pdf",
+    "publisher": "Kolchin Seminar on Differential Algebra, Hunter College and the Graduate Center, CUNY",
+    "type": "manuscript"
+  },
+  {
+    "id": "mathlib-deriv",
+    "title": "Differentiating polynomial evaluations in Mathlib",
+    "author": [
+      {
+        "literal": "Mathlib contributors"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/RingTheory/Derivation/MapCoeffs.lean",
+    "publisher": "Mathlib/RingTheory/Derivation/MapCoeffs.lean",
+    "type": "webpage"
   }
 ]

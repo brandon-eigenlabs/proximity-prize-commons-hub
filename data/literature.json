@@ -2279,6 +2279,137 @@
       "checked_version": "arXiv:1909.05692v1, 11 Sep 2019",
       "pdf_sha256": "dfe106013d71b2f5f066002aa07479f6183fb6ed521203396cee9c1798220711",
       "version_note": "The year follows the published record. The locators and PDF digest refer to the linked arXiv version."
+    },
+    {
+      "id": "Ram56",
+      "title": "Lectures on the Algebraic Theory of Fields",
+      "authors": [
+        "K. G. Ramanathan"
+      ],
+      "year": 1956,
+      "venue": "Tata Institute of Fundamental Research, Bombay",
+      "status": "Lecture notes",
+      "urls": [
+        "https://mathweb.tifr.res.in/Documents/Publications/Lectures/05.pdf"
+      ],
+      "identifiers": {
+        "url": "https://mathweb.tifr.res.in/Documents/Publications/Lectures/05.pdf"
+      },
+      "concepts": [
+        "separability",
+        "extension of derivations",
+        "function fields"
+      ],
+      "citations": [
+        {
+          "location": "Chapter 3, case (2), printed p. 61",
+          "url": "https://mathweb.tifr.res.in/Documents/Publications/Lectures/05.pdf#page=67",
+          "summary": "For an inseparable generator the polynomial derivative vanishes. The derivation of the coefficients can prevent an extension from existing."
+        },
+        {
+          "location": "Chapter 3, case (3), printed p. 61",
+          "url": "https://mathweb.tifr.res.in/Documents/Publications/Lectures/05.pdf#page=67",
+          "summary": "The minimal polynomial of a separable generator has nonzero derivative at that generator. Its differentiated relation is linear in the unknown value."
+        },
+        {
+          "location": "Equation (∗) before Theorem 7, printed p. 62",
+          "url": "https://mathweb.tifr.res.in/Documents/Publications/Lectures/05.pdf#page=68",
+          "summary": "Division gives the unique extension on a simple separable algebraic field extension."
+        }
+      ],
+      "relevance": "Why does a known root sometimes fix its derivative? The three simple extensions in these lectures separate a free choice from an obstruction and a forced value.",
+      "limits": "This calculation concerns a field extension. To evaluate a rational formula at a chosen point, its denominator must remain nonzero or one needs a separate argument.",
+      "lead": "Over a field of characteristic five differentiate the relations Y⁵ = t and Y² = t in the direction D(t) = 1. Identify the step where the two calculations diverge.",
+      "checked_version": "TIFR lecture series, number 5, cover dated 1956",
+      "pdf_sha256": "5df7ce6b329737986dd063770b68e583adf5a2109de85bd2b8254a4940494911",
+      "version_note": "The TIFR PDF gives 1956 on the cover and 1954 on the inner title page. The citation follows the cover. The printed pagination runs six pages behind the PDF here."
+    },
+    {
+      "id": "Chu06",
+      "title": "Liouville’s Theorem on Integration in Terms of Elementary Functions",
+      "authors": [
+        "R. C. Churchill"
+      ],
+      "year": 2006,
+      "venue": "Kolchin Seminar on Differential Algebra, Hunter College and the Graduate Center, CUNY",
+      "status": "Lecture notes",
+      "urls": [
+        "https://ksda.ccny.cuny.edu/postedpapers/liouv06.pdf"
+      ],
+      "identifiers": {
+        "url": "https://ksda.ccny.cuny.edu/postedpapers/liouv06.pdf"
+      },
+      "concepts": [
+        "differential algebra",
+        "simple extensions",
+        "chain rule"
+      ],
+      "citations": [
+        {
+          "location": "Case II, equation (ii), PDF p. 15",
+          "url": "https://ksda.ccny.cuny.edu/postedpapers/liouv06.pdf#page=15",
+          "summary": "The coefficient contribution and the derivative of the generator appear separately in the differentiated minimal polynomial."
+        },
+        {
+          "location": "Case II, PDF p. 16",
+          "url": "https://ksda.ccny.cuny.edu/postedpapers/liouv06.pdf#page=16",
+          "summary": "The proposed derivative can be checked on polynomial representatives using a product rule. The kernel of evaluation is the well-definedness test."
+        },
+        {
+          "location": "Case II conclusion and Theorem 3.4, PDF p. 17",
+          "url": "https://ksda.ccny.cuny.edu/postedpapers/liouv06.pdf#page=17",
+          "summary": "The separable generator gives a unique extension. The next theorem makes a stronger field characteristic assumption."
+        }
+      ],
+      "relevance": "The proof separates solving for a derivative from showing that this choice gives a well-defined map on a quotient. Those are distinct obligations in a formal argument.",
+      "limits": "The local step in Case II uses separability. Theorem 3.4 then assumes characteristic zero. The latter cannot be applied directly to the competition field.",
+      "lead": "Replace a representative g by g + hp, where p is the minimal polynomial. Show directly that the derivative computed after evaluation stays unchanged.",
+      "checked_version": "September 2006 revision",
+      "pdf_sha256": "0a32dd57010a3e73705c3f86ab2f8ae61c5bd639a244aad2be9e868c3a3a89f1",
+      "version_note": "The title page dates the original lecture to September 2002 and this revision to September 2006."
+    },
+    {
+      "id": "mathlib-deriv",
+      "title": "Differentiating polynomial evaluations in Mathlib",
+      "authors": [
+        "Mathlib contributors"
+      ],
+      "year": 2026,
+      "venue": "Mathlib/RingTheory/Derivation/MapCoeffs.lean",
+      "status": "Pinned Lean source",
+      "urls": [
+        "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/RingTheory/Derivation/MapCoeffs.lean"
+      ],
+      "identifiers": {
+        "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+      },
+      "concepts": [
+        "derivation",
+        "separability",
+        "polynomial evaluation"
+      ],
+      "citations": [
+        {
+          "location": "Differential.deriv_aeval_eq",
+          "summary": "The derivative of an evaluated polynomial is the sum of the coefficient contribution and the variable contribution.",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/RingTheory/Derivation/MapCoeffs.lean#L127-L131"
+        },
+        {
+          "location": "Differential.deriv_aeval_eq_implicitDeriv",
+          "summary": "If the variable satisfies the stated first-order equation, evaluation carries the polynomial derivation to the ambient derivation.",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/RingTheory/Derivation/MapCoeffs.lean#L151-L153"
+        },
+        {
+          "location": "Differential.algHom_deriv",
+          "summary": "An injective algebra map commutes with differentiation on separable elements under the declared differential algebra and domain hypotheses.",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/RingTheory/Derivation/MapCoeffs.lean#L158-L171"
+        }
+      ],
+      "relevance": "These declarations let a Lean proof keep its coefficient derivative and its formal polynomial derivative distinct. The resulting chain rule still works before any division.",
+      "limits": "Using the chain rule requires compatible differential structures. The library does not choose which seed variables the application holds constant.",
+      "lead": "Evaluate Y² − t using the declaration at line 127. Check which summand would disappear if the coefficient field had the zero derivation.",
+      "checked_version": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "version_note": "This is the Mathlib revision in the benchmark checkout. The commit is dated 16 November 2026."
     }
   ],
   "leads": [
@@ -2470,6 +2601,18 @@
       "status": "Exact finite-field computation, Lean certificates open",
       "summary": "Which individual scalar blocks can pay for ten fewer agreements? Compare the caps in the 69.87 submission with the ranks over the challenge field. Account for an existing witness before adding its replacement.",
       "next_step": "Start with block (67,15). Compute the rank and compare the nine-dimensional left nullspace with the single direction already used. Then check all eight proposed changes to the prefix sum."
+    },
+    {
+      "id": "slope-test",
+      "sources": [
+        "Ram56",
+        "Chu06",
+        "mathlib-deriv",
+        "benchmark"
+      ],
+      "status": "First-order examples checked, transfer to a counting bound open",
+      "summary": "Can an ordinate determine which slopes to count? A derivative gives one candidate at each simple root. Specializing the coefficients can turn a simple root into a multiple one.",
+      "next_step": "Compute the two slopes of Y² − t at t = 1 over the field of five elements. Then compare the first-order and second-order calculations for Y² − t² at the crossing."
     }
   ]
 }

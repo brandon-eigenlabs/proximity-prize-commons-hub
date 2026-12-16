@@ -2,7 +2,7 @@
   "schema": "yukon-commons-bibliography/1",
   "challenge": "proximity-prize/proximity-prize",
   "licence": "NOASSERTION",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "entries": [
     {
       "id": "prize",
@@ -1728,6 +1728,103 @@
         "nullspace"
       ],
       "limitations": "The benchmark needs only an upper bound. A rank profile asks for the first independent positions in a fixed order and can require substantially more evidence."
+    },
+    {
+      "id": "Ram56",
+      "authors": [
+        "K. G. Ramanathan"
+      ],
+      "title": "Lectures on the Algebraic Theory of Fields",
+      "year": 1956,
+      "venue": "Tata Institute of Fundamental Research, Bombay",
+      "relevance": "Why does a known root sometimes fix its derivative? The three simple extensions in these lectures separate a free choice from an obstruction and a forced value.",
+      "identifiers": {
+        "url": "https://mathweb.tifr.res.in/Documents/Publications/Lectures/05.pdf"
+      },
+      "locators": [
+        {
+          "location": "Chapter 3, case (2), printed p. 61",
+          "claim": "For an inseparable generator the polynomial derivative vanishes. The derivation of the coefficients can prevent an extension from existing."
+        },
+        {
+          "location": "Chapter 3, case (3), printed p. 61",
+          "claim": "The minimal polynomial of a separable generator has nonzero derivative at that generator. Its differentiated relation is linear in the unknown value."
+        },
+        {
+          "location": "Equation (∗) before Theorem 7, printed p. 62",
+          "claim": "Division gives the unique extension on a simple separable algebraic field extension."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "separability"
+      ],
+      "limitations": "This calculation concerns a field extension. To evaluate a rational formula at a chosen point, its denominator must remain nonzero or one needs a separate argument."
+    },
+    {
+      "id": "Chu06",
+      "authors": [
+        "R. C. Churchill"
+      ],
+      "title": "Liouville’s Theorem on Integration in Terms of Elementary Functions",
+      "year": 2006,
+      "venue": "Kolchin Seminar on Differential Algebra, Hunter College and the Graduate Center, CUNY",
+      "relevance": "The proof separates solving for a derivative from showing that this choice gives a well-defined map on a quotient. Those are distinct obligations in a formal argument.",
+      "identifiers": {
+        "url": "https://ksda.ccny.cuny.edu/postedpapers/liouv06.pdf"
+      },
+      "locators": [
+        {
+          "location": "Case II, equation (ii), PDF p. 15",
+          "claim": "The coefficient contribution and the derivative of the generator appear separately in the differentiated minimal polynomial."
+        },
+        {
+          "location": "Case II, PDF p. 16",
+          "claim": "The proposed derivative can be checked on polynomial representatives using a product rule. The kernel of evaluation is the well-definedness test."
+        },
+        {
+          "location": "Case II conclusion and Theorem 3.4, PDF p. 17",
+          "claim": "The separable generator gives a unique extension. The next theorem makes a stronger field characteristic assumption."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "separability"
+      ],
+      "limitations": "The local step in Case II uses separability. Theorem 3.4 then assumes characteristic zero. The latter cannot be applied directly to the competition field."
+    },
+    {
+      "id": "mathlib-deriv",
+      "authors": [
+        "Mathlib contributors"
+      ],
+      "title": "Differentiating polynomial evaluations in Mathlib",
+      "year": 2026,
+      "venue": "Mathlib/RingTheory/Derivation/MapCoeffs.lean",
+      "relevance": "These declarations let a Lean proof keep its coefficient derivative and its formal polynomial derivative distinct. The resulting chain rule still works before any division.",
+      "identifiers": {
+        "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/RingTheory/Derivation/MapCoeffs.lean"
+      },
+      "locators": [
+        {
+          "location": "Differential.deriv_aeval_eq",
+          "claim": "The derivative of an evaluated polynomial is the sum of the coefficient contribution and the variable contribution."
+        },
+        {
+          "location": "Differential.deriv_aeval_eq_implicitDeriv",
+          "claim": "If the variable satisfies the stated first-order equation, evaluation carries the polynomial derivation to the ambient derivation."
+        },
+        {
+          "location": "Differential.algHom_deriv",
+          "claim": "An injective algebra map commutes with differentiation on separable elements under the declared differential algebra and domain hypotheses."
+        }
+      ],
+      "transfer_status": "deployed",
+      "concepts": [
+        "separability"
+      ],
+      "limitations": "Using the chain rule requires compatible differential structures. The library does not choose which seed variables the application holds constant."
     }
   ],
   "rights_notice": "Curated metadata and original mappings only. Authors retain rights to their papers, proofs, code and notes. No additional permission to redistribute is granted here."

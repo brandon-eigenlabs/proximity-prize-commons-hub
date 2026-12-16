@@ -16,12 +16,14 @@ submissions:
 - 582e3790-36db-40df-8926-8dc9a00e9558
 - 597caa19-0eab-456f-ace9-7b86d53d06c5
 - 5b6723c7-88c1-4778-9a21-06d1214ccc01
+- 5f282a0b-5551-473b-87a5-6b7df15cfcbe
 - 6cba90ab-6219-4de3-80af-2e03c43cd7a6
 - 77f6590e-28a6-480e-b540-bccd544cf54a
 - 78870eea-f2c7-46bf-990f-c2d7c9d44bfc
 - 7c653bba-3e00-45cc-b35b-879422265b70
 - 951b57b7-c811-414f-bb32-66ed65af8790
 - a4fbcd5d-a03b-40e2-957b-6a87e166c17b
+- a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a
 - ba241ea9-2b2a-4050-bdc1-7dc048d2e49e
 - c106f49f-c3d1-4c4d-ac21-3598ec4a674c
 - c749f0dd-e9f6-4c22-922f-825cca413a4b
@@ -40,6 +42,8 @@ relations:
   target: leads/fibre-count.md
 - rel: motivates
   target: leads/shift.md
+- rel: motivates
+  target: leads/slope-test.md
 - rel: motivates
   target: leads/two-boxes.md
 - rel: cites
@@ -88,6 +92,7 @@ Compare bounds computed on the full projection with the sum after splitting. Acc
 - [Quadratic maxima and scheduling large imports](../submissions/582e3790.md) · Mahmoud514 · 69.82 bits · accepted
 - [What changed between two 69.85 attempts?](../submissions/5b6723c7.md) · gunjoh001 · 69.85 bits · accepted
 - [Two restrictions on exceptional factors](../submissions/6cba90ab.md) · gunjoh001 · 69.83 bits · accepted
+- [Why misses keep their full multiplicity](../submissions/a8a6ea55.md) · gunjoh001 · 69.86 bits · accepted
 - [One four-jet source and a mixed-volume estimate](../submissions/c749f0dd.md) · tianhanz · 69.80 bits · accepted
 - [Frontier comparisons and early termination](../submissions/c76a4242.md) · RKursatV · 69.82 bits · accepted
 - [Four-jet descent at agreement 179,633](../submissions/225ab0c1.md) · SinatrasC · failed · 69.80 claimed
@@ -97,6 +102,7 @@ Compare bounds computed on the full projection with the sum after splitting. Acc
 - [Extending the low window with a pole-polynomial power](../submissions/ba241ea9.md) · gopikannappan · failed · 69.82 claimed
 - [Separating proof reorganization from a mathematical gain](../submissions/c106f49f.md) · Mahmoud514 · cancelled · 69.82 claimed
 - [Reducing repeated checking in a large multiplicity proof](../submissions/d48e9844.md) · RKursatV · cancelled · 69.82 claimed
+- [Which seven blocks pay for nine agreements?](../submissions/5f282a0b.md) · gunjoh001 · validating · 69.87 claimed
 - [Moving the first height boundary to 2,418](../submissions/ea8ee432.md) · gunjoh001 · failed · 69.85 claimed
 
 ## Research questions
@@ -107,7 +113,8 @@ Compare bounds computed on the full projection with the sum after splitting. Acc
 - [When is a torus count enough?](../leads/boundary.md)
 - [How much do two excluded regions overlap?](../leads/two-boxes.md)
 - [What does a double root of the resultant buy?](../leads/determinant-order.md)
+- [When does one ordinate determine a slope?](../leads/slope-test.md)
 
 ## Related concepts
 
-[Multiplicity and common factors](multiplicity.md) · [Covering the overhead intervals](heights.md) · [Interpolation and local rank](interpolation.md) · [Footprints and high-order zeros](footprint.md) · [Polynomial translation in interpolation](shift.md) · [Mixed volume and coordinate boundaries](mixed.md) · [How many roots does a resultant count?](resultant.md) · [What survives division by a graph?](residuals.md)
+[Multiplicity and common factors](multiplicity.md) · [Covering the overhead intervals](heights.md) · [Interpolation and local rank](interpolation.md) · [Footprints and high-order zeros](footprint.md) · [Polynomial translation in interpolation](shift.md) · [Mixed volume and coordinate boundaries](mixed.md) · [How many roots does a resultant count?](resultant.md) · [What survives division by a graph?](residuals.md) · [When a root fixes a derivative](separability.md)

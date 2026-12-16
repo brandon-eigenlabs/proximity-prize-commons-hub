@@ -11,6 +11,7 @@ submissions:
 - 225ab0c1-2fe6-4e2c-8a7e-679c99255b1e
 - 3e5312a2-8066-449b-8f84-e982aba4a916
 - 597caa19-0eab-456f-ace9-7b86d53d06c5
+- 5f282a0b-5551-473b-87a5-6b7df15cfcbe
 - 6cba90ab-6219-4de3-80af-2e03c43cd7a6
 - 77f6590e-28a6-480e-b540-bccd544cf54a
 - 78870eea-f2c7-46bf-990f-c2d7c9d44bfc
@@ -162,6 +163,7 @@ Relate each counted witness to a finite fibre point. Bound multiplicity, points 
 - [Common-divisor tests on the two seed coordinates](../submissions/77f6590e.md) · RKursatV · failed · 69.81 claimed
 - [Shrinking the quotient space at each multiplicity](../submissions/597caa19.md) · Mahmoud514 · failed · 69.82 claimed
 - [Reducing repeated checking in a large multiplicity proof](../submissions/d48e9844.md) · RKursatV · cancelled · 69.82 claimed
+- [Which seven blocks pay for nine agreements?](../submissions/5f282a0b.md) · gunjoh001 · validating · 69.87 claimed
 - [Moving the first height boundary to 2,418](../submissions/ea8ee432.md) · gunjoh001 · failed · 69.85 claimed
 
 ## Concepts

@@ -50,6 +50,14 @@ Start with the protected [Lean target](benchmark.md) and the [reduction](ABF26.m
 | [GK16](GK16.md) | 2016 | Explicit subspace designs<br/>Venkatesan Guruswami, Swastik Kopparty | Evaluating at a progression of multiples of the variable gives a determinant test that can work when ordinary derivatives fail. |
 | [FG15](FG15.md) | 2015 | Dimension Expanders via Rank Condensers<br/>Michael A. Forbes, Venkatesan Guruswami | The degree of a determinant limits how many nonzero seeds lose rank. Extra output rows can improve the estimate when the evaluation windows are spaced appropriately. |
 
+## Derivations of algebraic elements
+
+| Key | Year | Reference | Use |
+| --- | --- | --- | --- |
+| [Ram56](Ram56.md) | 1956 | Lectures on the Algebraic Theory of Fields<br/>K. G. Ramanathan | Why does a known root sometimes fix its derivative? The three simple extensions in these lectures separate a free choice from an obstruction and a forced value. |
+| [Chu06](Chu06.md) | 2006 | Liouville’s Theorem on Integration in Terms of Elementary Functions<br/>R. C. Churchill | The proof separates solving for a derivative from showing that this choice gives a well-defined map on a quotient. Those are distinct obligations in a formal argument. |
+| [mathlib-deriv](mathlib-deriv.md) | 2026 | Differentiating polynomial evaluations in Mathlib<br/>Mathlib contributors | These declarations let a Lean proof keep its coefficient derivative and its formal polynomial derivative distinct. The resulting chain rule still works before any division. |
+
 ## Rank certificates
 
 | Key | Year | Reference | Use |

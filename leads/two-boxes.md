@@ -13,8 +13,10 @@ submissions:
 - 582e3790-36db-40df-8926-8dc9a00e9558
 - 597caa19-0eab-456f-ace9-7b86d53d06c5
 - 5b6723c7-88c1-4778-9a21-06d1214ccc01
+- 5f282a0b-5551-473b-87a5-6b7df15cfcbe
 - 6cba90ab-6219-4de3-80af-2e03c43cd7a6
 - 78870eea-f2c7-46bf-990f-c2d7c9d44bfc
+- a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a
 - ba241ea9-2b2a-4050-bdc1-7dc048d2e49e
 - c749f0dd-e9f6-4c22-922f-825cca413a4b
 - ea8ee432-4524-45f7-b282-d931cf514264
@@ -108,10 +110,12 @@ Produce two simultaneous relations in one ideal and one term order, with distinc
 - [Quadratic maxima and scheduling large imports](../submissions/582e3790.md) · Mahmoud514 · 69.82 bits · accepted
 - [What changed between two 69.85 attempts?](../submissions/5b6723c7.md) · gunjoh001 · 69.85 bits · accepted
 - [Two restrictions on exceptional factors](../submissions/6cba90ab.md) · gunjoh001 · 69.83 bits · accepted
+- [Why misses keep their full multiplicity](../submissions/a8a6ea55.md) · gunjoh001 · 69.86 bits · accepted
 - [One four-jet source and a mixed-volume estimate](../submissions/c749f0dd.md) · tianhanz · 69.80 bits · accepted
 - [Four-jet descent at agreement 179,633](../submissions/225ab0c1.md) · SinatrasC · failed · 69.80 claimed
 - [Shrinking the quotient space at each multiplicity](../submissions/597caa19.md) · Mahmoud514 · failed · 69.82 claimed
 - [Extending the low window with a pole-polynomial power](../submissions/ba241ea9.md) · gopikannappan · failed · 69.82 claimed
+- [Which seven blocks pay for nine agreements?](../submissions/5f282a0b.md) · gunjoh001 · validating · 69.87 claimed
 - [Moving the first height boundary to 2,418](../submissions/ea8ee432.md) · gunjoh001 · failed · 69.85 claimed
 
 ## Concepts
