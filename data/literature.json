@@ -2582,6 +2582,148 @@
       "checked_version": "arXiv:1011.1040v3",
       "pdf_sha256": "5fffa10845b13455b095793a430ff304d155cd1516324ae8f9b60847b51b6d71",
       "version_note": "Page numbers refer to the specified arXiv version."
+    },
+    {
+      "id": "Zem20",
+      "title": "The Combinatorics of Higher Derivatives of Implicit Functions",
+      "authors": [
+        "Shaul Zemel"
+      ],
+      "year": 2020,
+      "venue": "arXiv, 1711.07501v2",
+      "status": "Preprint edition",
+      "urls": [
+        "https://arxiv.org/abs/1711.07501v2",
+        "https://arxiv.org/pdf/1711.07501v2"
+      ],
+      "identifiers": {
+        "arxiv": "1711.07501v2"
+      },
+      "concepts": [
+        "implicit differentiation",
+        "jet coordinates",
+        "separant powers"
+      ],
+      "citations": [
+        {
+          "location": "Equations (1) and (2), p. 3",
+          "url": "https://arxiv.org/pdf/1711.07501v2#page=3",
+          "summary": "The first and second derivatives have denominator exponents one and three in the partial derivative with respect to the dependent variable."
+        },
+        {
+          "location": "Lemma 1, p. 4",
+          "url": "https://arxiv.org/pdf/1711.07501v2#page=4",
+          "summary": "A recurrence derived by the product rule tracks the numerator at denominator exponent 2n − 1."
+        }
+      ],
+      "relevance": "The powers in this recurrence suggest starting differentiation at the last available jet coordinate. The first implicit step contributes one power of the separant. Each later step contributes two.",
+      "limits": "These are derivatives of smooth implicit functions. The finite-field calculation needs an independent polynomial proof, including the integer coefficients in the product rule.",
+      "lead": "Write the first two cleared derivatives of the branch as fractions. How does the exponent change if the branch is already a third derivative?",
+      "checked_version": "arXiv:1711.07501v2",
+      "pdf_sha256": "4c801d4e8c882508e43ed48f23f375c1f9ce471b40c59808e0143c0a8d31ee7e",
+      "version_note": "Page numbers refer to the specified arXiv version."
+    },
+    {
+      "id": "BCD16",
+      "title": "Fast Computation of the Nth Term of an Algebraic Series over a Finite Prime Field",
+      "authors": [
+        "Alin Bostan",
+        "Gilles Christol",
+        "Philippe Dumas"
+      ],
+      "year": 2016,
+      "venue": "arXiv, 1602.00545v2",
+      "status": "Preprint edition",
+      "urls": [
+        "https://arxiv.org/abs/1602.00545v2",
+        "https://arxiv.org/pdf/1602.00545v2"
+      ],
+      "identifiers": {
+        "arxiv": "1602.00545v2"
+      },
+      "concepts": [
+        "algebraic series",
+        "finite fields",
+        "diagonals",
+        "section operators"
+      ],
+      "citations": [
+        {
+          "location": "Algorithm 3, p. 6",
+          "url": "https://arxiv.org/pdf/1602.00545v2#page=6",
+          "summary": "A diagonal representation gives matrices for section operators that read a coefficient using the digits of its index."
+        },
+        {
+          "location": "Theorem 8, p. 6",
+          "url": "https://arxiv.org/pdf/1602.00545v2#page=6",
+          "summary": "The precomputation for the displayed method has quadratic dependence on the characteristic up to logarithmic factors."
+        },
+        {
+          "location": "Theorem 11, p. 8",
+          "url": "https://arxiv.org/pdf/1602.00545v2#page=8",
+          "summary": "Using strips around the diagonal brings the characteristic dependence of precomputation down to linear up to logarithmic factors."
+        }
+      ],
+      "relevance": "For a branch specified by an algebraic equation with a simple root, a distant coefficient can be read by following the base-p digits of the index. Compare this representation with repeated differentiation of the jet equation.",
+      "limits": "The simple-root hypothesis must hold at the chosen base point. Even precomputation linear in the characteristic can be expensive at p = 2,130,706,433. The benchmark also needs a degree certificate.",
+      "lead": "At index 133,672, how many digits are needed in this characteristic? What data would have to be computed before the first digit?",
+      "checked_version": "arXiv:1602.00545v2",
+      "pdf_sha256": "f198bec8ff4c733124d71dd566ea787bf234766dd45aedf384b5573c21e45943",
+      "version_note": "Page numbers refer to the specified arXiv version."
+    },
+    {
+      "id": "BCCD18",
+      "title": "Fast Coefficient Computation for Algebraic Power Series in Positive Characteristic",
+      "authors": [
+        "Alin Bostan",
+        "Xavier Caruso",
+        "Gilles Christol",
+        "Philippe Dumas"
+      ],
+      "year": 2018,
+      "venue": "arXiv, 1806.06543v1",
+      "status": "Preprint edition",
+      "urls": [
+        "https://arxiv.org/abs/1806.06543v1",
+        "https://arxiv.org/pdf/1806.06543v1"
+      ],
+      "identifiers": {
+        "arxiv": "1806.06543v1"
+      },
+      "concepts": [
+        "algebraic series",
+        "section operators",
+        "resultant",
+        "separability"
+      ],
+      "citations": [
+        {
+          "location": "Problem statement, p. 1",
+          "url": "https://arxiv.org/pdf/1806.06543v1#page=1",
+          "summary": "The equation is irreducible and separable over a rational function field over a perfect field of positive characteristic."
+        },
+        {
+          "location": "Theorem 2.2, p. 4",
+          "url": "https://arxiv.org/pdf/1806.06543v1#page=4",
+          "summary": "Taking a section preserves the space of fractions with denominator the y-derivative and numerator degrees below h in t and d in y, modulo the equation."
+        },
+        {
+          "location": "Lemma 3.3, p. 9",
+          "url": "https://arxiv.org/pdf/1806.06543v1#page=9",
+          "summary": "An order of vanishing of at least 2dh forces the bounded numerator to vanish. The resultant has degree at most d(h − 1) + h(d − 1)."
+        },
+        {
+          "location": "Theorem 3.4, p. 9",
+          "url": "https://arxiv.org/pdf/1806.06543v1#page=9",
+          "summary": "The coefficient algorithm uses initial data specifying the branch and increases precision with Hensel lifting."
+        }
+      ],
+      "relevance": "A bounded numerator space is stable under the section operators after division by a fixed partial derivative. The paper also gives a finite test for identifying such a numerator from its series.",
+      "limits": "One needs an irreducible, separable algebraic equation, a branch and sufficient initial coefficients. A differential equation in four coordinates alone does not supply a useful bidegree for that equation.",
+      "lead": "Compare the precision 2dh with the Taylor length in the accepted proof. Which bidegrees leave room for identification?",
+      "checked_version": "arXiv:1806.06543v1",
+      "pdf_sha256": "3047dc62aebba5af2ab25d387a688f7311a1bbe19dfb86cfa4be4242f6a2b63d",
+      "version_note": "Page numbers refer to the specified arXiv version."
     }
   ],
   "leads": [
@@ -2798,6 +2940,19 @@
       "status": "Exact small examples checked, formal transfer open",
       "summary": "A degree bound selects the largest column grades. Some choices force the determinant to vanish. For the pole matrix the best nonzero minor can be found by counting ranks at successive grade thresholds.",
       "next_step": "Take B = 10, J = 4 and offset 13. Verify that the first ten columns in descending grade have rank eight, then check that one grade-eight column completes the basis."
+    },
+    {
+      "id": "short-jet",
+      "sources": [
+        "Zem20",
+        "BCD16",
+        "BCCD18",
+        "mathlib-deriv",
+        "benchmark"
+      ],
+      "status": "Polynomial identity proved in Lean, effect on degree bounds open",
+      "summary": "The public four-coordinate recurrence starts with the word. Starting with six times its third Hasse derivative removes seven powers of the separant exactly. The Lean example proves the factorization and the ideal tests away from its zeros.",
+      "next_step": "Compare the integer degree estimates for both numerators at order 133,672. Identify exactly where the proof restricts to primes missing the separant."
     }
   ]
 }

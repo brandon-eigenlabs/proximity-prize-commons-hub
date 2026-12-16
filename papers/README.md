@@ -58,6 +58,14 @@ Start with the protected [Lean target](benchmark.md) and the [reduction](ABF26.m
 | [Chu06](Chu06.md) | 2006 | Liouville’s Theorem on Integration in Terms of Elementary Functions<br/>R. C. Churchill | The proof separates solving for a derivative from showing that this choice gives a well-defined map on a quotient. Those are distinct obligations in a formal argument. |
 | [mathlib-deriv](mathlib-deriv.md) | 2026 | Differentiating polynomial evaluations in Mathlib<br/>Mathlib contributors | These declarations let a Lean proof keep its coefficient derivative and its formal polynomial derivative distinct. The resulting chain rule still works before any division. |
 
+## Jet coordinates and algebraic series
+
+| Key | Year | Reference | Use |
+| --- | --- | --- | --- |
+| [Zem20](Zem20.md) | 2020 | The Combinatorics of Higher Derivatives of Implicit Functions<br/>Shaul Zemel | The powers in this recurrence suggest starting differentiation at the last available jet coordinate. The first implicit step contributes one power of the separant. Each later step contributes two. |
+| [BCD16](BCD16.md) | 2016 | Fast Computation of the Nth Term of an Algebraic Series over a Finite Prime Field<br/>Alin Bostan, Gilles Christol, Philippe Dumas | For a branch specified by an algebraic equation with a simple root, a distant coefficient can be read by following the base-p digits of the index. Compare this representation with repeated differentiation of the jet equation. |
+| [BCCD18](BCCD18.md) | 2018 | Fast Coefficient Computation for Algebraic Power Series in Positive Characteristic<br/>Alin Bostan, Xavier Caruso, Gilles Christol, Philippe Dumas | A bounded numerator space is stable under the section operators after division by a fixed partial derivative. The paper also gives a finite test for identifying such a numerator from its series. |
+
 ## Weighted column rank and polynomial bases
 
 | Key | Year | Reference | Use |

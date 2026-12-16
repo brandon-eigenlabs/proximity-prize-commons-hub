@@ -8,6 +8,8 @@ cites: []
 submissions: []
 relations:
 - rel: motivates
+  target: leads/short-jet.md
+- rel: motivates
   target: leads/slope-test.md
 ---
 
@@ -47,11 +49,12 @@ Evaluate Y² − t using the declaration at line 127. Check which summand would 
 
 ## Connected concepts
 
-[When a root fixes a derivative](../concepts/separability.md)
+[When a root fixes a derivative](../concepts/separability.md) · [Jet coordinates and implicit derivatives](../concepts/jet-coordinates.md)
 
 ## Research questions
 
 - [When does one ordinate determine a slope?](../leads/slope-test.md)
+- [Can a shorter jet remove seven powers of the separant?](../leads/short-jet.md)
 
 ## Text consulted
 

@@ -13,6 +13,8 @@ submissions:
 - a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a
 relations:
 - rel: motivates
+  target: leads/short-jet.md
+- rel: motivates
   target: leads/slope-test.md
 - rel: cites
   target: papers/Chu06.md
@@ -56,7 +58,8 @@ Set D(t) = 1 and compare the slope equations from Y − t and its square at the 
 ## Research questions
 
 - [When does one ordinate determine a slope?](../leads/slope-test.md)
+- [Can a shorter jet remove seven powers of the separant?](../leads/short-jet.md)
 
 ## Related concepts
 
-[Projection, slopes and seed degrees](geometry.md) · [How many roots does a resultant count?](resultant.md) · [Multiplicity and common factors](multiplicity.md) · [Rank over a fixed field](fixed-field.md)
+[Projection, slopes and seed degrees](geometry.md) · [How many roots does a resultant count?](resultant.md) · [Multiplicity and common factors](multiplicity.md) · [Rank over a fixed field](fixed-field.md) · [Jet coordinates and implicit derivatives](jet-coordinates.md)

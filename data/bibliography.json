@@ -1822,6 +1822,7 @@
       ],
       "transfer_status": "deployed",
       "concepts": [
+        "jet-coordinates",
         "separability"
       ],
       "limitations": "Using the chain rule requires compatible differential structures. The library does not choose which seed variables the application holds constant."
@@ -1951,6 +1952,110 @@
         "weighted-columns"
       ],
       "limitations": "The theorem compares module bases for two orders. An arbitrary collection of columns need not be a basis, and a degree bound may be strict."
+    },
+    {
+      "id": "Zem20",
+      "authors": [
+        "Shaul Zemel"
+      ],
+      "title": "The Combinatorics of Higher Derivatives of Implicit Functions",
+      "year": 2020,
+      "venue": "arXiv, 1711.07501v2",
+      "relevance": "The powers in this recurrence suggest starting differentiation at the last available jet coordinate. The first implicit step contributes one power of the separant. Each later step contributes two.",
+      "identifiers": {
+        "arxiv": "1711.07501v2",
+        "url": "https://arxiv.org/abs/1711.07501v2"
+      },
+      "locators": [
+        {
+          "location": "Equations (1) and (2), p. 3",
+          "claim": "The first and second derivatives have denominator exponents one and three in the partial derivative with respect to the dependent variable."
+        },
+        {
+          "location": "Lemma 1, p. 4",
+          "claim": "A recurrence derived by the product rule tracks the numerator at denominator exponent 2n − 1."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "jet-coordinates"
+      ],
+      "limitations": "These are derivatives of smooth implicit functions. The finite-field calculation needs an independent polynomial proof, including the integer coefficients in the product rule."
+    },
+    {
+      "id": "BCD16",
+      "authors": [
+        "Alin Bostan",
+        "Gilles Christol",
+        "Philippe Dumas"
+      ],
+      "title": "Fast Computation of the Nth Term of an Algebraic Series over a Finite Prime Field",
+      "year": 2016,
+      "venue": "arXiv, 1602.00545v2",
+      "relevance": "For a branch specified by an algebraic equation with a simple root, a distant coefficient can be read by following the base-p digits of the index. Compare this representation with repeated differentiation of the jet equation.",
+      "identifiers": {
+        "arxiv": "1602.00545v2",
+        "url": "https://arxiv.org/abs/1602.00545v2"
+      },
+      "locators": [
+        {
+          "location": "Algorithm 3, p. 6",
+          "claim": "A diagonal representation gives matrices for section operators that read a coefficient using the digits of its index."
+        },
+        {
+          "location": "Theorem 8, p. 6",
+          "claim": "The precomputation for the displayed method has quadratic dependence on the characteristic up to logarithmic factors."
+        },
+        {
+          "location": "Theorem 11, p. 8",
+          "claim": "Using strips around the diagonal brings the characteristic dependence of precomputation down to linear up to logarithmic factors."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "jet-coordinates"
+      ],
+      "limitations": "The simple-root hypothesis must hold at the chosen base point. Even precomputation linear in the characteristic can be expensive at p = 2,130,706,433. The benchmark also needs a degree certificate."
+    },
+    {
+      "id": "BCCD18",
+      "authors": [
+        "Alin Bostan",
+        "Xavier Caruso",
+        "Gilles Christol",
+        "Philippe Dumas"
+      ],
+      "title": "Fast Coefficient Computation for Algebraic Power Series in Positive Characteristic",
+      "year": 2018,
+      "venue": "arXiv, 1806.06543v1",
+      "relevance": "A bounded numerator space is stable under the section operators after division by a fixed partial derivative. The paper also gives a finite test for identifying such a numerator from its series.",
+      "identifiers": {
+        "arxiv": "1806.06543v1",
+        "url": "https://arxiv.org/abs/1806.06543v1"
+      },
+      "locators": [
+        {
+          "location": "Problem statement, p. 1",
+          "claim": "The equation is irreducible and separable over a rational function field over a perfect field of positive characteristic."
+        },
+        {
+          "location": "Theorem 2.2, p. 4",
+          "claim": "Taking a section preserves the space of fractions with denominator the y-derivative and numerator degrees below h in t and d in y, modulo the equation."
+        },
+        {
+          "location": "Lemma 3.3, p. 9",
+          "claim": "An order of vanishing of at least 2dh forces the bounded numerator to vanish. The resultant has degree at most d(h − 1) + h(d − 1)."
+        },
+        {
+          "location": "Theorem 3.4, p. 9",
+          "claim": "The coefficient algorithm uses initial data specifying the branch and increases precision with Hensel lifting."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "jet-coordinates"
+      ],
+      "limitations": "One needs an irreducible, separable algebraic equation, a branch and sufficient initial coefficients. A differential equation in four coordinates alone does not supply a useful bidegree for that equation."
     }
   ],
   "rights_notice": "Curated metadata and original mappings only. Authors retain rights to their papers, proofs, code and notes. No additional permission to redistribute is granted here."

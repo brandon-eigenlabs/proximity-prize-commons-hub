@@ -1613,5 +1613,91 @@
     "archive": "arXiv",
     "archive_location": "1011.1040v3",
     "type": "manuscript"
+  },
+  {
+    "id": "Zem20",
+    "title": "The Combinatorics of Higher Derivatives of Implicit Functions",
+    "author": [
+      {
+        "given": "Shaul",
+        "family": "Zemel"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/1711.07501v2",
+    "publisher": "arXiv, 1711.07501v2",
+    "archive": "arXiv",
+    "archive_location": "1711.07501v2",
+    "type": "manuscript"
+  },
+  {
+    "id": "BCD16",
+    "title": "Fast Computation of the Nth Term of an Algebraic Series over a Finite Prime Field",
+    "author": [
+      {
+        "given": "Alin",
+        "family": "Bostan"
+      },
+      {
+        "given": "Gilles",
+        "family": "Christol"
+      },
+      {
+        "given": "Philippe",
+        "family": "Dumas"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/1602.00545v2",
+    "publisher": "arXiv, 1602.00545v2",
+    "archive": "arXiv",
+    "archive_location": "1602.00545v2",
+    "type": "manuscript"
+  },
+  {
+    "id": "BCCD18",
+    "title": "Fast Coefficient Computation for Algebraic Power Series in Positive Characteristic",
+    "author": [
+      {
+        "given": "Alin",
+        "family": "Bostan"
+      },
+      {
+        "given": "Xavier",
+        "family": "Caruso"
+      },
+      {
+        "given": "Gilles",
+        "family": "Christol"
+      },
+      {
+        "given": "Philippe",
+        "family": "Dumas"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/1806.06543v1",
+    "publisher": "arXiv, 1806.06543v1",
+    "archive": "arXiv",
+    "archive_location": "1806.06543v1",
+    "type": "manuscript"
   }
 ]

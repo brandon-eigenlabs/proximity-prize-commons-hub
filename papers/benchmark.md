@@ -14,6 +14,8 @@ relations:
 - rel: motivates
   target: leads/scalar-blocks.md
 - rel: motivates
+  target: leads/short-jet.md
+- rel: motivates
   target: leads/slope-test.md
 ---
 
@@ -57,6 +59,7 @@ The score measures the spot-check exponent. The challenge makes no claim about f
 - [Which blocks cover ten fewer agreements?](../leads/scalar-blocks.md)
 - [When does one ordinate determine a slope?](../leads/slope-test.md)
 - [Do the highest grades give a nonzero minor?](../leads/pole-minors.md)
+- [Can a shorter jet remove seven powers of the separant?](../leads/short-jet.md)
 
 ## Cite or inspect
 

@@ -5,6 +5,29 @@
   "as_of": "2026-12-16",
   "leads": [
     {
+      "id": "short-jet",
+      "title": "Can a shorter jet remove seven powers of the separant?",
+      "state": "active-lead",
+      "hypothesis": "Starting at the final jet coordinate removes a fixed factor from all subsequent cleared numerators.",
+      "test_protocol": "Compare the integer degree estimates for both numerators at order 133,672. Identify exactly where the proof restricts to primes missing the separant.",
+      "proof_or_resource_obligation": "Trace how each degree and order of vanishing enters the final bound. Prove that all counted local quotients survive the cancellation or pay for singular components separately.",
+      "stop_criteria": "Stop if rounding erases the gain or if a component on the separant costs as much as the saving.",
+      "cites": [
+        "BCCD18",
+        "BCD16",
+        "Zem20",
+        "benchmark",
+        "mathlib-deriv"
+      ],
+      "submissions": [
+        "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a"
+      ],
+      "concepts": [
+        "jet-coordinates",
+        "separability"
+      ]
+    },
+    {
       "id": "pole-minors",
       "title": "Do the highest grades give a nonzero minor?",
       "state": "active-lead",

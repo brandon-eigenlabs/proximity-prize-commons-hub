@@ -2,7 +2,7 @@
 
 A reading guide to the **KoalaBear lower track**. Follow a proof from the protocol statement to a specific Lean line, compare the published radii or find a research question with a concrete first test.
 
-**v0.16.0** · Competition results as of 2026-12-16 01:02 UTC · 52 research works · 5 primary references · 27 concepts · 32 proof notes · 129 accepted records
+**v0.17.0** · Competition results as of 2026-12-16 01:32 UTC · 55 research works · 5 primary references · 28 concepts · 32 proof notes · 129 accepted records
 
 The highest accepted result in this snapshot is **69.86 bits** at `246/781`, with **179,574 agreements**. [Open the source](https://github.com/proximity-prize/proximity-prize/tree/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower) · [Check the live leaderboard](https://better.codes/)
 
@@ -31,6 +31,8 @@ The highest accepted result in this snapshot is **69.86 bits** at `246/781`, wit
 | 69.86 accepted | 246/781 | 179,574 | [Why the misses count](submissions/a8a6ea55.md) |
 | 69.87 validating | 751/2384 | 179,565 | [Seven blocks and their rank certificates](submissions/5f282a0b.md) |
 | 69.87 validating | 751/2384 | 179,565 | [A separate charge for the amplitude](submissions/d7cb7c38.md) |
+
+**Where do seven extra powers enter?** The [Lean example](leads/short-jet.md) starts at the third derivative already stored in the jet. It proves an exact factorization of the public numerator and checks when ideal membership is preserved.
 
 **Which columns survive together?** In [a nine-row example](leads/pole-minors.md) the highest grades give 68, while the best nonzero minor gives 67. The same calculation saves about 0.057% of one pole moment at a public parameter set.
 
@@ -70,6 +72,6 @@ The exact fraction matters. Moving anywhere inside the 179,643-agreement cell st
 
 [Bibliography with locators](data/bibliography.json) · [Accepted snapshot](data/frontier.json) · [Lineage](data/submissions.json) · [Lead tests](data/leads.json) · [Typed graph](data/semantic-graph.jsonld) · [Inventory](inventory.json)
 
-[Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-016) · [Research Commons repository](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub) · [Report a correction](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new)
+[Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-017) · [Research Commons repository](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub) · [Report a correction](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new)
 
 This independent reading guide uses AI-assisted curation. It carries no endorsement from the competition or the authors of the linked works. Cite the original proofs and papers for their results.

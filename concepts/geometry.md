@@ -117,4 +117,4 @@ Compare bounds computed on the full projection with the sum after splitting. Acc
 
 ## Related concepts
 
-[Multiplicity and common factors](multiplicity.md) · [Covering the overhead intervals](heights.md) · [Interpolation and local rank](interpolation.md) · [Footprints and high-order zeros](footprint.md) · [Polynomial translation in interpolation](shift.md) · [Mixed volume and coordinate boundaries](mixed.md) · [How many roots does a resultant count?](resultant.md) · [What survives division by a graph?](residuals.md) · [When a root fixes a derivative](separability.md)
+[Multiplicity and common factors](multiplicity.md) · [Covering the overhead intervals](heights.md) · [Interpolation and local rank](interpolation.md) · [Footprints and high-order zeros](footprint.md) · [Polynomial translation in interpolation](shift.md) · [Mixed volume and coordinate boundaries](mixed.md) · [How many roots does a resultant count?](resultant.md) · [What survives division by a graph?](residuals.md) · [When a root fixes a derivative](separability.md) · [Jet coordinates and implicit derivatives](jet-coordinates.md)
