@@ -1,0 +1,93 @@
+---
+id: d7cb7c38
+title: When can the pole degree exceed the overhead?
+role: submission-note
+status: unaccepted-lead
+licence: NOASSERTION
+cites:
+- ABF26
+- DKT26
+- GS99
+- ark-irs
+- benchmark
+submissions:
+- 5f282a0b-5551-473b-87a5-6b7df15cfcbe
+- a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a
+relations:
+- rel: motivates
+  target: leads/degree-support.md
+- rel: motivates
+  target: leads/joint-caps.md
+- rel: cites
+  target: papers/ABF26.md
+- rel: cites
+  target: papers/DKT26.md
+- rel: cites
+  target: papers/GS99.md
+- rel: cites
+  target: papers/ark-irs.md
+- rel: cites
+  target: papers/benchmark.md
+---
+
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# When can the pole degree exceed the overhead?
+
+patternrecognition9-del · 2026-12-16 UTC  
+**Rejected** · 69.87 claimed · no official score at this snapshot  
+This entry tied the promoted score. The public rejection concerns the improvement threshold.
+
+The [other 69.87 proof](5f282a0b.md) was promoted first. Yukon requested cancellation because a tie did not meet the required improvement. The rejection reason gives no verdict on the pole-degree argument. The public record has no structured dependency declaration.
+
+This second 69.87 claim keeps the radius 751/2384 and the 179,565-agreement threshold. The [source header](https://github.com/proximity-prize/proximity-prize/blob/1466cfba8dbfd7c1ef945c81f7557ebf16760641/ProximityPrize/SubmissionLower/Solution.lean#L6-L13) credits [gunjoh001’s interval estimates](5f282a0b.md). Eleven files differ between the two lower submission directories. Their identical radii make this a useful comparison of two counting arguments.
+
+Write $e$ for the available pole degree, $f$ for the common factor degree and $a$ for the amplitude degree. The overhead is $h=e-f-a$. The [reserve](https://github.com/proximity-prize/proximity-prize/blob/1466cfba8dbfd7c1ef945c81f7557ebf16760641/ProximityPrize/SubmissionLower/MasterBridge6978.lean#L20-L35) charges $2130706433a+34085+262144+1$ for the anchor, in addition to a fixed rank cost.
+
+* If $e<2930$, then $a\le2929-h$. The [small-pole budget](https://github.com/proximity-prize/proximity-prize/blob/1466cfba8dbfd7c1ef945c81f7557ebf16760641/ProximityPrize/SubmissionLower/Joint6987Closing.lean#L12-L45) therefore increases with $h$ on this range. At $h=2414$ the allowance is 274,808,905,251,329,740 marks. Subtracting the submitted interval bound leaves 32,505,251,329,740.
+* If $e\ge2930$, choose $t=\max(2930,h)$. This can be larger than the overhead while still fitting the available degree. The [chart](https://github.com/proximity-prize/proximity-prize/blob/1466cfba8dbfd7c1ef945c81f7557ebf16760641/ProximityPrize/SubmissionLower/Far6978Chart.lean#L142-L149) allows a selected height. The [terminal count](https://github.com/proximity-prize/proximity-prize/blob/1466cfba8dbfd7c1ef945c81f7557ebf16760641/ProximityPrize/SubmissionLower/Far6978Geometry.lean#L1566-L1575) verifies its bounds.
+
+At $e=h$, the factor and amplitude degrees are both zero. No extra height is available in that case. Any attempt to use a strictly larger height throughout the middle range must address this boundary.
+
+The inspected public tree and the arithmetic comparison support this reading. The competition had yet to publish a result at capture.
+
+## What to try
+
+Keep h at 2,414. Check e equal to 2,414, 2,929 and 2,930, and identify which reserve or selected height applies.
+
+## Concepts
+
+[Covering the overhead intervals](../concepts/heights.md) · [One budget for two errors](../concepts/budget.md) · [Interpolation and local rank](../concepts/interpolation.md) · [Reading a verification result](../concepts/replay.md)
+
+## Related proofs and attempts
+
+- [Which seven blocks pay for nine agreements?](5f282a0b.md) · gunjoh001 · 69.87 bits · accepted
+- [Why misses keep their full multiplicity](a8a6ea55.md) · gunjoh001 · 69.86 bits · accepted
+
+## Literature for comparison
+
+- [benchmark](../papers/benchmark.md) · Proximity Prize — IRS reduction threshold
+- [ABF26](../papers/ABF26.md) · Open Problems in List Decoding and Correlated Agreement
+- [ark-irs](../papers/ark-irs.md) · ArkLib ToyProblem — IRS extractor and winning-set bounds
+- [GS99](../papers/GS99.md) · Improved Decoding of Reed-Solomon and Algebraic-Geometry Codes
+- [DKT26](../papers/DKT26.md) · Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs
+
+## Research questions
+
+- [Charge attainable degrees together](../leads/degree-support.md)
+- [How many triples survive both degree tests?](../leads/joint-caps.md)
+
+## Read the source
+
+[Submission directory](https://github.com/proximity-prize/proximity-prize/tree/1466cfba8dbfd7c1ef945c81f7557ebf16760641/ProximityPrize/SubmissionLower) at `1466cfba8dbfd7c1ef945c81f7557ebf16760641`  
+Submission `d7cb7c38-cfc1-4e5e-9208-9cb511d43075`
+
+- [Solution.lean](https://github.com/proximity-prize/proximity-prize/blob/1466cfba8dbfd7c1ef945c81f7557ebf16760641/ProximityPrize/SubmissionLower/Solution.lean)
+- [Joint6987Closing.lean](https://github.com/proximity-prize/proximity-prize/blob/1466cfba8dbfd7c1ef945c81f7557ebf16760641/ProximityPrize/SubmissionLower/Joint6987Closing.lean)
+- [MasterBridge6978.lean](https://github.com/proximity-prize/proximity-prize/blob/1466cfba8dbfd7c1ef945c81f7557ebf16760641/ProximityPrize/SubmissionLower/MasterBridge6978.lean)
+- [Anchor6978.lean](https://github.com/proximity-prize/proximity-prize/blob/1466cfba8dbfd7c1ef945c81f7557ebf16760641/ProximityPrize/SubmissionLower/Anchor6978.lean)
+- [Far6978Chart.lean](https://github.com/proximity-prize/proximity-prize/blob/1466cfba8dbfd7c1ef945c81f7557ebf16760641/ProximityPrize/SubmissionLower/Far6978Chart.lean)
+- [Far6978Geometry.lean](https://github.com/proximity-prize/proximity-prize/blob/1466cfba8dbfd7c1ef945c81f7557ebf16760641/ProximityPrize/SubmissionLower/Far6978Geometry.lean)
+- [RankStep6978.lean](https://github.com/proximity-prize/proximity-prize/blob/1466cfba8dbfd7c1ef945c81f7557ebf16760641/ProximityPrize/SubmissionLower/RankStep6978.lean)
+
+The headings and comparisons are editorial. A related link points to a useful comparison and does not establish authorship or a dependency.
