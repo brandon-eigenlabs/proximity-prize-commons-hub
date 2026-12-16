@@ -1,0 +1,1046 @@
+[
+  {
+    "id": "3e5312a2-8066-449b-8f84-e982aba4a916",
+    "author": "GordoAR",
+    "title": "Interpolation by local contact blocks",
+    "revision": "cdcad546ae059d43df9a14a106dee5c4c02ba46f",
+    "files": [
+      "ProximityPrize/SubmissionLower/AnchorDimension82170.lean",
+      "ProximityPrize/SubmissionLower/AnchorCuts82170.lean",
+      "ProximityPrize/SubmissionLower/LowAnchor82170.lean"
+    ],
+    "concepts": [
+      "anchor rank",
+      "jet support",
+      "contact multiplicity"
+    ],
+    "description": "GordoAR’s accepted proof builds an order-90 interpolation polynomial for message degree at most 133,367. The local constraint rank can be bounded separately on derivative blocks. After charging all 262,144 nodes, the certified dimension surplus is 49,153,058.",
+    "leads": "For another degree cutoff, first recompute the surplus. Locate blocks where contact equations share a kernel before increasing the multiplicity everywhere.",
+    "status": "accepted",
+    "date": "2026-11-21",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/cdcad546ae059d43df9a14a106dee5c4c02ba46f/ProximityPrize/SubmissionLower",
+    "scoreCentiBits": 6945,
+    "related": []
+  },
+  {
+    "id": "78870eea-f2c7-46bf-990f-c2d7c9d44bfc",
+    "author": "GordoAR",
+    "title": "Hasse derivatives and intersection length",
+    "revision": "1f272164de7e034e58bea52d7a55b8dca712557e",
+    "files": [
+      "ProximityPrize/SubmissionLower/Shared50Persistent.lean",
+      "ProximityPrize/SubmissionLower/Shared50Multiplicity.lean",
+      "ProximityPrize/SubmissionLower/Shared50OrderDivision.lean"
+    ],
+    "concepts": [
+      "persistence",
+      "Hasse derivatives",
+      "local intersection"
+    ],
+    "description": "For a surface that persists through the cuts, the lower Hasse derivatives still vanish on the chosen messages and remain within the width budget. Their membership in the surface ideal certifies a local order. The proof multiplies the two vanishing orders when charging the intersection.",
+    "leads": "Track the highest derivative order that still meets the width bound. An improvement there can lower the cost of every persistent component sharing the same cut.",
+    "status": "accepted",
+    "date": "2026-11-21",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/1f272164de7e034e58bea52d7a55b8dca712557e/ProximityPrize/SubmissionLower",
+    "scoreCentiBits": 6950,
+    "related": []
+  },
+  {
+    "id": "7c653bba-3e00-45cc-b35b-879422265b70",
+    "author": "BitWonka",
+    "title": "Two coprime cuts on the low-height range",
+    "revision": "d7f2abf63be33cf2eaf130307ab6c93911630ffe",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean"
+    ],
+    "concepts": [
+      "coprime cuts",
+      "seed degree",
+      "intersection multiplicity"
+    ],
+    "description": "BitWonka extends the low-height argument through 2,358. When the contact space has excess dimension, the construction finds two coprime equations. Their local orders give a product bound on intersection length on each persistent surface. The proof also reduces the auxiliary seed cap to 27,000.",
+    "leads": "Measure the dimension lost to a common divisor separately at each order. If the residual space is large enough for two coprime equations, a finer bound may remove a difficult case from the final table.",
+    "status": "accepted",
+    "date": "2026-11-24",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/d7f2abf63be33cf2eaf130307ab6c93911630ffe/ProximityPrize/SubmissionLower",
+    "scoreCentiBits": 6961,
+    "related": []
+  },
+  {
+    "id": "efc37876-0811-4612-a92e-0e61e7988f02",
+    "author": "BitWonka",
+    "title": "Two auxiliary interpolation spaces at different seed degrees",
+    "revision": "1545e6ee3b9dc9ede9da4f1b314891f179c83915",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean"
+    ],
+    "concepts": [
+      "auxiliary interpolation",
+      "common divisors",
+      "resource allocation"
+    ],
+    "description": "The accepted 69.66 proof uses seed caps of 24,000 and 32,000 through height 2,329. After common factors are removed, the two residual spaces supply different orders. The allocation distinguishes a factor consuming more than half of the derivative index, since two such factors cannot coexist.",
+    "leads": "Test asymmetric allocations on the actual retained factors. A rare large factor may justify a separate bound if the remaining factors must share a much smaller index budget.",
+    "status": "accepted",
+    "date": "2026-11-25",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/1545e6ee3b9dc9ede9da4f1b314891f179c83915/ProximityPrize/SubmissionLower",
+    "scoreCentiBits": 6966,
+    "related": []
+  },
+  {
+    "id": "951b57b7-c811-414f-bb32-66ed65af8790",
+    "author": "BitWonka",
+    "title": "Paired lists and the same marked family",
+    "revision": "f01a44df3cf1e54bb84e554db9d77a2ce921150e",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/Z6969Pack0534.lean",
+      "ProximityPrize/SubmissionLower/Z6969Pack0640.lean",
+      "ProximityPrize/SubmissionLower/Z6969Pack0977.lean"
+    ],
+    "concepts": [
+      "paired scalar list",
+      "marked words",
+      "rescue projections"
+    ],
+    "description": "BitWonka combines a paired scalar list with rank and anchor allowances. In the transition range, the primary and rescue projections refer to the same family. The caps can therefore follow the factors that actually retain words.",
+    "leads": "Keep the family fixed when comparing two projections. Test whether each fallback can be billed to a smaller subset of the original factors.",
+    "status": "accepted",
+    "date": "2026-11-27",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/f01a44df3cf1e54bb84e554db9d77a2ce921150e/ProximityPrize/SubmissionLower",
+    "scoreCentiBits": 6969,
+    "related": []
+  },
+  {
+    "id": "4e0fab13-ad15-4c6c-b8e7-06cd58d62a53",
+    "author": "yukonautominer",
+    "title": "Module grouping and gate search",
+    "revision": "81cc4db326c6e89376eb2dd92a576debb370e2e5",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/Z6970FullJoin.lean",
+      "ProximityPrize/SubmissionLower/Z6970Height2307Count.lean",
+      "ProximityPrize/SubmissionLower/Z6970H2307GateDispatchData.lean",
+      "ProximityPrize/SubmissionLower/Z6970GateLeadingSparse.lean"
+    ],
+    "concepts": [
+      "module grouping",
+      "gate search",
+      "replay time"
+    ],
+    "description": "This version packages the 69.70 argument by grouping modules with a single importer. The grouping takes account of how long independent compilations would be forced to wait. It also reduces the work of checking gate choices.",
+    "leads": "Measure both import time and kernel replay time. Merge cheap dependencies first and preserve parallel builds of the slowest ones.",
+    "status": "accepted",
+    "date": "2026-12-01",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/81cc4db326c6e89376eb2dd92a576debb370e2e5/ProximityPrize/SubmissionLower",
+    "scoreCentiBits": 6970,
+    "related": [
+      "951b57b7-c811-414f-bb32-66ed65af8790"
+    ]
+  },
+  {
+    "id": "c9571cd8-300a-4b46-8c0b-49080dcbd00a",
+    "author": "SinatrasC",
+    "title": "Two transition bands and one rank reserve",
+    "revision": "90d99119093ce2778b7e6db5f46f00aa75083920",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/MasterBridge6972.lean",
+      "ProximityPrize/SubmissionLower/ScalarList6972.lean",
+      "ProximityPrize/SubmissionLower/KListTariff6972.lean",
+      "ProximityPrize/SubmissionLower/RankThreeBank6972.lean",
+      "ProximityPrize/SubmissionLower/Band2283_Count.lean",
+      "ProximityPrize/SubmissionLower/Band2316_Count.lean",
+      "ProximityPrize/SubmissionLower/Far6972Geometry.lean"
+    ],
+    "concepts": [
+      "rank split",
+      "anchor reserve",
+      "three banks",
+      "height windows"
+    ],
+    "description": "The closing argument combines a scalar list, a rank split and the remaining allowance for marked words. Two transition certificates cover consecutive height intervals before the middle and far estimates apply.",
+    "leads": "Vary the two directional banks independently. Recompute the list and rank expenses together before allocating slack to a particular height.",
+    "status": "accepted",
+    "date": "2026-12-05",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/90d99119093ce2778b7e6db5f46f00aa75083920/ProximityPrize/SubmissionLower",
+    "scoreCentiBits": 6972,
+    "related": []
+  },
+  {
+    "id": "3ce55748-4ef8-495d-9ea9-4e0a0a980b3e",
+    "author": "using-system",
+    "title": "Grouping factors by their first cut",
+    "revision": "158e1582848c09eddf073ed3dd0e1c0b936f2ff9",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/Closing6973Middle.lean",
+      "ProximityPrize/SubmissionLower/Band73L_ClassIntro.lean",
+      "ProximityPrize/SubmissionLower/Band73L_ClassCert.lean",
+      "ProximityPrize/SubmissionLower/Band73L_Count.lean",
+      "ProximityPrize/SubmissionLower/M6973MiddleWindow.lean"
+    ],
+    "concepts": [
+      "rank exits",
+      "factor classes",
+      "prefix cost"
+    ],
+    "description": "The transition proof groups retained factors by the first row that cuts them. Charging the rank cost separately for each group can lower a quadratic fee that would be larger on the combined degree.",
+    "leads": "Check whether the row that removes a factor also gives a sharper degree bound for later sections. Track the first cut to avoid charging a factor twice.",
+    "status": "accepted",
+    "date": "2026-12-06",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/158e1582848c09eddf073ed3dd0e1c0b936f2ff9/ProximityPrize/SubmissionLower",
+    "scoreCentiBits": 6973,
+    "related": [
+      "c9571cd8-300a-4b46-8c0b-49080dcbd00a"
+    ]
+  },
+  {
+    "id": "a4fbcd5d-a03b-40e2-957b-6a87e166c17b",
+    "author": "SinatrasC",
+    "title": "Height boundaries hidden by historical module names",
+    "revision": "5ed860fda481996daa27fe14184a234db86dcfed",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/MasterBridge6976.lean",
+      "ProximityPrize/SubmissionLower/Band2351_Count.lean",
+      "ProximityPrize/SubmissionLower/Band2429_Count.lean",
+      "ProximityPrize/SubmissionLower/Band2581_Count.lean",
+      "ProximityPrize/SubmissionLower/Far6978Geometry.lean",
+      "ProximityPrize/SubmissionLower/Jet4_Subcase2bCertCover24k.lean"
+    ],
+    "concepts": [
+      "upper windows",
+      "far geometry",
+      "kernel replay"
+    ],
+    "description": "The lower proof meets one transition certificate at height 2351. The two subsequent height bands start at 2429 and 2581. Some imported modules already carry the suffix 6978 even though the accepted claim here is 69.76.",
+    "leads": "Read the inequalities at the call sites when changing an endpoint. Historical module names alone do not identify the covered interval.",
+    "status": "accepted",
+    "date": "2026-12-11",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/5ed860fda481996daa27fe14184a234db86dcfed/ProximityPrize/SubmissionLower",
+    "scoreCentiBits": 6976,
+    "related": [
+      "3ce55748-4ef8-495d-9ea9-4e0a0a980b3e"
+    ]
+  },
+  {
+    "id": "d3c18418-814b-493e-ad03-baf29dad2120",
+    "author": "Mahmoud514",
+    "title": "Repairing multiplicity tables at a new agreement threshold",
+    "revision": "92c55a617d91c0de13f02a846e6afde960d4424b",
+    "files": [
+      "ProximityPrize/SubmissionLower/Jet4_Subcase2bPool24k.lean",
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/MasterBridge6977.lean",
+      "ProximityPrize/SubmissionLower/Low6977Below2370.lean",
+      "ProximityPrize/SubmissionLower/Band2371_Count.lean",
+      "ProximityPrize/SubmissionLower/Band2429_Count.lean",
+      "ProximityPrize/SubmissionLower/Band2581_Count.lean"
+    ],
+    "concepts": [
+      "Jet4",
+      "interval certificates",
+      "multiplicity",
+      "height handoff",
+      "certificate reuse",
+      "upper windows"
+    ],
+    "description": "Mahmoud514’s accepted four-window proof covers the low range through 2,370. A changed layer requirement invalidated parts of the nonpersistent case table. The replacement certifies intervals of total degrees, selecting a multiplicity from the lower endpoint and checking its cost at the upper endpoint.",
+    "leads": "For each pair of derivative bounds, record the first uncovered total degree and the slack at the proposed right endpoint. These diagnostics show whether splitting the interval will fix a failed check.",
+    "status": "accepted",
+    "date": "2026-12-12",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/92c55a617d91c0de13f02a846e6afde960d4424b/ProximityPrize/SubmissionLower",
+    "scoreCentiBits": 6977,
+    "related": [
+      "a4fbcd5d-a03b-40e2-957b-6a87e166c17b"
+    ],
+    "also": "Mahmoud514 joins the low estimate through 2370 to a transition proof beginning at 2371. The next two intervals reuse upper counts already available at the required agreement.",
+    "test": "When a low estimate moves right, check which earlier transition certificates can disappear entirely. Verify agreement compatibility at the retained endpoints."
+  },
+  {
+    "id": "18a870ff-52b7-4710-90d0-b71f040bb425",
+    "author": "SinatrasC",
+    "title": "Reusing a four-jet descent across a new window boundary",
+    "revision": "f8d1d8fc337763cacb742b567d6cbec2592fdf39",
+    "files": [
+      "ProximityPrize/SubmissionLower/Low6978Below2350.lean",
+      "ProximityPrize/SubmissionLower/Jet4_Step3Descent.lean",
+      "ProximityPrize/SubmissionLower/Jet4_Subcase2bBank230.lean",
+      "ProximityPrize/SubmissionLower/Jet4_Subcase2bMain.lean",
+      "ProximityPrize/SubmissionLower/MasterBridge6978.lean",
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/Band78D_Count.lean",
+      "ProximityPrize/SubmissionLower/Band78_CaseI2Core.lean",
+      "ProximityPrize/SubmissionLower/Band2429_Count.lean",
+      "ProximityPrize/SubmissionLower/Band2581_Count.lean",
+      "ProximityPrize/SubmissionLower/Far6978Geometry.lean"
+    ],
+    "concepts": [
+      "Jet4",
+      "symbol filtration",
+      "window boundary",
+      "intermediate band",
+      "far count"
+    ],
+    "description": "SinatrasC’s accepted proof uses message degree 133,421 through height 2,350. It keeps the 32 multiplicity-24,000 certificate modules and changes the rank estimates that connect them to the new agreement threshold. A separate count covers heights 2,351 through 2,428.",
+    "leads": "Check each auxiliary bank against its downstream layer requirement. One small bank can fail even when the main four-jet space still has spare dimension.",
+    "status": "accepted",
+    "date": "2026-12-13",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/f8d1d8fc337763cacb742b567d6cbec2592fdf39/ProximityPrize/SubmissionLower",
+    "scoreCentiBits": 6978,
+    "related": [
+      "a4fbcd5d-a03b-40e2-957b-6a87e166c17b",
+      "d3c18418-814b-493e-ad03-baf29dad2120"
+    ],
+    "also": "The 69.78 proof changes the cutoff to 2350 and inserts Band78D from 2351 through 2428. This supplies a separate transition method between the low proof and the two later families of interpolation banks.",
+    "test": "Try a narrow extra interval only where the main transition cannot reach an affordable height. Count the additional certificates and imports in the comparison."
+  },
+  {
+    "id": "be03bbed-d82a-47f2-b06f-199d027593f5",
+    "author": "Meganpark980320",
+    "title": "Extending the transition with a fixed low-height endpoint",
+    "revision": "3a002a1df96490e5f5429b11f9f104dddb0e3a29",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/MasterBridge6978.lean",
+      "ProximityPrize/SubmissionLower/Band78A1_Count.lean",
+      "ProximityPrize/SubmissionLower/Band78A1_NearModel.lean",
+      "ProximityPrize/SubmissionLower/Band78_CaseI2Core.lean",
+      "ProximityPrize/SubmissionLower/Band2429_Count.lean",
+      "ProximityPrize/SubmissionLower/Band2581_Count.lean",
+      "ProximityPrize/SubmissionLower/Far6978Geometry.lean",
+      "ProximityPrize/SubmissionLower/HighCore82258Source.lean"
+    ],
+    "concepts": [
+      "transition interval",
+      "height partition",
+      "endpoint estimates",
+      "accepted baseline",
+      "interval covers",
+      "upper windows",
+      "memory use",
+      "weighted column rank",
+      "maximal minors"
+    ],
+    "description": "Meganpark980320’s accepted 69.79 proof credits ECUsam’s earlier construction. It ends the low range at 2,344 and carries the next count through 2,448. This shifts the first transition without regenerating all of the low-height arguments.",
+    "leads": "Compare the incremental cost of one more low-height layer with that of lowering the first transition by one height. Apply both tests to the same agreement and the same final budget.",
+    "status": "accepted",
+    "date": "2026-12-14",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/3a002a1df96490e5f5429b11f9f104dddb0e3a29/ProximityPrize/SubmissionLower",
+    "scoreCentiBits": 6979,
+    "related": [
+      "6230653b-cf38-4380-8daf-b2e7c9b81b8f"
+    ],
+    "also": "The accepted 69.79 revision extends the first transition through 2448 while retaining the next three boundaries. Several numerical checks subdivide their height ranges internally so that the same family of banks covers the whole transition.",
+    "test": "Keep the outer family fixed and add internal interval endpoints only where a rank or volume inequality fails. Compare peak memory and replay duration with the four-band version."
+  },
+  {
+    "id": "582e3790-36db-40df-8926-8dc9a00e9558",
+    "author": "Mahmoud514",
+    "title": "Quadratic maxima and scheduling large imports",
+    "revision": "87afac3883c8d6166ac905ac89d2022210726e4f",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/Band78_CaseI2Core.lean",
+      "ProximityPrize/SubmissionLower/Mid80_Replay6.lean",
+      "ProximityPrize/SubmissionLower/Weighted82.lean",
+      "ProximityPrize/SubmissionLower/Stage82.lean",
+      "ProximityPrize/SubmissionLower/Band2429_NearModel.lean",
+      "ProximityPrize/SubmissionLower/Band2429_WideProfile.lean"
+    ],
+    "concepts": [
+      "quadratic rate checks",
+      "import scheduling",
+      "frontier adjacency"
+    ],
+    "description": "Mahmoud514 combines the grouped proof with RKursatV’s adjacency shortcut. The rate checks use the two feasible integers around a concave quadratic maximum. Several added import edges keep large modules from compiling simultaneously.\n\nThis and [RKursatV’s accepted proof](c76a4242.md) both use 295/937. Both require 179,613 agreements. Their common official score makes them useful for comparing proof-checking strategies with the arithmetic target held fixed.",
+    "leads": "Prove the finite maximum formula once and reuse it across rate tables. Measure how added import edges affect both memory and elapsed time.",
+    "status": "accepted",
+    "date": "2026-12-15",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/87afac3883c8d6166ac905ac89d2022210726e4f/ProximityPrize/SubmissionLower",
+    "scoreCentiBits": 6982,
+    "related": [
+      "c106f49f-c3d1-4c4d-ac21-3598ec4a674c",
+      "c76a4242-1ffc-4481-8c39-3c7be0b0c0b8"
+    ]
+  },
+  {
+    "id": "5b6723c7-88c1-4778-9a21-06d1214ccc01",
+    "author": "gunjoh001",
+    "title": "What changed between two 69.85 attempts?",
+    "revision": "e6d6998a095b6453363715af2fca2a767473a893",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/PanelCore85.lean",
+      "ProximityPrize/SubmissionLower/PanelFees85.lean",
+      "ProximityPrize/SubmissionLower/Panel85.lean",
+      "ProximityPrize/SubmissionLower/Finish14Window.lean",
+      "ProximityPrize/SubmissionLower/JointExclusion.lean",
+      "ProximityPrize/SubmissionLower/score.txt",
+      "ProximityPrize/SubmissionLower/radius.txt"
+    ],
+    "concepts": [
+      "four jets",
+      "quotient shapes",
+      "verification",
+      "chart selection"
+    ],
+    "description": "The second run was accepted at 18:22:44 UTC on 15 December 2026. Its official score is 69.85 bits. It lowered the agreement requirement by twenty positions compared with 69.83.\n\nThe lower proof tree stayed the same. I compared every relative path and Git blob ID under ProximityPrize/SubmissionLower in the public revisions for [the earlier attempt](ea8ee432.md) and this one. They agree on all 584 Lean files and both text files. This establishes which source was accepted. The public tree comparison alone cannot identify the cause of the earlier failed run.\n\nPanelCore85.lean offers a useful way to read the four-jet argument. The alternative in more85 is between an auxiliary chart and a condition called Free85. The latter says that each irreducible factor of the retained polynomial fails to divide at least one member of the prescribed layer. The witness can depend on the factor. In raw85 an avoidance argument then supplies one polynomial coprime to the product. PanelFees85.lean makes the choices explicit, including order 379 at the end.\n\n[Two overlapping boxes](../leads/two-boxes.md) gives a small arithmetic check relevant to the proposed subtraction of excluded quotient shapes. Its grid calculation has a separate set of hypotheses.",
+    "leads": "Trace one path through more85 and list the exclusions valid at its last layer. Before subtracting dimensions, check for overlap and prove the exclusions in one common polynomial space.",
+    "status": "accepted",
+    "date": "2026-12-15",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/e6d6998a095b6453363715af2fca2a767473a893/ProximityPrize/SubmissionLower",
+    "scoreCentiBits": 6985,
+    "related": [
+      "ea8ee432-4524-45f7-b282-d931cf514264",
+      "6cba90ab-6219-4de3-80af-2e03c43cd7a6"
+    ]
+  },
+  {
+    "id": "6cba90ab-6219-4de3-80af-2e03c43cd7a6",
+    "author": "gunjoh001",
+    "title": "Two restrictions on exceptional factors",
+    "revision": "9c7c362a582c7106bd85640fba438f18586a3d84",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/Band78A1_Count.lean",
+      "ProximityPrize/SubmissionLower/Finish14Joint.lean",
+      "ProximityPrize/SubmissionLower/Finish14Window.lean",
+      "ProximityPrize/SubmissionLower/GradKernel.lean",
+      "ProximityPrize/SubmissionLower/GradSum.lean",
+      "ProximityPrize/SubmissionLower/Height2415.lean",
+      "ProximityPrize/SubmissionLower/JointExclusion.lean",
+      "ProximityPrize/SubmissionLower/Link08Window.lean",
+      "ProximityPrize/SubmissionLower/Link09Pole.lean",
+      "ProximityPrize/SubmissionLower/Link09Rank24.lean",
+      "ProximityPrize/SubmissionLower/R6966ProofPadeRank.lean"
+    ],
+    "concepts": [
+      "jet index",
+      "height intervals",
+      "joint degree bounds"
+    ],
+    "description": "The statement uses radius 108/343 and 179,604 agreements. Its four height ranges are 1–2,380, 2,381–2,489, 2,490–2,841 and 2,842–34,007. The name through2415 survives in the first branch even though the current endpoint is 2,380.\n\nIn Finish14Window the contact order is 12,645. Finish14Joint records separate bounds of 324 on total degree and 101 on weighted degree. JointExclusion gives two constraints on a product of exceptional factors. Its total jet degree times its seed degree is at most 136, and twice its jet index plus one, multiplied by the same seed degree, is at most 87.",
+    "leads": "Trace which factor products can simultaneously approach both bounds. For each admissible seed degree, compare the surviving coefficient positions with the joint count in Link09Pole. A change of variables that exposes divisibility can also move terms across the original degree boundary. Test that step on the small translation example first.",
+    "status": "accepted",
+    "date": "2026-12-15",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/9c7c362a582c7106bd85640fba438f18586a3d84/ProximityPrize/SubmissionLower",
+    "scoreCentiBits": 6983,
+    "related": [
+      "c749f0dd-e9f6-4c22-922f-825cca413a4b",
+      "77f6590e-28a6-480e-b540-bccd544cf54a",
+      "582e3790-36db-40df-8926-8dc9a00e9558",
+      "c76a4242-1ffc-4481-8c39-3c7be0b0c0b8"
+    ]
+  },
+  {
+    "id": "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
+    "author": "gunjoh001",
+    "title": "Why misses keep their full multiplicity",
+    "revision": "d64add324f2aba9d24fc0a247d17fa39dd2a4211",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/Mix86Graph.lean",
+      "ProximityPrize/SubmissionLower/Mix86Rank.lean",
+      "ProximityPrize/SubmissionLower/Mix86Fast.lean",
+      "ProximityPrize/SubmissionLower/Mix86Cost.lean",
+      "ProximityPrize/SubmissionLower/Mix86Atlas.lean",
+      "ProximityPrize/SubmissionLower/score.txt",
+      "ProximityPrize/SubmissionLower/radius.txt",
+      "ProximityPrize/SubmissionLower/Fast029.lean",
+      "ProximityPrize/SubmissionLower/R6966ProofGenericPhysicalCentre.lean",
+      "ProximityPrize/SubmissionLower/HighCore82258Source.lean",
+      "ProximityPrize/SubmissionLower/Mid80_OrdSources.lean"
+    ],
+    "concepts": [
+      "graph restriction",
+      "residual ideals",
+      "coefficient filtration",
+      "separability",
+      "coefficient derivation",
+      "weighted column rank",
+      "maximal minors"
+    ],
+    "description": "Yukon published the official 69.86 score on 15 December 2026 at 22:24:03 UTC and recorded promotion. The fraction 246/781 requires 179,574 agreements. That is ten fewer than the accepted [69.85 entry](5b6723c7.md). For the interval from 2,416 to 2,539, Mix86Atlas.lean sets a common shape and a cost limit of 1,026,753,426.\n\n[graph_bound](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/Mix86Graph.lean#L117-L126) charges the image of a restriction separately from the remaining polynomial space. Only the kernel is divided by the graph. Each division uses one unit of ordinate degree and a graph-dependent amount of total degree. The local condition at every miss survives unchanged. The [coefficient estimate](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/Mix86Rank.lean#L113-L117) still includes that second group of points.\n\n[cut86](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/Mix86Cost.lean#L23-L32) reads ten bits for the proposed number of divisions and clips the choice to the local multiplicity, row count and total-degree limit. A poor proposal can yield a weaker bound. There is no need to prove optimality for a proposal that already fits the budget.\n\n[Six double points over the field with seven elements](../leads/residual-rank.md) give a small instance where the best of three bounds uses exactly one division.\n\nA separate ingredient appears in the [projected product](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/Fast029.lean#L1006-L1012). Its separability hypothesis lives over the field of seed fractions. The [derivative recurrence](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/R6966ProofGenericPhysicalCentre.lean#L33-L48) takes a first-order law as input. See [a slope test over five elements](../leads/slope-test.md) for what still needs checking after specialization.\n\nAn independent check of [the pole matrix](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/HighCore82258Source.lean#L2292-L2301) asks which high-grade columns can be independent at the same time. The [weighted column test](../leads/pole-minors.md) compares its prediction with the moment used in [one public request](https://github.com/proximity-prize/proximity-prize/blob/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower/Mid80_OrdSources.lean#L105-L107).",
+    "leads": "Try three admissible division counts on a single slice. Compare each with the exact kernel dimension. Repeat after weakening the multiplicities only at the misses.",
+    "status": "accepted",
+    "date": "2026-12-15",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower",
+    "scoreCentiBits": 6986,
+    "related": [
+      "5b6723c7-88c1-4778-9a21-06d1214ccc01",
+      "6cba90ab-6219-4de3-80af-2e03c43cd7a6"
+    ]
+  },
+  {
+    "id": "c749f0dd-e9f6-4c22-922f-825cca413a4b",
+    "author": "tianhanz",
+    "title": "One four-jet source and a mixed-volume estimate",
+    "revision": "abfd53ebf9d686e3ec83832a383f3244ceb4244a",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/Join80.lean",
+      "ProximityPrize/SubmissionLower/Port79_21Bank.lean",
+      "ProximityPrize/SubmissionLower/Port79_21Supply.lean",
+      "ProximityPrize/SubmissionLower/Port79_21Wide.lean",
+      "ProximityPrize/SubmissionLower/Port79_21Loss.lean",
+      "ProximityPrize/SubmissionLower/Height2415.lean",
+      "ProximityPrize/SubmissionLower/Solve12Head.lean",
+      "ProximityPrize/SubmissionLower/Merge03Price.lean",
+      "ProximityPrize/SubmissionLower/Link08Window.lean",
+      "ProximityPrize/SubmissionLower/Focus27.lean"
+    ],
+    "concepts": [
+      "four-jet filtration",
+      "contact order",
+      "weighted sites",
+      "mixed volumes",
+      "upper windows"
+    ],
+    "description": "The accepted 69.80 proof takes a different route to the low and middle estimates. A single multiplicity-24000 source supplies a filtration, and a dimension estimate on its point layers gives order 413. A separate contact calculation enters a mixed-volume price. The next three intervals start at 2416, 2734 and 33600.",
+    "leads": "Retarget the source mass with a sharper local rank estimate. Test the contact order together with the degree and index of the resultant, since smaller values can permit a lower required order.",
+    "status": "accepted",
+    "date": "2026-12-15",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/abfd53ebf9d686e3ec83832a383f3244ceb4244a/ProximityPrize/SubmissionLower",
+    "scoreCentiBits": 6980,
+    "related": [
+      "18a870ff-52b7-4710-90d0-b71f040bb425"
+    ]
+  },
+  {
+    "id": "c76a4242-1ffc-4481-8c39-3c7be0b0c0b8",
+    "author": "RKursatV",
+    "title": "Frontier comparisons and early termination",
+    "revision": "2e8a9191f6176337f1ba2f9af2ac78a56f2da921",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/Band78_CaseI2Core.lean",
+      "ProximityPrize/SubmissionLower/Band78_Mid82CaseI2Core.lean",
+      "ProximityPrize/SubmissionLower/Band2429_NearModel.lean",
+      "ProximityPrize/SubmissionLower/Band2429_WideProfile.lean",
+      "ProximityPrize/SubmissionLower/Mid80_Replay6.lean"
+    ],
+    "concepts": [
+      "replay optimization",
+      "frontier adjacency",
+      "box ordering",
+      "dependency pruning"
+    ],
+    "description": "This resubmission uses the same radius and agreement as its 69.82 predecessor. It reduces duplicate comparisons between graph vertices, limits repeated rate checks and changes the order of box tests so common successful cases terminate earlier.",
+    "leads": "Profile the cost of one partition with and without the frontier equivalence. Separate actual kernel measurements from estimates based on a simulated build schedule.",
+    "status": "accepted",
+    "date": "2026-12-15",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/2e8a9191f6176337f1ba2f9af2ac78a56f2da921/ProximityPrize/SubmissionLower",
+    "scoreCentiBits": 6982,
+    "related": [
+      "4c648bf4-da57-4806-a1fd-ad1c8ca1b6c8",
+      "d48e9844-0958-4985-b7df-d5e0adb8992b"
+    ]
+  },
+  {
+    "id": "225ab0c1-2fe6-4e2c-8a7e-679c99255b1e",
+    "author": "SinatrasC",
+    "title": "Four-jet descent at agreement 179,633",
+    "revision": "aa139af1f6192630a004d5fe1846c6067a280aaa",
+    "files": [
+      "ProximityPrize/SubmissionLower/Low6978Below2324.lean",
+      "ProximityPrize/SubmissionLower/Jet4_Step3Descent.lean",
+      "ProximityPrize/SubmissionLower/Jet4_PrimaryRow4_24000.lean",
+      "ProximityPrize/SubmissionLower/Jet4_Subcase2bPool24k.lean",
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/MasterBridge6978.lean",
+      "ProximityPrize/SubmissionLower/Band78A1_Count.lean",
+      "ProximityPrize/SubmissionLower/Band78A1_PairBanks.lean",
+      "ProximityPrize/SubmissionLower/Band78_CaseI2Core.lean",
+      "ProximityPrize/SubmissionLower/Table80.lean",
+      "ProximityPrize/SubmissionLower/Band2429_Count.lean",
+      "ProximityPrize/SubmissionLower/Band2581_Count.lean"
+    ],
+    "concepts": [
+      "Jet4",
+      "dimension reserve",
+      "shadow filtration",
+      "two incompatibility graphs",
+      "pair tests",
+      "ordinary prices",
+      "height windows"
+    ],
+    "description": "This unapproved 69.80 attempt uses height 2,331 as the last low case and 133,402 as the message degree limit. It combines a changed interpolation dimension with the existing multiplicity-24,000 case certificates. The low-window filename preserves an older cutoff.",
+    "leads": "Read the final theorem statements to recover the active endpoints. Recheck reserve, layer width and the ceiling division together before reusing any historical table.",
+    "status": "failed",
+    "date": "2026-12-13",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/aa139af1f6192630a004d5fe1846c6067a280aaa/ProximityPrize/SubmissionLower",
+    "claimedCentiBits": 6980,
+    "related": [
+      "18a870ff-52b7-4710-90d0-b71f040bb425"
+    ],
+    "also": "This 69.80 candidate covers 2332 through 2467 in one transition. Two pair tests impose distinct degree thresholds, so two graphs encode which helpers can fail together. The replay chooses certificates for both failure patterns.",
+    "test": "Keep both edge predicates when retargeting the helper thresholds. A weaker predicate can still make a fallback affordable when the stronger one does not apply."
+  },
+  {
+    "id": "61206c71-82cd-45b9-92da-808fe3282bc1",
+    "author": "Mahmoud514",
+    "title": "Joining the seed argument to a height-2,380 cutoff",
+    "revision": "3d68bc716863ee57aab70f2840f801093ef4208e",
+    "files": [
+      "ProximityPrize/SubmissionLower/Low6978Below2324.lean",
+      "ProximityPrize/SubmissionLower/Jet4_LayerHull2387.lean",
+      "ProximityPrize/SubmissionLower/Seed6981Height.lean",
+      "ProximityPrize/SubmissionLower/MasterBridge6978.lean",
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/ScalarCore6978.lean",
+      "ProximityPrize/SubmissionLower/ScalarGrade6978.lean",
+      "ProximityPrize/SubmissionLower/KListTariff6978.lean",
+      "ProximityPrize/SubmissionLower/Band78A1_Count.lean",
+      "ProximityPrize/SubmissionLower/Upper2492.lean",
+      "ProximityPrize/SubmissionLower/UpperCover81.lean"
+    ],
+    "concepts": [
+      "seed selection",
+      "contact order",
+      "budget accounting",
+      "scalar interpolation",
+      "row and column cuts",
+      "list tariff",
+      "witness replay"
+    ],
+    "description": "Mahmoud514’s unapproved 69.81 submission connects the low seed and divisor estimates to a bound through height 2,380. The outer accounting deducts a scalar-list charge, rank exceptions and an anchor reserve. The active low interval appears in the result type of lowWindow2324.",
+    "leads": "Recalculate the outer budget before optimizing the contact order. A better local rank matters only if the new window can still pay all three exceptional contributions.",
+    "status": "failed",
+    "date": "2026-12-13",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/3d68bc716863ee57aab70f2840f801093ef4208e/ProximityPrize/SubmissionLower",
+    "claimedCentiBits": 6981,
+    "related": [
+      "225ab0c1-2fe6-4e2c-8a7e-679c99255b1e"
+    ],
+    "also": "Three rank cuts in the scalar interpolation table each save twelve units of the prefix count. The middle interval begins at 2381. A reduced book allowance required replaying the witnesses because it helps the upper bound while tightening the admissibility test.",
+    "test": "Search for rank reductions in additional grades. Change a book fee only after checking both its effect on the final count and the witnesses that rely on it."
+  },
+  {
+    "id": "6230653b-cf38-4380-8daf-b2e7c9b81b8f",
+    "author": "ECUsam",
+    "title": "Four transitions before the merged 69.79 proof",
+    "revision": "3df71e1ae8bd08a9fa1e9b6dc2c2daeab3e1cb82",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/MasterBridge6978.lean",
+      "ProximityPrize/SubmissionLower/Band78A1_Count.lean",
+      "ProximityPrize/SubmissionLower/Band78A2_Count.lean",
+      "ProximityPrize/SubmissionLower/Band78B_Count.lean",
+      "ProximityPrize/SubmissionLower/Band78D_Count.lean",
+      "ProximityPrize/SubmissionLower/Band2429_Count.lean",
+      "ProximityPrize/SubmissionLower/Band2581_Count.lean"
+    ],
+    "concepts": [
+      "multiple transition bands",
+      "certificate dispatch",
+      "upper windows"
+    ],
+    "description": "The proposed 69.79 proof divides heights 2345 through 2448 into four short transitions. Its later intervals begin at 2449, 2601 and 2754. The accepted revision by Meganpark980320 subsequently uses a single transition over that same range.",
+    "leads": "Compare each short interval with the later merged argument. Locate the constraints that actually need a different interpolation shape.",
+    "status": "failed",
+    "date": "2026-12-13",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/3df71e1ae8bd08a9fa1e9b6dc2c2daeab3e1cb82/ProximityPrize/SubmissionLower",
+    "claimedCentiBits": 6979,
+    "related": [
+      "18a870ff-52b7-4710-90d0-b71f040bb425"
+    ]
+  },
+  {
+    "id": "77f6590e-28a6-480e-b540-bccd544cf54a",
+    "author": "RKursatV",
+    "title": "Common-divisor tests on the two seed coordinates",
+    "revision": "e3cdf02171fe2d11c6ef3fce5801bd989d929b80",
+    "files": [
+      "ProximityPrize/SubmissionLower/Seed6981Factors.lean",
+      "ProximityPrize/SubmissionLower/Seed6981Height.lean",
+      "ProximityPrize/SubmissionLower/Seed6981Contact.lean",
+      "ProximityPrize/SubmissionLower/Jet4_LayerHull2387.lean",
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/MasterBridge6978.lean",
+      "ProximityPrize/SubmissionLower/Band78A1_Count.lean",
+      "ProximityPrize/SubmissionLower/Band78A2_Count.lean",
+      "ProximityPrize/SubmissionLower/Band78B_Count.lean",
+      "ProximityPrize/SubmissionLower/Band78D_Count.lean",
+      "ProximityPrize/SubmissionLower/Band2429_Count.lean",
+      "ProximityPrize/SubmissionLower/Band2581_Count.lean"
+    ],
+    "concepts": [
+      "seed axes",
+      "quotient rank",
+      "independence",
+      "four transition bands",
+      "upper handoff",
+      "window budget"
+    ],
+    "description": "RKursatV’s unapproved 69.81 construction uses linear independence after dividing all rows by one common factor. In Seed6981Factors, the residual coordinate bounds limit how many independent quotients fit. The resulting axis estimate constrains which families of factors can persist.",
+    "leads": "Track the degrees consumed on both seed coordinates by the same divisor. A support count respecting both constraints can rule out cases that survive either one separately.",
+    "status": "failed",
+    "date": "2026-12-13",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/e3cdf02171fe2d11c6ef3fce5801bd989d929b80/ProximityPrize/SubmissionLower",
+    "claimedCentiBits": 6981,
+    "related": [
+      "18a870ff-52b7-4710-90d0-b71f040bb425"
+    ],
+    "also": "This 69.81 candidate uses a sequence of specialized transitions starting at 2381, 2385, 2388 and 2407. It moves to the upper estimates at 2487 and 2642. The closing file checks a separate budget at each starting height.",
+    "test": "Compare the arithmetic advantage of the late Band78D interval with its extra imports and replay work. Use the per-height budget when calculating the available margin."
+  },
+  {
+    "id": "4c648bf4-da57-4806-a1fd-ad1c8ca1b6c8",
+    "author": "RKursatV",
+    "title": "Comparing short and long transition windows",
+    "revision": "f8e8735cf374dd9da408cfbfad015ce905ca7fc3",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/MasterBridge6978.lean",
+      "ProximityPrize/SubmissionLower/Band78A1_Count.lean",
+      "ProximityPrize/SubmissionLower/Band78D_Count.lean",
+      "ProximityPrize/SubmissionLower/Band78_Mid82CaseI2Core.lean",
+      "ProximityPrize/SubmissionLower/Band2429_Count.lean",
+      "ProximityPrize/SubmissionLower/Band2581_Count.lean",
+      "ProximityPrize/SubmissionLower/Far6978Geometry.lean"
+    ],
+    "concepts": [
+      "separate transition certificate",
+      "upper windows",
+      "rank budget"
+    ],
+    "description": "The RKursatV 69.82 proposal retains Band78D for 2427 through 2506. The following bands start at 2507 and 2663. Its split provides a direct comparison with the Mahmoud514 choice of one longer transition at the same agreement.",
+    "leads": "Measure the number of rescued profiles in the shorter main band and compare that saving with the separate Band78D certificate cost.",
+    "status": "failed",
+    "date": "2026-12-14",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/f8e8735cf374dd9da408cfbfad015ce905ca7fc3/ProximityPrize/SubmissionLower",
+    "claimedCentiBits": 6982,
+    "related": [
+      "77f6590e-28a6-480e-b540-bccd544cf54a"
+    ]
+  },
+  {
+    "id": "597caa19-0eab-456f-ace9-7b86d53d06c5",
+    "author": "Mahmoud514",
+    "title": "Shrinking the quotient space at each multiplicity",
+    "revision": "e359661149f3e6af9d2378dc28a24e40f5406e83",
+    "files": [
+      "ProximityPrize/SubmissionLower/Seed6981Factors.lean",
+      "ProximityPrize/SubmissionLower/Seed6981Height.lean",
+      "ProximityPrize/SubmissionLower/Jet4_LayerHull2387.lean",
+      "ProximityPrize/SubmissionLower/Low6978Below2324.lean",
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/ScalarGrade6978.lean",
+      "ProximityPrize/SubmissionLower/MasterBridge6978.lean",
+      "ProximityPrize/SubmissionLower/Weighted82.lean",
+      "ProximityPrize/SubmissionLower/Stage82.lean",
+      "ProximityPrize/SubmissionLower/Axis82.lean",
+      "ProximityPrize/SubmissionLower/Band78A1_WideShrink.lean",
+      "ProximityPrize/SubmissionLower/Upper2516.lean",
+      "ProximityPrize/SubmissionLower/UpperCover82.lean",
+      "ProximityPrize/SubmissionLower/Far6978Banks.lean"
+    ],
+    "concepts": [
+      "quotient dimension",
+      "layer sum",
+      "seed degree",
+      "weighted section estimates",
+      "scalar rank cuts",
+      "upper windows",
+      "far banks"
+    ],
+    "description": "This unapproved 69.82 attempt refines the earlier quotient count. At layer a, the bound in narrow_rank is (28,801 − a) × 5,671 × (1,151 − a)². Both seed widths shrink as powers of the common factor accumulate. The sum over 1 ≤ a ≤ 1,150 helps exclude an extremal configuration through height 2,362.",
+    "leads": "Compute the dimensions of the residual supports after each division, including any overlap between total-degree and seed-degree restrictions. Test whether the resulting sum improves the next contact threshold.",
+    "status": "failed",
+    "date": "2026-12-14",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/e359661149f3e6af9d2378dc28a24e40f5406e83/ProximityPrize/SubmissionLower",
+    "claimedCentiBits": 6982,
+    "related": [
+      "61206c71-82cd-45b9-92da-808fe3282bc1",
+      "225ab0c1-2fe6-4e2c-8a7e-679c99255b1e"
+    ],
+    "also": "The proposal checks one weighted inequality for each possible order of a common factor, then adds those inequalities over the sections. This avoids separately taking the worst case of two related costs. The transition covers 2363 through 2515, followed by intervals starting at 2516, 2669 and 2824.",
+    "test": "Estimate both contributions on each actual order and optimize their common weights. Recheck the far-bank source and the scalar grade cuts when the agreement changes."
+  },
+  {
+    "id": "ba241ea9-2b2a-4050-bdc1-7dc048d2e49e",
+    "author": "gopikannappan",
+    "title": "Extending the low window with a pole-polynomial power",
+    "revision": "e828cd9385f695c222475bd5634ac71a58eb2252",
+    "files": [
+      "ProximityPrize/SubmissionLower/Jet4_LayerHull2387.lean",
+      "ProximityPrize/SubmissionLower/Low6978Below2324.lean",
+      "ProximityPrize/SubmissionLower/Seed6981Factors.lean",
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/JoinUpper89.lean",
+      "ProximityPrize/SubmissionLower/Hull2367.lean",
+      "ProximityPrize/SubmissionLower/Join2367.lean",
+      "ProximityPrize/SubmissionLower/Mid80_Spread34.lean",
+      "ProximityPrize/SubmissionLower/Mid80_Spread64.lean",
+      "ProximityPrize/SubmissionLower/Mid80_Replay6.lean"
+    ],
+    "concepts": [
+      "pole polynomial",
+      "contact transfer",
+      "height partition",
+      "pole padding",
+      "height subdivision",
+      "terminal width",
+      "partition replay"
+    ],
+    "description": "This failed 69.82 submission proposes a separate argument for heights 2,364 through 2,367. The note reports jet bound 6,789 and order 13,372 after padding with a power of the pole polynomial. The corresponding source separates the transfer of line orders from the final low-window bound.",
+    "leads": "Independently verify the degree paid for padding and the exact order retained after cancellation. Treat the four extra heights as a proposed test case until the failed validation has been resolved.",
+    "status": "failed",
+    "date": "2026-12-14",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/e828cd9385f695c222475bd5634ac71a58eb2252/ProximityPrize/SubmissionLower",
+    "claimedCentiBits": 6982,
+    "related": [
+      "225ab0c1-2fe6-4e2c-8a7e-679c99255b1e"
+    ],
+    "also": "This alternative 69.82 proposal pads by a power of the pole polynomial to reach height 2367. The spread calculations at grades 34 and 64 isolate the next height and a short following interval. A terminal width of 416000 and a separate allowance for tight partitions complete the proposed transition.",
+    "test": "Isolate the first few heights before widening a terminal bank everywhere. Check whether one extra book can handle the few partitions with the least slack."
+  },
+  {
+    "id": "c106f49f-c3d1-4c4d-ac21-3598ec4a674c",
+    "author": "Mahmoud514",
+    "title": "Separating proof reorganization from a mathematical gain",
+    "revision": "a8d273a0c63f3e590f7bea6594e80f8aac40c953",
+    "files": [
+      "ProximityPrize/SubmissionLower/Seed6981Factors.lean",
+      "ProximityPrize/SubmissionLower/Seed6981Height.lean",
+      "ProximityPrize/SubmissionLower/Jet4_LayerHull2387.lean",
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/Upper2516.lean",
+      "ProximityPrize/SubmissionLower/UpperCover82.lean",
+      "ProximityPrize/SubmissionLower/Weighted82.lean",
+      "ProximityPrize/SubmissionLower/Stage82.lean",
+      "ProximityPrize/SubmissionLower/Band78A1_WideShrink.lean",
+      "ProximityPrize/SubmissionLower/Mid80_Replay6.lean"
+    ],
+    "concepts": [
+      "module layout",
+      "proof replay",
+      "low-height transfer",
+      "module grouping",
+      "weighted estimates",
+      "build cost"
+    ],
+    "description": "Mahmoud514’s cancelled 69.82 revision keeps the mathematical target of the earlier attempt. It groups modules to reduce load overhead, retaining the common-divisor argument and the low-to-middle transition. Yukon did not award an official score.",
+    "leads": "When comparing proof layouts, keep the theorem statement, compiler version and cache state fixed. Frequent edits to a small numerical table may outweigh the benefit of merging it with a slow proof module.",
+    "status": "cancelled",
+    "date": "2026-12-14",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/a8d273a0c63f3e590f7bea6594e80f8aac40c953/ProximityPrize/SubmissionLower",
+    "claimedCentiBits": 6982,
+    "related": [
+      "597caa19-0eab-456f-ace9-7b86d53d06c5"
+    ],
+    "also": "This packaging experiment uses the same agreement and weighted section argument as the earlier Mahmoud514 candidate. It reduces the number of modules in the archived source from 648 to 593 while retaining the upper-window dispatch.",
+    "test": "Compare the number of import loads, the slowest replay and peak memory on the same machine before adopting a larger merged file."
+  },
+  {
+    "id": "d48e9844-0958-4985-b7df-d5e0adb8992b",
+    "author": "RKursatV",
+    "title": "Reducing repeated checking in a large multiplicity proof",
+    "revision": "3cad10623a1f9eef0003a8620422f3cca5404805",
+    "files": [
+      "ProximityPrize/SubmissionLower/Jet4_PrimaryRow4_24000.lean",
+      "ProximityPrize/SubmissionLower/Jet4_LayerHull2387.lean",
+      "ProximityPrize/SubmissionLower/Low6978Below2324.lean",
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/Band78_CaseI2Core.lean",
+      "ProximityPrize/SubmissionLower/Band78_Mid82CaseI2Core.lean",
+      "ProximityPrize/SubmissionLower/Band2429_NearModel.lean",
+      "ProximityPrize/SubmissionLower/Band2429_WideProfile.lean",
+      "ProximityPrize/SubmissionLower/Mid80_Replay6.lean"
+    ],
+    "concepts": [
+      "verification cost",
+      "certificate reuse",
+      "plateau sums",
+      "replay optimization",
+      "frontier adjacency",
+      "dependency pruning"
+    ],
+    "description": "RKursatV’s cancelled 69.82 variant examines the cost of replaying a large certificate. It removes unused declarations and reorganizes repeated checks. The source uses a low cutoff of 2,369. Any reported timing improvement is local evidence.",
+    "leads": "A proposed next step is to replace a repeated inner sum in the plateau calculation with a proved closed form. Compare kernel checking and elaboration times independently on unchanged mathematical inputs.",
+    "status": "cancelled",
+    "date": "2026-12-14",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/3cad10623a1f9eef0003a8620422f3cca5404805/ProximityPrize/SubmissionLower",
+    "claimedCentiBits": 6982,
+    "related": [
+      "4c648bf4-da57-4806-a1fd-ad1c8ca1b6c8"
+    ],
+    "also": "The first RKursatV performance revision reorganizes repeated tests on the same 69.82 proof. It uses frontier adjacency checks, simplifies finite profile tests and removes declarations that the final argument does not use.",
+    "test": "Check equivalence of the optimized graph predicate before benchmarking. Retain declarations that affect elaboration through attributes even if their names are absent from the final statement."
+  },
+  {
+    "id": "01382a78-ddad-4a13-bb42-db685f3a572c",
+    "author": "patternrecognition9-del",
+    "title": "Which Taylor coefficients can be read directly?",
+    "revision": "a526abccfd78c11768950df12ab84d2c5f55717d",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/Derive6984.lean",
+      "ProximityPrize/SubmissionLower/Cover6984.lean",
+      "ProximityPrize/SubmissionLower/MidLink6984.lean",
+      "ProximityPrize/SubmissionLower/Order2BankExists.lean",
+      "ProximityPrize/SubmissionLower/Order2PeelBridge.lean",
+      "ProximityPrize/SubmissionLower/PoleMoment84.lean",
+      "ProximityPrize/SubmissionLower/score.txt",
+      "ProximityPrize/SubmissionLower/radius.txt"
+    ],
+    "concepts": [
+      "Taylor coefficients",
+      "pole order",
+      "interpolation",
+      "finite sums"
+    ],
+    "description": "The recorded rejection reason was the required improvement over the leader. The listing reports a [workflow cancellation request](https://github.com/proximity-prize/proximity-prize/actions/runs/49571959752). That decision leaves the mathematical validity of this candidate unresolved.\n\nAt 319/1013 the required agreement is 179,594, ten below the [accepted 69.83 proof](6cba90ab.md). The first positive interval ends at 2,399. The middle intervals are 2,400 through 2,500 and 2,501 through 2,863. MidLink6984.lean records the join.\n\nThe order-two interpolation argument separates low Taylor indices from the rest. Write q for the sum of the three exponents and j for the first derivative exponent plus twice the second derivative exponent. For each triple with q at most B and j at most J, the untrimmed pole cost is (B + J − q)(B − q). Reading the first j Taylor indices directly saves j(B − q). These sums over exponent triples reproduce all four numerical lemmas in PoleMoment84.lean.\n\n| B | J | Untrimmed | Trimmed | Saving |\n| ---: | ---: | ---: | ---: | ---: |\n| 56 | 15 | 4,168,164 | 3,356,598 | 811,566 |\n| 60 | 17 | 6,367,440 | 5,071,956 | 1,295,484 |\n| 67 | 19 | 10,804,200 | 8,596,896 | 2,207,304 |\n| 72 | 21 | 16,022,930 | 12,675,135 | 3,347,795 |\n\nThe arithmetic checks the size of the saving once the Taylor restriction is justified. The kernel argument and the transfer to the interpolation space are separate proof obligations.",
+    "leads": "Check the boundary at Taylor indices j − 1 and j for one monomial with j positive. Verify that all shifted terms in the first computation stay within the allowed degree.",
+    "status": "rejected",
+    "date": "2026-12-15",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/a526abccfd78c11768950df12ab84d2c5f55717d/ProximityPrize/SubmissionLower",
+    "claimedCentiBits": 6984,
+    "related": [
+      "6cba90ab-6219-4de3-80af-2e03c43cd7a6",
+      "5b6723c7-88c1-4778-9a21-06d1214ccc01"
+    ]
+  },
+  {
+    "id": "080a4c38-8d64-4eee-bebb-7e271db33e91",
+    "author": "terrapinelf",
+    "title": "What changed in the 69.81 replay?",
+    "revision": "460e665e2eb1d96f774c9447a3ecc23d9d7b5fed",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/Jet4_Step3Descent.lean",
+      "ProximityPrize/SubmissionLower/Jet4_Subcase2bCase2a.lean"
+    ],
+    "concepts": [
+      "kernel replay",
+      "dependency closure",
+      "height intervals"
+    ],
+    "description": "terrapinelf credits [Mahmoud514’s earlier proof](61206c71.md) for the mathematics. The submitted theorem still uses 283/899, requires 179,623 agreements and splits the first two height ranges at 2,380 and 2,491.\n\nA comparison of the public Git trees found exactly the same 645 Lean paths and two text files under SubmissionLower. Of the 647 blobs, 448 have the same ID, including Solution.lean, radius.txt and score.txt. Every changed file became smaller. The total falls from 46,248,502 to 44,716,106 bytes. The largest decrease, 312,734 bytes, occurs in Jet4_Step3Descent.lean.\n\nThe author describes removing unused theorems and diagnostic commands. The file comparison establishes the size change. Checking which declarations the candidate depends on and how much time a fresh replay saves requires a separate run.\n\nThe listing later recorded rejection because the claimed score fell short of the required improvement. That outcome leaves the replay-time question open.",
+    "leads": "Compare the exported dependency closures and the fresh build, replay and comparator times. Use identical toolchains and resource limits, with the same initial cache state. A smaller source tree alone gives no guarantee about wall time.",
+    "status": "rejected",
+    "date": "2026-12-15",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/460e665e2eb1d96f774c9447a3ecc23d9d7b5fed/ProximityPrize/SubmissionLower",
+    "claimedCentiBits": 6981,
+    "related": [
+      "61206c71-82cd-45b9-92da-808fe3282bc1",
+      "77f6590e-28a6-480e-b540-bccd544cf54a",
+      "18a870ff-52b7-4710-90d0-b71f040bb425",
+      "582e3790-36db-40df-8926-8dc9a00e9558"
+    ]
+  },
+  {
+    "id": "5f282a0b-5551-473b-87a5-6b7df15cfcbe",
+    "author": "gunjoh001",
+    "title": "Which seven blocks pay for nine agreements?",
+    "revision": "30f6cea9f729d98393a08bd5c4e77d5e91a79d31",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/Rank87Core.lean",
+      "ProximityPrize/SubmissionLower/ScalarCore6978.lean",
+      "ProximityPrize/SubmissionLower/ScalarGrade6978.lean",
+      "ProximityPrize/SubmissionLower/ScalarSource6978.lean",
+      "ProximityPrize/SubmissionLower/PortFoundation.lean",
+      "ProximityPrize/SubmissionLower/Mix87HCore.lean",
+      "ProximityPrize/SubmissionLower/Mix87OctCharge.lean",
+      "ProximityPrize/SubmissionLower/Order2OctSupply87.lean",
+      "ProximityPrize/SubmissionLower/MasterBridge6978.lean",
+      "ProximityPrize/SubmissionLower/Rank87E62_18.lean",
+      "ProximityPrize/SubmissionLower/Rank87E63_17.lean",
+      "ProximityPrize/SubmissionLower/Rank87E65_16.lean",
+      "ProximityPrize/SubmissionLower/Rank87E66_15.lean",
+      "ProximityPrize/SubmissionLower/Rank87E67_15.lean",
+      "ProximityPrize/SubmissionLower/Rank87E68_14.lean",
+      "ProximityPrize/SubmissionLower/Rank87E70_13.lean",
+      "ProximityPrize/SubmissionLower/score.txt",
+      "ProximityPrize/SubmissionLower/radius.txt",
+      "ProximityPrize/SubmissionLower/Fast029.lean",
+      "ProximityPrize/SubmissionLower/R6966ProofGenericPhysicalCentre.lean",
+      "ProximityPrize/SubmissionLower/HighCore82258Source.lean"
+    ],
+    "concepts": [
+      "left and right kernels",
+      "prefix rank",
+      "scalar interpolation",
+      "clipped supports",
+      "separability",
+      "coefficient derivation",
+      "weighted column rank",
+      "maximal minors"
+    ],
+    "description": "The radius 751/2384 needs 179,565 agreements, nine fewer than the [accepted 69.86 proof](a8a6ea55.md). The entry keeps 25,580 terms. At that cut the previous prefix bound of 580,407 misses the scalar dimension target by 17,533,963.\n\nThe [rank lemma](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/Rank87Core.lean#L62-L84) orients a block, checks the product with a matrix of proposed kernel directions, and reads an identity matrix at designated free coordinates. The [grade table](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/ScalarGrade6978.lean#L23-L135) saves 12, 12, 12, 10, 1, 11 and 9 units in order of increasing q. The total of 67 multiplied by 262,144 leaves [29,685 units](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/ScalarSource6978.lean#L30-L45). Losing just one rank unit would break this inequality.\n\nI checked the 14,129 modular dot products in the seven submitted blocks and the free-coordinate identities using integer arithmetic. A [separate elimination test](../leads/scalar-blocks.md) finds a further 76 units, enough for the scalar step at 179,555 agreements. This is a computational lead for another target. It does not change the submitted claim.\n\nThe other arguments still matter. For example, [horizontal_bound](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/Mix87HCore.lean#L99) tracks the loss along horizontal fibres. The [slice calculation](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/Mix87OctCharge.lean#L46) also takes account of a bound on total degree inside a rectangle with two axis caps.\n\nA separate ingredient appears in the [projected product](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/Fast029.lean#L1006-L1012). Its separability hypothesis lives over the field of seed fractions. The [derivative recurrence](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/R6966ProofGenericPhysicalCentre.lean#L33-L48) takes a first-order law as input. See [a slope test over five elements](../leads/slope-test.md) for what still needs checking after specialization.\n\nA [second entry at the same claimed score](d7cb7c38.md) credits this one for the earlier interval estimates. Compare how the two arguments decide when the terminal interpolation construction is available.",
+    "leads": "Reconstruct block (67,15) at its actual grade. Confirm that one null vector is sufficient for the submitted target. Then find eight additional directions independent of it.",
+    "status": "validating",
+    "date": "2026-12-15",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower",
+    "claimedCentiBits": 6987,
+    "related": [
+      "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
+      "5b6723c7-88c1-4778-9a21-06d1214ccc01",
+      "d7cb7c38-cfc1-4e5e-9208-9cb511d43075"
+    ]
+  },
+  {
+    "id": "ea8ee432-4524-45f7-b282-d931cf514264",
+    "author": "gunjoh001",
+    "title": "Moving the first height boundary to 2,418",
+    "revision": "ab45f9e88d1366eb6e16debd34c497551f1600bf",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/Finish14Window.lean",
+      "ProximityPrize/SubmissionLower/JointExclusion.lean",
+      "ProximityPrize/SubmissionLower/Link09Pole.lean",
+      "ProximityPrize/SubmissionLower/score.txt",
+      "ProximityPrize/SubmissionLower/radius.txt"
+    ],
+    "concepts": [
+      "height intervals",
+      "multiplicity",
+      "jet index",
+      "integer certificate"
+    ],
+    "description": "The 69.85 proposal uses 314/997, giving 179,584 agreements and a last overhead of 34,047. The first positive interval ends at 2,418. The next three start at 2,419, 2,520 and 2,887. Those boundaries come from the case tests in Solution.lean. The name through2415 is inherited.\n\nIn the [accepted 69.83 argument](6cba90ab.md), the first interval ends at 2,380 and family_contact uses order 12,645. The new order is 13,072. Both versions of Link09Pole put the same five upper bounds on the moving product. The [655-triple calculation](../leads/joint-caps.md) checks their joint effect. The higher contact order needs its own proof.\n\nThe [workflow](https://github.com/proximity-prize/proximity-prize/actions/runs/49557586180) failed during submission to the independent verifier. This status leaves the mathematical claim unresolved. The [later attempt](5b6723c7.md) contains the same 586 files in the lower submission directory.",
+    "leads": "Compare the proofs of family_contact and the next interval at heights 2,381 and 2,418. Identify the first estimate that fails if the earlier contact order is retained. Check that a change of height also reaches the anchor reserve.",
+    "status": "failed",
+    "date": "2026-12-15",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/ab45f9e88d1366eb6e16debd34c497551f1600bf/ProximityPrize/SubmissionLower",
+    "claimedCentiBits": 6985,
+    "related": [
+      "6cba90ab-6219-4de3-80af-2e03c43cd7a6"
+    ]
+  },
+  {
+    "id": "d7cb7c38-cfc1-4e5e-9208-9cb511d43075",
+    "author": "patternrecognition9-del",
+    "title": "When can the pole degree exceed the overhead?",
+    "revision": "1466cfba8dbfd7c1ef945c81f7557ebf16760641",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/Joint6987Closing.lean",
+      "ProximityPrize/SubmissionLower/MasterBridge6978.lean",
+      "ProximityPrize/SubmissionLower/Anchor6978.lean",
+      "ProximityPrize/SubmissionLower/Far6978Chart.lean",
+      "ProximityPrize/SubmissionLower/Far6978Geometry.lean",
+      "ProximityPrize/SubmissionLower/RankStep6978.lean"
+    ],
+    "concepts": [
+      "pole degree",
+      "anchor reserve",
+      "amplitude",
+      "overhead",
+      "interval estimates"
+    ],
+    "description": "This second 69.87 claim keeps the radius 751/2384 and the 179,565-agreement threshold. The [source header](https://github.com/proximity-prize/proximity-prize/blob/1466cfba8dbfd7c1ef945c81f7557ebf16760641/ProximityPrize/SubmissionLower/Solution.lean#L6-L13) credits [gunjoh001’s interval estimates](5f282a0b.md). Eleven files differ between the two lower submission directories. Their identical radii make this a useful comparison of two counting arguments.\n\nWrite $e$ for the available pole degree, $f$ for the common factor degree and $a$ for the amplitude degree. The overhead is $h=e-f-a$. The [reserve](https://github.com/proximity-prize/proximity-prize/blob/1466cfba8dbfd7c1ef945c81f7557ebf16760641/ProximityPrize/SubmissionLower/MasterBridge6978.lean#L20-L35) charges $2130706433a+34085+262144+1$ for the anchor, in addition to a fixed rank cost.\n\n* If $e<2930$, then $a\\le2929-h$. The [small-pole budget](https://github.com/proximity-prize/proximity-prize/blob/1466cfba8dbfd7c1ef945c81f7557ebf16760641/ProximityPrize/SubmissionLower/Joint6987Closing.lean#L12-L45) therefore increases with $h$ on this range. At $h=2414$ the allowance is 274,808,905,251,329,740 marks. Subtracting the submitted interval bound leaves 32,505,251,329,740.\n* If $e\\ge2930$, choose $t=\\max(2930,h)$. This can be larger than the overhead while still fitting the available degree. The [chart](https://github.com/proximity-prize/proximity-prize/blob/1466cfba8dbfd7c1ef945c81f7557ebf16760641/ProximityPrize/SubmissionLower/Far6978Chart.lean#L142-L149) allows a selected height. The [terminal count](https://github.com/proximity-prize/proximity-prize/blob/1466cfba8dbfd7c1ef945c81f7557ebf16760641/ProximityPrize/SubmissionLower/Far6978Geometry.lean#L1566-L1575) verifies its bounds.\n\nAt $e=h$, the factor and amplitude degrees are both zero. No extra height is available in that case. Any attempt to use a strictly larger height throughout the middle range must address this boundary.\n\nThe inspected public tree and the arithmetic comparison support this reading. The competition had yet to publish a result at capture.",
+    "leads": "Keep h at 2,414. Check e equal to 2,414, 2,929 and 2,930, and identify which reserve or selected height applies.",
+    "status": "validating",
+    "date": "2026-12-16",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/1466cfba8dbfd7c1ef945c81f7557ebf16760641/ProximityPrize/SubmissionLower",
+    "claimedCentiBits": 6987,
+    "related": [
+      "5f282a0b-5551-473b-87a5-6b7df15cfcbe",
+      "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a"
+    ]
+  }
+]
