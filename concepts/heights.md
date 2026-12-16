@@ -31,6 +31,7 @@ submissions:
 - c749f0dd-e9f6-4c22-922f-825cca413a4b
 - c9571cd8-300a-4b46-8c0b-49080dcbd00a
 - d3c18418-814b-493e-ad03-baf29dad2120
+- d7cb7c38-cfc1-4e5e-9208-9cb511d43075
 - ea8ee432-4524-45f7-b282-d931cf514264
 relations:
 - rel: motivates
@@ -93,6 +94,7 @@ Move one boundary by a single integer and compare the available margins on both 
 - [What changed in the 69.81 replay?](../submissions/080a4c38.md) · terrapinelf · rejected · 69.81 claimed
 - [Which seven blocks pay for nine agreements?](../submissions/5f282a0b.md) · gunjoh001 · validating · 69.87 claimed
 - [Moving the first height boundary to 2,418](../submissions/ea8ee432.md) · gunjoh001 · failed · 69.85 claimed
+- [When can the pole degree exceed the overhead?](../submissions/d7cb7c38.md) · patternrecognition9-del · validating · 69.87 claimed
 
 ## Research questions
 
@@ -101,4 +103,4 @@ Move one boundary by a single integer and compare the available margins on both 
 
 ## Related concepts
 
-[Projection, slopes and seed degrees](geometry.md) · [Interpolation and local rank](interpolation.md) · [Reading a verification result](replay.md) · [Radius, agreement and the score](rounding.md) · [One budget for two errors](budget.md) · [Multiplicity and common factors](multiplicity.md)
+[Projection, slopes and seed degrees](geometry.md) · [Interpolation and local rank](interpolation.md) · [Reading a verification result](replay.md) · [Radius, agreement and the score](rounding.md) · [One budget for two errors](budget.md) · [Multiplicity and common factors](multiplicity.md) · [Choosing independent columns of maximum weight](weighted-columns.md)

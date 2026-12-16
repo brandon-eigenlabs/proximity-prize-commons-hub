@@ -1825,6 +1825,132 @@
         "separability"
       ],
       "limitations": "Using the chain rule requires compatible differential structures. The library does not choose which seed variables the application holds constant."
+    },
+    {
+      "id": "Goem15",
+      "authors": [
+        "Michel X. Goemans"
+      ],
+      "title": "Matroid optimization",
+      "year": 2015,
+      "venue": "MIT 18.433, Combinatorial Optimization",
+      "relevance": "For a fixed matrix, order the columns by grade and select an independent set. This determines the best total grade of an invertible square submatrix using all rows.",
+      "identifiers": {
+        "url": "https://math.mit.edu/~goemans/18433S15/matroid-notes.pdf"
+      },
+      "locators": [
+        {
+          "location": "Linear matroids, p. 2",
+          "claim": "A matrix specifies an independence system through linearly independent sets of columns."
+        },
+        {
+          "location": "Section 5.2, Theorem 5.2, p. 5",
+          "claim": "The greedy procedure maximizes total weight at each feasible cardinality."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "weighted-columns"
+      ],
+      "limitations": "This settles the optimization once the independence test is known. A degree bound alone does not establish that a selected minor is nonzero."
+    },
+    {
+      "id": "JNSV16",
+      "authors": [
+        "Claude-Pierre Jeannerod",
+        "Vincent Neiger",
+        "Éric Schost",
+        "Gilles Villard"
+      ],
+      "title": "Computing minimal interpolation bases",
+      "year": 2016,
+      "venue": "arXiv, 1512.03503v2",
+      "relevance": "The leading matrix test helps distinguish a true row-degree certificate from a list of separate degree upper bounds. The paper also states which decoding interpolation problems its framework models.",
+      "identifiers": {
+        "arxiv": "1512.03503v2",
+        "url": "https://arxiv.org/abs/1512.03503v2"
+      },
+      "locators": [
+        {
+          "location": "Section 1.2, Definition 1.3, p. 5",
+          "claim": "Minimality requires a basis of interpolants together with reducedness for the chosen shift."
+        },
+        {
+          "location": "Section 2.4, p. 10",
+          "claim": "The authors explain how multivariate interpolation arises in decoding, including folded Reed–Solomon codes."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "weighted-columns"
+      ],
+      "limitations": "The competition imposes its own supports and differential conditions. A solver would need an explicit encoding that preserves them."
+    },
+    {
+      "id": "JNSV16P",
+      "authors": [
+        "Claude-Pierre Jeannerod",
+        "Vincent Neiger",
+        "Éric Schost",
+        "Gilles Villard"
+      ],
+      "title": "Fast Computation of Minimal Interpolation Bases in Popov Form for Arbitrary Shifts",
+      "year": 2016,
+      "venue": "arXiv, 1602.00651v2",
+      "relevance": "A fixed tie rule and normalization give a reproducible choice of pivots when comparing interpolation bases.",
+      "identifiers": {
+        "arxiv": "1602.00651v2",
+        "url": "https://arxiv.org/abs/1602.00651v2"
+      },
+      "locators": [
+        {
+          "location": "Definitions 1.1 and 1.2, p. 2",
+          "claim": "The rightmost column achieving the shifted maximum gives the pivot. The normal form also constrains other entries in pivot columns."
+        },
+        {
+          "location": "Theorem 1.3, p. 2",
+          "claim": "The algorithm takes arbitrary shifts under the stated assumptions on the multiplication matrix."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "weighted-columns"
+      ],
+      "limitations": "A canonical basis can simplify computation. A smaller dimension or debit still requires a separate estimate on the relevant space."
+    },
+    {
+      "id": "AK11",
+      "authors": [
+        "Mortuza Ali",
+        "Margreta Kuijper"
+      ],
+      "title": "A parametric approach to list decoding of Reed-Solomon codes using interpolation",
+      "year": 2011,
+      "venue": "arXiv, 1011.1040v3",
+      "relevance": "The argument via maximal minors suggests an audit of whether the highest permitted degrees can occur simultaneously in independent columns.",
+      "identifiers": {
+        "arxiv": "1011.1040v3",
+        "url": "https://arxiv.org/abs/1011.1040v3"
+      },
+      "locators": [
+        {
+          "location": "Theorem 2.6, p. 5",
+          "claim": "A minimal Gröbner basis controls the leading monomial in a module representation."
+        },
+        {
+          "location": "Theorem 2.7 and its proof, p. 5",
+          "claim": "The equality between two sums of weighted degrees is proved by comparing maximal minors under a change of basis."
+        },
+        {
+          "location": "Corollary 2.8, p. 6",
+          "claim": "The weighted degree sum supplies a minimality test for a Gröbner basis under the given order."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "weighted-columns"
+      ],
+      "limitations": "The theorem compares module bases for two orders. An arbitrary collection of columns need not be a basis, and a degree bound may be strict."
     }
   ],
   "rights_notice": "Curated metadata and original mappings only. Authors retain rights to their papers, proofs, code and notes. No additional permission to redistribute is granted here."

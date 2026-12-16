@@ -21,6 +21,7 @@ submissions:
 - c76a4242-1ffc-4481-8c39-3c7be0b0c0b8
 - d3c18418-814b-493e-ad03-baf29dad2120
 - d48e9844-0958-4985-b7df-d5e0adb8992b
+- d7cb7c38-cfc1-4e5e-9208-9cb511d43075
 relations:
 - rel: cites
   target: papers/ark-irs.md
@@ -67,6 +68,7 @@ Compare submission ID, revision, score files and validation status. When a run f
 - [Reducing repeated checking in a large multiplicity proof](../submissions/d48e9844.md) · RKursatV · cancelled · 69.82 claimed
 - [What changed in the 69.81 replay?](../submissions/080a4c38.md) · terrapinelf · rejected · 69.81 claimed
 - [Which seven blocks pay for nine agreements?](../submissions/5f282a0b.md) · gunjoh001 · validating · 69.87 claimed
+- [When can the pole degree exceed the overhead?](../submissions/d7cb7c38.md) · patternrecognition9-del · validating · 69.87 claimed
 
 ## Related concepts
 

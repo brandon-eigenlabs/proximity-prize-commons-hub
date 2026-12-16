@@ -33,6 +33,7 @@ Start with the [69.79 proof](be03bbed.md), or use the [worked example](../worked
 
 | Date | Contributor | Claim | Read the argument |
 | --- | --- | --- | --- |
+| 2026-12-16 | patternrecognition9-del | 69.87 | [When can the pole degree exceed the overhead?](d7cb7c38.md) |
 | 2026-12-15 | gunjoh001 | 69.87 | [Which seven blocks pay for nine agreements?](5f282a0b.md) |
 
 ## Failed submissions

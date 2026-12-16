@@ -2,7 +2,7 @@
 
 A reading guide to the **KoalaBear lower track**. Follow a proof from the protocol statement to a specific Lean line, compare the published radii or find a research question with a concrete first test.
 
-**v0.15.0** · Competition results as of 2026-12-16 00:11 UTC · 48 research works · 5 primary references · 26 concepts · 31 proof notes · 129 accepted records
+**v0.16.0** · Competition results as of 2026-12-16 01:02 UTC · 52 research works · 5 primary references · 27 concepts · 32 proof notes · 129 accepted records
 
 The highest accepted result in this snapshot is **69.86 bits** at `246/781`, with **179,574 agreements**. [Open the source](https://github.com/proximity-prize/proximity-prize/tree/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower) · [Check the live leaderboard](https://better.codes/)
 
@@ -30,10 +30,13 @@ The highest accepted result in this snapshot is **69.86 bits** at `246/781`, wit
 | 69.85 accepted | 314/997 | 179,584 | [A second attempt with the same proof](submissions/5b6723c7.md) |
 | 69.86 accepted | 246/781 | 179,574 | [Why the misses count](submissions/a8a6ea55.md) |
 | 69.87 validating | 751/2384 | 179,565 | [Seven blocks and their rank certificates](submissions/5f282a0b.md) |
+| 69.87 validating | 751/2384 | 179,565 | [A separate charge for the amplitude](submissions/d7cb7c38.md) |
+
+**Which columns survive together?** In [a nine-row example](leads/pole-minors.md) the highest grades give 68, while the best nonzero minor gives 67. The same calculation saves about 0.057% of one pole moment at a public parameter set.
 
 **Does a root fix a slope?** [Four equations over five elements](leads/slope-test.md) distinguish a unique derivative from a crossing, a repeated factor and an obstruction. Follow the [chain rule](papers/mathlib-deriv.md) into the public proof.
 
-**How far do 76 more rank units go?** [Recompute fourteen blocks](leads/scalar-blocks.md) of the 69.87 proposal. Eight tighter caps would cover the scalar dimension test at 69.88. The other obligations at that target remain open. See the [nullspace guide](concepts/nullspace.md) for the independence check.
+**How far do 76 more rank units go?** [Recompute fourteen blocks](leads/scalar-blocks.md) of the first 69.87 proposal. Eight tighter caps would cover the scalar dimension test at 69.88. The other obligations at that target remain open. See the [nullspace guide](concepts/nullspace.md) for the independence check.
 
 **Which field does a rank test see?** [Two orbits over seven elements](leads/fixed-rank.md) distinguish dependence over a fixed field from a rank loss after evaluation. The example gives the first degree at which all sampled orbits can miss an independent pair.
 
@@ -67,6 +70,6 @@ The exact fraction matters. Moving anywhere inside the 179,643-agreement cell st
 
 [Bibliography with locators](data/bibliography.json) · [Accepted snapshot](data/frontier.json) · [Lineage](data/submissions.json) · [Lead tests](data/leads.json) · [Typed graph](data/semantic-graph.jsonld) · [Inventory](inventory.json)
 
-[Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-015) · [Research Commons repository](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub) · [Report a correction](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new)
+[Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-016) · [Research Commons repository](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub) · [Report a correction](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new)
 
 This independent reading guide uses AI-assisted curation. It carries no endorsement from the competition or the authors of the linked works. Cite the original proofs and papers for their results.

@@ -51,4 +51,4 @@ Try two identical vectors in a claimed two-column certificate. Their products st
 
 ## Related concepts
 
-[Which way does a rank bound go?](rank.md) · [Interpolation and local rank](interpolation.md) · [Reading a verification result](replay.md)
+[Which way does a rank bound go?](rank.md) · [Interpolation and local rank](interpolation.md) · [Reading a verification result](replay.md) · [Choosing independent columns of maximum weight](weighted-columns.md)

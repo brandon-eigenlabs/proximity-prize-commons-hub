@@ -58,6 +58,15 @@ Start with the protected [Lean target](benchmark.md) and the [reduction](ABF26.m
 | [Chu06](Chu06.md) | 2006 | Liouville’s Theorem on Integration in Terms of Elementary Functions<br/>R. C. Churchill | The proof separates solving for a derivative from showing that this choice gives a well-defined map on a quotient. Those are distinct obligations in a formal argument. |
 | [mathlib-deriv](mathlib-deriv.md) | 2026 | Differentiating polynomial evaluations in Mathlib<br/>Mathlib contributors | These declarations let a Lean proof keep its coefficient derivative and its formal polynomial derivative distinct. The resulting chain rule still works before any division. |
 
+## Weighted column rank and polynomial bases
+
+| Key | Year | Reference | Use |
+| --- | --- | --- | --- |
+| [Goem15](Goem15.md) | 2015 | Matroid optimization<br/>Michel X. Goemans | For a fixed matrix, order the columns by grade and select an independent set. This determines the best total grade of an invertible square submatrix using all rows. |
+| [AK11](AK11.md) | 2011 | A parametric approach to list decoding of Reed-Solomon codes using interpolation<br/>Mortuza Ali, Margreta Kuijper | The argument via maximal minors suggests an audit of whether the highest permitted degrees can occur simultaneously in independent columns. |
+| [JNSV16](JNSV16.md) | 2016 | Computing minimal interpolation bases<br/>Claude-Pierre Jeannerod, Vincent Neiger, Éric Schost, Gilles Villard | The leading matrix test helps distinguish a true row-degree certificate from a list of separate degree upper bounds. The paper also states which decoding interpolation problems its framework models. |
+| [JNSV16P](JNSV16P.md) | 2016 | Fast Computation of Minimal Interpolation Bases in Popov Form for Arbitrary Shifts<br/>Claude-Pierre Jeannerod, Vincent Neiger, Éric Schost, Gilles Villard | A fixed tie rule and normalization give a reproducible choice of pivots when comparing interpolation bases. |
+
 ## Rank certificates
 
 | Key | Year | Reference | Use |

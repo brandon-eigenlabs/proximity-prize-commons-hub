@@ -11,6 +11,7 @@ cites:
 submissions:
 - 5f282a0b-5551-473b-87a5-6b7df15cfcbe
 - 77f6590e-28a6-480e-b540-bccd544cf54a
+- be03bbed-d82a-47f2-b06f-199d027593f5
 relations:
 - rel: cites
   target: papers/DK14.md
@@ -171,6 +172,7 @@ Exhibit full-rank matrices of null vectors for the eight blocks. Verify their pr
 
 ## Compare these submissions
 
+- [Extending the transition with a fixed low-height endpoint](../submissions/be03bbed.md) · Meganpark980320 · 69.79 bits · accepted
 - [Common-divisor tests on the two seed coordinates](../submissions/77f6590e.md) · RKursatV · failed · 69.81 claimed
 - [Which seven blocks pay for nine agreements?](../submissions/5f282a0b.md) · gunjoh001 · validating · 69.87 claimed
 

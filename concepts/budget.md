@@ -20,6 +20,7 @@ submissions:
 - 951b57b7-c811-414f-bb32-66ed65af8790
 - be03bbed-d82a-47f2-b06f-199d027593f5
 - c9571cd8-300a-4b46-8c0b-49080dcbd00a
+- d7cb7c38-cfc1-4e5e-9208-9cb511d43075
 - ea8ee432-4524-45f7-b282-d931cf514264
 relations:
 - rel: motivates
@@ -77,6 +78,7 @@ Recompute the sum before spending a gain on a difficult height interval. Anchor 
 - [Which Taylor coefficients can be read directly?](../submissions/01382a78.md) · patternrecognition9-del · rejected · 69.84 claimed
 - [Which seven blocks pay for nine agreements?](../submissions/5f282a0b.md) · gunjoh001 · validating · 69.87 claimed
 - [Moving the first height boundary to 2,418](../submissions/ea8ee432.md) · gunjoh001 · failed · 69.85 claimed
+- [When can the pole degree exceed the overhead?](../submissions/d7cb7c38.md) · patternrecognition9-del · validating · 69.87 claimed
 
 ## Research questions
 

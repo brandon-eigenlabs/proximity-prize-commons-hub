@@ -1499,5 +1499,119 @@
     "URL": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/RingTheory/Derivation/MapCoeffs.lean",
     "publisher": "Mathlib/RingTheory/Derivation/MapCoeffs.lean",
     "type": "webpage"
+  },
+  {
+    "id": "Goem15",
+    "title": "Matroid optimization",
+    "author": [
+      {
+        "given": "Michel X.",
+        "family": "Goemans"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "URL": "https://math.mit.edu/~goemans/18433S15/matroid-notes.pdf",
+    "publisher": "MIT 18.433, Combinatorial Optimization",
+    "type": "manuscript"
+  },
+  {
+    "id": "JNSV16",
+    "title": "Computing minimal interpolation bases",
+    "author": [
+      {
+        "given": "Claude-Pierre",
+        "family": "Jeannerod"
+      },
+      {
+        "given": "Vincent",
+        "family": "Neiger"
+      },
+      {
+        "given": "Éric",
+        "family": "Schost"
+      },
+      {
+        "given": "Gilles",
+        "family": "Villard"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/1512.03503v2",
+    "publisher": "arXiv, 1512.03503v2",
+    "archive": "arXiv",
+    "archive_location": "1512.03503v2",
+    "type": "manuscript"
+  },
+  {
+    "id": "JNSV16P",
+    "title": "Fast Computation of Minimal Interpolation Bases in Popov Form for Arbitrary Shifts",
+    "author": [
+      {
+        "given": "Claude-Pierre",
+        "family": "Jeannerod"
+      },
+      {
+        "given": "Vincent",
+        "family": "Neiger"
+      },
+      {
+        "given": "Éric",
+        "family": "Schost"
+      },
+      {
+        "given": "Gilles",
+        "family": "Villard"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/1602.00651v2",
+    "publisher": "arXiv, 1602.00651v2",
+    "archive": "arXiv",
+    "archive_location": "1602.00651v2",
+    "type": "manuscript"
+  },
+  {
+    "id": "AK11",
+    "title": "A parametric approach to list decoding of Reed-Solomon codes using interpolation",
+    "author": [
+      {
+        "given": "Mortuza",
+        "family": "Ali"
+      },
+      {
+        "given": "Margreta",
+        "family": "Kuijper"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/1011.1040v3",
+    "publisher": "arXiv, 1011.1040v3",
+    "archive": "arXiv",
+    "archive_location": "1011.1040v3",
+    "type": "manuscript"
   }
 ]

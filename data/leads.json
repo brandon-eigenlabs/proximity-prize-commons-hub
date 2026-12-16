@@ -5,6 +5,31 @@
   "as_of": "2026-12-16",
   "leads": [
     {
+      "id": "pole-minors",
+      "title": "Do the highest grades give a nonzero minor?",
+      "state": "active-lead",
+      "hypothesis": "For the pole matrix the simultaneous rank of high-grade columns can lower the bound on the degree of a nonzero maximal minor.",
+      "test_protocol": "Take B = 10, J = 4 and offset 13. Verify that the first ten columns in descending grade have rank eight, then check that one grade-eight column completes the basis.",
+      "proof_or_resource_obligation": "Prove the rank formula under the actual offset limits. Apply the sharper estimate only to minors with a nonzero determinant. Measure the effect on the full interpolation inequality.",
+      "stop_criteria": "If the greedy basis achieves the original degree at a given offset, no improvement can come from changing just the column choice there.",
+      "cites": [
+        "AK11",
+        "Goem15",
+        "JNSV16",
+        "JNSV16P",
+        "benchmark"
+      ],
+      "submissions": [
+        "5f282a0b-5551-473b-87a5-6b7df15cfcbe",
+        "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
+        "be03bbed-d82a-47f2-b06f-199d027593f5"
+      ],
+      "concepts": [
+        "rank",
+        "weighted-columns"
+      ]
+    },
+    {
       "id": "slope-test",
       "title": "When does one ordinate determine a slope?",
       "state": "active-lead",
@@ -42,7 +67,8 @@
       ],
       "submissions": [
         "5f282a0b-5551-473b-87a5-6b7df15cfcbe",
-        "77f6590e-28a6-480e-b540-bccd544cf54a"
+        "77f6590e-28a6-480e-b540-bccd544cf54a",
+        "be03bbed-d82a-47f2-b06f-199d027593f5"
       ],
       "concepts": [
         "budget",
@@ -214,6 +240,7 @@
         "c749f0dd-e9f6-4c22-922f-825cca413a4b",
         "d3c18418-814b-493e-ad03-baf29dad2120",
         "d48e9844-0958-4985-b7df-d5e0adb8992b",
+        "d7cb7c38-cfc1-4e5e-9208-9cb511d43075",
         "ea8ee432-4524-45f7-b282-d931cf514264",
         "efc37876-0811-4612-a92e-0e61e7988f02"
       ],
@@ -367,6 +394,7 @@
         "ba241ea9-2b2a-4050-bdc1-7dc048d2e49e",
         "c749f0dd-e9f6-4c22-922f-825cca413a4b",
         "d3c18418-814b-493e-ad03-baf29dad2120",
+        "d7cb7c38-cfc1-4e5e-9208-9cb511d43075",
         "ea8ee432-4524-45f7-b282-d931cf514264",
         "efc37876-0811-4612-a92e-0e61e7988f02"
       ],

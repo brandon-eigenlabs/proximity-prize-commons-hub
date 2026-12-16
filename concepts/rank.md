@@ -14,6 +14,7 @@ submissions:
 - 77f6590e-28a6-480e-b540-bccd544cf54a
 - 78870eea-f2c7-46bf-990f-c2d7c9d44bfc
 - a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a
+- be03bbed-d82a-47f2-b06f-199d027593f5
 - c749f0dd-e9f6-4c22-922f-825cca413a4b
 relations:
 - rel: motivates
@@ -24,6 +25,8 @@ relations:
   target: leads/folded.md
 - rel: motivates
   target: leads/line-rank.md
+- rel: motivates
+  target: leads/pole-minors.md
 - rel: motivates
   target: leads/product-rank.md
 - rel: motivates
@@ -66,6 +69,7 @@ Write the map, its domain and codomain dimensions, and the inequality required b
 
 - [Interpolation by local contact blocks](../submissions/3e5312a2.md) · GordoAR · 69.45 bits · accepted
 - [Hasse derivatives and intersection length](../submissions/78870eea.md) · GordoAR · 69.50 bits · accepted
+- [Extending the transition with a fixed low-height endpoint](../submissions/be03bbed.md) · Meganpark980320 · 69.79 bits · accepted
 - [Why misses keep their full multiplicity](../submissions/a8a6ea55.md) · gunjoh001 · 69.86 bits · accepted
 - [One four-jet source and a mixed-volume estimate](../submissions/c749f0dd.md) · tianhanz · 69.80 bits · accepted
 - [Common-divisor tests on the two seed coordinates](../submissions/77f6590e.md) · RKursatV · failed · 69.81 claimed
@@ -80,7 +84,8 @@ Write the map, its domain and codomain dimensions, and the inequality required b
 - [Which line coefficients add information?](../leads/line-rank.md)
 - [Which field does an orbit test see?](../leads/fixed-rank.md)
 - [Which blocks cover ten fewer agreements?](../leads/scalar-blocks.md)
+- [Do the highest grades give a nonzero minor?](../leads/pole-minors.md)
 
 ## Related concepts
 
-[Interpolation and local rank](interpolation.md) · [Multiplicity and common factors](multiplicity.md) · [Footprints and high-order zeros](footprint.md) · [What transfers to this instance?](scope.md) · [How many roots does a resultant count?](resultant.md) · [What is the rank of a product of two spaces?](product-spaces.md) · [What survives division by a graph?](residuals.md) · [Directional derivatives and rank](directions.md) · [Rank over a fixed field](fixed-field.md) · [Rank bounds from null vectors](nullspace.md)
+[Interpolation and local rank](interpolation.md) · [Multiplicity and common factors](multiplicity.md) · [Footprints and high-order zeros](footprint.md) · [What transfers to this instance?](scope.md) · [How many roots does a resultant count?](resultant.md) · [What is the rank of a product of two spaces?](product-spaces.md) · [What survives division by a graph?](residuals.md) · [Directional derivatives and rank](directions.md) · [Rank over a fixed field](fixed-field.md) · [Rank bounds from null vectors](nullspace.md) · [Choosing independent columns of maximum weight](weighted-columns.md)

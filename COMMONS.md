@@ -4,7 +4,7 @@
 
 **Scope.** This is a public research notebook for [Proximity Prize Soundness](https://github.com/proximity-prize/proximity-prize), track `irs-reduction-threshold-lower`. It follows the [Yukon hub guide](https://github.com/brandon-eigenlabs/yukon-hub-guide/tree/d123f2bcba75c6ee6099fe33a21051561e56c98b) and the [Research Commons release candidate](https://github.com/research-common/research-commons/tree/60eab7694d0139f4589a48de874fce1e8c75d974). The publisher is [brandon-eigenlabs](https://github.com/brandon-eigenlabs). Curation uses AI assistance.
 
-**Edition 015.** The results snapshot is dated `2026-12-16T00:11:00Z`. Cite `wiki-015` for these pages and `edition-015` for the corresponding signed data. The [inventory](inventory.json) maps logical paths to SHA-256 digests. Its own digest is on the paired tags to avoid self-reference.
+**Edition 016.** The results snapshot is dated `2026-12-16T01:02:00Z`. Cite `wiki-016` for these pages and `edition-016` for the corresponding signed data. The [inventory](inventory.json) maps logical paths to SHA-256 digests. Its own digest is on the paired tags to avoid self-reference.
 
 ## Evidence and limits
 
@@ -12,7 +12,7 @@
 | --- | --- | --- |
 | [Competition results](data/frontier.json) | All 129 accepted records visible for this track | Check the [integer tests](methods.md) and the original revision. Re-query after seven days or before making a leaderboard claim. |
 | [Lineage](data/submissions.json) and [attribution](data/attribution.json) | Evaluated commits, declarations and adjudication state | Separate status, promotion, a solver’s declaration and a curator’s comparison. [Read an example](overview/02-attribution.md). |
-| [Proof reviews](data/proof-notes.json) | 31 selected public attempts | An unaccepted attempt can suggest an experiment. Its claimed score has no official standing. |
+| [Proof reviews](data/proof-notes.json) | 32 selected public attempts | An unaccepted attempt can suggest an experiment. Its claimed score has no official standing. |
 | [Bibliography](data/bibliography.json) | Selected primary sources, identifiers and locators | The venue, revision and hypotheses matter. Check preprints against their linked versions and revisit source metadata yearly. |
 | [Research tests](data/leads.json) and [negative evidence](negatives/direct-shortening.md) | Mechanisms, obligations and failure conditions | A finite example can exclude a specific shortcut. It need not resolve the general question. |
 | [Semantic graph](data/semantic-graph.jsonld) | Content identifiers, typed links and selected revisions | An edge records a reading relationship. Check the source for proof or attribution. |

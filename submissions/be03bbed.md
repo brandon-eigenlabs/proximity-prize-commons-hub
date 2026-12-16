@@ -6,6 +6,10 @@ status: verified
 licence: NOASSERTION
 cites:
 - ABF26
+- AK11
+- FG15
+- GK16
+- Goem15
 - ark-irs
 - benchmark
 submissions:
@@ -13,8 +17,20 @@ submissions:
 relations:
 - rel: motivates
   target: leads/integer-budget.md
+- rel: motivates
+  target: leads/pole-minors.md
+- rel: motivates
+  target: leads/scalar-blocks.md
 - rel: cites
   target: papers/ABF26.md
+- rel: cites
+  target: papers/AK11.md
+- rel: cites
+  target: papers/FG15.md
+- rel: cites
+  target: papers/GK16.md
+- rel: cites
+  target: papers/Goem15.md
 - rel: cites
   target: papers/ark-irs.md
 - rel: cites
@@ -47,7 +63,7 @@ Keep the outer family fixed and add internal interval endpoints only where a ran
 
 ## Concepts
 
-[Covering the overhead intervals](../concepts/heights.md) · [One budget for two errors](../concepts/budget.md) · [What the certificate proves](../concepts/contract.md) · [Radius, agreement and the score](../concepts/rounding.md) · [Reading a verification result](../concepts/replay.md)
+[Covering the overhead intervals](../concepts/heights.md) · [One budget for two errors](../concepts/budget.md) · [What the certificate proves](../concepts/contract.md) · [Radius, agreement and the score](../concepts/rounding.md) · [Reading a verification result](../concepts/replay.md) · [Choosing independent columns of maximum weight](../concepts/weighted-columns.md) · [Which way does a rank bound go?](../concepts/rank.md)
 
 [Compare proof strategies and evidence](../comparison.md)
 
@@ -62,10 +78,16 @@ Keep the outer family fixed and add internal interval endpoints only where a ran
 - [benchmark](../papers/benchmark.md) · Proximity Prize — IRS reduction threshold
 - [ABF26](../papers/ABF26.md) · Open Problems in List Decoding and Correlated Agreement
 - [ark-irs](../papers/ark-irs.md) · ArkLib ToyProblem — IRS extractor and winning-set bounds
+- [Goem15](../papers/Goem15.md) · Matroid optimization
+- [AK11](../papers/AK11.md) · A parametric approach to list decoding of Reed-Solomon codes using interpolation
+- [GK16](../papers/GK16.md) · Explicit subspace designs
+- [FG15](../papers/FG15.md) · Dimension Expanders via Rank Condensers
 
 ## Research questions
 
 - [Balancing the certified errors](../leads/integer-budget.md)
+- [Which blocks cover ten fewer agreements?](../leads/scalar-blocks.md)
+- [Do the highest grades give a nonzero minor?](../leads/pole-minors.md)
 
 ## Read the source
 
@@ -80,5 +102,6 @@ Submission `be03bbed-d82a-47f2-b06f-199d027593f5`
 - [Band2429_Count.lean](https://github.com/proximity-prize/proximity-prize/blob/3a002a1df96490e5f5429b11f9f104dddb0e3a29/ProximityPrize/SubmissionLower/Band2429_Count.lean)
 - [Band2581_Count.lean](https://github.com/proximity-prize/proximity-prize/blob/3a002a1df96490e5f5429b11f9f104dddb0e3a29/ProximityPrize/SubmissionLower/Band2581_Count.lean)
 - [Far6978Geometry.lean](https://github.com/proximity-prize/proximity-prize/blob/3a002a1df96490e5f5429b11f9f104dddb0e3a29/ProximityPrize/SubmissionLower/Far6978Geometry.lean)
+- [HighCore82258Source.lean](https://github.com/proximity-prize/proximity-prize/blob/3a002a1df96490e5f5429b11f9f104dddb0e3a29/ProximityPrize/SubmissionLower/HighCore82258Source.lean)
 
 The headings and comparisons are editorial. A related link points to a useful comparison and does not establish authorship or a dependency.

@@ -10,6 +10,8 @@ relations:
 - rel: motivates
   target: leads/integer-budget.md
 - rel: motivates
+  target: leads/pole-minors.md
+- rel: motivates
   target: leads/scalar-blocks.md
 - rel: motivates
   target: leads/slope-test.md
@@ -54,6 +56,7 @@ The score measures the spot-check exponent. The challenge makes no claim about f
 - [Balancing the certified errors](../leads/integer-budget.md)
 - [Which blocks cover ten fewer agreements?](../leads/scalar-blocks.md)
 - [When does one ordinate determine a slope?](../leads/slope-test.md)
+- [Do the highest grades give a nonzero minor?](../leads/pole-minors.md)
 
 ## Cite or inspect
 
