@@ -1,33 +1,33 @@
 {
   "schema": "yukon-commons-inventory/1",
   "challenge": "proximity-prize/proximity-prize",
-  "tag": "edition-017",
-  "captured_at": "2026-12-16T01:32:00Z",
+  "tag": "edition-018",
+  "captured_at": "2026-12-16T02:32:00Z",
   "collection": "e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934bba79bb6d0a8c6",
-  "prev_edition": "b6518d9e85a3893caadd3115972e7338b85d59219ef8c087704619917ad1c05c",
+  "prev_edition": "eabf1cb53bb3c337120f03acef6b7e796e9cc042b5ed3f78bc8cab6e63e4bb9b",
   "self_role": "inventory",
   "files": [
     {
       "path": "COMMONS.md",
-      "content": "sha256:bb239bca579176ef8ec01482a12203328553b3ec8abe538a820eedc83393cb81",
+      "content": "sha256:bf1493ddf5b4a7adae386884a10bb49375c72ebe586a6a770737713faf94ee52",
       "size": 6446,
       "type": "report",
       "licence": "NOASSERTION",
       "role": "contract",
       "media_type": "text/markdown",
       "title": "How to use and verify this collection",
-      "supersedes": "sha256:236003bf292117f5ef5ecc991a311efc0ad24f0b88d40d9863d6960cb4e2ce8a"
+      "supersedes": "sha256:bb239bca579176ef8ec01482a12203328553b3ec8abe538a820eedc83393cb81"
     },
     {
       "path": "README.md",
-      "content": "sha256:ef0f576d7c1d71e4742abc4afa4b979b8a85777c90b1580f1eac6a16236feae0",
-      "size": 8463,
+      "content": "sha256:3a65621b056c3cbf6f9dadd70e9cc4ac2dc0d16138ebd134030682ba838a3e2a",
+      "size": 8839,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "guide",
       "media_type": "text/markdown",
       "title": "Proximity Prize · Soundness",
-      "supersedes": "sha256:75f1579a7c0ccce0769f0158570a35a27b9dc1b943fa5718b38aa6906e711388"
+      "supersedes": "sha256:ef0f576d7c1d71e4742abc4afa4b979b8a85777c90b1580f1eac6a16236feae0"
     },
     {
       "path": "comparison.md",
@@ -61,13 +61,14 @@
     },
     {
       "path": "concepts/budget.md",
-      "content": "sha256:b265f2b8208a2b650a41c84827409dff598caf4a87e1110d57b7428aa844f4dc",
-      "size": 4883,
+      "content": "sha256:d89a94e487ba36017e21dcbd512516aa9c9403ec71942096326455d4f9495848",
+      "size": 4876,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "concept",
       "media_type": "text/markdown",
-      "title": "One budget for two errors"
+      "title": "One budget for two errors",
+      "supersedes": "sha256:b265f2b8208a2b650a41c84827409dff598caf4a87e1110d57b7428aa844f4dc"
     },
     {
       "path": "concepts/contract.md",
@@ -111,24 +112,25 @@
     },
     {
       "path": "concepts/geometry.md",
-      "content": "sha256:1e2f0903b78b37cafced17265f29d4a92398fbd3cf8a7125d3c85f572baf0784",
-      "size": 6648,
+      "content": "sha256:2a3dee9bd615a95c3482636520cce8c34be0229695b03376c0e18e9c9850dedf",
+      "size": 6702,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "concept",
       "media_type": "text/markdown",
       "title": "Projection, slopes and seed degrees",
-      "supersedes": "sha256:5bab0823b0832dcb9308fcb286f408f51becbd7b5ca2e445e6d6971b22c411d4"
+      "supersedes": "sha256:1e2f0903b78b37cafced17265f29d4a92398fbd3cf8a7125d3c85f572baf0784"
     },
     {
       "path": "concepts/heights.md",
-      "content": "sha256:fb1a283d67591cb1f54e3f1a2e5d8203d77670ff69ae1b1a8d5755114003e76b",
-      "size": 6573,
+      "content": "sha256:912786fcba4ecfb2daa0802f115fed7c8a024df9f67b4bb5f5b269ee56b517fd",
+      "size": 6566,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "concept",
       "media_type": "text/markdown",
-      "title": "Covering the overhead intervals"
+      "title": "Covering the overhead intervals",
+      "supersedes": "sha256:fb1a283d67591cb1f54e3f1a2e5d8203d77670ff69ae1b1a8d5755114003e76b"
     },
     {
       "path": "concepts/interleaving.md",
@@ -142,23 +144,25 @@
     },
     {
       "path": "concepts/interpolation.md",
-      "content": "sha256:46ba00bce50bb1cf09d2e3cd7b31bccf69f3916a0c48d65b046fc3cfca1725bd",
-      "size": 6777,
+      "content": "sha256:8d74e31948aa5ad1804687c4366e76c3f9f8935d65c989a26769bc3cd9411449",
+      "size": 6770,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "concept",
       "media_type": "text/markdown",
-      "title": "Interpolation and local rank"
+      "title": "Interpolation and local rank",
+      "supersedes": "sha256:46ba00bce50bb1cf09d2e3cd7b31bccf69f3916a0c48d65b046fc3cfca1725bd"
     },
     {
       "path": "concepts/jet-coordinates.md",
-      "content": "sha256:f1c33bb5b28ed0a3444f7593f2535a12e298be2abaae959c69bd1fffd85745f2",
-      "size": 3263,
+      "content": "sha256:5c214d2ce4e1ee2a15657c5b11557bb0fc1fbd13352ac85fee482cf04902dbcb",
+      "size": 3594,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "concept",
       "media_type": "text/markdown",
-      "title": "Jet coordinates and implicit derivatives"
+      "title": "Jet coordinates and implicit derivatives",
+      "supersedes": "sha256:f1c33bb5b28ed0a3444f7593f2535a12e298be2abaae959c69bd1fffd85745f2"
     },
     {
       "path": "concepts/johnson.md",
@@ -181,6 +185,16 @@
       "title": "Bounding the doubled list"
     },
     {
+      "path": "concepts/local-length.md",
+      "content": "sha256:d39fe65fe494322f262daa4260470aef8b5618ce5ef4b3488a29950f664f6306",
+      "size": 2352,
+      "type": "synthesis",
+      "licence": "NOASSERTION",
+      "role": "concept",
+      "media_type": "text/markdown",
+      "title": "Local length and ordinary components"
+    },
+    {
       "path": "concepts/mixed.md",
       "content": "sha256:4d5f75e20317fca051c0a8e868cf29d45bccee7cddabe69e2274eb5b7b5b3639",
       "size": 3094,
@@ -192,24 +206,25 @@
     },
     {
       "path": "concepts/multiplicity.md",
-      "content": "sha256:f8eeab06effb053df5c4d6b1164661c0e03212f86295e043eb07487c1353dd13",
-      "size": 5948,
+      "content": "sha256:07691783dd5dba5535878c9b0582a156aaa98fcd4e5112617c0e20048a9b049d",
+      "size": 6125,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "concept",
       "media_type": "text/markdown",
       "title": "Multiplicity and common factors",
-      "supersedes": "sha256:8a7e5977bd963e3e0eea4c30124157dc7e526b59020a873a940c648e73ef6575"
+      "supersedes": "sha256:f8eeab06effb053df5c4d6b1164661c0e03212f86295e043eb07487c1353dd13"
     },
     {
       "path": "concepts/nullspace.md",
-      "content": "sha256:8cfc9814e9b0c689f577929432a3bcde93ad907ec87f162e0e94d56752991e07",
-      "size": 2549,
+      "content": "sha256:cf6c21f655c665fdf4193cfa2857b7fe61136b80426c16e211e63dc3dc495ed3",
+      "size": 2544,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "concept",
       "media_type": "text/markdown",
-      "title": "Rank bounds from null vectors"
+      "title": "Rank bounds from null vectors",
+      "supersedes": "sha256:8cfc9814e9b0c689f577929432a3bcde93ad907ec87f162e0e94d56752991e07"
     },
     {
       "path": "concepts/product-spaces.md",
@@ -233,23 +248,25 @@
     },
     {
       "path": "concepts/rank.md",
-      "content": "sha256:af821e3304712165ec2a150ffea8a56ec6742792f94124c89440cab0393fbb2b",
-      "size": 5190,
+      "content": "sha256:7ed00be69c0627e04077346c5805d8fdbf67a7cd9de7685a0ed49905945d8b80",
+      "size": 5185,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "concept",
       "media_type": "text/markdown",
-      "title": "Which way does a rank bound go?"
+      "title": "Which way does a rank bound go?",
+      "supersedes": "sha256:af821e3304712165ec2a150ffea8a56ec6742792f94124c89440cab0393fbb2b"
     },
     {
       "path": "concepts/replay.md",
-      "content": "sha256:4b40c255b279dd77275a86ce1335073d885b99d3ebcbd4906edc432866fd6b05",
-      "size": 4386,
+      "content": "sha256:88ab8c552a9751dc2b344722c1f230a137118c16d3e544ebb0d16f9cdaca750f",
+      "size": 4379,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "concept",
       "media_type": "text/markdown",
-      "title": "Reading a verification result"
+      "title": "Reading a verification result",
+      "supersedes": "sha256:4b40c255b279dd77275a86ce1335073d885b99d3ebcbd4906edc432866fd6b05"
     },
     {
       "path": "concepts/residuals.md",
@@ -269,8 +286,7 @@
       "licence": "NOASSERTION",
       "role": "concept",
       "media_type": "text/markdown",
-      "title": "How many roots does a resultant count?",
-      "supersedes": "sha256:98002631134fc936f82db868a435ad91dbceda253459bd672361bffc1de3964f"
+      "title": "How many roots does a resultant count?"
     },
     {
       "path": "concepts/rounding.md",
@@ -294,14 +310,14 @@
     },
     {
       "path": "concepts/separability.md",
-      "content": "sha256:68c0c41ab64edfdabf11b1f8cd9d36927aa295150e9f31ca8577ff602193ff2d",
-      "size": 2828,
+      "content": "sha256:9ef79edd5e241ff56013dc1c70e04ceac8fe11ff560452802bb0e8fd146f514e",
+      "size": 2882,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "concept",
       "media_type": "text/markdown",
       "title": "When a root fixes a derivative",
-      "supersedes": "sha256:d3ba720aa92f6933383135fcde28e6aa7aa06c3fbdef31dd6ae79769430c49a9"
+      "supersedes": "sha256:68c0c41ab64edfdabf11b1f8cd9d36927aa295150e9f31ca8577ff602193ff2d"
     },
     {
       "path": "concepts/shift.md",
@@ -325,154 +341,157 @@
     },
     {
       "path": "concepts/weighted-columns.md",
-      "content": "sha256:9b9395db99575f721c13c14a8ea2ddb9a72ae19626130de49b6fb3ff3b2def8d",
-      "size": 3292,
+      "content": "sha256:888aef1efb858d0d9854dbe12262f3f4dc90fba5de0ce0831406e3d18cbdb379",
+      "size": 3287,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "concept",
       "media_type": "text/markdown",
-      "title": "Choosing independent columns of maximum weight"
+      "title": "Choosing independent columns of maximum weight",
+      "supersedes": "sha256:9b9395db99575f721c13c14a8ea2ddb9a72ae19626130de49b6fb3ff3b2def8d"
     },
     {
       "path": "data/accepted.csv",
-      "content": "sha256:58b92c62bf54232a23b6875aca1c5bf80748cdc375cd76ceef927759a8e149ab",
-      "size": 37614,
+      "content": "sha256:9451410f5feaec9f966397fb8428eb420444f234f2869feeb168481d380968dc",
+      "size": 37894,
       "type": "dataset",
       "licence": "NOASSERTION",
       "role": "frontier-data",
       "media_type": "text/csv",
-      "title": "Accepted scores and exact radii"
+      "title": "Accepted scores and exact radii",
+      "supersedes": "sha256:58b92c62bf54232a23b6875aca1c5bf80748cdc375cd76ceef927759a8e149ab"
     },
     {
       "path": "data/accepted.json",
-      "content": "sha256:85261690db0179f05a04254cf8d458a217239b38e71d8ab8a47c854c13e77fdc",
-      "size": 61913,
+      "content": "sha256:f06bf930b74696ee9bcbf961c6d2cca34ab237ec11f39a24f2998e88c222a8fc",
+      "size": 62382,
       "type": "dataset",
       "licence": "NOASSERTION",
       "role": "frontier-data",
       "media_type": "application/json",
-      "title": "Accepted records by publication time"
+      "title": "Accepted records by publication time",
+      "supersedes": "sha256:85261690db0179f05a04254cf8d458a217239b38e71d8ab8a47c854c13e77fdc"
     },
     {
       "path": "data/attribution.json",
-      "content": "sha256:e268e123dd4ce9eae9714f5bd804886dc41d1f49f44478171af5479a9e0191a5",
-      "size": 47616,
+      "content": "sha256:905f47a65c9c04bc3b90c0e02c616233e95f8209dc833013510e261824b44ad3",
+      "size": 48691,
       "type": "dataset",
       "licence": "NOASSERTION",
       "role": "lineage-data",
       "media_type": "application/json",
       "title": "Public dependency declarations and review state",
-      "supersedes": "sha256:0d4c2320e817015de88cb4a5fcd0c5e6596efe79076daaa0a6d1ca2d2b3db8c5"
+      "supersedes": "sha256:e268e123dd4ce9eae9714f5bd804886dc41d1f49f44478171af5479a9e0191a5"
     },
     {
       "path": "data/bibliography.bib",
-      "content": "sha256:cb78a6db3630fabbb13b9abaf168af4ca33a262b57185ff9aa21c59f439f6ad4",
-      "size": 22071,
+      "content": "sha256:40724b79a2e31469ee0de8695657e85dca667b876e86f8c03231d07e13b7bc74",
+      "size": 22316,
       "type": "dataset",
       "licence": "NOASSERTION",
       "role": "bibliography",
       "media_type": "application/x-bibtex",
       "title": "BibTeX references",
-      "supersedes": "sha256:582e74aa6656de5706ddc3af7751b5bab145da295d471454a30564fb8f16e8dc"
+      "supersedes": "sha256:cb78a6db3630fabbb13b9abaf168af4ca33a262b57185ff9aa21c59f439f6ad4"
     },
     {
       "path": "data/bibliography.csl.json",
-      "content": "sha256:4c6763acc30a0dd2ec540c64bc3df3e5fde30bea302027d352dece084f6e7ee6",
-      "size": 37685,
+      "content": "sha256:2662c3cf9298c07d9aa82ca6084b8f285468dc5f6fe9c2677899477eca8cc3ca",
+      "size": 38084,
       "type": "dataset",
       "licence": "NOASSERTION",
       "role": "bibliography",
       "media_type": "application/json",
       "title": "CSL-JSON references",
-      "supersedes": "sha256:57c2169688641b5810ad8a3a3ddddaa99a2b071959668f60af9389887217c793"
+      "supersedes": "sha256:4c6763acc30a0dd2ec540c64bc3df3e5fde30bea302027d352dece084f6e7ee6"
     },
     {
       "path": "data/bibliography.json",
-      "content": "sha256:c92509a2241b86a74bd8e9143bb4e0eba78d1209d9fb339c66ec9e6c1deddfe6",
-      "size": 91421,
+      "content": "sha256:7001551baa390c0be0fff783ae8bd542336d65e838c351cd3df16ef933cfa938",
+      "size": 93061,
       "type": "dataset",
       "licence": "NOASSERTION",
       "role": "bibliography",
       "media_type": "application/json",
       "title": "Annotated sources and theorem locators",
-      "supersedes": "sha256:10a2d421e9818db438f2b5376a303ae81585721fdd0a866dce181cda513a496d"
+      "supersedes": "sha256:c92509a2241b86a74bd8e9143bb4e0eba78d1209d9fb339c66ec9e6c1deddfe6"
     },
     {
       "path": "data/frontier.json",
-      "content": "sha256:19fad0e33e8f6711b57f63fb878bd4c3a70d101aa258595ca7768b0db98ed5c3",
-      "size": 70003,
+      "content": "sha256:a1f1fccbfda682d3a6ec27e40749db00ddb9608b19ccf76685404ac9bfc55c26",
+      "size": 70570,
       "type": "dataset",
       "licence": "NOASSERTION",
       "role": "frontier-data",
       "media_type": "application/json",
       "title": "Accepted results for the soundness lower track",
-      "supersedes": "sha256:ca66627da316dc898eb24338562b1ff1c8e4808316edf7735d38134a165ded85"
+      "supersedes": "sha256:19fad0e33e8f6711b57f63fb878bd4c3a70d101aa258595ca7768b0db98ed5c3"
     },
     {
       "path": "data/graph.jsonld",
-      "content": "sha256:569906d0536220e826a08da5df4c2b6f1ea9405d1a9a2c40b4cd3f4011d8ee36",
-      "size": 533265,
+      "content": "sha256:272823d6dedc3feb0ae560727419517559aa81be35ba97cdbae520a2ff60abdf",
+      "size": 542295,
       "type": "dataset",
       "licence": "NOASSERTION",
       "role": "semantic-graph",
       "media_type": "application/ld+json",
       "title": "Concepts, works, proof notes and their evidence",
-      "supersedes": "sha256:13c0e6d5b94ec7f9ff1a95251fc145830927e7c260134f524ab68f02ddf94b4b"
+      "supersedes": "sha256:569906d0536220e826a08da5df4c2b6f1ea9405d1a9a2c40b4cd3f4011d8ee36"
     },
     {
       "path": "data/leads.json",
-      "content": "sha256:450c1751b07eca22be0283e9f0ea251253c03cfb933f0f5db1ec83571a055d76",
-      "size": 27539,
+      "content": "sha256:e7c863bb80668356363bb5bcccae8ac4b49437a99fcd4f5764b48191a6349a79",
+      "size": 28760,
       "type": "dataset",
       "licence": "NOASSERTION",
       "role": "leads-data",
       "media_type": "application/json",
       "title": "Research tests, proof obligations and stop criteria",
-      "supersedes": "sha256:c12b33a41eeecf1d82d5ac69ed6b9554faec38f8f15620cd26b87c15e505cf90"
+      "supersedes": "sha256:450c1751b07eca22be0283e9f0ea251253c03cfb933f0f5db1ec83571a055d76"
     },
     {
       "path": "data/literature.json",
-      "content": "sha256:2474df61072638e0403a81c05ea3599ed9ca7b54ba268ef2fedcf8c0179a93a4",
-      "size": 146089,
+      "content": "sha256:4f9fd0d31823e51799a388c46cbf80dcd43ab94c0fa6756d0aeec9a99fdc5907",
+      "size": 149256,
       "type": "dataset",
       "licence": "NOASSERTION",
       "role": "bibliography",
       "media_type": "application/json",
       "title": "Reading records and source locations",
-      "supersedes": "sha256:71f6e9f016a74badb417b4b063b965e301cc6e07953e65d16b007c4f06874531"
+      "supersedes": "sha256:2474df61072638e0403a81c05ea3599ed9ca7b54ba268ef2fedcf8c0179a93a4"
     },
     {
       "path": "data/proof-notes.json",
-      "content": "sha256:5e7f2bc80558538552576440422a91695ee28b2157f9bbc52436363bfca99260",
-      "size": 68197,
+      "content": "sha256:900fd8906b066f89dbc85298e3daedd24b43bd4bfbf8a9e400ab39b8af79bcc6",
+      "size": 69141,
       "type": "dataset",
       "licence": "NOASSERTION",
       "role": "lineage-data",
       "media_type": "application/json",
       "title": "Selected submissions and comparisons",
-      "supersedes": "sha256:1c39738d25aa220874b6582f98c94310dfa096a5adc411dc9a694114ea95eeab"
+      "supersedes": "sha256:5e7f2bc80558538552576440422a91695ee28b2157f9bbc52436363bfca99260"
     },
     {
       "path": "data/semantic-graph.jsonld",
-      "content": "sha256:e6f226154e4ce56d88dfc13baf09affad004d5bdc03daa855da97e471ad556ed",
-      "size": 635639,
+      "content": "sha256:3b890aabb83945bd8a7759b7682a58c650074ea07c59f66c01c231e35e15ce75",
+      "size": 648087,
       "type": "dataset",
       "licence": "NOASSERTION",
       "role": "semantic-graph",
       "media_type": "application/ld+json",
       "title": "Typed reading relationships and public evidence",
-      "supersedes": "sha256:d84dfcce911c45909f1d656143e872d71aa0fd330d57665e0ffc4770d7d26520"
+      "supersedes": "sha256:e6f226154e4ce56d88dfc13baf09affad004d5bdc03daa855da97e471ad556ed"
     },
     {
       "path": "data/submissions.json",
-      "content": "sha256:ebd503b614a5bff6526d3915853720801d5a3416651afb434fb51d20bf12e560",
-      "size": 136323,
+      "content": "sha256:48e686fb269e2ecb013244da22d32e8ceb38a9e3bfa9c9dc604175f28eb6af0f",
+      "size": 141041,
       "type": "dataset",
       "licence": "NOASSERTION",
       "role": "lineage-data",
       "media_type": "application/json",
       "title": "Accepted revisions and reviewed connections",
-      "supersedes": "sha256:601beff6f0c628478d7bafe4f0f43ba530b5f54ec22a71a8cde239ae7bfcfda5"
+      "supersedes": "sha256:ebd503b614a5bff6526d3915853720801d5a3416651afb434fb51d20bf12e560"
     },
     {
       "path": "data/thresholds.json",
@@ -496,14 +515,14 @@
     },
     {
       "path": "leads/README.md",
-      "content": "sha256:02679f1f5c115bc0fa9ec4ff5cc67f3219f0219f6c5a43e5c7694faa1715da03",
-      "size": 6126,
+      "content": "sha256:9fb93817a5ca9866233e6f983cbbc07c773c54d4f47ce56aa2c323e63d1fd65b",
+      "size": 6453,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "guide",
       "media_type": "text/markdown",
       "title": "Research questions",
-      "supersedes": "sha256:59a17bfd87e9f3130355d0b63efe808c3dd5fd329e68a7295910def0684402e1"
+      "supersedes": "sha256:02679f1f5c115bc0fa9ec4ff5cc67f3219f0219f6c5a43e5c7694faa1715da03"
     },
     {
       "path": "leads/boundary.md",
@@ -517,23 +536,25 @@
     },
     {
       "path": "leads/degree-support.md",
-      "content": "sha256:cc530d8ceea6ffb9262298eca9bda22cca2c9f1be20f7713908914e4d948bc3d",
-      "size": 6741,
+      "content": "sha256:8646b4e2414a9fbe2ef9758c42fbe19c0cbdeace8f95d6f48323c4b94ffe9473",
+      "size": 6734,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "lead",
       "media_type": "text/markdown",
-      "title": "Charge attainable degrees together"
+      "title": "Charge attainable degrees together",
+      "supersedes": "sha256:cc530d8ceea6ffb9262298eca9bda22cca2c9f1be20f7713908914e4d948bc3d"
     },
     {
       "path": "leads/determinant-order.md",
-      "content": "sha256:9d7d56f876ecbe3a7357bbe90e6fc299f701c0aabe0ec5b6da893ce4c9300ba9",
-      "size": 8537,
+      "content": "sha256:fdba1e57ec24b3eeffe65afbce6463699ee4a2270809c6edf1df52a662fab8f6",
+      "size": 8532,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "lead",
       "media_type": "text/markdown",
-      "title": "What does a double root of the resultant buy?"
+      "title": "What does a double root of the resultant buy?",
+      "supersedes": "sha256:9d7d56f876ecbe3a7357bbe90e6fc299f701c0aabe0ec5b6da893ce4c9300ba9"
     },
     {
       "path": "leads/fibre-count.md",
@@ -547,23 +568,25 @@
     },
     {
       "path": "leads/fixed-rank.md",
-      "content": "sha256:d091ef6261dc404042e3279ac73ab389ee1499cd49b9c4a107b572fd815daae7",
-      "size": 7675,
+      "content": "sha256:35293b7cdf5274e223f4c3450f17b7bda5a311767c02f71718df036dcbd9737f",
+      "size": 7670,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "lead",
       "media_type": "text/markdown",
-      "title": "Which field does an orbit test see?"
+      "title": "Which field does an orbit test see?",
+      "supersedes": "sha256:d091ef6261dc404042e3279ac73ab389ee1499cd49b9c4a107b572fd815daae7"
     },
     {
       "path": "leads/folded.md",
-      "content": "sha256:93af76ca96a5217dad1a622d1a9780f6c061c500c9c8919a29e1bee8dcbadef8",
-      "size": 6151,
+      "content": "sha256:66814b713abe175b110df09748292ea2c5ca39647fc18eafd2b0cf7233e1c3bb",
+      "size": 6146,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "lead",
       "media_type": "text/markdown",
-      "title": "Which seeds lose rank?"
+      "title": "Which seeds lose rank?",
+      "supersedes": "sha256:93af76ca96a5217dad1a622d1a9780f6c061c500c9c8919a29e1bee8dcbadef8"
     },
     {
       "path": "leads/integer-budget.md",
@@ -577,13 +600,14 @@
     },
     {
       "path": "leads/joint-caps.md",
-      "content": "sha256:85dd737dad33fdd9e61fd620c1107686d872d42c03b1820bca100fa607f121ac",
-      "size": 8494,
+      "content": "sha256:99074cf48ecde5b6467b9eead241e99eb22c0df0ab80a1e02be5256ebd767c32",
+      "size": 8487,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "lead",
       "media_type": "text/markdown",
-      "title": "How many triples survive both degree tests?"
+      "title": "How many triples survive both degree tests?",
+      "supersedes": "sha256:85dd737dad33fdd9e61fd620c1107686d872d42c03b1820bca100fa607f121ac"
     },
     {
       "path": "leads/line-rank.md",
@@ -596,24 +620,36 @@
       "title": "Which line coefficients add information?"
     },
     {
-      "path": "leads/pole-minors.md",
-      "content": "sha256:5a66c33cbe253dbb16997d93b6c06f052bbb7a92c9b68654546c0bd475ef4932",
-      "size": 11436,
+      "path": "leads/local-cut.md",
+      "content": "sha256:427911e159202c43974cb2408539792b7b16b7c632617b72f2fcb095f8b6988b",
+      "size": 18713,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "lead",
       "media_type": "text/markdown",
-      "title": "Do the highest grades give a nonzero minor?"
+      "title": "Does cancellation preserve the local length?"
+    },
+    {
+      "path": "leads/pole-minors.md",
+      "content": "sha256:37c459f20d9417d7261f5d0c92ac0e10839f5d68473fb236e0d79c2a045b663a",
+      "size": 11431,
+      "type": "synthesis",
+      "licence": "NOASSERTION",
+      "role": "lead",
+      "media_type": "text/markdown",
+      "title": "Do the highest grades give a nonzero minor?",
+      "supersedes": "sha256:5a66c33cbe253dbb16997d93b6c06f052bbb7a92c9b68654546c0bd475ef4932"
     },
     {
       "path": "leads/product-rank.md",
-      "content": "sha256:298f569963cef5b44c6994bdf73bfbc1f7ec25719d059ee707d30ed58895bc3a",
-      "size": 7939,
+      "content": "sha256:2c693bc956209c5ac36804187c0787216a2afb3fdd03b524cfe07ff95a65669e",
+      "size": 7934,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "lead",
       "media_type": "text/markdown",
-      "title": "How many independent products can two planes give?"
+      "title": "How many independent products can two planes give?",
+      "supersedes": "sha256:298f569963cef5b44c6994bdf73bfbc1f7ec25719d059ee707d30ed58895bc3a"
     },
     {
       "path": "leads/projection.md",
@@ -637,13 +673,14 @@
     },
     {
       "path": "leads/scalar-blocks.md",
-      "content": "sha256:4562b7a72dbf8b53f2be0bf31306420c30b63b194e07070d9277b92b59417ae8",
-      "size": 9768,
+      "content": "sha256:49fb28ba2a67df79313ecbeb05c7f14280279f090129b797e11c2ecfd530930b",
+      "size": 9769,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "lead",
       "media_type": "text/markdown",
-      "title": "Which blocks cover ten fewer agreements?"
+      "title": "Which blocks cover ten fewer agreements?",
+      "supersedes": "sha256:4562b7a72dbf8b53f2be0bf31306420c30b63b194e07070d9277b92b59417ae8"
     },
     {
       "path": "leads/scoping.md",
@@ -657,23 +694,25 @@
     },
     {
       "path": "leads/shift.md",
-      "content": "sha256:fb7d4647de3f14a5d7cb8b26dc266586878ce9060b9b6d60dfab2b0b9af506a8",
-      "size": 7712,
+      "content": "sha256:69a205ed6afab061f173a19058b51ff5a2d752f856cfb2abed5acda85e38e2db",
+      "size": 7707,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "lead",
       "media_type": "text/markdown",
-      "title": "What does a change of coordinates cost?"
+      "title": "What does a change of coordinates cost?",
+      "supersedes": "sha256:fb7d4647de3f14a5d7cb8b26dc266586878ce9060b9b6d60dfab2b0b9af506a8"
     },
     {
       "path": "leads/short-jet.md",
-      "content": "sha256:e8b2b0002cf509418b1bddca2bcc154cdfd5f5e572f19b12f46a519c4b853147",
-      "size": 14766,
+      "content": "sha256:5ddb7bf82238a7b6dd7540b8abb953f1893580130d512fede2e757e3c83633ca",
+      "size": 15101,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "lead",
       "media_type": "text/markdown",
-      "title": "Can a shorter jet remove seven powers of the separant?"
+      "title": "Can a shorter jet remove seven powers of the separant?",
+      "supersedes": "sha256:e8b2b0002cf509418b1bddca2bcc154cdfd5f5e572f19b12f46a519c4b853147"
     },
     {
       "path": "leads/shortening.md",
@@ -687,34 +726,36 @@
     },
     {
       "path": "leads/slope-test.md",
-      "content": "sha256:3854e116db85520b4016cf08c96010a220a8d20732055a84f19643f05138d8e6",
-      "size": 8036,
+      "content": "sha256:78a0de8517e3162c018bae0bda6bd52f57ae688945ee6d275bacbdfdc876d1ee",
+      "size": 8031,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "lead",
       "media_type": "text/markdown",
-      "title": "When does one ordinate determine a slope?"
+      "title": "When does one ordinate determine a slope?",
+      "supersedes": "sha256:3854e116db85520b4016cf08c96010a220a8d20732055a84f19643f05138d8e6"
     },
     {
       "path": "leads/two-boxes.md",
-      "content": "sha256:b4207557b8ea412ad8b0d09af4f2cb6a06f9ba8a11dc485ce97d0d403ae66a7a",
-      "size": 6693,
+      "content": "sha256:b98e527f961014769ef187647fc7a4592d3bb44925c4038082f108a9f4158e09",
+      "size": 6688,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "lead",
       "media_type": "text/markdown",
-      "title": "How much do two excluded regions overlap?"
+      "title": "How much do two excluded regions overlap?",
+      "supersedes": "sha256:b4207557b8ea412ad8b0d09af4f2cb6a06f9ba8a11dc485ce97d0d403ae66a7a"
     },
     {
       "path": "methods.md",
-      "content": "sha256:054af5b8c68b44cce5fc01050bd0d1df295c31f437d810a381f1e9150314badd",
+      "content": "sha256:b8fe3df688df7c03a057839daca64892048533ca7fdeec57136f9fde7dfd7d9a",
       "size": 4237,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "guide",
       "media_type": "text/markdown",
       "title": "How this edition was checked",
-      "supersedes": "sha256:83191333c755d31dc289b5a16d970422e1997f5013d830cb2c0e814495b6f412"
+      "supersedes": "sha256:054af5b8c68b44cce5fc01050bd0d1df295c31f437d810a381f1e9150314badd"
     },
     {
       "path": "negatives/direct-shortening.md",
@@ -728,33 +769,36 @@
     },
     {
       "path": "overview/00-contract-and-thresholds.md",
-      "content": "sha256:78807e0b99f22eea8c489ba2ec9fe58d27e77f2ad00b8a2f8e307c9cde882634",
-      "size": 1696,
+      "content": "sha256:08d758a1260b7914eb4280eeb016ce4902be0771b2929086afc75fcdd190d568",
+      "size": 1764,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "overview",
       "media_type": "text/markdown",
-      "title": "Which bound is being improved?"
+      "title": "Which bound is being improved?",
+      "supersedes": "sha256:78807e0b99f22eea8c489ba2ec9fe58d27e77f2ad00b8a2f8e307c9cde882634"
     },
     {
       "path": "overview/01-frontier-chronicle.md",
-      "content": "sha256:9717aa491eb7a764db94bd4f7bd36dba308dab96f03ca9c8df186e042750ed97",
-      "size": 1779,
+      "content": "sha256:f3d305111cfab880fe505ddedd00f185f64f83a6187338898d9225c6d7a2d1b1",
+      "size": 2167,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "overview",
       "media_type": "text/markdown",
-      "title": "When results became public"
+      "title": "When results became public",
+      "supersedes": "sha256:9717aa491eb7a764db94bd4f7bd36dba308dab96f03ca9c8df186e042750ed97"
     },
     {
       "path": "overview/02-attribution.md",
-      "content": "sha256:572ea410b013cd92869011d95ee46cf72b43e8ebc7f568782761a77c1eab2f4c",
-      "size": 2985,
+      "content": "sha256:dfcc507d8dab9904db38f1e9c7f3d23ed136b138b4b14c4b419d2b52046ffccb",
+      "size": 3039,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "overview",
       "media_type": "text/markdown",
-      "title": "Who built on which proof?"
+      "title": "Who built on which proof?",
+      "supersedes": "sha256:572ea410b013cd92869011d95ee46cf72b43e8ebc7f568782761a77c1eab2f4c"
     },
     {
       "path": "papers/ABF26.md",
@@ -1278,14 +1322,14 @@
     },
     {
       "path": "papers/README.md",
-      "content": "sha256:b4bcac4bcfa4267b8d65738bedf1237cac0c5de9e75d6df94215b8bc037cbca7",
-      "size": 19649,
+      "content": "sha256:9ee3b3066bb67d0689c42ee556046abc5f7f065d37458e14d841db15fc615ac3",
+      "size": 20061,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "guide",
       "media_type": "text/markdown",
       "title": "Annotated bibliography",
-      "supersedes": "sha256:ddef5c5177a0f6e5b4d98ab4f820a2ed9dd11d995a5043a0e36ba77397ed55d2"
+      "supersedes": "sha256:b4bcac4bcfa4267b8d65738bedf1237cac0c5de9e75d6df94215b8bc037cbca7"
     },
     {
       "path": "papers/Ram56.md",
@@ -1308,14 +1352,25 @@
       "title": "Toric intersection theory for affine root counting"
     },
     {
-      "path": "papers/Zem20.md",
-      "content": "sha256:4983969e1a145f7fd963f3fc78ce2582f80031910713c38126af645266844218",
-      "size": 2252,
+      "path": "papers/Stacks26.md",
+      "content": "sha256:d7e990e1430f08b1e17009b62b9cfc7a678a31badcab1fcfcbeee639ddacea10",
+      "size": 2701,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "paper-note",
       "media_type": "text/markdown",
-      "title": "The Combinatorics of Higher Derivatives of Implicit Functions"
+      "title": "The Stacks Project"
+    },
+    {
+      "path": "papers/Zem20.md",
+      "content": "sha256:9c7c1eb4de9b70f67765112041bdac3b173e5dc68462bdee20ee651d7fe05fb2",
+      "size": 2441,
+      "type": "synthesis",
+      "licence": "NOASSERTION",
+      "role": "paper-note",
+      "media_type": "text/markdown",
+      "title": "The Combinatorics of Higher Derivatives of Implicit Functions",
+      "supersedes": "sha256:4983969e1a145f7fd963f3fc78ce2582f80031910713c38126af645266844218"
     },
     {
       "path": "papers/ark-irs.md",
@@ -1339,14 +1394,14 @@
     },
     {
       "path": "papers/benchmark.md",
-      "content": "sha256:d734a44b5ba762358177138eca3905b1a5d67603f319eb6812c5c6506aa21ac1",
-      "size": 3522,
+      "content": "sha256:44892518c07cb05393cec7fe6d85a9646eaf0ec08846697d087bb10e5f4882b2",
+      "size": 3640,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "paper-note",
       "media_type": "text/markdown",
       "title": "Proximity Prize — IRS reduction threshold",
-      "supersedes": "sha256:45e0dc8178b199b3f1014dfd932c9b107df4d1ef2c6db3f99f3c3cb9dcce9009"
+      "supersedes": "sha256:d734a44b5ba762358177138eca3905b1a5d67603f319eb6812c5c6506aa21ac1"
     },
     {
       "path": "papers/mathlib-deriv.md",
@@ -1356,8 +1411,7 @@
       "licence": "NOASSERTION",
       "role": "paper-note",
       "media_type": "text/markdown",
-      "title": "Differentiating polynomial evaluations in Mathlib",
-      "supersedes": "sha256:76a81ef92c4e4f0ea6e54c679ac054b8528d881182249cb46ca371d0d95ff6b5"
+      "title": "Differentiating polynomial evaluations in Mathlib"
     },
     {
       "path": "papers/prize.md",
@@ -1371,25 +1425,25 @@
     },
     {
       "path": "queries.md",
-      "content": "sha256:c6918f2e46b123091583aef5f76064dc641bf493e992a0079232f35a906ee5e9",
+      "content": "sha256:4316feb51fcbdeb2705387c4d2450747f6e4ca221b7c1819d123f04b7b0f98a1",
       "size": 2676,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "guide",
       "media_type": "text/markdown",
       "title": "Find proof notes by paper and status",
-      "supersedes": "sha256:f6df8540105139abdcf8c2b452c997b8d9d25d349b226ccfb543229ecbb6a244"
+      "supersedes": "sha256:c6918f2e46b123091583aef5f76064dc641bf493e992a0079232f35a906ee5e9"
     },
     {
       "path": "results.md",
-      "content": "sha256:a2db6444cac41c06462a374afe4ac14db6a2749b97038d0d7cbe6523e2e7b44a",
-      "size": 30669,
+      "content": "sha256:268bb5e131b2d9d9b51ab9afbf455fd20d30808ed2a681060d610048be1f592b",
+      "size": 30908,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "guide",
       "media_type": "text/markdown",
       "title": "Accepted lower-track records",
-      "supersedes": "sha256:79bf5336d0f24cd9df7b863409d355631c0103d3244a4bcce559d41ce4134f93"
+      "supersedes": "sha256:a2db6444cac41c06462a374afe4ac14db6a2749b97038d0d7cbe6523e2e7b44a"
     },
     {
       "path": "submissions/01382a78.md",
@@ -1493,23 +1547,25 @@
     },
     {
       "path": "submissions/5b6723c7.md",
-      "content": "sha256:50ccf94a2afa7f1a25d73686d510f9a648b630390c237014eddbd747598704ef",
-      "size": 6101,
+      "content": "sha256:1125ada529c3a70af027ba14429d03ac896af2dab23ffdbb6a73ea23042f1832",
+      "size": 6096,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "submission-note",
       "media_type": "text/markdown",
-      "title": "What changed between two 69.85 attempts?"
+      "title": "What changed between two 69.85 attempts?",
+      "supersedes": "sha256:50ccf94a2afa7f1a25d73686d510f9a648b630390c237014eddbd747598704ef"
     },
     {
       "path": "submissions/5f282a0b.md",
-      "content": "sha256:e237eb1373912c26207c47f7829a4049daaf088b9e1c4a2c90c250efb8b4c2ee",
-      "size": 12277,
+      "content": "sha256:9222ed89e226d4ed747a0429d0a607bad18887bcd88750610c11407a03509e25",
+      "size": 14156,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "submission-note",
       "media_type": "text/markdown",
-      "title": "Which seven blocks pay for nine agreements?"
+      "title": "Which seven blocks pay for nine agreements?",
+      "supersedes": "sha256:e237eb1373912c26207c47f7829a4049daaf088b9e1c4a2c90c250efb8b4c2ee"
     },
     {
       "path": "submissions/61206c71.md",
@@ -1583,13 +1639,14 @@
     },
     {
       "path": "submissions/README.md",
-      "content": "sha256:5ac8389e0886814f15959400ef4f055ba90aa183dfb48ab92643dbb423c96cd9",
-      "size": 4550,
+      "content": "sha256:bd69edbe8dd5cc0108ad1965efc374bc6cd75f36b590cb185927d8ed2b14c4c8",
+      "size": 4445,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "guide",
       "media_type": "text/markdown",
-      "title": "Proof notes from the competition"
+      "title": "Proof notes from the competition",
+      "supersedes": "sha256:5ac8389e0886814f15959400ef4f055ba90aa183dfb48ab92643dbb423c96cd9"
     },
     {
       "path": "submissions/a4fbcd5d.md",
@@ -1603,14 +1660,14 @@
     },
     {
       "path": "submissions/a8a6ea55.md",
-      "content": "sha256:04138fa2ba807fd307119365650482fd4e99284fad8074ba443ef490a1cc4fa5",
-      "size": 12227,
+      "content": "sha256:577f046a15eee3e4fae3cccf26a87a016f02e5e0ffc673760f4f65042528637c",
+      "size": 12520,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "submission-note",
       "media_type": "text/markdown",
       "title": "Why misses keep their full multiplicity",
-      "supersedes": "sha256:6ea456349859989198ceea87fa2c6e0bab73c4f3ddb1a8d36835bc98b7d634ad"
+      "supersedes": "sha256:04138fa2ba807fd307119365650482fd4e99284fad8074ba443ef490a1cc4fa5"
     },
     {
       "path": "submissions/ba241ea9.md",
@@ -1694,13 +1751,14 @@
     },
     {
       "path": "submissions/d7cb7c38.md",
-      "content": "sha256:57320b4c81db2c41546b88ae22b3371236bc372fb7eae85b1e832a2faf27b552",
-      "size": 6080,
+      "content": "sha256:a7bfc539ca1e85b0cb426a8f4f9b84320cb6287b08fbac065abb557e3a1eb25c",
+      "size": 6333,
       "type": "synthesis",
       "licence": "NOASSERTION",
       "role": "submission-note",
       "media_type": "text/markdown",
-      "title": "When can the pole degree exceed the overhead?"
+      "title": "When can the pole degree exceed the overhead?",
+      "supersedes": "sha256:57320b4c81db2c41546b88ae22b3371236bc372fb7eae85b1e832a2faf27b552"
     },
     {
       "path": "submissions/ea8ee432.md",

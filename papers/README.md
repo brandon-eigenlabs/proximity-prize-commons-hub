@@ -58,6 +58,12 @@ Start with the protected [Lean target](benchmark.md) and the [reduction](ABF26.m
 | [Chu06](Chu06.md) | 2006 | Liouville’s Theorem on Integration in Terms of Elementary Functions<br/>R. C. Churchill | The proof separates solving for a derivative from showing that this choice gives a well-defined map on a quotient. Those are distinct obligations in a formal argument. |
 | [mathlib-deriv](mathlib-deriv.md) | 2026 | Differentiating polynomial evaluations in Mathlib<br/>Mathlib contributors | These declarations let a Lean proof keep its coefficient derivative and its formal polynomial derivative distinct. The resulting chain rule still works before any division. |
 
+## Localization and cycle multiplicity
+
+| Key | Year | Reference | Use |
+| --- | --- | --- | --- |
+| [Stacks26](Stacks26.md) | 2026 | The Stacks Project<br/>The Stacks Project Authors | Use localization to compare a cut with a multiple of that cut. The two ideals have the same extension wherever the multiplier is a unit. Their local lengths agree there, which is stronger than agreement of their zero sets. |
+
 ## Jet coordinates and algebraic series
 
 | Key | Year | Reference | Use |

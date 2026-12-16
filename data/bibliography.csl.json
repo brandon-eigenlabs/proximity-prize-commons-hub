@@ -1699,5 +1699,24 @@
     "archive": "arXiv",
     "archive_location": "1806.06543v1",
     "type": "manuscript"
+  },
+  {
+    "id": "Stacks26",
+    "title": "The Stacks Project",
+    "author": [
+      {
+        "literal": "The Stacks Project Authors"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://stacks.math.columbia.edu/tag/00E3",
+    "publisher": "Commutative Algebra and Chow Homology, 2026 source snapshot",
+    "type": "webpage"
   }
 ]

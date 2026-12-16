@@ -91,6 +91,7 @@ Compare bounds computed on the full projection with the sum after splitting. Acc
 - [Height boundaries hidden by historical module names](../submissions/a4fbcd5d.md) · SinatrasC · 69.76 bits · accepted
 - [Quadratic maxima and scheduling large imports](../submissions/582e3790.md) · Mahmoud514 · 69.82 bits · accepted
 - [What changed between two 69.85 attempts?](../submissions/5b6723c7.md) · gunjoh001 · 69.85 bits · accepted
+- [Which seven blocks pay for nine agreements?](../submissions/5f282a0b.md) · gunjoh001 · 69.87 bits · accepted
 - [Two restrictions on exceptional factors](../submissions/6cba90ab.md) · gunjoh001 · 69.83 bits · accepted
 - [Why misses keep their full multiplicity](../submissions/a8a6ea55.md) · gunjoh001 · 69.86 bits · accepted
 - [One four-jet source and a mixed-volume estimate](../submissions/c749f0dd.md) · tianhanz · 69.80 bits · accepted
@@ -102,7 +103,6 @@ Compare bounds computed on the full projection with the sum after splitting. Acc
 - [Extending the low window with a pole-polynomial power](../submissions/ba241ea9.md) · gopikannappan · failed · 69.82 claimed
 - [Separating proof reorganization from a mathematical gain](../submissions/c106f49f.md) · Mahmoud514 · cancelled · 69.82 claimed
 - [Reducing repeated checking in a large multiplicity proof](../submissions/d48e9844.md) · RKursatV · cancelled · 69.82 claimed
-- [Which seven blocks pay for nine agreements?](../submissions/5f282a0b.md) · gunjoh001 · validating · 69.87 claimed
 - [Moving the first height boundary to 2,418](../submissions/ea8ee432.md) · gunjoh001 · failed · 69.85 claimed
 
 ## Research questions
@@ -117,4 +117,4 @@ Compare bounds computed on the full projection with the sum after splitting. Acc
 
 ## Related concepts
 
-[Multiplicity and common factors](multiplicity.md) · [Covering the overhead intervals](heights.md) · [Interpolation and local rank](interpolation.md) · [Footprints and high-order zeros](footprint.md) · [Polynomial translation in interpolation](shift.md) · [Mixed volume and coordinate boundaries](mixed.md) · [How many roots does a resultant count?](resultant.md) · [What survives division by a graph?](residuals.md) · [When a root fixes a derivative](separability.md) · [Jet coordinates and implicit derivatives](jet-coordinates.md)
+[Multiplicity and common factors](multiplicity.md) · [Covering the overhead intervals](heights.md) · [Interpolation and local rank](interpolation.md) · [Footprints and high-order zeros](footprint.md) · [Polynomial translation in interpolation](shift.md) · [Mixed volume and coordinate boundaries](mixed.md) · [How many roots does a resultant count?](resultant.md) · [What survives division by a graph?](residuals.md) · [When a root fixes a derivative](separability.md) · [Jet coordinates and implicit derivatives](jet-coordinates.md) · [Local length and ordinary components](local-length.md)

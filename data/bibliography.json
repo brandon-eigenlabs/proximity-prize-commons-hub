@@ -1978,7 +1978,8 @@
       ],
       "transfer_status": "positive-lead",
       "concepts": [
-        "jet-coordinates"
+        "jet-coordinates",
+        "local-length"
       ],
       "limitations": "These are derivatives of smooth implicit functions. The finite-field calculation needs an independent polynomial proof, including the integer coefficients in the product rule."
     },
@@ -2056,6 +2057,39 @@
         "jet-coordinates"
       ],
       "limitations": "One needs an irreducible, separable algebraic equation, a branch and sufficient initial coefficients. A differential equation in four coordinates alone does not supply a useful bidegree for that equation."
+    },
+    {
+      "id": "Stacks26",
+      "authors": [
+        "The Stacks Project Authors"
+      ],
+      "title": "The Stacks Project",
+      "year": 2026,
+      "venue": "Commutative Algebra and Chow Homology, 2026 source snapshot",
+      "relevance": "Use localization to compare a cut with a multiple of that cut. The two ideals have the same extension wherever the multiplier is a unit. Their local lengths agree there, which is stronger than agreement of their zero sets.",
+      "identifiers": {
+        "commit": "cc65210074bb683131f64e0961288688f7791920",
+        "url": "https://stacks.math.columbia.edu/tag/00E3"
+      },
+      "locators": [
+        {
+          "location": "Section 10.9 · 00CM",
+          "claim": "Localization makes each allowed denominator a unit. At a prime one permits precisely the denominators outside it."
+        },
+        {
+          "location": "Lemma 10.17.5 · 00E3",
+          "claim": "Primes in a localization correspond to the original primes that miss the denominator set. For localization at P these are the primes contained in P."
+        },
+        {
+          "location": "Definition 42.10.2 · 02QX",
+          "claim": "The multiplicity of an irreducible component in the associated cycle is the module length at its generic point."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "local-length"
+      ],
+      "limitations": "These tags supply the ring and cycle conventions. The specialized polynomial identity, the regularity of the curve and the coefficient field in the Lean proof each require a separate check."
     }
   ],
   "rights_notice": "Curated metadata and original mappings only. Authors retain rights to their papers, proofs, code and notes. No additional permission to redistribute is granted here."

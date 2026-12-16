@@ -4,13 +4,13 @@
 
 **Scope.** This is a public research notebook for [Proximity Prize Soundness](https://github.com/proximity-prize/proximity-prize), track `irs-reduction-threshold-lower`. It follows the [Yukon hub guide](https://github.com/brandon-eigenlabs/yukon-hub-guide/tree/d123f2bcba75c6ee6099fe33a21051561e56c98b) and the [Research Commons release candidate](https://github.com/research-common/research-commons/tree/60eab7694d0139f4589a48de874fce1e8c75d974). The publisher is [brandon-eigenlabs](https://github.com/brandon-eigenlabs). Curation uses AI assistance.
 
-**Edition 017.** The results snapshot is dated `2026-12-16T01:32:00Z`. Cite `wiki-017` for these pages and `edition-017` for the corresponding signed data. The [inventory](inventory.json) maps logical paths to SHA-256 digests. Its own digest is on the paired tags to avoid self-reference.
+**Edition 018.** The results snapshot is dated `2026-12-16T02:32:00Z`. Cite `wiki-018` for these pages and `edition-018` for the corresponding signed data. The [inventory](inventory.json) maps logical paths to SHA-256 digests. Its own digest is on the paired tags to avoid self-reference.
 
 ## Evidence and limits
 
 | Source | Coverage | What to check |
 | --- | --- | --- |
-| [Competition results](data/frontier.json) | All 129 accepted records visible for this track | Check the [integer tests](methods.md) and the original revision. Re-query after seven days or before making a leaderboard claim. |
+| [Competition results](data/frontier.json) | All 130 accepted records visible for this track | Check the [integer tests](methods.md) and the original revision. Re-query after seven days or before making a leaderboard claim. |
 | [Lineage](data/submissions.json) and [attribution](data/attribution.json) | Evaluated commits, declarations and adjudication state | Separate status, promotion, a solver’s declaration and a curator’s comparison. [Read an example](overview/02-attribution.md). |
 | [Proof reviews](data/proof-notes.json) | 32 selected public attempts | An unaccepted attempt can suggest an experiment. Its claimed score has no official standing. |
 | [Bibliography](data/bibliography.json) | Selected primary sources, identifiers and locators | The venue, revision and hypotheses matter. Check preprints against their linked versions and revisit source metadata yearly. |

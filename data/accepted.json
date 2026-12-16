@@ -1546,5 +1546,17 @@
     "radius": "246/781",
     "agreement": 179574,
     "source": "https://github.com/proximity-prize/proximity-prize/tree/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower"
+  },
+  {
+    "id": "5f282a0b-5551-473b-87a5-6b7df15cfcbe",
+    "revision": "30f6cea9f729d98393a08bd5c4e77d5e91a79d31",
+    "author": "gunjoh001",
+    "status": "accepted",
+    "promotion": "promoted",
+    "published": "2026-12-16T02:14:55.463Z",
+    "scoreCentiBits": 6987,
+    "radius": "751/2384",
+    "agreement": 179565,
+    "source": "https://github.com/proximity-prize/proximity-prize/tree/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower"
   }
 ]

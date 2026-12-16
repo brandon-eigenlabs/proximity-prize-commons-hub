@@ -154,8 +154,8 @@ Prove the first-order relation for every point in the intended set. Show that it
 
 ## Compare these submissions
 
+- [Which seven blocks pay for nine agreements?](../submissions/5f282a0b.md) · gunjoh001 · 69.87 bits · accepted
 - [Why misses keep their full multiplicity](../submissions/a8a6ea55.md) · gunjoh001 · 69.86 bits · accepted
-- [Which seven blocks pay for nine agreements?](../submissions/5f282a0b.md) · gunjoh001 · validating · 69.87 claimed
 
 ## Concepts
 

@@ -10,6 +10,8 @@ relations:
 - rel: motivates
   target: leads/integer-budget.md
 - rel: motivates
+  target: leads/local-cut.md
+- rel: motivates
   target: leads/pole-minors.md
 - rel: motivates
   target: leads/scalar-blocks.md
@@ -60,6 +62,7 @@ The score measures the spot-check exponent. The challenge makes no claim about f
 - [When does one ordinate determine a slope?](../leads/slope-test.md)
 - [Do the highest grades give a nonzero minor?](../leads/pole-minors.md)
 - [Can a shorter jet remove seven powers of the separant?](../leads/short-jet.md)
+- [Does cancellation preserve the local length?](../leads/local-cut.md)
 
 ## Cite or inspect
 

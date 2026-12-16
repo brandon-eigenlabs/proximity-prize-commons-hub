@@ -39,7 +39,7 @@ Start with block (67,15). Compute the rank and compare the nine-dimensional left
 
 ## What the numbers or hypotheses say
 
-The [69.87 proposal](../submissions/5f282a0b.md) saves 67 units in a bound on the rank of the first 106 groups of scalar interpolation constraints. That puts the scalar step just above zero. There is a further saving of **76** in eight blocks of the same matrix. At the agreement count for 69.88, that leaves **256,029** units of dimension. Dropping one of the 76 would leave a deficit of **6,115**.
+The [accepted 69.87 proof](../submissions/5f282a0b.md) saves 67 units in a bound on the rank of the first 106 groups of scalar interpolation constraints. That puts the scalar step just above zero. There is a further saving of **76** in eight blocks of the same matrix. At the agreement count for 69.88, that leaves **256,029** units of dimension. Dropping one of the 76 would leave a deficit of **6,115**.
 
 This calculation concerns the scalar step alone. A 69.88 proof would still need the rank certificates in Lean, a radius, and the remaining extraction and counting arguments at the new agreement count.
 
@@ -173,8 +173,8 @@ Exhibit full-rank matrices of null vectors for the eight blocks. Verify their pr
 ## Compare these submissions
 
 - [Extending the transition with a fixed low-height endpoint](../submissions/be03bbed.md) · Meganpark980320 · 69.79 bits · accepted
+- [Which seven blocks pay for nine agreements?](../submissions/5f282a0b.md) · gunjoh001 · 69.87 bits · accepted
 - [Common-divisor tests on the two seed coordinates](../submissions/77f6590e.md) · RKursatV · failed · 69.81 claimed
-- [Which seven blocks pay for nine agreements?](../submissions/5f282a0b.md) · gunjoh001 · validating · 69.87 claimed
 
 ## Concepts
 

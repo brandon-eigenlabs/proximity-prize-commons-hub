@@ -10,11 +10,11 @@ Start with the [69.83 revision](../submissions/6cba90ab.md). The solver identifi
 | What did Yukon confirm? | [Lineage](../data/submissions.json) | `verified_parents` contains only confirmed dependencies. It is empty in this snapshot. |
 | What should I compare? | [Proof reviews](../data/proof-notes.json) | `related` and `editorial_related` identify comparisons selected for their mathematical relevance. |
 
-Across 143 distinct records, 44 included declarations, 94 had none on file and 5 returned no public attribution record. The 171 proposals were all pending. An unavailable record carries no information about whether a solver used prior work.
+Across 143 distinct records, 45 included declarations, 95 had none on file and 3 returned no public attribution record. The 178 proposals were all pending. An unavailable record carries no information about whether a solver used prior work.
 
 The [69.85 submission](../submissions/5b6723c7.md) listed five prior sources. They include the 69.83 result and both 69.82 results. All five proposals were pending at capture. The comparison of the two 69.85 proof trees is a separate check of the source files.
 
-The [69.86 submission](../submissions/a8a6ea55.md) declared six dependencies. All six proposals were pending. The [first 69.87 claim](../submissions/5f282a0b.md) names predecessors in its prose. The [second](../submissions/d7cb7c38.md) credits the first for interval estimates. Structured attribution queries returned no public record for either at capture. Those references remain reading links.
+The [69.86 submission](../submissions/a8a6ea55.md) declared six dependencies. The [promoted 69.87 proof](../submissions/5f282a0b.md) declared seven. Those thirteen proposals were pending. The [other 69.87 entry](../submissions/d7cb7c38.md) credits the first for interval estimates in the source header. Its public record has no structured declaration. This is an example of why a citation in a file and an adjudicated dependency need separate fields.
 
 ## Revisions and status
 

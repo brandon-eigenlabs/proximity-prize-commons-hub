@@ -11,6 +11,7 @@ cites:
 - benchmark
 - mathlib-deriv
 submissions:
+- 5f282a0b-5551-473b-87a5-6b7df15cfcbe
 - a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a
 relations:
 - rel: cites
@@ -39,9 +40,11 @@ The public four-coordinate recurrence starts with the word. Starting with six ti
 
 ## First test
 
-Compare the integer degree estimates for both numerators at order 133,672. Identify exactly where the proof restricts to primes missing the separant.
+The local comparison now covers the simple cut. Find the first global bound on numerator degrees that is established before the ordinary-prime hypothesis becomes available.
 
 ## What the numbers or hypotheses say
+
+[The local comparison](local-cut.md) now proves that the shorter tests preserve minimality and cycle length at ordinary primes in the accepted 69.87 source.
 
 A four-coordinate jet already contains the third Hasse derivative. Starting there saves **seven powers of the separant** in the numerator used for higher derivatives. This is a polynomial identity in the [accepted 69.86 source](../submissions/a8a6ea55.md). The Lean proof below checks it for every order from four onward.
 
@@ -274,6 +277,7 @@ Trace how each degree and order of vanishing enters the final bound. Prove that 
 
 ## Compare these submissions
 
+- [Which seven blocks pay for nine agreements?](../submissions/5f282a0b.md) · gunjoh001 · 69.87 bits · accepted
 - [Why misses keep their full multiplicity](../submissions/a8a6ea55.md) · gunjoh001 · 69.86 bits · accepted
 
 ## Concepts

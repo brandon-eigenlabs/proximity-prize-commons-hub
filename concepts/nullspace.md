@@ -43,7 +43,7 @@ Try two identical vectors in a claimed two-column certificate. Their products st
 
 ## Competition examples
 
-- [Which seven blocks pay for nine agreements?](../submissions/5f282a0b.md) · gunjoh001 · validating · 69.87 claimed
+- [Which seven blocks pay for nine agreements?](../submissions/5f282a0b.md) · gunjoh001 · 69.87 bits · accepted
 
 ## Research questions
 

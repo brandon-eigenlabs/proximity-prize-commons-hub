@@ -2,9 +2,9 @@
 
 A reading guide to the **KoalaBear lower track**. Follow a proof from the protocol statement to a specific Lean line, compare the published radii or find a research question with a concrete first test.
 
-**v0.17.0** · Competition results as of 2026-12-16 01:32 UTC · 55 research works · 5 primary references · 28 concepts · 32 proof notes · 129 accepted records
+**v0.18.0** · Competition results as of 2026-12-16 02:32 UTC · 55 research works · 6 primary references · 29 concepts · 32 proof notes · 130 accepted records
 
-The highest accepted result in this snapshot is **69.86 bits** at `246/781`, with **179,574 agreements**. [Open the source](https://github.com/proximity-prize/proximity-prize/tree/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower) · [Check the live leaderboard](https://better.codes/)
+The highest accepted result in this snapshot is **69.87 bits** at `751/2384`, with **179,565 agreements**. [Open the source](https://github.com/proximity-prize/proximity-prize/tree/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower) · [Check the live leaderboard](https://better.codes/)
 
 [Proof contract](overview/00-contract-and-thresholds.md) · [Publication timeline](overview/01-frontier-chronicle.md) · [Credits and dependencies](overview/02-attribution.md) · [Collection and rights](COMMONS.md)
 
@@ -29,8 +29,10 @@ The highest accepted result in this snapshot is **69.86 bits** at `246/781`, wit
 | 69.85 failed | 314/997 | 179,584 | [The first attempt](submissions/ea8ee432.md) |
 | 69.85 accepted | 314/997 | 179,584 | [A second attempt with the same proof](submissions/5b6723c7.md) |
 | 69.86 accepted | 246/781 | 179,574 | [Why the misses count](submissions/a8a6ea55.md) |
-| 69.87 validating | 751/2384 | 179,565 | [Seven blocks and their rank certificates](submissions/5f282a0b.md) |
-| 69.87 validating | 751/2384 | 179,565 | [A separate charge for the amplitude](submissions/d7cb7c38.md) |
+| 69.87 promoted | 751/2384 | 179,565 | [Seven blocks and their rank certificates](submissions/5f282a0b.md) |
+| 69.87 rejected | 751/2384 | 179,565 | [A separate charge for the amplitude](submissions/d7cb7c38.md) |
+
+**Does the multiplicity change?** [An example with two components](leads/local-cut.md) gives lengths 7 and 0 at one prime, and 1 and 1 at the other. The new Lean check identifies which comparison applies to the [accepted proof](submissions/5f282a0b.md).
 
 **Where do seven extra powers enter?** The [Lean example](leads/short-jet.md) starts at the third derivative already stored in the jet. It proves an exact factorization of the public numerator and checks when ideal membership is preserved.
 
@@ -38,7 +40,7 @@ The highest accepted result in this snapshot is **69.86 bits** at `246/781`, wit
 
 **Does a root fix a slope?** [Four equations over five elements](leads/slope-test.md) distinguish a unique derivative from a crossing, a repeated factor and an obstruction. Follow the [chain rule](papers/mathlib-deriv.md) into the public proof.
 
-**How far do 76 more rank units go?** [Recompute fourteen blocks](leads/scalar-blocks.md) of the first 69.87 proposal. Eight tighter caps would cover the scalar dimension test at 69.88. The other obligations at that target remain open. See the [nullspace guide](concepts/nullspace.md) for the independence check.
+**How far do 76 more rank units go?** [Recompute fourteen blocks](leads/scalar-blocks.md) of the promoted 69.87 proof. Eight tighter caps would cover the scalar dimension test at 69.88. The other obligations at that target remain open. See the [nullspace guide](concepts/nullspace.md) for the independence check.
 
 **Which field does a rank test see?** [Two orbits over seven elements](leads/fixed-rank.md) distinguish dependence over a fixed field from a rank loss after evaluation. The example gives the first degree at which all sampled orbits can miss an independent pair.
 
@@ -46,7 +48,7 @@ The highest accepted result in this snapshot is **69.86 bits** at `246/781`, wit
 
 **What is the gain from dividing by a graph?** In [six double points](leads/residual-rank.md), one division proves an exact dimension of nine. The example checks every one of 3,780 configurations over the field with seven elements. The [residual conditions guide](concepts/residuals.md) explains which requirements survive division.
 
-The 69.84 entry missed the required improvement after the leader changed. The two 69.85 runs have identical lower proof trees. [The second run](submissions/5b6723c7.md) was accepted and promoted. Yukon promoted the 69.86 proof on 15 December. The 69.87 proposal was still validating at this snapshot.
+The 69.84 entry missed the required improvement after the leader changed. The two 69.85 runs have identical lower proof trees. [The second run](submissions/5b6723c7.md) was accepted and promoted. Yukon promoted the 69.86 proof on 15 December. On 16 December, Yukon [promoted the 69.87 proof](submissions/5f282a0b.md). It rejected the [later attempt](submissions/d7cb7c38.md) because a tie did not clear the improvement rule.
 
 **When can four products span only two dimensions?** [Two planes in a finite field](leads/product-rank.md) compares every ordered pair over the binary field in extensions of degrees four and five. The [product space guide](concepts/product-spaces.md) explains what the calculation can and cannot tell us about the rank of interpolation constraints.
 
@@ -72,6 +74,6 @@ The exact fraction matters. Moving anywhere inside the 179,643-agreement cell st
 
 [Bibliography with locators](data/bibliography.json) · [Accepted snapshot](data/frontier.json) · [Lineage](data/submissions.json) · [Lead tests](data/leads.json) · [Typed graph](data/semantic-graph.jsonld) · [Inventory](inventory.json)
 
-[Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-017) · [Research Commons repository](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub) · [Report a correction](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new)
+[Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-018) · [Research Commons repository](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub) · [Report a correction](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new)
 
 This independent reading guide uses AI-assisted curation. It carries no endorsement from the competition or the authors of the linked works. Cite the original proofs and papers for their results.

@@ -52,8 +52,8 @@ Set D(t) = 1 and compare the slope equations from Y − t and its square at the 
 
 ## Competition examples
 
+- [Which seven blocks pay for nine agreements?](../submissions/5f282a0b.md) · gunjoh001 · 69.87 bits · accepted
 - [Why misses keep their full multiplicity](../submissions/a8a6ea55.md) · gunjoh001 · 69.86 bits · accepted
-- [Which seven blocks pay for nine agreements?](../submissions/5f282a0b.md) · gunjoh001 · validating · 69.87 claimed
 
 ## Research questions
 
@@ -62,4 +62,4 @@ Set D(t) = 1 and compare the slope equations from Y − t and its square at the 
 
 ## Related concepts
 
-[Projection, slopes and seed degrees](geometry.md) · [How many roots does a resultant count?](resultant.md) · [Multiplicity and common factors](multiplicity.md) · [Rank over a fixed field](fixed-field.md) · [Jet coordinates and implicit derivatives](jet-coordinates.md)
+[Projection, slopes and seed degrees](geometry.md) · [How many roots does a resultant count?](resultant.md) · [Multiplicity and common factors](multiplicity.md) · [Rank over a fixed field](fixed-field.md) · [Jet coordinates and implicit derivatives](jet-coordinates.md) · [Local length and ordinary components](local-length.md)

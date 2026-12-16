@@ -8,6 +8,8 @@ cites: []
 submissions: []
 relations:
 - rel: motivates
+  target: leads/local-cut.md
+- rel: motivates
   target: leads/short-jet.md
 ---
 
@@ -44,11 +46,12 @@ Write the first two cleared derivatives of the branch as fractions. How does the
 
 ## Connected concepts
 
-[Jet coordinates and implicit derivatives](../concepts/jet-coordinates.md)
+[Jet coordinates and implicit derivatives](../concepts/jet-coordinates.md) · [Local length and ordinary components](../concepts/local-length.md)
 
 ## Research questions
 
 - [Can a shorter jet remove seven powers of the separant?](../leads/short-jet.md)
+- [Does cancellation preserve the local length?](../leads/local-cut.md)
 
 ## Text consulted
 

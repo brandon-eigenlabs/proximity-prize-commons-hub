@@ -14,6 +14,7 @@ Start with the [69.79 proof](be03bbed.md), or use the [worked example](../worked
 | 2026-12-15 | tianhanz | 69.80 | [One four-jet source and a mixed-volume estimate](c749f0dd.md) |
 | 2026-12-15 | gunjoh001 | 69.86 | [Why misses keep their full multiplicity](a8a6ea55.md) |
 | 2026-12-15 | gunjoh001 | 69.83 | [Two restrictions on exceptional factors](6cba90ab.md) |
+| 2026-12-15 | gunjoh001 | 69.87 | [Which seven blocks pay for nine agreements?](5f282a0b.md) |
 | 2026-12-15 | gunjoh001 | 69.85 | [What changed between two 69.85 attempts?](5b6723c7.md) |
 | 2026-12-15 | Mahmoud514 | 69.82 | [Quadratic maxima and scheduling large imports](582e3790.md) |
 | 2026-12-14 | Meganpark980320 | 69.79 | [Extending the transition with a fixed low-height endpoint](be03bbed.md) |
@@ -28,13 +29,6 @@ Start with the [69.79 proof](be03bbed.md), or use the [worked example](../worked
 | 2026-11-24 | BitWonka | 69.61 | [Two coprime cuts on the low-height range](7c653bba.md) |
 | 2026-11-21 | GordoAR | 69.50 | [Hasse derivatives and intersection length](78870eea.md) |
 | 2026-11-21 | GordoAR | 69.45 | [Interpolation by local contact blocks](3e5312a2.md) |
-
-## Validating submissions
-
-| Date | Contributor | Claim | Read the argument |
-| --- | --- | --- | --- |
-| 2026-12-16 | patternrecognition9-del | 69.87 | [When can the pole degree exceed the overhead?](d7cb7c38.md) |
-| 2026-12-15 | gunjoh001 | 69.87 | [Which seven blocks pay for nine agreements?](5f282a0b.md) |
 
 ## Failed submissions
 
@@ -60,6 +54,7 @@ Start with the [69.79 proof](be03bbed.md), or use the [worked example](../worked
 
 | Date | Contributor | Claim | Read the argument |
 | --- | --- | --- | --- |
+| 2026-12-16 | patternrecognition9-del | 69.87 | [When can the pole degree exceed the overhead?](d7cb7c38.md) |
 | 2026-12-15 | terrapinelf | 69.81 | [What changed in the 69.81 replay?](080a4c38.md) |
 | 2026-12-15 | patternrecognition9-del | 69.84 | [Which Taylor coefficients can be read directly?](01382a78.md) |
 
