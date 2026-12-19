@@ -1,0 +1,220 @@
+---
+id: 5f282a0b
+title: Which seven blocks pay for nine agreements?
+role: submission-note
+status: verified
+licence: NOASSERTION
+cites:
+- ABF26
+- AK11
+- BCCD18
+- BCD16
+- Chu06
+- DK14
+- DKLP20
+- DKT26
+- DPS15
+- DPS17
+- FG15
+- GK16
+- GS99
+- Goem15
+- Jer26
+- Ram56
+- Stacks26
+- Zem20
+- ark-irs
+- benchmark
+- mathlib-deriv
+submissions:
+- 5b6723c7-88c1-4778-9a21-06d1214ccc01
+- 8991a39f-a753-47cb-aeb3-6ecbe7f1583e
+- a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a
+- d7cb7c38-cfc1-4e5e-9208-9cb511d43075
+relations:
+- rel: motivates
+  target: leads/degree-support.md
+- rel: motivates
+  target: leads/determinant-order.md
+- rel: motivates
+  target: leads/fixed-rank.md
+- rel: motivates
+  target: leads/folded.md
+- rel: motivates
+  target: leads/joint-caps.md
+- rel: motivates
+  target: leads/local-cut.md
+- rel: motivates
+  target: leads/pole-minors.md
+- rel: motivates
+  target: leads/product-rank.md
+- rel: motivates
+  target: leads/rank-sweep.md
+- rel: motivates
+  target: leads/scalar-blocks.md
+- rel: motivates
+  target: leads/shift.md
+- rel: motivates
+  target: leads/short-jet.md
+- rel: motivates
+  target: leads/slope-test.md
+- rel: motivates
+  target: leads/two-boxes.md
+- rel: cites
+  target: papers/ABF26.md
+- rel: cites
+  target: papers/AK11.md
+- rel: cites
+  target: papers/BCCD18.md
+- rel: cites
+  target: papers/BCD16.md
+- rel: cites
+  target: papers/Chu06.md
+- rel: cites
+  target: papers/DK14.md
+- rel: cites
+  target: papers/DKLP20.md
+- rel: cites
+  target: papers/DKT26.md
+- rel: cites
+  target: papers/DPS15.md
+- rel: cites
+  target: papers/DPS17.md
+- rel: cites
+  target: papers/FG15.md
+- rel: cites
+  target: papers/GK16.md
+- rel: cites
+  target: papers/GS99.md
+- rel: cites
+  target: papers/Goem15.md
+- rel: cites
+  target: papers/Jer26.md
+- rel: cites
+  target: papers/Ram56.md
+- rel: cites
+  target: papers/Stacks26.md
+- rel: cites
+  target: papers/Zem20.md
+- rel: cites
+  target: papers/ark-irs.md
+- rel: cites
+  target: papers/benchmark.md
+- rel: cites
+  target: papers/mathlib-deriv.md
+- rel: implements
+  target: overview/00-contract-and-thresholds.md
+---
+
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# Which seven blocks pay for nine agreements?
+
+gunjoh001 · 2026-12-15 UTC  
+Accepted · **69.87 bits official**  
+Radius `751/2384` · 179,565 agreements · Promoted
+
+The radius 751/2384 needs 179,565 agreements, nine fewer than the [accepted 69.86 proof](a8a6ea55.md). The entry keeps 25,580 terms. At that cut the previous prefix bound of 580,407 misses the scalar dimension target by 17,533,963.
+
+The [rank lemma](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/Rank87Core.lean#L62-L84) orients a block, checks the product with a matrix of proposed kernel directions, and reads an identity matrix at designated free coordinates. The [grade table](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/ScalarGrade6978.lean#L23-L135) saves 12, 12, 12, 10, 1, 11 and 9 units in order of increasing q. The total of 67 multiplied by 262,144 leaves [29,685 units](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/ScalarSource6978.lean#L30-L45). Losing just one rank unit would break this inequality.
+
+I checked the 14,129 modular dot products in the seven submitted blocks and the free-coordinate identities using integer arithmetic. A [separate elimination test](../leads/scalar-blocks.md) finds a further 76 units, enough for the scalar step at 179,555 agreements. This is a computational lead for another target. It does not change the submitted claim.
+
+The other arguments still matter. For example, [horizontal_bound](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/Mix87HCore.lean#L99) tracks the loss along horizontal fibres. The [slice calculation](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/Mix87OctCharge.lean#L46) also takes account of a bound on total degree inside a rectangle with two axis caps.
+
+A separate ingredient appears in the [projected product](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/Fast029.lean#L1006-L1012). Its separability hypothesis lives over the field of seed fractions. The [derivative recurrence](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/R6966ProofGenericPhysicalCentre.lean#L33-L48) takes a first-order law as input. See [a slope test over five elements](../leads/slope-test.md) for what still needs checking after specialization.
+
+A [second entry at the same claimed score](d7cb7c38.md) credits this one for the earlier interval estimates. Compare how the two arguments decide when the terminal interpolation construction is available.
+
+Yukon recorded this result at 02:14 UTC on 16 December and promoted the proof. The [declaration](../overview/02-attribution.md) lists seven predecessors. The proposals were pending at capture.
+
+The derivative tests are unchanged from 69.86. [A local calculation](../leads/local-cut.md) proves that the shorter numerator preserves all four conditions in the simple cut at an ordinary prime. The extra seven powers matter on the excluded components.
+
+## What to try
+
+Reconstruct block (67,15) at its actual grade. Confirm that one null vector is sufficient for the submitted target. Then find eight additional directions independent of it.
+
+## Concepts
+
+[Rank bounds from null vectors](../concepts/nullspace.md) · [Which way does a rank bound go?](../concepts/rank.md) · [Interpolation and local rank](../concepts/interpolation.md) · [Covering the overhead intervals](../concepts/heights.md) · [Reading a verification result](../concepts/replay.md) · [One budget for two errors](../concepts/budget.md) · [When a root fixes a derivative](../concepts/separability.md) · [Projection, slopes and seed degrees](../concepts/geometry.md) · [Choosing independent columns of maximum weight](../concepts/weighted-columns.md) · [Jet coordinates and implicit derivatives](../concepts/jet-coordinates.md) · [Local length and ordinary components](../concepts/local-length.md) · [Rank profile matrices](../concepts/rank-profile.md)
+
+## Related proofs and attempts
+
+- [What changed between two 69.85 attempts?](5b6723c7.md) · gunjoh001 · 69.85 bits · accepted
+- [Why misses keep their full multiplicity](a8a6ea55.md) · gunjoh001 · 69.86 bits · accepted
+- [How much slack is left after 26 kernel bounds?](8991a39f.md) · gunjoh001 · failed · 69.89 claimed
+- [When can the pole degree exceed the overhead?](d7cb7c38.md) · patternrecognition9-del · rejected · 69.87 claimed
+
+## Literature for comparison
+
+- [DK14](../papers/DK14.md) · Essentially optimal interactive certificates in linear algebra
+- [DKLP20](../papers/DKLP20.md) · Elimination-based certificates for triangular equivalence and rank profiles
+- [GK16](../papers/GK16.md) · Explicit subspace designs
+- [FG15](../papers/FG15.md) · Dimension Expanders via Rank Condensers
+- [GS99](../papers/GS99.md) · Improved Decoding of Reed-Solomon and Algebraic-Geometry Codes
+- [DKT26](../papers/DKT26.md) · Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs
+- [benchmark](../papers/benchmark.md) · Proximity Prize — IRS reduction threshold
+- [ABF26](../papers/ABF26.md) · Open Problems in List Decoding and Correlated Agreement
+- [ark-irs](../papers/ark-irs.md) · ArkLib ToyProblem — IRS extractor and winning-set bounds
+- [Ram56](../papers/Ram56.md) · Lectures on the Algebraic Theory of Fields
+- [Chu06](../papers/Chu06.md) · Liouville’s Theorem on Integration in Terms of Elementary Functions
+- [mathlib-deriv](../papers/mathlib-deriv.md) · Differentiating polynomial evaluations in Mathlib
+- [Jer26](../papers/Jer26.md) · Algorithmic List Decoding at Capacity and Optimal Proximity Gaps for Reed–Solomon Codes
+- [Goem15](../papers/Goem15.md) · Matroid optimization
+- [AK11](../papers/AK11.md) · A parametric approach to list decoding of Reed-Solomon codes using interpolation
+- [Zem20](../papers/Zem20.md) · The Combinatorics of Higher Derivatives of Implicit Functions
+- [BCCD18](../papers/BCCD18.md) · Fast Coefficient Computation for Algebraic Power Series in Positive Characteristic
+- [BCD16](../papers/BCD16.md) · Fast Computation of the Nth Term of an Algebraic Series over a Finite Prime Field
+- [Stacks26](../papers/Stacks26.md) · The Stacks Project
+- [DPS15](../papers/DPS15.md) · Computing the Rank Profile Matrix
+- [DPS17](../papers/DPS17.md) · Fast Computation of the Rank Profile Matrix and the Generalized Bruhat Decomposition
+
+## Research questions
+
+- [Charge attainable degrees together](../leads/degree-support.md)
+- [What does a change of coordinates cost?](../leads/shift.md)
+- [Which seeds lose rank?](../leads/folded.md)
+- [How many triples survive both degree tests?](../leads/joint-caps.md)
+- [How much do two excluded regions overlap?](../leads/two-boxes.md)
+- [What does a double root of the resultant buy?](../leads/determinant-order.md)
+- [How many independent products can two planes give?](../leads/product-rank.md)
+- [Which field does an orbit test see?](../leads/fixed-rank.md)
+- [Which blocks cover ten fewer agreements?](../leads/scalar-blocks.md)
+- [When does one ordinate determine a slope?](../leads/slope-test.md)
+- [Do the highest grades give a nonzero minor?](../leads/pole-minors.md)
+- [Can a shorter jet remove seven powers of the separant?](../leads/short-jet.md)
+- [Does cancellation preserve the local length?](../leads/local-cut.md)
+- [Can ten blocks pay for nine fewer agreements?](../leads/rank-sweep.md)
+
+## Read the source
+
+[Submission directory](https://github.com/proximity-prize/proximity-prize/tree/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower) at `30f6cea9f729d98393a08bd5c4e77d5e91a79d31`  
+Submission `5f282a0b-5551-473b-87a5-6b7df15cfcbe`
+
+- [Solution.lean](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/Solution.lean)
+- [Rank87Core.lean](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/Rank87Core.lean)
+- [ScalarCore6978.lean](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/ScalarCore6978.lean)
+- [ScalarGrade6978.lean](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/ScalarGrade6978.lean)
+- [ScalarSource6978.lean](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/ScalarSource6978.lean)
+- [PortFoundation.lean](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/PortFoundation.lean)
+- [Mix87HCore.lean](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/Mix87HCore.lean)
+- [Mix87OctCharge.lean](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/Mix87OctCharge.lean)
+- [Order2OctSupply87.lean](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/Order2OctSupply87.lean)
+- [MasterBridge6978.lean](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/MasterBridge6978.lean)
+- [Rank87E62_18.lean](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/Rank87E62_18.lean)
+- [Rank87E63_17.lean](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/Rank87E63_17.lean)
+- [Rank87E65_16.lean](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/Rank87E65_16.lean)
+- [Rank87E66_15.lean](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/Rank87E66_15.lean)
+- [Rank87E67_15.lean](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/Rank87E67_15.lean)
+- [Rank87E68_14.lean](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/Rank87E68_14.lean)
+- [Rank87E70_13.lean](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/Rank87E70_13.lean)
+- [score.txt](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/score.txt)
+- [radius.txt](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/radius.txt)
+- [Fast029.lean](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/Fast029.lean)
+- [R6966ProofGenericPhysicalCentre.lean](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/R6966ProofGenericPhysicalCentre.lean)
+- [HighCore82258Source.lean](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/HighCore82258Source.lean)
+- [Fast017.lean](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/Fast017.lean)
+- [Fast053.lean](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/Fast053.lean)
+- [Fast054.lean](https://github.com/proximity-prize/proximity-prize/blob/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower/Fast054.lean)
+
+The headings and comparisons are editorial. A related link points to a useful comparison and does not establish authorship or a dependency.
