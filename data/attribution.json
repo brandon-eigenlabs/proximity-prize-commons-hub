@@ -1,7 +1,7 @@
 {
   "challenge": "proximity-prize/proximity-prize",
   "track": "irs-reduction-threshold-lower",
-  "captured_at": "2026-12-19T09:13:00Z",
+  "captured_at": "2026-12-19T18:31:00Z",
   "licence": "NOASSERTION",
   "rights_notice": "Curated metadata and original mappings only. Authors retain rights to their papers, proofs, code and notes. No additional permission to redistribute is granted here.",
   "entries": [
@@ -938,6 +938,28 @@
       "confirmed": []
     },
     {
+      "id": "675569c4-4dfd-4bfe-9814-58214e0738ad",
+      "declaration": "provided",
+      "proposals": [
+        {
+          "dependency_id": "6235e6d6-824c-4261-ba34-5b5b8fb9b73b",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "e7c1473d-5784-42d2-8aa3-b6b6c6c3a987",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "22378562-11d8-401a-b77d-04949e35212d",
+          "origin": "declaration",
+          "status": "pending"
+        }
+      ],
+      "confirmed": []
+    },
+    {
       "id": "6988bd4f-d67f-494c-92c1-fd3beceb2551",
       "declaration": "provided",
       "proposals": [
@@ -1158,6 +1180,18 @@
       "id": "7fbc89fb-7697-4426-95a6-213cdd97175c",
       "declaration": "not_provided",
       "proposals": [],
+      "confirmed": []
+    },
+    {
+      "id": "841ab738-25ad-4c38-a33f-822c5612fb7f",
+      "declaration": "provided",
+      "proposals": [
+        {
+          "dependency_id": "e7c1473d-5784-42d2-8aa3-b6b6c6c3a987",
+          "origin": "declaration",
+          "status": "pending"
+        }
+      ],
       "confirmed": []
     },
     {

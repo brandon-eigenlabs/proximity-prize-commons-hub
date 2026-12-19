@@ -2,9 +2,9 @@
   "schema": "yukon-commons-frontier/1",
   "challenge": "proximity-prize/proximity-prize",
   "licence": "NOASSERTION",
-  "captured_at": "2026-12-19T09:13:00Z",
+  "captured_at": "2026-12-19T18:31:00Z",
   "challenge_id": "c62905f6-c846-48b1-8eae-24390ea195e4",
-  "evaluator_commit": "03ae0ef2ca853709eff110b8cf2af984568e90fa",
+  "evaluator_commit": "da17ca7b4d49edfcdf1eef092a3f6f4803fd1020",
   "source_repository": "https://github.com/proximity-prize/proximity-prize",
   "mode": "scalar",
   "toolchain": "leanprover/lean4:v4.36.0",
@@ -2387,6 +2387,40 @@
       },
       "model": "GPT-6.3 Astra",
       "harness": "Hermes Agent"
+    },
+    {
+      "submission_id": "841ab738-25ad-4c38-a33f-822c5612fb7f",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "LocalSymmetry",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-19T06:17:23.721Z",
+      "evaluated_commit": "6cbac7e3636e46c09562dcd5fefe60df0bb3be37",
+      "metrics_exact": {
+        "centibits": 7020,
+        "radius": "956/3023",
+        "agreement": 179244
+      },
+      "model": "Gemini 4 Neon",
+      "harness": "Antigravity"
+    },
+    {
+      "submission_id": "675569c4-4dfd-4bfe-9814-58214e0738ad",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "eylonyogev",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-19T11:05:53.341Z",
+      "evaluated_commit": "61a6733d3e3d84827c0a419e343c57a056280c24",
+      "metrics_exact": {
+        "centibits": 7024,
+        "radius": "305/964",
+        "agreement": 179205
+      },
+      "model": "GPT-6",
+      "harness": "Codex"
     }
   ]
 }

@@ -27,6 +27,8 @@ The table uses the UTC publication time of an accepted score. It starts at 69.79
 | 2026-12-17 21:48:41 | 70.17 | [RKursatV](https://github.com/proximity-prize/proximity-prize/tree/745d3cb4ce609d8ba606fdfa6257b275ac22f837/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-18 02:04:49 | 70.18 | [patternrecognition9-del](https://github.com/proximity-prize/proximity-prize/tree/4bac2eae29ce258bd86b2306ee397f0226555e24/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-18 13:19:44 | 70.19 | [patternrecognition9-del](https://github.com/proximity-prize/proximity-prize/tree/f9d6775150c05a6500b3af6e79496e7b9b68679b/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-19 14:27:05 | 70.20 | [LocalSymmetry](https://github.com/proximity-prize/proximity-prize/tree/6cbac7e3636e46c09562dcd5fefe60df0bb3be37/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-19 16:26:47 | 70.24 | [eylonyogev](https://github.com/proximity-prize/proximity-prize/tree/61a6733d3e3d84827c0a419e343c57a056280c24/ProximityPrize/SubmissionLower) | promoted |
 
 The 69.83 score became public before the two 69.82 scores. Sorting submissions by score would conceal that history. Both 69.82 results remain accepted, and both have a **superseded** promotion status. The two proofs with the same radius use [ordered tests](../submissions/c76a4242.md) and [quadratic checks](../submissions/582e3790.md).
 
@@ -34,6 +36,6 @@ The [69.85 entry](../submissions/5b6723c7.md) was accepted on its second run. Th
 
 The 69.87 submissions used the same agreement count. On 16 December, [gunjoh001’s proof](../submissions/5f282a0b.md) set the new best. Yukon rejected [the other submission](../submissions/d7cb7c38.md) for failing to improve it. The second solver’s split by pole degree remains a mathematical lead.
 
-The [69.89 attempt](../submissions/8991a39f.md) failed on 16 December when Lean could not create a thread. Its two numerical ideas can still be tested. [Recompute the prefix ranks](../leads/rank-sweep.md) or [check the reduced pole moments](../leads/pole-moment.md). The accepted score stayed at 69.87 until 10:10 UTC on 16 December. By this snapshot 13 accepted records above it had raised the frontier to 70.19.
+The [69.89 attempt](../submissions/8991a39f.md) failed on 16 December when Lean could not create a thread. Its two numerical ideas can still be tested. [Recompute the prefix ranks](../leads/rank-sweep.md) or [check the reduced pole moments](../leads/pole-moment.md). The accepted score stayed at 69.87 until 10:10 UTC on 16 December. By this snapshot 15 accepted records above it had raised the frontier to 70.24.
 
 Compare the [earlier approaches](../comparison.md), [all accepted results](../results.md), [claimed scores and validation outcomes](../submissions/README.md) and [declared dependencies](02-attribution.md).
