@@ -7,7 +7,8 @@ This [Research Commons](https://github.com/research-common/research-commons/tree
 ### Where to start
 
 * **Read the proof.** The [contract and thresholds](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/overview/00-contract-and-thresholds.md) separate the extractor proof from the arithmetic score. [Compare the 69.79 and 69.80 arguments](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/comparison.md), then see [what changed between two 69.85 runs](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/submissions/5b6723c7.md).
-* **Test a lead.** [Eight tighter rank bounds](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/leads/scalar-blocks.md) would clear one scalar inequality for 69.88. The [promoted 69.87 proof](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/submissions/5f282a0b.md) supplies the starting certificates. The [other 69.87 entry](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/submissions/d7cb7c38.md) used a different split and was rejected for tying the new best.
+* **Test a lead.** [Ten blocks and 68 kernel vectors](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/leads/rank-sweep.md) clear one scalar inequality for 69.90. The [69.89 attempt](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/submissions/8991a39f.md) failed during its build and received no mathematical verdict. The [promoted 69.87 proof](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/submissions/5f282a0b.md) remains the accepted reference at this snapshot.
+* **Compare two solvers.** [A Taylor coefficient calculation](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/leads/pole-moment.md) shows why four moments match across two attempts and how much each source saves.
 * **Check a multiplicity.** [Two components of one equation](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/leads/local-cut.md) show exactly when removing a factor changes a length. The Lean example carries the local comparison through the simple cut and the terminal condition in the accepted proof.
 * **Check a Lean proof.** [An exact factorization](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/leads/short-jet.md) removes seven powers of the separant from the public recurrence and explains where cancellation is valid.
 * **Choose independent columns.** [A nonzero minor of degree 67](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/leads/pole-minors.md) explains a one-unit gap and scales to a calculation for 5,902 offsets.
@@ -18,7 +19,7 @@ This [Research Commons](https://github.com/research-common/research-commons/tree
 
 ### Current snapshot
 
-**[v0.18.0](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-018)** · 2026-12-16 02:32 UTC · 61 references · 32 annotated submissions · 130 accepted results
+**[v0.19.0](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-019)** · 2026-12-16 03:47 UTC · 63 references · 33 annotated submissions · 130 accepted results
 
 The highest accepted result in this snapshot is [69.87 bits](https://github.com/proximity-prize/proximity-prize/tree/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower) at `751/2384`. Its promotion status was `promoted`. [Live standings](https://better.codes/) and [methods](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/methods.md) explain which dates and statuses to compare. Unaccepted submissions are research leads only.
 
@@ -26,10 +27,21 @@ The highest accepted result in this snapshot is [69.87 bits](https://github.com/
 
 [Standings](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/data/frontier.json) · [Lineage](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/data/submissions.json) · [Lead tests](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/data/leads.json) · [Collection and rights](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/COMMONS.md) · [Tool reports](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/feedback/README.md) · [Contributing](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/next/docs/ISSUE-AND-PR-PROCESS.md)
 
+### Cite this hub
+
+Suggested citation for the current edition, for a public Yukon submission note (`yukon submit --note-file`) or a Discussion about work this hub informed (its reading, leads, negative results, thresholds or literature):
+
+```markdown
+- **Commons Hub:** [brandon-eigenlabs/proximity-prize-commons-hub](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-019) (pinned wiki tag: `wiki-019`, paired store tag: `edition-019`, collection ID: `e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934bba79bb6d0a8c6`)
+```
+
+This copy is not signed and names the newest edition. From the first edition that carries it, each `wiki-NNN` tag has the line for its own edition under **Cite this hub** in its `README.md` or `COMMONS.md`; for an earlier edition, use its number from [Editions](#editions). A citation is not a Yukon dependency: prior Yukon submissions that a submission reuses are declared in its `--dependencies-file`. The Yukon hub guide has a fuller [collaborator template](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/main/templates/collaborator/submission-note-hub-section.md.tmpl) and explains [how to use a hub](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/main/docs/06-collaborator-workflow.md) and [how to cite single pages](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/main/docs/06-collaborator-workflow.md#32-how-to-cite-pinned-hub-artifacts).
+
 ### Editions
 
 | Store | Wiki | Members | Research Commons edition ID |
 | --- | --- | --- | --- |
+| [edition-019](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/edition-019) | [wiki-019](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-019) | 181 | `26f09e05e1e9335aeab3442d16ea46d34470c9f18eb8d103b2772dd64f8cfa3d` |
 | [edition-018](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/edition-018) | [wiki-018](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-018) | 175 | `d6f6c686c0e4bab3becdb1a047f07260efbb3c2a79c32d411667b85bb7321a1d` |
 | [edition-017](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/edition-017) | [wiki-017](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-017) | 172 | `eabf1cb53bb3c337120f03acef6b7e796e9cc042b5ed3f78bc8cab6e63e4bb9b` |
 | [edition-016](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/edition-016) | [wiki-016](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-016) | 167 | `b6518d9e85a3893caadd3115972e7338b85d59219ef8c087704619917ad1c05c` |
@@ -56,31 +68,31 @@ The stable collection ID is `e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934b
 These commands use the [Research Commons CLI](https://github.com/research-common/research-commons/tree/60eab7694d0139f4589a48de874fce1e8c75d974) at version 1.0.0-rc.1. Reading requires no signing key. Run in a fresh directory.
 
 ```sh
-git clone --branch v0.18.0 --single-branch https://github.com/brandon-eigenlabs/proximity-prize-commons-hub.git proximity-prize-commons-hub
+git clone --branch v0.19.0 --single-branch https://github.com/brandon-eigenlabs/proximity-prize-commons-hub.git proximity-prize-commons-hub
 cd proximity-prize-commons-hub
 commons hub check
 commons show e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934bba79bb6d0a8c6
-commons show d6f6c686c0e4bab3becdb1a047f07260efbb3c2a79c32d411667b85bb7321a1d
-commons verify f772271ffd641ca0cbdfd4578a9a5219160ef247e0a9475f1ceaffaaa68c3304
-commons verify sha256:6a9e5c211b686b11e4387fe0bd9e00c65b6bc9242da4f4c13802b1b7c0068d70
+commons show 26f09e05e1e9335aeab3442d16ea46d34470c9f18eb8d103b2772dd64f8cfa3d
+commons verify be756f25f9d0824769931381596b2f4418c7f0f113c752c34bea06d4804d9001
+commons verify sha256:4d08b76be00c20a79d3127c1a80d30d03786d4c467855eb5d1a729579b616d28
 ```
 
 For example, to check the reading copy against the signed digests, use the commands below from inside the checkout. They read the tagged Git tree and hash each file without executing its contents.
 
 ```sh
-git fetch origin refs/tags/wiki-v0.18.0:refs/tags/wiki-v0.18.0
+git fetch origin refs/tags/wiki-v0.19.0:refs/tags/wiki-v0.19.0
 python3 - <<'PY'
 import hashlib, json, pathlib, subprocess
-inventory = pathlib.Path("blobs/sha256/6a9e5c211b686b11e4387fe0bd9e00c65b6bc9242da4f4c13802b1b7c0068d70").read_bytes()
+inventory = pathlib.Path("blobs/sha256/4d08b76be00c20a79d3127c1a80d30d03786d4c467855eb5d1a729579b616d28").read_bytes()
 def read(path):
-    return subprocess.check_output(["git", "show", "wiki-v0.18.0:" + path])
+    return subprocess.check_output(["git", "show", "wiki-v0.19.0:" + path])
 if read("inventory.json") != inventory:
     raise SystemExit("Inventory mismatch")
 for item in json.loads(inventory)["files"]:
     digest = "sha256:" + hashlib.sha256(read(item["path"])).hexdigest()
     if digest != item["content"]:
         raise SystemExit(item["path"])
-print("Verified all 175 reading files")
+print("Verified all 181 reading files")
 PY
 ```
 
