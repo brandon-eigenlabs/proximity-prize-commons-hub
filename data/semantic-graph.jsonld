@@ -217,7 +217,7 @@
       ],
       "rel:bounds": [
         {
-          "@id": "urn:rc:sha256:08d758a1260b7914eb4280eeb016ce4902be0771b2929086afc75fcdd190d568"
+          "@id": "urn:rc:sha256:0dd4f2d09c4f7b0e49743100aaaba13b6dffc8271828c7991c7ffb24d4ebe972"
         }
       ]
     },
@@ -308,7 +308,7 @@
           "@id": "urn:rc:sha256:1da8f86690b2e4000bdf56111df556611d825e9f2afe89848ee626e5f9766ad1"
         },
         {
-          "@id": "urn:rc:sha256:d43cb7934be84c762e55e4ec68c9f8460894751b51a3d70cb3c8821c581d9087"
+          "@id": "urn:rc:sha256:47c54f6f8acbd7b375e8b0644b00782fd4aa82811aebfe9c749c7e9ab2e0969a"
         },
         {
           "@id": "urn:rc:sha256:a7bfc539ca1e85b0cb426a8f4f9b84320cb6287b08fbac065abb557e3a1eb25c"
@@ -317,7 +317,7 @@
           "@id": "urn:rc:sha256:1176de9add266f70093f81aef48bc0b55ca43c7490fa52a867de21d2f1e61b90"
         },
         {
-          "@id": "urn:rc:sha256:9a8376d5b90359b1ecc490a14bc6b623774fabc5a550435025643581da9b357e"
+          "@id": "urn:rc:sha256:6f2e269406584469e44af7e188b04d785598e307843896328c5efddf548fc510"
         }
       ],
       "dct:identifier": "budget",
@@ -328,7 +328,7 @@
           "@id": "urn:rc:sha256:1176de9add266f70093f81aef48bc0b55ca43c7490fa52a867de21d2f1e61b90"
         },
         {
-          "@id": "urn:rc:sha256:9a8376d5b90359b1ecc490a14bc6b623774fabc5a550435025643581da9b357e"
+          "@id": "urn:rc:sha256:6f2e269406584469e44af7e188b04d785598e307843896328c5efddf548fc510"
         }
       ],
       "rel:cites": [
@@ -347,7 +347,7 @@
       ],
       "rel:bounds": [
         {
-          "@id": "urn:rc:sha256:08d758a1260b7914eb4280eeb016ce4902be0771b2929086afc75fcdd190d568"
+          "@id": "urn:rc:sha256:0dd4f2d09c4f7b0e49743100aaaba13b6dffc8271828c7991c7ffb24d4ebe972"
         }
       ]
     },
@@ -880,7 +880,7 @@
           "@id": "urn:rc:sha256:1da8f86690b2e4000bdf56111df556611d825e9f2afe89848ee626e5f9766ad1"
         },
         {
-          "@id": "urn:rc:sha256:d43cb7934be84c762e55e4ec68c9f8460894751b51a3d70cb3c8821c581d9087"
+          "@id": "urn:rc:sha256:47c54f6f8acbd7b375e8b0644b00782fd4aa82811aebfe9c749c7e9ab2e0969a"
         },
         {
           "@id": "urn:rc:sha256:a7bfc539ca1e85b0cb426a8f4f9b84320cb6287b08fbac065abb557e3a1eb25c"
@@ -1071,7 +1071,7 @@
           "@id": "urn:rc:sha256:1da8f86690b2e4000bdf56111df556611d825e9f2afe89848ee626e5f9766ad1"
         },
         {
-          "@id": "urn:rc:sha256:d43cb7934be84c762e55e4ec68c9f8460894751b51a3d70cb3c8821c581d9087"
+          "@id": "urn:rc:sha256:47c54f6f8acbd7b375e8b0644b00782fd4aa82811aebfe9c749c7e9ab2e0969a"
         },
         {
           "@id": "urn:rc:sha256:803d6a5f96c43a988ede5019de58eb7ff16bf4619caeb6315cab7154013f8210"
@@ -1453,7 +1453,7 @@
           "@id": "urn:rc:sha256:1da8f86690b2e4000bdf56111df556611d825e9f2afe89848ee626e5f9766ad1"
         },
         {
-          "@id": "urn:rc:sha256:d43cb7934be84c762e55e4ec68c9f8460894751b51a3d70cb3c8821c581d9087"
+          "@id": "urn:rc:sha256:47c54f6f8acbd7b375e8b0644b00782fd4aa82811aebfe9c749c7e9ab2e0969a"
         },
         {
           "@id": "urn:rc:sha256:a7bfc539ca1e85b0cb426a8f4f9b84320cb6287b08fbac065abb557e3a1eb25c"
@@ -1661,7 +1661,7 @@
           "@id": "urn:rc:sha256:80daddd0da391ba7a3ebce03c4df898289469bd308ab9ef7231dbb85446754cc"
         },
         {
-          "@id": "urn:rc:sha256:d43cb7934be84c762e55e4ec68c9f8460894751b51a3d70cb3c8821c581d9087"
+          "@id": "urn:rc:sha256:47c54f6f8acbd7b375e8b0644b00782fd4aa82811aebfe9c749c7e9ab2e0969a"
         },
         {
           "@id": "urn:rc:sha256:a7bfc539ca1e85b0cb426a8f4f9b84320cb6287b08fbac065abb557e3a1eb25c"
@@ -2003,7 +2003,7 @@
           "@id": "urn:rc:sha256:e24f9fd4ed92f40150c5601ccc802c721f7232c696a5dbaaf4a4071dabce003c"
         },
         {
-          "@id": "urn:rc:sha256:d43cb7934be84c762e55e4ec68c9f8460894751b51a3d70cb3c8821c581d9087"
+          "@id": "urn:rc:sha256:47c54f6f8acbd7b375e8b0644b00782fd4aa82811aebfe9c749c7e9ab2e0969a"
         },
         {
           "@id": "urn:rc:sha256:526f482f3bd0fe2bc77eba181fca61a39164bfa3ce680bb56bf537b588222204"
@@ -2024,13 +2024,13 @@
           "@id": "urn:rc:sha256:f1b034123084250fd7a0141053773600ec52f3755f4a6a02c140c53241028909"
         },
         {
-          "@id": "urn:rc:sha256:9a8376d5b90359b1ecc490a14bc6b623774fabc5a550435025643581da9b357e"
+          "@id": "urn:rc:sha256:6f2e269406584469e44af7e188b04d785598e307843896328c5efddf548fc510"
         },
         {
           "@id": "urn:rc:sha256:37c459f20d9417d7261f5d0c92ac0e10839f5d68473fb236e0d79c2a045b663a"
         },
         {
-          "@id": "urn:rc:sha256:d7fab9e76a97e2e94dd6b7b670889202a43b5f59d9f5b81999fd230b8cd937ee"
+          "@id": "urn:rc:sha256:3b1ec0be4c430a14eb75ceb33f16cc7aaa92e7b9e0c34c5101aade283f8a0627"
         }
       ],
       "dct:identifier": "rank",
@@ -2056,13 +2056,13 @@
           "@id": "urn:rc:sha256:945ec9244984e8886753f9d2899bd214a30bcb9426688fa59e4e2e5abb3bb9d6"
         },
         {
-          "@id": "urn:rc:sha256:d7fab9e76a97e2e94dd6b7b670889202a43b5f59d9f5b81999fd230b8cd937ee"
+          "@id": "urn:rc:sha256:3b1ec0be4c430a14eb75ceb33f16cc7aaa92e7b9e0c34c5101aade283f8a0627"
         },
         {
           "@id": "urn:rc:sha256:7cbc3b24dde02581c4011270cf2cef679baee161663f05931fb152cf975a1113"
         },
         {
-          "@id": "urn:rc:sha256:9a8376d5b90359b1ecc490a14bc6b623774fabc5a550435025643581da9b357e"
+          "@id": "urn:rc:sha256:6f2e269406584469e44af7e188b04d785598e307843896328c5efddf548fc510"
         }
       ],
       "rel:cites": [
@@ -2441,13 +2441,13 @@
           "@id": "urn:rc:sha256:f1797f8cac2b5ac418ef03fbacf09e3c5a7c611f075abf7ad7a9aaa9c968877a"
         },
         {
-          "@id": "urn:rc:sha256:d43cb7934be84c762e55e4ec68c9f8460894751b51a3d70cb3c8821c581d9087"
+          "@id": "urn:rc:sha256:47c54f6f8acbd7b375e8b0644b00782fd4aa82811aebfe9c749c7e9ab2e0969a"
         },
         {
-          "@id": "urn:rc:sha256:9a8376d5b90359b1ecc490a14bc6b623774fabc5a550435025643581da9b357e"
+          "@id": "urn:rc:sha256:6f2e269406584469e44af7e188b04d785598e307843896328c5efddf548fc510"
         },
         {
-          "@id": "urn:rc:sha256:d7fab9e76a97e2e94dd6b7b670889202a43b5f59d9f5b81999fd230b8cd937ee"
+          "@id": "urn:rc:sha256:3b1ec0be4c430a14eb75ceb33f16cc7aaa92e7b9e0c34c5101aade283f8a0627"
         }
       ],
       "dct:identifier": "nullspace",
@@ -2455,10 +2455,10 @@
       "schema:creativeWorkStatus": "verified",
       "rel:motivates": [
         {
-          "@id": "urn:rc:sha256:d7fab9e76a97e2e94dd6b7b670889202a43b5f59d9f5b81999fd230b8cd937ee"
+          "@id": "urn:rc:sha256:3b1ec0be4c430a14eb75ceb33f16cc7aaa92e7b9e0c34c5101aade283f8a0627"
         },
         {
-          "@id": "urn:rc:sha256:9a8376d5b90359b1ecc490a14bc6b623774fabc5a550435025643581da9b357e"
+          "@id": "urn:rc:sha256:6f2e269406584469e44af7e188b04d785598e307843896328c5efddf548fc510"
         }
       ],
       "rel:cites": [
@@ -2697,7 +2697,7 @@
           "@id": "urn:rc:sha256:45fc023abd84675835d35037c2e1fdbf239974f5b639f1b93bcc22d83ea2d438"
         },
         {
-          "@id": "urn:rc:sha256:d43cb7934be84c762e55e4ec68c9f8460894751b51a3d70cb3c8821c581d9087"
+          "@id": "urn:rc:sha256:47c54f6f8acbd7b375e8b0644b00782fd4aa82811aebfe9c749c7e9ab2e0969a"
         },
         {
           "@id": "urn:rc:sha256:5ddb7bf82238a7b6dd7540b8abb953f1893580130d512fede2e757e3c83633ca"
@@ -2849,10 +2849,10 @@
           "@id": "urn:rc:sha256:f1797f8cac2b5ac418ef03fbacf09e3c5a7c611f075abf7ad7a9aaa9c968877a"
         },
         {
-          "@id": "urn:rc:sha256:d43cb7934be84c762e55e4ec68c9f8460894751b51a3d70cb3c8821c581d9087"
+          "@id": "urn:rc:sha256:47c54f6f8acbd7b375e8b0644b00782fd4aa82811aebfe9c749c7e9ab2e0969a"
         },
         {
-          "@id": "urn:rc:sha256:d7fab9e76a97e2e94dd6b7b670889202a43b5f59d9f5b81999fd230b8cd937ee"
+          "@id": "urn:rc:sha256:3b1ec0be4c430a14eb75ceb33f16cc7aaa92e7b9e0c34c5101aade283f8a0627"
         }
       ],
       "dct:identifier": "rank-profile",
@@ -2860,7 +2860,7 @@
       "schema:creativeWorkStatus": "verified",
       "rel:motivates": [
         {
-          "@id": "urn:rc:sha256:d7fab9e76a97e2e94dd6b7b670889202a43b5f59d9f5b81999fd230b8cd937ee"
+          "@id": "urn:rc:sha256:3b1ec0be4c430a14eb75ceb33f16cc7aaa92e7b9e0c34c5101aade283f8a0627"
         }
       ],
       "rel:cites": [
@@ -3012,10 +3012,10 @@
           "@id": "urn:rc:sha256:591c4d390811489fd69796fd74fb17af1eacf3dcd4ae0569df36d63a567e25cc"
         },
         {
-          "@id": "urn:rc:sha256:d7fab9e76a97e2e94dd6b7b670889202a43b5f59d9f5b81999fd230b8cd937ee"
+          "@id": "urn:rc:sha256:3b1ec0be4c430a14eb75ceb33f16cc7aaa92e7b9e0c34c5101aade283f8a0627"
         },
         {
-          "@id": "urn:rc:sha256:9a8376d5b90359b1ecc490a14bc6b623774fabc5a550435025643581da9b357e"
+          "@id": "urn:rc:sha256:6f2e269406584469e44af7e188b04d785598e307843896328c5efddf548fc510"
         },
         {
           "@id": "urn:rc:sha256:5ddb7bf82238a7b6dd7540b8abb953f1893580130d512fede2e757e3c83633ca"
@@ -5972,7 +5972,7 @@
       "schema:creativeWorkStatus": "verified",
       "rel:motivates": [
         {
-          "@id": "urn:rc:sha256:9a8376d5b90359b1ecc490a14bc6b623774fabc5a550435025643581da9b357e"
+          "@id": "urn:rc:sha256:6f2e269406584469e44af7e188b04d785598e307843896328c5efddf548fc510"
         }
       ]
     },
@@ -6043,10 +6043,10 @@
       "schema:creativeWorkStatus": "verified",
       "rel:motivates": [
         {
-          "@id": "urn:rc:sha256:d7fab9e76a97e2e94dd6b7b670889202a43b5f59d9f5b81999fd230b8cd937ee"
+          "@id": "urn:rc:sha256:3b1ec0be4c430a14eb75ceb33f16cc7aaa92e7b9e0c34c5101aade283f8a0627"
         },
         {
-          "@id": "urn:rc:sha256:9a8376d5b90359b1ecc490a14bc6b623774fabc5a550435025643581da9b357e"
+          "@id": "urn:rc:sha256:6f2e269406584469e44af7e188b04d785598e307843896328c5efddf548fc510"
         }
       ]
     },
@@ -6717,7 +6717,7 @@
       "schema:creativeWorkStatus": "verified",
       "rel:motivates": [
         {
-          "@id": "urn:rc:sha256:d7fab9e76a97e2e94dd6b7b670889202a43b5f59d9f5b81999fd230b8cd937ee"
+          "@id": "urn:rc:sha256:3b1ec0be4c430a14eb75ceb33f16cc7aaa92e7b9e0c34c5101aade283f8a0627"
         }
       ]
     },
@@ -6778,7 +6778,7 @@
       "schema:creativeWorkStatus": "verified",
       "rel:motivates": [
         {
-          "@id": "urn:rc:sha256:d7fab9e76a97e2e94dd6b7b670889202a43b5f59d9f5b81999fd230b8cd937ee"
+          "@id": "urn:rc:sha256:3b1ec0be4c430a14eb75ceb33f16cc7aaa92e7b9e0c34c5101aade283f8a0627"
         }
       ]
     },
@@ -7558,7 +7558,7 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:9a8376d5b90359b1ecc490a14bc6b623774fabc5a550435025643581da9b357e",
+      "@id": "urn:rc:sha256:6f2e269406584469e44af7e188b04d785598e307843896328c5efddf548fc510",
       "@type": "schema:Question",
       "dct:title": "Which blocks cover ten fewer agreements?",
       "dct:isVersionOf": {
@@ -7855,7 +7855,7 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:d7fab9e76a97e2e94dd6b7b670889202a43b5f59d9f5b81999fd230b8cd937ee",
+      "@id": "urn:rc:sha256:3b1ec0be4c430a14eb75ceb33f16cc7aaa92e7b9e0c34c5101aade283f8a0627",
       "@type": "schema:Question",
       "dct:title": "Can ten blocks pay for nine fewer agreements?",
       "dct:isVersionOf": {
@@ -7906,7 +7906,7 @@
       ],
       "rel:extends": [
         {
-          "@id": "urn:rc:sha256:9a8376d5b90359b1ecc490a14bc6b623774fabc5a550435025643581da9b357e"
+          "@id": "urn:rc:sha256:6f2e269406584469e44af7e188b04d785598e307843896328c5efddf548fc510"
         },
         {
           "@id": "urn:rc:sha256:7d51bf1cae8e6cbbf8f18b9f1d875dd1e4a07b5064e210a99fee0bbcfaaaf038"
@@ -7914,7 +7914,7 @@
       ],
       "rel:derives-from": [
         {
-          "@id": "urn:rc:sha256:d43cb7934be84c762e55e4ec68c9f8460894751b51a3d70cb3c8821c581d9087"
+          "@id": "urn:rc:sha256:47c54f6f8acbd7b375e8b0644b00782fd4aa82811aebfe9c749c7e9ab2e0969a"
         }
       ]
     },
@@ -7958,7 +7958,7 @@
           "@id": "urn:rc:sha256:45fc023abd84675835d35037c2e1fdbf239974f5b639f1b93bcc22d83ea2d438"
         },
         {
-          "@id": "urn:rc:sha256:d43cb7934be84c762e55e4ec68c9f8460894751b51a3d70cb3c8821c581d9087"
+          "@id": "urn:rc:sha256:47c54f6f8acbd7b375e8b0644b00782fd4aa82811aebfe9c749c7e9ab2e0969a"
         }
       ],
       "rel:extends": [
@@ -8069,7 +8069,7 @@
       ],
       "rel:implements": [
         {
-          "@id": "urn:rc:sha256:08d758a1260b7914eb4280eeb016ce4902be0771b2929086afc75fcdd190d568"
+          "@id": "urn:rc:sha256:0dd4f2d09c4f7b0e49743100aaaba13b6dffc8271828c7991c7ffb24d4ebe972"
         }
       ]
     },
@@ -8187,7 +8187,7 @@
       ],
       "rel:implements": [
         {
-          "@id": "urn:rc:sha256:08d758a1260b7914eb4280eeb016ce4902be0771b2929086afc75fcdd190d568"
+          "@id": "urn:rc:sha256:0dd4f2d09c4f7b0e49743100aaaba13b6dffc8271828c7991c7ffb24d4ebe972"
         }
       ]
     },
@@ -8266,7 +8266,7 @@
       ],
       "rel:implements": [
         {
-          "@id": "urn:rc:sha256:08d758a1260b7914eb4280eeb016ce4902be0771b2929086afc75fcdd190d568"
+          "@id": "urn:rc:sha256:0dd4f2d09c4f7b0e49743100aaaba13b6dffc8271828c7991c7ffb24d4ebe972"
         }
       ]
     },
@@ -8366,7 +8366,7 @@
       ],
       "rel:implements": [
         {
-          "@id": "urn:rc:sha256:08d758a1260b7914eb4280eeb016ce4902be0771b2929086afc75fcdd190d568"
+          "@id": "urn:rc:sha256:0dd4f2d09c4f7b0e49743100aaaba13b6dffc8271828c7991c7ffb24d4ebe972"
         }
       ]
     },
@@ -8467,7 +8467,7 @@
       ],
       "rel:implements": [
         {
-          "@id": "urn:rc:sha256:08d758a1260b7914eb4280eeb016ce4902be0771b2929086afc75fcdd190d568"
+          "@id": "urn:rc:sha256:0dd4f2d09c4f7b0e49743100aaaba13b6dffc8271828c7991c7ffb24d4ebe972"
         }
       ]
     },
@@ -8539,7 +8539,7 @@
       ],
       "rel:implements": [
         {
-          "@id": "urn:rc:sha256:08d758a1260b7914eb4280eeb016ce4902be0771b2929086afc75fcdd190d568"
+          "@id": "urn:rc:sha256:0dd4f2d09c4f7b0e49743100aaaba13b6dffc8271828c7991c7ffb24d4ebe972"
         }
       ]
     },
@@ -8640,7 +8640,7 @@
       ],
       "rel:implements": [
         {
-          "@id": "urn:rc:sha256:08d758a1260b7914eb4280eeb016ce4902be0771b2929086afc75fcdd190d568"
+          "@id": "urn:rc:sha256:0dd4f2d09c4f7b0e49743100aaaba13b6dffc8271828c7991c7ffb24d4ebe972"
         }
       ]
     },
@@ -8744,7 +8744,7 @@
       ],
       "rel:implements": [
         {
-          "@id": "urn:rc:sha256:08d758a1260b7914eb4280eeb016ce4902be0771b2929086afc75fcdd190d568"
+          "@id": "urn:rc:sha256:0dd4f2d09c4f7b0e49743100aaaba13b6dffc8271828c7991c7ffb24d4ebe972"
         }
       ]
     },
@@ -8836,7 +8836,7 @@
       ],
       "rel:implements": [
         {
-          "@id": "urn:rc:sha256:08d758a1260b7914eb4280eeb016ce4902be0771b2929086afc75fcdd190d568"
+          "@id": "urn:rc:sha256:0dd4f2d09c4f7b0e49743100aaaba13b6dffc8271828c7991c7ffb24d4ebe972"
         }
       ]
     },
@@ -8931,7 +8931,7 @@
       ],
       "rel:implements": [
         {
-          "@id": "urn:rc:sha256:08d758a1260b7914eb4280eeb016ce4902be0771b2929086afc75fcdd190d568"
+          "@id": "urn:rc:sha256:0dd4f2d09c4f7b0e49743100aaaba13b6dffc8271828c7991c7ffb24d4ebe972"
         }
       ]
     },
@@ -9050,7 +9050,7 @@
       ],
       "rel:implements": [
         {
-          "@id": "urn:rc:sha256:08d758a1260b7914eb4280eeb016ce4902be0771b2929086afc75fcdd190d568"
+          "@id": "urn:rc:sha256:0dd4f2d09c4f7b0e49743100aaaba13b6dffc8271828c7991c7ffb24d4ebe972"
         }
       ]
     },
@@ -9156,7 +9156,7 @@
           "@id": "urn:rc:sha256:37c459f20d9417d7261f5d0c92ac0e10839f5d68473fb236e0d79c2a045b663a"
         },
         {
-          "@id": "urn:rc:sha256:9a8376d5b90359b1ecc490a14bc6b623774fabc5a550435025643581da9b357e"
+          "@id": "urn:rc:sha256:6f2e269406584469e44af7e188b04d785598e307843896328c5efddf548fc510"
         }
       ],
       "rel:cites": [
@@ -9184,7 +9184,7 @@
       ],
       "rel:implements": [
         {
-          "@id": "urn:rc:sha256:08d758a1260b7914eb4280eeb016ce4902be0771b2929086afc75fcdd190d568"
+          "@id": "urn:rc:sha256:0dd4f2d09c4f7b0e49743100aaaba13b6dffc8271828c7991c7ffb24d4ebe972"
         }
       ]
     },
@@ -9291,7 +9291,7 @@
       ],
       "rel:implements": [
         {
-          "@id": "urn:rc:sha256:08d758a1260b7914eb4280eeb016ce4902be0771b2929086afc75fcdd190d568"
+          "@id": "urn:rc:sha256:0dd4f2d09c4f7b0e49743100aaaba13b6dffc8271828c7991c7ffb24d4ebe972"
         }
       ]
     },
@@ -9416,7 +9416,7 @@
       ],
       "rel:implements": [
         {
-          "@id": "urn:rc:sha256:08d758a1260b7914eb4280eeb016ce4902be0771b2929086afc75fcdd190d568"
+          "@id": "urn:rc:sha256:0dd4f2d09c4f7b0e49743100aaaba13b6dffc8271828c7991c7ffb24d4ebe972"
         }
       ]
     },
@@ -9554,7 +9554,7 @@
           "@id": "urn:rc:sha256:224a278d9f6d90934e28ea1fa95b290485b530e317ec4332b1af312806ff02d6"
         },
         {
-          "@id": "urn:rc:sha256:d43cb7934be84c762e55e4ec68c9f8460894751b51a3d70cb3c8821c581d9087"
+          "@id": "urn:rc:sha256:47c54f6f8acbd7b375e8b0644b00782fd4aa82811aebfe9c749c7e9ab2e0969a"
         },
         {
           "@id": "urn:rc:sha256:a7bfc539ca1e85b0cb426a8f4f9b84320cb6287b08fbac065abb557e3a1eb25c"
@@ -9654,10 +9654,10 @@
           "@id": "urn:rc:sha256:945ec9244984e8886753f9d2899bd214a30bcb9426688fa59e4e2e5abb3bb9d6"
         },
         {
-          "@id": "urn:rc:sha256:d7fab9e76a97e2e94dd6b7b670889202a43b5f59d9f5b81999fd230b8cd937ee"
+          "@id": "urn:rc:sha256:3b1ec0be4c430a14eb75ceb33f16cc7aaa92e7b9e0c34c5101aade283f8a0627"
         },
         {
-          "@id": "urn:rc:sha256:9a8376d5b90359b1ecc490a14bc6b623774fabc5a550435025643581da9b357e"
+          "@id": "urn:rc:sha256:6f2e269406584469e44af7e188b04d785598e307843896328c5efddf548fc510"
         },
         {
           "@id": "urn:rc:sha256:69a205ed6afab061f173a19058b51ff5a2d752f856cfb2abed5acda85e38e2db"
@@ -9739,7 +9739,7 @@
       ],
       "rel:implements": [
         {
-          "@id": "urn:rc:sha256:08d758a1260b7914eb4280eeb016ce4902be0771b2929086afc75fcdd190d568"
+          "@id": "urn:rc:sha256:0dd4f2d09c4f7b0e49743100aaaba13b6dffc8271828c7991c7ffb24d4ebe972"
         }
       ]
     },
@@ -9924,7 +9924,7 @@
       ],
       "rel:implements": [
         {
-          "@id": "urn:rc:sha256:08d758a1260b7914eb4280eeb016ce4902be0771b2929086afc75fcdd190d568"
+          "@id": "urn:rc:sha256:0dd4f2d09c4f7b0e49743100aaaba13b6dffc8271828c7991c7ffb24d4ebe972"
         }
       ]
     },
@@ -10032,7 +10032,7 @@
           "@id": "urn:rc:sha256:9eb53526578e5064b28545f74fab549ffc41d187b4e40114b6bec7022bc29bb0"
         },
         {
-          "@id": "urn:rc:sha256:d43cb7934be84c762e55e4ec68c9f8460894751b51a3d70cb3c8821c581d9087"
+          "@id": "urn:rc:sha256:47c54f6f8acbd7b375e8b0644b00782fd4aa82811aebfe9c749c7e9ab2e0969a"
         },
         {
           "@id": "urn:rc:sha256:a7bfc539ca1e85b0cb426a8f4f9b84320cb6287b08fbac065abb557e3a1eb25c"
@@ -10205,7 +10205,7 @@
       ],
       "rel:implements": [
         {
-          "@id": "urn:rc:sha256:08d758a1260b7914eb4280eeb016ce4902be0771b2929086afc75fcdd190d568"
+          "@id": "urn:rc:sha256:0dd4f2d09c4f7b0e49743100aaaba13b6dffc8271828c7991c7ffb24d4ebe972"
         }
       ]
     },
@@ -10381,7 +10381,7 @@
       ],
       "rel:implements": [
         {
-          "@id": "urn:rc:sha256:08d758a1260b7914eb4280eeb016ce4902be0771b2929086afc75fcdd190d568"
+          "@id": "urn:rc:sha256:0dd4f2d09c4f7b0e49743100aaaba13b6dffc8271828c7991c7ffb24d4ebe972"
         }
       ]
     },
@@ -10465,7 +10465,7 @@
       ],
       "rel:implements": [
         {
-          "@id": "urn:rc:sha256:08d758a1260b7914eb4280eeb016ce4902be0771b2929086afc75fcdd190d568"
+          "@id": "urn:rc:sha256:0dd4f2d09c4f7b0e49743100aaaba13b6dffc8271828c7991c7ffb24d4ebe972"
         }
       ]
     },
@@ -10950,7 +10950,7 @@
           "@id": "urn:rc:sha256:7cbc3b24dde02581c4011270cf2cef679baee161663f05931fb152cf975a1113"
         },
         {
-          "@id": "urn:rc:sha256:9a8376d5b90359b1ecc490a14bc6b623774fabc5a550435025643581da9b357e"
+          "@id": "urn:rc:sha256:6f2e269406584469e44af7e188b04d785598e307843896328c5efddf548fc510"
         },
         {
           "@id": "urn:rc:sha256:69a205ed6afab061f173a19058b51ff5a2d752f856cfb2abed5acda85e38e2db"
@@ -11591,7 +11591,7 @@
           "@id": "urn:rc:sha256:9eb53526578e5064b28545f74fab549ffc41d187b4e40114b6bec7022bc29bb0"
         },
         {
-          "@id": "urn:rc:sha256:d43cb7934be84c762e55e4ec68c9f8460894751b51a3d70cb3c8821c581d9087"
+          "@id": "urn:rc:sha256:47c54f6f8acbd7b375e8b0644b00782fd4aa82811aebfe9c749c7e9ab2e0969a"
         }
       ],
       "dct:references": [
@@ -11852,7 +11852,7 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:d43cb7934be84c762e55e4ec68c9f8460894751b51a3d70cb3c8821c581d9087",
+      "@id": "urn:rc:sha256:47c54f6f8acbd7b375e8b0644b00782fd4aa82811aebfe9c749c7e9ab2e0969a",
       "@type": "schema:TechArticle",
       "dct:title": "How much slack is left after 26 kernel bounds?",
       "dct:isVersionOf": {
@@ -11887,7 +11887,7 @@
           "@id": "urn:rc:sha256:f6be172788adcb7f26d05145c6774278895b0411b6692289a2d4ca7c36a4cd41"
         }
       ],
-      "schema:abstract": "The [public run](https://github.com/proximity-prize/proximity-prize/actions/runs/49702502116) ended on 16 December at 03:43 UTC. Lean aborted with exit code 134 when the system could not create a thread. The proof received no mathematical verdict. The accepted frontier at this snapshot is [69.87](5f282a0b.md).\n\nAt radius 190/603 the agreement target is 179,545. The [closing theorem](https://github.com/proximity-prize/proximity-prize/blob/d4f404e5fa811582f0cb36d64e233d9683f368dc/ProximityPrize/SubmissionLower/Solution.lean#L15-L33) splits heights into 1–2,403, 2,404–2,599, 2,600–2,983 and 2,984–34,125. Two changes can be checked independently of the build.\n\n**The scalar estimate.** The seven earlier blocks account for 67 rank units. This source uses 26 explicit kernel bounds worth 218 units, beyond 487 units saved by Hall cuts. The resulting bound of 580,189 leaves 220,229 units in the strict inequality. The fourteen blocks highlighted in [the previous experiment](../leads/scalar-blocks.md) are all present and achieve the predicted 76-unit gain. That observation compares the two tables. It makes no claim about how the solver selected the blocks.\n\n**The pole estimate.** In positions below the jet weight, the proof switches to raw Taylor coefficients. The four [trimmed moments](../leads/pole-moment.md) agree with those in [a 69.84 attempt](01382a78.md). That entry was rejected on the improvement rule. Matching numbers do not establish provenance.\n\n**What remains.** The [new rank sweep](../leads/rank-sweep.md) finds 117 blocks where the stated allowance exceeds the computed rank. Ten of them cover the scalar deficit for 69.90. Completing a proof still requires checking the entire source and adapting the other bounds at the new agreement count.",
+      "schema:abstract": "**Update for edition 020** (Yukon snapshot 2026-12-19 09:13 UTC): the accepted frontier is now [70.19 bits](../results.md); this note describes the state at 69.87. The public attribution record, unavailable in edition 019, now declares 8 dependencies, all pending ([who built on which proof](../overview/02-attribution.md)).\n\nThe [public run](https://github.com/proximity-prize/proximity-prize/actions/runs/49702502116) ended on 16 December at 03:43 UTC. Lean aborted with exit code 134 when the system could not create a thread. The proof received no mathematical verdict. The accepted frontier at the edition 019 snapshot was [69.87](5f282a0b.md).\n\nAt radius 190/603 the agreement target is 179,545. The [closing theorem](https://github.com/proximity-prize/proximity-prize/blob/d4f404e5fa811582f0cb36d64e233d9683f368dc/ProximityPrize/SubmissionLower/Solution.lean#L15-L33) splits heights into 1–2,403, 2,404–2,599, 2,600–2,983 and 2,984–34,125. Two changes can be checked independently of the build.\n\n**The scalar estimate.** The seven earlier blocks account for 67 rank units. This source uses 26 explicit kernel bounds worth 218 units, beyond 487 units saved by Hall cuts. The resulting bound of 580,189 leaves 220,229 units in the strict inequality. The fourteen blocks highlighted in [the previous experiment](../leads/scalar-blocks.md) are all present and achieve the predicted 76-unit gain. That observation compares the two tables. It makes no claim about how the solver selected the blocks.\n\n**The pole estimate.** In positions below the jet weight, the proof switches to raw Taylor coefficients. The four [trimmed moments](../leads/pole-moment.md) agree with those in [a 69.84 attempt](01382a78.md). That entry was rejected on the improvement rule. Matching numbers do not establish provenance.\n\n**What remains.** The [new rank sweep](../leads/rank-sweep.md) finds 117 blocks where the stated allowance exceeds the computed rank. Ten of them cover the scalar deficit for 69.90. Completing a proof still requires checking the entire source and adapting the other bounds at the new agreement count.",
       "schema:mainEntity": {
         "@id": "https://github.com/proximity-prize/proximity-prize/tree/d4f404e5fa811582f0cb36d64e233d9683f368dc/ProximityPrize/SubmissionLower"
       },
@@ -12010,13 +12010,13 @@
           "@id": "urn:rc:sha256:945ec9244984e8886753f9d2899bd214a30bcb9426688fa59e4e2e5abb3bb9d6"
         },
         {
-          "@id": "urn:rc:sha256:d7fab9e76a97e2e94dd6b7b670889202a43b5f59d9f5b81999fd230b8cd937ee"
+          "@id": "urn:rc:sha256:3b1ec0be4c430a14eb75ceb33f16cc7aaa92e7b9e0c34c5101aade283f8a0627"
         },
         {
           "@id": "urn:rc:sha256:7cbc3b24dde02581c4011270cf2cef679baee161663f05931fb152cf975a1113"
         },
         {
-          "@id": "urn:rc:sha256:9a8376d5b90359b1ecc490a14bc6b623774fabc5a550435025643581da9b357e"
+          "@id": "urn:rc:sha256:6f2e269406584469e44af7e188b04d785598e307843896328c5efddf548fc510"
         }
       ],
       "rel:cites": [
@@ -16974,6 +16974,487 @@
       ]
     },
     {
+      "@id": "https://github.com/proximity-prize/proximity-prize/tree/45f45f840b1b6676b75fc7469edbad557142b63a/ProximityPrize/SubmissionLower",
+      "@type": "schema:SoftwareSourceCode",
+      "schema:programmingLanguage": "Lean",
+      "dct:identifier": "354c9eed-a524-406e-b823-ba978100d6ce",
+      "schema:version": "45f45f840b1b6676b75fc7469edbad557142b63a",
+      "schema:author": {
+        "schema:name": "spariev"
+      },
+      "schema:additionalProperty": [
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "status",
+          "schema:value": "accepted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "promotion",
+          "schema:value": "promoted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "radius",
+          "schema:value": "316/1003"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "agreement",
+          "schema:value": 179555
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "scoreCentiBits",
+          "schema:value": 6988
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/proximity-prize/proximity-prize/tree/bddd19ea54ab6e7bc3d43ce37fd911525cefce78/ProximityPrize/SubmissionLower",
+      "@type": "schema:SoftwareSourceCode",
+      "schema:programmingLanguage": "Lean",
+      "dct:identifier": "c11d6c77-7fbc-45c1-8195-5d4181863d49",
+      "schema:version": "bddd19ea54ab6e7bc3d43ce37fd911525cefce78",
+      "schema:author": {
+        "schema:name": "gunjoh001"
+      },
+      "schema:additionalProperty": [
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "status",
+          "schema:value": "accepted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "promotion",
+          "schema:value": "promoted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "radius",
+          "schema:value": "226/717"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "agreement",
+          "schema:value": 179516
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "scoreCentiBits",
+          "schema:value": 6992
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/proximity-prize/proximity-prize/tree/32d1f3fe59db8d120eb7da37498cf262457d62d7/ProximityPrize/SubmissionLower",
+      "@type": "schema:SoftwareSourceCode",
+      "schema:programmingLanguage": "Lean",
+      "dct:identifier": "780c8b09-f121-4bf6-ab9d-edf55c24db2a",
+      "schema:version": "32d1f3fe59db8d120eb7da37498cf262457d62d7",
+      "schema:author": {
+        "schema:name": "patternrecognition9-del"
+      },
+      "schema:additionalProperty": [
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "status",
+          "schema:value": "accepted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "promotion",
+          "schema:value": "promoted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "radius",
+          "schema:value": "151/479"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "agreement",
+          "schema:value": 179506
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "scoreCentiBits",
+          "schema:value": 6993
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/proximity-prize/proximity-prize/tree/89e287405c81ceb0629358a23d81bd384b9a67ea/ProximityPrize/SubmissionLower",
+      "@type": "schema:SoftwareSourceCode",
+      "schema:programmingLanguage": "Lean",
+      "dct:identifier": "a4638b2f-1323-4d6f-8731-2bfc6a1b78b6",
+      "schema:version": "89e287405c81ceb0629358a23d81bd384b9a67ea",
+      "schema:author": {
+        "schema:name": "gunjoh001"
+      },
+      "schema:additionalProperty": [
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "status",
+          "schema:value": "accepted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "promotion",
+          "schema:value": "promoted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "radius",
+          "schema:value": "518/1643"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "agreement",
+          "schema:value": 179497
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "scoreCentiBits",
+          "schema:value": 6994
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/proximity-prize/proximity-prize/tree/0bf297b63b5d48f85c5fe11ab54419a7be41395d/ProximityPrize/SubmissionLower",
+      "@type": "schema:SoftwareSourceCode",
+      "schema:programmingLanguage": "Lean",
+      "dct:identifier": "ded4c501-7dbf-4184-a4da-0cfa13b26da8",
+      "schema:version": "0bf297b63b5d48f85c5fe11ab54419a7be41395d",
+      "schema:author": {
+        "schema:name": "jonashertner"
+      },
+      "schema:additionalProperty": [
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "status",
+          "schema:value": "accepted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "promotion",
+          "schema:value": "promoted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "radius",
+          "schema:value": "230/729"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "agreement",
+          "schema:value": 179438
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "scoreCentiBits",
+          "schema:value": 7000
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/proximity-prize/proximity-prize/tree/f3d608f15e498d0ab04f78647d86b71547bc1c0b/ProximityPrize/SubmissionLower",
+      "@type": "schema:SoftwareSourceCode",
+      "schema:programmingLanguage": "Lean",
+      "dct:identifier": "a7ca19ee-b89b-434d-ba5f-311d5fb5b2b0",
+      "schema:version": "f3d608f15e498d0ab04f78647d86b71547bc1c0b",
+      "schema:author": {
+        "schema:name": "RKursatV"
+      },
+      "schema:additionalProperty": [
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "status",
+          "schema:value": "accepted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "promotion",
+          "schema:value": "promoted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "radius",
+          "schema:value": "279/884"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "agreement",
+          "schema:value": 179409
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "scoreCentiBits",
+          "schema:value": 7003
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/proximity-prize/proximity-prize/tree/31892c841e53c8f825f8eda9243ac7bea22fb844/ProximityPrize/SubmissionLower",
+      "@type": "schema:SoftwareSourceCode",
+      "schema:programmingLanguage": "Lean",
+      "dct:identifier": "27547096-d60b-4351-a74a-b94b562f5d9c",
+      "schema:version": "31892c841e53c8f825f8eda9243ac7bea22fb844",
+      "schema:author": {
+        "schema:name": "patternrecognition9-del"
+      },
+      "schema:additionalProperty": [
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "status",
+          "schema:value": "accepted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "promotion",
+          "schema:value": "promoted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "radius",
+          "schema:value": "1517/4806"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "agreement",
+          "schema:value": 179400
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "scoreCentiBits",
+          "schema:value": 7004
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/proximity-prize/proximity-prize/tree/7209582134889526a4a1cb34b59cfd51bd6631aa/ProximityPrize/SubmissionLower",
+      "@type": "schema:SoftwareSourceCode",
+      "schema:programmingLanguage": "Lean",
+      "dct:identifier": "6988bd4f-d67f-494c-92c1-fd3beceb2551",
+      "schema:version": "7209582134889526a4a1cb34b59cfd51bd6631aa",
+      "schema:author": {
+        "schema:name": "RKursatV"
+      },
+      "schema:additionalProperty": [
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "status",
+          "schema:value": "accepted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "promotion",
+          "schema:value": "promoted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "radius",
+          "schema:value": "2417/7651"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "agreement",
+          "schema:value": 179332
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "scoreCentiBits",
+          "schema:value": 7011
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/proximity-prize/proximity-prize/tree/39dda5a09c52ba9ad76d59401cea2efff010742b/ProximityPrize/SubmissionLower",
+      "@type": "schema:SoftwareSourceCode",
+      "schema:programmingLanguage": "Lean",
+      "dct:identifier": "22378562-11d8-401a-b77d-04949e35212d",
+      "schema:version": "39dda5a09c52ba9ad76d59401cea2efff010742b",
+      "schema:author": {
+        "schema:name": "jonashertner"
+      },
+      "schema:additionalProperty": [
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "status",
+          "schema:value": "accepted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "promotion",
+          "schema:value": "promoted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "radius",
+          "schema:value": "432/1367"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "agreement",
+          "schema:value": 179302
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "scoreCentiBits",
+          "schema:value": 7014
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/proximity-prize/proximity-prize/tree/fc1f097b58ce07bf0f3a9451e2cefc648c439cec/ProximityPrize/SubmissionLower",
+      "@type": "schema:SoftwareSourceCode",
+      "schema:programmingLanguage": "Lean",
+      "dct:identifier": "da719c7a-000b-4c51-9593-712db989bd20",
+      "schema:version": "fc1f097b58ce07bf0f3a9451e2cefc648c439cec",
+      "schema:author": {
+        "schema:name": "patternrecognition9-del"
+      },
+      "schema:additionalProperty": [
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "status",
+          "schema:value": "accepted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "promotion",
+          "schema:value": "promoted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "radius",
+          "schema:value": "439/1389"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "agreement",
+          "schema:value": 179293
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "scoreCentiBits",
+          "schema:value": 7015
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/proximity-prize/proximity-prize/tree/745d3cb4ce609d8ba606fdfa6257b275ac22f837/ProximityPrize/SubmissionLower",
+      "@type": "schema:SoftwareSourceCode",
+      "schema:programmingLanguage": "Lean",
+      "dct:identifier": "6235e6d6-824c-4261-ba34-5b5b8fb9b73b",
+      "schema:version": "745d3cb4ce609d8ba606fdfa6257b275ac22f837",
+      "schema:author": {
+        "schema:name": "RKursatV"
+      },
+      "schema:additionalProperty": [
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "status",
+          "schema:value": "accepted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "promotion",
+          "schema:value": "promoted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "radius",
+          "schema:value": "49/155"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "agreement",
+          "schema:value": 179273
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "scoreCentiBits",
+          "schema:value": 7017
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/proximity-prize/proximity-prize/tree/4bac2eae29ce258bd86b2306ee397f0226555e24/ProximityPrize/SubmissionLower",
+      "@type": "schema:SoftwareSourceCode",
+      "schema:programmingLanguage": "Lean",
+      "dct:identifier": "c587d034-b973-4925-8208-8b283e54bab2",
+      "schema:version": "4bac2eae29ce258bd86b2306ee397f0226555e24",
+      "schema:author": {
+        "schema:name": "patternrecognition9-del"
+      },
+      "schema:additionalProperty": [
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "status",
+          "schema:value": "accepted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "promotion",
+          "schema:value": "promoted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "radius",
+          "schema:value": "1725/5456"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "agreement",
+          "schema:value": 179264
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "scoreCentiBits",
+          "schema:value": 7018
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/proximity-prize/proximity-prize/tree/f9d6775150c05a6500b3af6e79496e7b9b68679b/ProximityPrize/SubmissionLower",
+      "@type": "schema:SoftwareSourceCode",
+      "schema:programmingLanguage": "Lean",
+      "dct:identifier": "e7c1473d-5784-42d2-8aa3-b6b6c6c3a987",
+      "schema:version": "f9d6775150c05a6500b3af6e79496e7b9b68679b",
+      "schema:author": {
+        "schema:name": "patternrecognition9-del"
+      },
+      "schema:additionalProperty": [
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "status",
+          "schema:value": "accepted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "promotion",
+          "schema:value": "promoted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "radius",
+          "schema:value": "443/1401"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "agreement",
+          "schema:value": 179254
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "scoreCentiBits",
+          "schema:value": 7019
+        }
+      ]
+    },
+    {
       "@id": "https://github.com/proximity-prize/proximity-prize/tree/aa139af1f6192630a004d5fe1846c6067a280aaa/ProximityPrize/SubmissionLower",
       "@type": "schema:SoftwareSourceCode",
       "schema:programmingLanguage": "Lean",
@@ -17308,7 +17789,7 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:08d758a1260b7914eb4280eeb016ce4902be0771b2929086afc75fcdd190d568",
+      "@id": "urn:rc:sha256:0dd4f2d09c4f7b0e49743100aaaba13b6dffc8271828c7991c7ffb24d4ebe972",
       "@type": "schema:TechArticle",
       "dct:title": "Which bound is being improved?",
       "dct:isVersionOf": {

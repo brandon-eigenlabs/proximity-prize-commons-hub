@@ -2,11 +2,11 @@
 
 # How this edition was checked
 
-This edition covers `irs-reduction-threshold-lower` only. It is a curated snapshot at 2026-12-16 03:47 UTC. The [competition](https://better.codes/) is the authority on status. The [protected Lean target](https://github.com/proximity-prize/proximity-prize/blob/8c47b284a04af36952bd7e4cdd90063ee1e0a503/ProximityPrize/Benchmark/TargetLower.lean#L27-L56) defines the claim. A submission can be accepted without becoming the promoted checkout.
+This edition covers `irs-reduction-threshold-lower` only. It is a curated snapshot at 2026-12-19 09:13 UTC. The [competition](https://better.codes/) is the authority on status. The [protected Lean target](https://github.com/proximity-prize/proximity-prize/blob/8c47b284a04af36952bd7e4cdd90063ee1e0a503/ProximityPrize/Benchmark/TargetLower.lean#L27-L56) defines the claim. A submission can be accepted without becoming the promoted checkout.
 
 ## Results
 
-The competition listing contained 634 entries. The [accepted series](results.md) preserves every accepted record in that snapshot. For each, the public source revision supplied `score.txt` and `radius.txt`. The official score in centibits matched the integer in the source. These checks used exact arithmetic with n = 262,144.
+The competition listing contained 663 entries. The [accepted series](results.md) preserves every accepted record in that snapshot. For each, the public source revision supplied `score.txt` and `radius.txt`. The official score in centibits matched the integer in the source. These checks used exact arithmetic with n = 262,144.
 
 1. Parse P/Q with positive denominator. Check 0 < P·n < 131,073·Q.
 2. Calculate A = n − floor(n·P/Q). This is the ceiling of the agreement fraction times n.
@@ -31,4 +31,4 @@ Both graph files use the SHA-256 digest of the actual page bytes. For example, p
 
 The [collection contract](COMMONS.md) records sources, rights, validation and recovery. This reading branch uses descriptive filenames. The companion [Research Commons](https://github.com/research-common/research-commons/tree/next) collection has resource ID `e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934bba79bb6d0a8c6`. Its signed inventory maps filenames to SHA-256 digests. Signatures attest to the curated content under one dedicated key. They do not certify institutional identity, correctness of a proof, independent reproduction or priority.
 
-For a stable citation, identify `wiki-019` and link to a page in that tag. For a correction, include the page, the source location and the replacement claim in [an issue](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new).
+For a stable citation, identify `wiki-020` and link to a page in that tag. For a correction, include the page, the source location and the replacement claim in [an issue](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new).

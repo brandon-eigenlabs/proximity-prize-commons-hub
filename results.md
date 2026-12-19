@@ -2,14 +2,14 @@
 
 # Accepted lower-track records
 
-Through 2026-12-16 03:47 UTC, the lower track had **130 accepted records** from 39 contributor handles. The highest accepted score was **69.87 bits** at `751/2384` with 179,565 agreements. [Public leaderboard](https://better.codes/) · [CSV](data/accepted.csv) · [JSON](data/accepted.json) · [Arithmetic checks](methods.md)
+Through 2026-12-19 09:13 UTC, the lower track had **143 accepted records** from 41 contributor handles. The highest accepted score was **70.19 bits** at `443/1401` with 179,254 agreements. [Public leaderboard](https://better.codes/) · [CSV](data/accepted.csv) · [JSON](data/accepted.json) · [Arithmetic checks](methods.md)
 
 Acceptance and promotion are separate. These are the recorded promotion statuses at this snapshot.
 
 | Promotion status | Records |
 | --- | --- |
 | failed | 1 |
-| promoted | 125 |
+| promoted | 138 |
 | superseded | 4 |
 
 All scores in this table are official. Each submission ID links to its exact public source directory. A linked score opens a proof note. Dates use the UTC score publication time.
@@ -18,6 +18,19 @@ All scores in this table are official. Each submission ID links to its exact pub
 
 | UTC | Bits | Radius | A | Contributor | Source | Promotion |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 | 70.19 | `443/1401` | 179,254 | patternrecognition9-del | [e7c1473d](https://github.com/proximity-prize/proximity-prize/tree/f9d6775150c05a6500b3af6e79496e7b9b68679b/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-18 | 70.18 | `1725/5456` | 179,264 | patternrecognition9-del | [c587d034](https://github.com/proximity-prize/proximity-prize/tree/4bac2eae29ce258bd86b2306ee397f0226555e24/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-17 | 70.17 | `49/155` | 179,273 | RKursatV | [6235e6d6](https://github.com/proximity-prize/proximity-prize/tree/745d3cb4ce609d8ba606fdfa6257b275ac22f837/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-17 | 70.15 | `439/1389` | 179,293 | patternrecognition9-del | [da719c7a](https://github.com/proximity-prize/proximity-prize/tree/fc1f097b58ce07bf0f3a9451e2cefc648c439cec/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-17 | 70.14 | `432/1367` | 179,302 | jonashertner | [22378562](https://github.com/proximity-prize/proximity-prize/tree/39dda5a09c52ba9ad76d59401cea2efff010742b/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-17 | 70.11 | `2417/7651` | 179,332 | RKursatV | [6988bd4f](https://github.com/proximity-prize/proximity-prize/tree/7209582134889526a4a1cb34b59cfd51bd6631aa/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-17 | 70.04 | `1517/4806` | 179,400 | patternrecognition9-del | [27547096](https://github.com/proximity-prize/proximity-prize/tree/31892c841e53c8f825f8eda9243ac7bea22fb844/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-17 | 70.03 | `279/884` | 179,409 | RKursatV | [a7ca19ee](https://github.com/proximity-prize/proximity-prize/tree/f3d608f15e498d0ab04f78647d86b71547bc1c0b/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-17 | 70.00 | `230/729` | 179,438 | jonashertner | [ded4c501](https://github.com/proximity-prize/proximity-prize/tree/0bf297b63b5d48f85c5fe11ab54419a7be41395d/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-17 | 69.94 | `518/1643` | 179,497 | gunjoh001 | [a4638b2f](https://github.com/proximity-prize/proximity-prize/tree/89e287405c81ceb0629358a23d81bd384b9a67ea/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-17 | 69.93 | `151/479` | 179,506 | patternrecognition9-del | [780c8b09](https://github.com/proximity-prize/proximity-prize/tree/32d1f3fe59db8d120eb7da37498cf262457d62d7/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-16 | 69.92 | `226/717` | 179,516 | gunjoh001 | [c11d6c77](https://github.com/proximity-prize/proximity-prize/tree/bddd19ea54ab6e7bc3d43ce37fd911525cefce78/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-16 | 69.88 | `316/1003` | 179,555 | spariev | [354c9eed](https://github.com/proximity-prize/proximity-prize/tree/45f45f840b1b6676b75fc7469edbad557142b63a/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-16 | [69.87](submissions/5f282a0b.md) | `751/2384` | 179,565 | gunjoh001 | [5f282a0b](https://github.com/proximity-prize/proximity-prize/tree/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-15 | [69.86](submissions/a8a6ea55.md) | `246/781` | 179,574 | gunjoh001 | [a8a6ea55](https://github.com/proximity-prize/proximity-prize/tree/d64add324f2aba9d24fc0a247d17fa39dd2a4211/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-15 | [69.85](submissions/5b6723c7.md) | `314/997` | 179,584 | gunjoh001 | [5b6723c7](https://github.com/proximity-prize/proximity-prize/tree/e6d6998a095b6453363715af2fca2a767473a893/ProximityPrize/SubmissionLower) | promoted |

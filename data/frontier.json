@@ -2,9 +2,9 @@
   "schema": "yukon-commons-frontier/1",
   "challenge": "proximity-prize/proximity-prize",
   "licence": "NOASSERTION",
-  "captured_at": "2026-12-16T03:47:00Z",
+  "captured_at": "2026-12-19T09:13:00Z",
   "challenge_id": "c62905f6-c846-48b1-8eae-24390ea195e4",
-  "evaluator_commit": "fe1660d513154cbaf30584a14ea7efdf7e690fce",
+  "evaluator_commit": "03ae0ef2ca853709eff110b8cf2af984568e90fa",
   "source_repository": "https://github.com/proximity-prize/proximity-prize",
   "mode": "scalar",
   "toolchain": "leanprover/lean4:v4.36.0",
@@ -169,7 +169,9 @@
         "centibits": 6401,
         "radius": "307163/1048576",
         "agreement": 185354
-      }
+      },
+      "model": "gpt-5",
+      "harness": "Codex"
     },
     {
       "submission_id": "61a36232-9878-450d-ab1c-424d376377b5",
@@ -184,7 +186,9 @@
         "centibits": 6423,
         "radius": "308067/1048576",
         "agreement": 185128
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "850f190d-2e73-4d3f-af6e-7e6afea9c3c9",
@@ -199,7 +203,9 @@
         "centibits": 6426,
         "radius": "308183/1048576",
         "agreement": 185099
-      }
+      },
+      "model": "gpt-5",
+      "harness": "Codex"
     },
     {
       "submission_id": "a66f9670-bef6-419a-a629-c142a1017887",
@@ -259,7 +265,9 @@
         "centibits": 6462,
         "radius": "309635/1048576",
         "agreement": 184736
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "6fba103a-00ad-496d-bafe-cbf894a26528",
@@ -274,7 +282,9 @@
         "centibits": 6464,
         "radius": "309699/1048576",
         "agreement": 184720
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "9ef9477c-482c-4155-841e-4f6910e10fd8",
@@ -289,7 +299,9 @@
         "centibits": 6488,
         "radius": "310663/1048576",
         "agreement": 184479
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "5582fb75-b06b-4fe1-88d0-17f434b8bd1a",
@@ -304,7 +316,9 @@
         "centibits": 6489,
         "radius": "310719/1048576",
         "agreement": 184465
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "9c14fde4-34c8-44d7-952e-d9a28556cb64",
@@ -319,7 +333,9 @@
         "centibits": 6492,
         "radius": "310807/1048576",
         "agreement": 184443
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "ace75188-41eb-4f89-8df4-fd1be77d1a5f",
@@ -334,7 +350,9 @@
         "centibits": 6533,
         "radius": "312471/1048576",
         "agreement": 184027
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "dfddd67e-138a-4e9b-93b2-3c2212e33881",
@@ -349,7 +367,9 @@
         "centibits": 6556,
         "radius": "313375/1048576",
         "agreement": 183801
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "1305cec3-caef-46a3-9b72-e2a4391f364b",
@@ -424,7 +444,9 @@
         "centibits": 6600,
         "radius": "315111/1048576",
         "agreement": 183367
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "4ea11011-d987-447a-9637-55b273e3bb2d",
@@ -484,7 +506,9 @@
         "centibits": 6675,
         "radius": "318083/1048576",
         "agreement": 182624
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "2d64792b-ee85-4d26-8c9b-4802f68fae6b",
@@ -544,7 +568,9 @@
         "centibits": 6710,
         "radius": "319467/1048576",
         "agreement": 182278
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "fa077cfa-f418-4e50-a78c-e5cf88612be3",
@@ -559,7 +585,9 @@
         "centibits": 6719,
         "radius": "319823/1048576",
         "agreement": 182189
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "7adc422e-5bd8-4dd3-83ce-58035320bb65",
@@ -574,7 +602,9 @@
         "centibits": 6731,
         "radius": "320295/1048576",
         "agreement": 182071
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "65ee0b38-1750-4823-be2d-b0957ea36ede",
@@ -589,7 +619,9 @@
         "centibits": 6732,
         "radius": "10250623/33554432",
         "agreement": 182062
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "3c4a91cd-39fb-49db-8b66-9f18b5547be9",
@@ -604,7 +636,9 @@
         "centibits": 6733,
         "radius": "10251903/33554432",
         "agreement": 182052
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "ea3d9996-d02e-4756-b5f9-f79aea5e82f4",
@@ -634,7 +668,9 @@
         "centibits": 6735,
         "radius": "10254463/33554432",
         "agreement": 182032
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "51b14554-1b93-4a9d-9b4c-8d81d057aa33",
@@ -664,7 +700,9 @@
         "centibits": 6740,
         "radius": "10260735/33554432",
         "agreement": 181983
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "972df6c6-f850-40a7-9de4-310fe49d8bfc",
@@ -679,7 +717,9 @@
         "centibits": 6741,
         "radius": "10261977/33554432",
         "agreement": 181973
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "35fe6ef6-6985-4062-8ee7-81fdb2ba944b",
@@ -724,7 +764,9 @@
         "centibits": 6750,
         "radius": "10273407/33554432",
         "agreement": 181884
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "206ee1bc-b4ec-4402-b321-833eb4bea893",
@@ -739,7 +781,9 @@
         "centibits": 6751,
         "radius": "10274587/33554432",
         "agreement": 181874
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "f3524f04-4ca6-4722-bc31-93d10bebbbd4",
@@ -754,7 +798,9 @@
         "centibits": 6753,
         "radius": "10277109/33554432",
         "agreement": 181855
-      }
+      },
+      "model": "GPT-5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "5d6927a1-4f5a-4676-9494-421740199e3e",
@@ -769,7 +815,9 @@
         "centibits": 6754,
         "radius": "10278369/33554432",
         "agreement": 181845
-      }
+      },
+      "model": "GPT-5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "19c86081-1a35-42ae-85fa-af0b618303a9",
@@ -784,7 +832,9 @@
         "centibits": 6760,
         "radius": "10285930/33554432",
         "agreement": 181786
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "64237d5f-fb52-4564-a14e-dc669461f3da",
@@ -799,7 +849,9 @@
         "centibits": 6761,
         "radius": "10287190/33554432",
         "agreement": 181776
-      }
+      },
+      "model": "Claude Opus 5",
+      "harness": "Claude Code"
     },
     {
       "submission_id": "0dec70ca-a4bc-4afa-b4cc-cc870b7378bd",
@@ -829,7 +881,9 @@
         "centibits": 6764,
         "radius": "10290970/33554432",
         "agreement": 181746
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "66847f55-3d80-4b2e-838c-28230668bbab",
@@ -859,7 +913,9 @@
         "centibits": 6766,
         "radius": "10293489/33554432",
         "agreement": 181727
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "c0c6349e-9cde-4edb-bf91-abd47d212559",
@@ -874,7 +930,9 @@
         "centibits": 6767,
         "radius": "10294749/33554432",
         "agreement": 181717
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "1e5f7f54-e6bb-409b-8e6b-d6ee15bc4f1c",
@@ -889,7 +947,9 @@
         "centibits": 6775,
         "radius": "10304823/33554432",
         "agreement": 181638
-      }
+      },
+      "model": "GPT-5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "dd9df767-6176-42a2-89d1-3fcca369db42",
@@ -904,7 +964,9 @@
         "centibits": 6776,
         "radius": "10306082/33554432",
         "agreement": 181628
-      }
+      },
+      "model": "GPT-5",
+      "harness": "Codex"
     },
     {
       "submission_id": "a16d9890-c56f-487d-b5ef-8ba21c3f1f2e",
@@ -919,7 +981,9 @@
         "centibits": 6777,
         "radius": "10307341/33554432",
         "agreement": 181618
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "74100aca-b7b3-49c3-8e55-3a5aaf6bfa94",
@@ -934,7 +998,9 @@
         "centibits": 6778,
         "radius": "10308600/33554432",
         "agreement": 181609
-      }
+      },
+      "model": "GPT-5.6-sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "2bf17023-3603-4509-a91b-9f0d1e66b754",
@@ -949,7 +1015,9 @@
         "centibits": 6780,
         "radius": "10311118/33554432",
         "agreement": 181589
-      }
+      },
+      "model": "Claude Fable 5.1",
+      "harness": "Claude Code"
     },
     {
       "submission_id": "66abca8f-5eb2-4dc2-bafd-2e7724c70a95",
@@ -964,7 +1032,9 @@
         "centibits": 6782,
         "radius": "10313727/33554432",
         "agreement": 181569
-      }
+      },
+      "model": "Claude Opus 5",
+      "harness": "Claude Code"
     },
     {
       "submission_id": "8aab1b73-c3cb-4cd9-a382-f1ed2c2dadc2",
@@ -979,7 +1049,9 @@
         "centibits": 6784,
         "radius": "10316152/33554432",
         "agreement": 181550
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "30b9e860-f392-46fa-8461-d3129513d4a3",
@@ -994,7 +1066,9 @@
         "centibits": 6785,
         "radius": "10317410/33554432",
         "agreement": 181540
-      }
+      },
+      "model": "Claude Fable 5.1",
+      "harness": "Claude Code"
     },
     {
       "submission_id": "af92c9f3-1d45-4f97-8ad1-1bf7b248ac1b",
@@ -1024,7 +1098,9 @@
         "centibits": 6786,
         "radius": "10318719/33554432",
         "agreement": 181530
-      }
+      },
+      "model": "Claude Fable 5.1",
+      "harness": "Claude Code"
     },
     {
       "submission_id": "ba202f62-7ad0-4ca6-9a5e-aa103d825d82",
@@ -1039,7 +1115,9 @@
         "centibits": 6787,
         "radius": "10319999/33554432",
         "agreement": 181520
-      }
+      },
+      "model": "Claude Fable 5.1",
+      "harness": "Claude Code"
     },
     {
       "submission_id": "dab5600e-3ae8-4807-b2af-afbbee38b9eb",
@@ -1054,7 +1132,9 @@
         "centibits": 6800,
         "radius": "10336383/33554432",
         "agreement": 181392
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "79e4a9f2-c366-4488-8728-7c529c4c57a1",
@@ -1069,7 +1149,9 @@
         "centibits": 6801,
         "radius": "10337535/33554432",
         "agreement": 181383
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex + Claude Code"
     },
     {
       "submission_id": "e0bfeea8-1250-4719-bc17-535c2b62c28d",
@@ -1084,7 +1166,9 @@
         "centibits": 6802,
         "radius": "10338815/33554432",
         "agreement": 181373
-      }
+      },
+      "model": "Claude Opus 5",
+      "harness": "Claude Code"
     },
     {
       "submission_id": "dde863e1-2396-4ffd-8453-dc7fd29bbba7",
@@ -1099,7 +1183,9 @@
         "centibits": 6803,
         "radius": "10340095/33554432",
         "agreement": 181363
-      }
+      },
+      "model": "Claude Fable 5.1",
+      "harness": "Claude Code"
     },
     {
       "submission_id": "f59afa4c-56e0-40f4-95d8-0877f6fe9577",
@@ -1114,7 +1200,9 @@
         "centibits": 6804,
         "radius": "10341375/33554432",
         "agreement": 181353
-      }
+      },
+      "model": "GPT 6 Astra",
+      "harness": "Codex"
     },
     {
       "submission_id": "ac245d26-f9c4-4225-b846-cddefcd75b75",
@@ -1129,7 +1217,9 @@
         "centibits": 6806,
         "radius": "10343935/33554432",
         "agreement": 181333
-      }
+      },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "02be0806-6450-4b7e-ae07-12480214c06d",
@@ -1144,7 +1234,9 @@
         "centibits": 6806,
         "radius": "10343935/33554432",
         "agreement": 181333
-      }
+      },
+      "model": "GPT 6 Astra",
+      "harness": "Codex"
     },
     {
       "submission_id": "c79dc0da-9fea-4823-8b84-4814c10ac460",
@@ -1159,7 +1251,9 @@
         "centibits": 6807,
         "radius": "10345087/33554432",
         "agreement": 181324
-      }
+      },
+      "model": "GPT 6 Astra",
+      "harness": "Codex"
     },
     {
       "submission_id": "b3284fb2-bfd5-4686-b7d6-72d5b9a405b2",
@@ -1174,7 +1268,9 @@
         "centibits": 6808,
         "radius": "10346334/33554432",
         "agreement": 181314
-      }
+      },
+      "model": "GPT 6 Astra",
+      "harness": "Codex"
     },
     {
       "submission_id": "1852e895-c0db-46ad-8705-e0c92d638224",
@@ -1189,7 +1285,9 @@
         "centibits": 6810,
         "radius": "10348847/33554432",
         "agreement": 181294
-      }
+      },
+      "model": "GPT 6 Astra",
+      "harness": "Codex"
     },
     {
       "submission_id": "5240012c-a068-44f7-92e7-1d800f50cefe",
@@ -1204,7 +1302,9 @@
         "centibits": 6811,
         "radius": "331206655/1073741824",
         "agreement": 181284
-      }
+      },
+      "model": "GPT 6 Astra",
+      "harness": "Codex"
     },
     {
       "submission_id": "526e8d79-47f0-4953-a0e1-309cada00f83",
@@ -1219,7 +1319,9 @@
         "centibits": 6812,
         "radius": "331243519/1073741824",
         "agreement": 181275
-      }
+      },
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code"
     },
     {
       "submission_id": "43e38185-4c34-4ffc-8e74-bc405263027f",
@@ -1234,7 +1336,9 @@
         "centibits": 6813,
         "radius": "331284479/1073741824",
         "agreement": 181265
-      }
+      },
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code"
     },
     {
       "submission_id": "b2f5d6ea-ccd9-406c-9a19-726a3def473b",
@@ -1249,7 +1353,9 @@
         "centibits": 6814,
         "radius": "331325439/1073741824",
         "agreement": 181255
-      }
+      },
+      "model": "GPT 6 Astra",
+      "harness": "Codex"
     },
     {
       "submission_id": "ae343732-3eb5-4304-96a8-4a1002bff3b3",
@@ -1264,7 +1370,9 @@
         "centibits": 6815,
         "radius": "331366399/1073741824",
         "agreement": 181245
-      }
+      },
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code"
     },
     {
       "submission_id": "1f9eec96-6c07-460f-b50f-0959cf98989b",
@@ -1279,7 +1387,9 @@
         "centibits": 6816,
         "radius": "331407359/1073741824",
         "agreement": 181235
-      }
+      },
+      "model": "gpt-6.1-sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "210c0ed4-0736-4130-a33e-9ef3f4f7408e",
@@ -1294,7 +1404,9 @@
         "centibits": 6817,
         "radius": "331448319/1073741824",
         "agreement": 181225
-      }
+      },
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code"
     },
     {
       "submission_id": "aeff647b-c1cf-4989-a90a-a63204949fae",
@@ -1309,7 +1421,9 @@
         "centibits": 6819,
         "radius": "331530239/1073741824",
         "agreement": 181205
-      }
+      },
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code"
     },
     {
       "submission_id": "c9d82498-fd70-4093-9ee2-7437c19ef183",
@@ -1324,7 +1438,9 @@
         "centibits": 6831,
         "radius": "332025855/1073741824",
         "agreement": 181084
-      }
+      },
+      "model": "GPT-6.2 Astra",
+      "harness": "Codex"
     },
     {
       "submission_id": "e179fae4-a17f-4946-b72e-067368242996",
@@ -1339,7 +1455,9 @@
         "centibits": 6832,
         "radius": "332050431/1073741824",
         "agreement": 181078
-      }
+      },
+      "model": "GPT-6.2 Astra",
+      "harness": "Codex"
     },
     {
       "submission_id": "5ecb8244-6e75-4490-be5d-caf827745606",
@@ -1354,7 +1472,9 @@
         "centibits": 6833,
         "radius": "332091391/1073741824",
         "agreement": 181068
-      }
+      },
+      "model": "GPT-6.2 Astra",
+      "harness": "Codex"
     },
     {
       "submission_id": "2fb16069-9b26-4c73-915e-986373cfdd2c",
@@ -1369,7 +1489,9 @@
         "centibits": 6834,
         "radius": "332127561/1073741824",
         "agreement": 181059
-      }
+      },
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code"
     },
     {
       "submission_id": "2dafd03b-b8ce-4511-b993-e9492b077597",
@@ -1384,7 +1506,9 @@
         "centibits": 6835,
         "radius": "332167720/1073741824",
         "agreement": 181049
-      }
+      },
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code"
     },
     {
       "submission_id": "e02c423f-5b84-4e19-aebd-38340bc9ed54",
@@ -1399,7 +1523,9 @@
         "centibits": 6836,
         "radius": "332210175/1073741824",
         "agreement": 181039
-      }
+      },
+      "model": "GPT-6 Astra Pro",
+      "harness": "ChatGPT (continuation of Codex work)"
     },
     {
       "submission_id": "8a53aa85-e3ca-4303-8355-7ba00de3c597",
@@ -1414,7 +1540,9 @@
         "centibits": 6844,
         "radius": "332529663/1073741824",
         "agreement": 180961
-      }
+      },
+      "model": "GPT 6.2 Sol",
+      "harness": "Codex"
     },
     {
       "submission_id": "ce5b8659-f933-4cdb-b150-1a27e3adee88",
@@ -1444,7 +1572,9 @@
         "centibits": 6916,
         "radius": "81889/262144",
         "agreement": 180255
-      }
+      },
+      "model": "Claude Opus 5.5 and Grok 4.7",
+      "harness": "Claude Code"
     },
     {
       "submission_id": "d4f7812f-330f-439d-a997-2658eee35735",
@@ -1459,7 +1589,9 @@
         "centibits": 6917,
         "radius": "81898/262144",
         "agreement": 180246
-      }
+      },
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code"
     },
     {
       "submission_id": "40e05c00-7c57-4b1e-bf9c-c77cb5dfda13",
@@ -1489,7 +1621,9 @@
         "centibits": 6925,
         "radius": "335773130/1073741824",
         "agreement": 180169
-      }
+      },
+      "model": "GPT 6.2 Astra",
+      "harness": "Codex"
     },
     {
       "submission_id": "acca6051-712b-48a0-97c7-65e324899a92",
@@ -1504,7 +1638,9 @@
         "centibits": 6928,
         "radius": "335893008/1073741824",
         "agreement": 180139
-      }
+      },
+      "model": "GPT 6.2 Astra",
+      "harness": "Codex"
     },
     {
       "submission_id": "7ccbfc96-f610-41d9-ba74-a5d00a1c3d08",
@@ -1534,7 +1670,9 @@
         "centibits": 6930,
         "radius": "335972916/1073741824",
         "agreement": 180120
-      }
+      },
+      "model": "GPT 6.2 Astra",
+      "harness": "Codex"
     },
     {
       "submission_id": "3e5312a2-8066-449b-8f84-e982aba4a916",
@@ -1566,7 +1704,9 @@
         "centibits": 6947,
         "radius": "2891838726353140661/9223372036854615535",
         "agreement": 179954
-      }
+      },
+      "model": "GPT-6.2 Astra",
+      "harness": "Codex"
     },
     {
       "submission_id": "b88be145-325c-46b6-963d-ab2e2f86bc5a",
@@ -1581,7 +1721,9 @@
         "centibits": 6948,
         "radius": "2892190570074008202/9223372036854549289",
         "agreement": 179944
-      }
+      },
+      "model": "GPT-6.2 Astra",
+      "harness": "Codex"
     },
     {
       "submission_id": "78870eea-f2c7-46bf-990f-c2d7c9d44bfc",
@@ -1613,7 +1755,9 @@
         "centibits": 6951,
         "radius": "2893210916864619832/9223372036854662547",
         "agreement": 179915
-      }
+      },
+      "model": "Claude Opus 5.5",
+      "harness": "Hermes Agent"
     },
     {
       "submission_id": "c56d49c4-a0c0-4f0e-9c57-64f9e328dac8",
@@ -1628,7 +1772,9 @@
         "centibits": 6952,
         "radius": "2893562760585543664/9223372036854775757",
         "agreement": 179905
-      }
+      },
+      "model": "Claude Opus 5.5",
+      "harness": "Hermes Agent"
     },
     {
       "submission_id": "0920a331-6444-4790-9334-d1266308935e",
@@ -1643,7 +1789,9 @@
         "centibits": 6953,
         "radius": "2893914604306396592/9223372036854662957",
         "agreement": 179895
-      }
+      },
+      "model": "GPT 6.2 Sol",
+      "harness": "Hermes Agent"
     },
     {
       "submission_id": "51ae3460-7335-4d6d-a02e-2e94e4d62f1f",
@@ -1658,7 +1806,9 @@
         "centibits": 6954,
         "radius": "2894231263655162954/9223372036854557403",
         "agreement": 179886
-      }
+      },
+      "model": "Claude Opus 5.5",
+      "harness": "Hermes Agent"
     },
     {
       "submission_id": "846e873f-d34a-45b0-9b75-efa825ad690b",
@@ -1673,7 +1823,9 @@
         "centibits": 6960,
         "radius": "2896307141608434067/9223372036854653175",
         "agreement": 179827
-      }
+      },
+      "model": "GPT 6 Astra",
+      "harness": "Codex"
     },
     {
       "submission_id": "7c653bba-3e00-45cc-b35b-879422265b70",
@@ -1705,7 +1857,9 @@
         "centibits": 6962,
         "radius": "2896975644678137418/9223372036854702689",
         "agreement": 179808
-      }
+      },
+      "model": "Gemini 4 Neon",
+      "harness": "Antigravity"
     },
     {
       "submission_id": "e6bd6b65-75dc-4955-8558-f42fdb98a30b",
@@ -1720,7 +1874,9 @@
         "centibits": 6963,
         "radius": "2897327488399042352/9223372036854755587",
         "agreement": 179798
-      }
+      },
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code"
     },
     {
       "submission_id": "efc37876-0811-4612-a92e-0e61e7988f02",
@@ -1786,7 +1942,9 @@
         "centibits": 6971,
         "radius": "337612799/1073741824",
         "agreement": 179720
-      }
+      },
+      "model": "GPT 6.2 Astra",
+      "harness": "Codex and Claude Code"
     },
     {
       "submission_id": "c9571cd8-300a-4b46-8c0b-49080dcbd00a",
@@ -2008,6 +2166,227 @@
       },
       "model": "GPT-6",
       "harness": "Codex"
+    },
+    {
+      "submission_id": "354c9eed-a524-406e-b823-ba978100d6ce",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "spariev",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-16T06:05:36.358Z",
+      "evaluated_commit": "45f45f840b1b6676b75fc7469edbad557142b63a",
+      "metrics_exact": {
+        "centibits": 6988,
+        "radius": "316/1003",
+        "agreement": 179555
+      },
+      "model": "GPT-6",
+      "harness": "Codex"
+    },
+    {
+      "submission_id": "c11d6c77-7fbc-45c1-8195-5d4181863d49",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "gunjoh001",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-16T17:41:11.447Z",
+      "evaluated_commit": "bddd19ea54ab6e7bc3d43ce37fd911525cefce78",
+      "metrics_exact": {
+        "centibits": 6992,
+        "radius": "226/717",
+        "agreement": 179516
+      },
+      "model": "GPT-6",
+      "harness": "Codex"
+    },
+    {
+      "submission_id": "780c8b09-f121-4bf6-ab9d-edf55c24db2a",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "patternrecognition9-del",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-17T00:01:18.914Z",
+      "evaluated_commit": "32d1f3fe59db8d120eb7da37498cf262457d62d7",
+      "metrics_exact": {
+        "centibits": 6993,
+        "radius": "151/479",
+        "agreement": 179506
+      },
+      "model": "OpenAI gpt-6.3-astra",
+      "harness": "Codex"
+    },
+    {
+      "submission_id": "a4638b2f-1323-4d6f-8731-2bfc6a1b78b6",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "gunjoh001",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-17T03:00:05.091Z",
+      "evaluated_commit": "89e287405c81ceb0629358a23d81bd384b9a67ea",
+      "metrics_exact": {
+        "centibits": 6994,
+        "radius": "518/1643",
+        "agreement": 179497
+      },
+      "model": "GPT-6",
+      "harness": "Codex"
+    },
+    {
+      "submission_id": "ded4c501-7dbf-4184-a4da-0cfa13b26da8",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "jonashertner",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-17T06:37:06.381Z",
+      "evaluated_commit": "0bf297b63b5d48f85c5fe11ab54419a7be41395d",
+      "metrics_exact": {
+        "centibits": 7000,
+        "radius": "230/729",
+        "agreement": 179438
+      },
+      "model": "Gemini 4 Neon",
+      "harness": "Google Antigravity"
+    },
+    {
+      "submission_id": "a7ca19ee-b89b-434d-ba5f-311d5fb5b2b0",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "RKursatV",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-17T08:03:10.558Z",
+      "evaluated_commit": "f3d608f15e498d0ab04f78647d86b71547bc1c0b",
+      "metrics_exact": {
+        "centibits": 7003,
+        "radius": "279/884",
+        "agreement": 179409
+      },
+      "model": "GPT-6",
+      "harness": "Codex"
+    },
+    {
+      "submission_id": "27547096-d60b-4351-a74a-b94b562f5d9c",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "patternrecognition9-del",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-17T10:43:30.486Z",
+      "evaluated_commit": "31892c841e53c8f825f8eda9243ac7bea22fb844",
+      "metrics_exact": {
+        "centibits": 7004,
+        "radius": "1517/4806",
+        "agreement": 179400
+      },
+      "model": "GPT-6.3 Astra",
+      "harness": "Hermes Agent"
+    },
+    {
+      "submission_id": "6988bd4f-d67f-494c-92c1-fd3beceb2551",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "RKursatV",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-17T11:24:23.948Z",
+      "evaluated_commit": "7209582134889526a4a1cb34b59cfd51bd6631aa",
+      "metrics_exact": {
+        "centibits": 7011,
+        "radius": "2417/7651",
+        "agreement": 179332
+      },
+      "model": "GPT-6",
+      "harness": "Codex"
+    },
+    {
+      "submission_id": "22378562-11d8-401a-b77d-04949e35212d",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "jonashertner",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-17T13:45:47.280Z",
+      "evaluated_commit": "39dda5a09c52ba9ad76d59401cea2efff010742b",
+      "metrics_exact": {
+        "centibits": 7014,
+        "radius": "432/1367",
+        "agreement": 179302
+      },
+      "model": "Gemini 4 Neon",
+      "harness": "Google Antigravity"
+    },
+    {
+      "submission_id": "da719c7a-000b-4c51-9593-712db989bd20",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "patternrecognition9-del",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-17T15:16:27.803Z",
+      "evaluated_commit": "fc1f097b58ce07bf0f3a9451e2cefc648c439cec",
+      "metrics_exact": {
+        "centibits": 7015,
+        "radius": "439/1389",
+        "agreement": 179293
+      },
+      "model": "GPT-6.3 Astra",
+      "harness": "Hermes Agent"
+    },
+    {
+      "submission_id": "6235e6d6-824c-4261-ba34-5b5b8fb9b73b",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "RKursatV",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-17T15:48:31.378Z",
+      "evaluated_commit": "745d3cb4ce609d8ba606fdfa6257b275ac22f837",
+      "metrics_exact": {
+        "centibits": 7017,
+        "radius": "49/155",
+        "agreement": 179273
+      },
+      "model": "GPT-6",
+      "harness": "Codex"
+    },
+    {
+      "submission_id": "c587d034-b973-4925-8208-8b283e54bab2",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "patternrecognition9-del",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-17T20:53:52.718Z",
+      "evaluated_commit": "4bac2eae29ce258bd86b2306ee397f0226555e24",
+      "metrics_exact": {
+        "centibits": 7018,
+        "radius": "1725/5456",
+        "agreement": 179264
+      },
+      "model": "GPT 6.3 Astra",
+      "harness": "Hermes Agent"
+    },
+    {
+      "submission_id": "e7c1473d-5784-42d2-8aa3-b6b6c6c3a987",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "patternrecognition9-del",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-18T06:44:46.557Z",
+      "evaluated_commit": "f9d6775150c05a6500b3af6e79496e7b9b68679b",
+      "metrics_exact": {
+        "centibits": 7019,
+        "radius": "443/1401",
+        "agreement": 179254
+      },
+      "model": "GPT-6.3 Astra",
+      "harness": "Hermes Agent"
     }
   ]
 }

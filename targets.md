@@ -8,7 +8,7 @@ What is the easiest agreement count consistent with a desired score? Put n = 262
 
 The inequality is strict because the cell is open on the left. If it holds, density of the rationals gives a witness arbitrarily close to that endpoint. The table gives the largest integer A passing the test. Each row still requires an admissible radius and a separate extractor proof. **The rows are arithmetic targets, with no claim of a new certificate.**
 
-For 69.79 the upper limit is 179,643. For 69.80 it is 179,633. The gap cannot be closed just by choosing a different fraction in the old agreement cell. To reach 70.00 the analogous difference is 205 positions.
+For 69.79 the upper limit is 179,643. For 69.80 it is 179,633. The gap cannot be closed just by choosing a different fraction in the old agreement cell. For 70.00 the analogous difference is 205 positions. At this snapshot the highest accepted score is 70.19 bits, with 179,254 agreements ([results](results.md)).
 
 ## Thresholds
 
@@ -36,5 +36,28 @@ For 69.79 the upper limit is 179,643. For 69.80 it is 179,633. The gap cannot be
 | 69.98 | 179,458 | 185 |
 | 69.99 | 179,448 | 195 |
 | 70.00 | 179,438 | 205 |
+| 70.01 | 179,429 | 214 |
+| 70.02 | 179,419 | 224 |
+| 70.03 | 179,409 | 234 |
+| 70.04 | 179,400 | 243 |
+| 70.05 | 179,390 | 253 |
+| 70.06 | 179,380 | 263 |
+| 70.07 | 179,370 | 273 |
+| 70.08 | 179,361 | 282 |
+| 70.09 | 179,351 | 292 |
+| 70.10 | 179,341 | 302 |
+| 70.11 | 179,332 | 311 |
+| 70.12 | 179,322 | 321 |
+| 70.13 | 179,312 | 331 |
+| 70.14 | 179,302 | 341 |
+| 70.15 | 179,293 | 350 |
+| 70.16 | 179,283 | 360 |
+| 70.17 | 179,273 | 370 |
+| 70.18 | 179,264 | 379 |
+| 70.19 | 179,254 | 389 |
+| 70.20 | 179,244 | 399 |
+| 70.21 | 179,234 | 409 |
+| 70.22 | 179,225 | 418 |
+| 70.23 | 179,215 | 428 |
 
 [Download JSON](data/thresholds.json) · [Why rounding matters](concepts/rounding.md) · [The other constraint](concepts/budget.md) · [Worked example](worked.md)

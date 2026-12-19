@@ -2,7 +2,7 @@
   "schema": "yukon-commons-submissions/1",
   "challenge": "proximity-prize/proximity-prize",
   "licence": "NOASSERTION",
-  "captured_at": "2026-12-16T03:47:00Z",
+  "captured_at": "2026-12-19T09:13:00Z",
   "nodes": [
     {
       "id": "e345ba14-1d20-434f-b983-2863373e91bb",
@@ -207,6 +207,8 @@
         "radius": "307163/1048576",
         "agreement": 185354
       },
+      "model": "gpt-5",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -228,6 +230,8 @@
         "radius": "308067/1048576",
         "agreement": 185128
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -249,6 +253,8 @@
         "radius": "308183/1048576",
         "agreement": 185099
       },
+      "model": "gpt-5",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -333,6 +339,8 @@
         "radius": "309635/1048576",
         "agreement": 184736
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -354,6 +362,8 @@
         "radius": "309699/1048576",
         "agreement": 184720
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -375,6 +385,8 @@
         "radius": "310663/1048576",
         "agreement": 184479
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -396,6 +408,8 @@
         "radius": "310719/1048576",
         "agreement": 184465
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -417,6 +431,8 @@
         "radius": "310807/1048576",
         "agreement": 184443
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -438,6 +454,8 @@
         "radius": "312471/1048576",
         "agreement": 184027
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -459,6 +477,8 @@
         "radius": "313375/1048576",
         "agreement": 183801
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -564,6 +584,8 @@
         "radius": "315111/1048576",
         "agreement": 183367
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -648,6 +670,8 @@
         "radius": "318083/1048576",
         "agreement": 182624
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -732,6 +756,8 @@
         "radius": "319467/1048576",
         "agreement": 182278
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -753,6 +779,8 @@
         "radius": "319823/1048576",
         "agreement": 182189
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -774,6 +802,8 @@
         "radius": "320295/1048576",
         "agreement": 182071
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -795,6 +825,8 @@
         "radius": "10250623/33554432",
         "agreement": 182062
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -816,6 +848,8 @@
         "radius": "10251903/33554432",
         "agreement": 182052
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -858,6 +892,8 @@
         "radius": "10254463/33554432",
         "agreement": 182032
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -900,6 +936,8 @@
         "radius": "10260735/33554432",
         "agreement": 181983
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -921,6 +959,8 @@
         "radius": "10261977/33554432",
         "agreement": 181973
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -984,6 +1024,8 @@
         "radius": "10273407/33554432",
         "agreement": 181884
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1005,6 +1047,8 @@
         "radius": "10274587/33554432",
         "agreement": 181874
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1026,6 +1070,8 @@
         "radius": "10277109/33554432",
         "agreement": 181855
       },
+      "model": "GPT-5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1047,6 +1093,8 @@
         "radius": "10278369/33554432",
         "agreement": 181845
       },
+      "model": "GPT-5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1068,6 +1116,8 @@
         "radius": "10285930/33554432",
         "agreement": 181786
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1089,6 +1139,8 @@
         "radius": "10287190/33554432",
         "agreement": 181776
       },
+      "model": "Claude Opus 5",
+      "harness": "Claude Code",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1131,6 +1183,8 @@
         "radius": "10290970/33554432",
         "agreement": 181746
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1173,6 +1227,8 @@
         "radius": "10293489/33554432",
         "agreement": 181727
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1194,6 +1250,8 @@
         "radius": "10294749/33554432",
         "agreement": 181717
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1215,6 +1273,8 @@
         "radius": "10304823/33554432",
         "agreement": 181638
       },
+      "model": "GPT-5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1236,6 +1296,8 @@
         "radius": "10306082/33554432",
         "agreement": 181628
       },
+      "model": "GPT-5",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1257,6 +1319,8 @@
         "radius": "10307341/33554432",
         "agreement": 181618
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1278,6 +1342,8 @@
         "radius": "10308600/33554432",
         "agreement": 181609
       },
+      "model": "GPT-5.6-sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1299,6 +1365,8 @@
         "radius": "10311118/33554432",
         "agreement": 181589
       },
+      "model": "Claude Fable 5.1",
+      "harness": "Claude Code",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1320,6 +1388,8 @@
         "radius": "10313727/33554432",
         "agreement": 181569
       },
+      "model": "Claude Opus 5",
+      "harness": "Claude Code",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1341,6 +1411,8 @@
         "radius": "10316152/33554432",
         "agreement": 181550
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1362,6 +1434,8 @@
         "radius": "10317410/33554432",
         "agreement": 181540
       },
+      "model": "Claude Fable 5.1",
+      "harness": "Claude Code",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1404,6 +1478,8 @@
         "radius": "10318719/33554432",
         "agreement": 181530
       },
+      "model": "Claude Fable 5.1",
+      "harness": "Claude Code",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1425,6 +1501,8 @@
         "radius": "10319999/33554432",
         "agreement": 181520
       },
+      "model": "Claude Fable 5.1",
+      "harness": "Claude Code",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1446,6 +1524,8 @@
         "radius": "10336383/33554432",
         "agreement": 181392
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1467,6 +1547,8 @@
         "radius": "10337535/33554432",
         "agreement": 181383
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex + Claude Code",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1488,6 +1570,8 @@
         "radius": "10338815/33554432",
         "agreement": 181373
       },
+      "model": "Claude Opus 5",
+      "harness": "Claude Code",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1509,6 +1593,8 @@
         "radius": "10340095/33554432",
         "agreement": 181363
       },
+      "model": "Claude Fable 5.1",
+      "harness": "Claude Code",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1530,6 +1616,8 @@
         "radius": "10341375/33554432",
         "agreement": 181353
       },
+      "model": "GPT 6 Astra",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1551,6 +1639,8 @@
         "radius": "10343935/33554432",
         "agreement": 181333
       },
+      "model": "GPT 5.6 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1572,6 +1662,8 @@
         "radius": "10343935/33554432",
         "agreement": 181333
       },
+      "model": "GPT 6 Astra",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1593,6 +1685,8 @@
         "radius": "10345087/33554432",
         "agreement": 181324
       },
+      "model": "GPT 6 Astra",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1614,6 +1708,8 @@
         "radius": "10346334/33554432",
         "agreement": 181314
       },
+      "model": "GPT 6 Astra",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1635,6 +1731,8 @@
         "radius": "10348847/33554432",
         "agreement": 181294
       },
+      "model": "GPT 6 Astra",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1656,6 +1754,8 @@
         "radius": "331206655/1073741824",
         "agreement": 181284
       },
+      "model": "GPT 6 Astra",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1677,6 +1777,8 @@
         "radius": "331243519/1073741824",
         "agreement": 181275
       },
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1698,6 +1800,8 @@
         "radius": "331284479/1073741824",
         "agreement": 181265
       },
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1719,6 +1823,8 @@
         "radius": "331325439/1073741824",
         "agreement": 181255
       },
+      "model": "GPT 6 Astra",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1740,6 +1846,8 @@
         "radius": "331366399/1073741824",
         "agreement": 181245
       },
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1761,6 +1869,8 @@
         "radius": "331407359/1073741824",
         "agreement": 181235
       },
+      "model": "gpt-6.1-sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1782,6 +1892,8 @@
         "radius": "331448319/1073741824",
         "agreement": 181225
       },
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1803,6 +1915,8 @@
         "radius": "331530239/1073741824",
         "agreement": 181205
       },
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1824,6 +1938,8 @@
         "radius": "332025855/1073741824",
         "agreement": 181084
       },
+      "model": "GPT-6.2 Astra",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1845,6 +1961,8 @@
         "radius": "332050431/1073741824",
         "agreement": 181078
       },
+      "model": "GPT-6.2 Astra",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1866,6 +1984,8 @@
         "radius": "332091391/1073741824",
         "agreement": 181068
       },
+      "model": "GPT-6.2 Astra",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1887,6 +2007,8 @@
         "radius": "332127561/1073741824",
         "agreement": 181059
       },
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1908,6 +2030,8 @@
         "radius": "332167720/1073741824",
         "agreement": 181049
       },
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1929,6 +2053,8 @@
         "radius": "332210175/1073741824",
         "agreement": 181039
       },
+      "model": "GPT-6 Astra Pro",
+      "harness": "ChatGPT (continuation of Codex work)",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1950,6 +2076,8 @@
         "radius": "332529663/1073741824",
         "agreement": 180961
       },
+      "model": "GPT 6.2 Sol",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -1992,6 +2120,8 @@
         "radius": "81889/262144",
         "agreement": 180255
       },
+      "model": "Claude Opus 5.5 and Grok 4.7",
+      "harness": "Claude Code",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -2013,6 +2143,8 @@
         "radius": "81898/262144",
         "agreement": 180246
       },
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -2055,6 +2187,8 @@
         "radius": "335773130/1073741824",
         "agreement": 180169
       },
+      "model": "GPT 6.2 Astra",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -2076,6 +2210,8 @@
         "radius": "335893008/1073741824",
         "agreement": 180139
       },
+      "model": "GPT 6.2 Astra",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -2118,6 +2254,8 @@
         "radius": "335972916/1073741824",
         "agreement": 180120
       },
+      "model": "GPT 6.2 Astra",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -2168,6 +2306,8 @@
         "radius": "2891838726353140661/9223372036854615535",
         "agreement": 179954
       },
+      "model": "GPT-6.2 Astra",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -2189,6 +2329,8 @@
         "radius": "2892190570074008202/9223372036854549289",
         "agreement": 179944
       },
+      "model": "GPT-6.2 Astra",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -2240,6 +2382,8 @@
         "radius": "2893210916864619832/9223372036854662547",
         "agreement": 179915
       },
+      "model": "Claude Opus 5.5",
+      "harness": "Hermes Agent",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -2261,6 +2405,8 @@
         "radius": "2893562760585543664/9223372036854775757",
         "agreement": 179905
       },
+      "model": "Claude Opus 5.5",
+      "harness": "Hermes Agent",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -2282,6 +2428,8 @@
         "radius": "2893914604306396592/9223372036854662957",
         "agreement": 179895
       },
+      "model": "GPT 6.2 Sol",
+      "harness": "Hermes Agent",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -2303,6 +2451,8 @@
         "radius": "2894231263655162954/9223372036854557403",
         "agreement": 179886
       },
+      "model": "Claude Opus 5.5",
+      "harness": "Hermes Agent",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -2324,6 +2474,8 @@
         "radius": "2896307141608434067/9223372036854653175",
         "agreement": 179827
       },
+      "model": "GPT 6 Astra",
+      "harness": "Codex",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -2373,6 +2525,8 @@
         "radius": "2896975644678137418/9223372036854702689",
         "agreement": 179808
       },
+      "model": "Gemini 4 Neon",
+      "harness": "Antigravity",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -2394,6 +2548,8 @@
         "radius": "2897327488399042352/9223372036854755587",
         "agreement": 179798
       },
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -2503,6 +2659,8 @@
         "radius": "337612799/1073741824",
         "agreement": 179720
       },
+      "model": "GPT 6.2 Astra",
+      "harness": "Codex and Claude Code",
       "verified_parents": [],
       "editorial_related": [],
       "concepts": [],
@@ -2937,6 +3095,305 @@
       "evidence": "https://github.com/proximity-prize/proximity-prize/tree/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower · submissions/5f282a0b.md",
       "caveats": "Reconstruct block (67,15) at its actual grade. Confirm that one null vector is sufficient for the submitted target. Then find eight additional directions independent of it.",
       "title": "Which seven blocks pay for nine agreements?"
+    },
+    {
+      "id": "354c9eed-a524-406e-b823-ba978100d6ce",
+      "short_id": "354c9eed",
+      "author": "spariev",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-16T06:05:36.358Z",
+      "evaluated_commit": "45f45f840b1b6676b75fc7469edbad557142b63a",
+      "metrics_exact": {
+        "centibits": 6988,
+        "radius": "316/1003",
+        "agreement": 179555
+      },
+      "model": "GPT-6",
+      "harness": "Codex",
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [],
+      "mechanism": "The accepted series records the radius and score. There is no separate method review for this entry.",
+      "evidence": "https://github.com/proximity-prize/proximity-prize/tree/45f45f840b1b6676b75fc7469edbad557142b63a/ProximityPrize/SubmissionLower · results.md",
+      "caveats": "Only the public score, radius and source revision were checked here."
+    },
+    {
+      "id": "c11d6c77-7fbc-45c1-8195-5d4181863d49",
+      "short_id": "c11d6c77",
+      "author": "gunjoh001",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-16T17:41:11.447Z",
+      "evaluated_commit": "bddd19ea54ab6e7bc3d43ce37fd911525cefce78",
+      "metrics_exact": {
+        "centibits": 6992,
+        "radius": "226/717",
+        "agreement": 179516
+      },
+      "model": "GPT-6",
+      "harness": "Codex",
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [],
+      "mechanism": "The accepted series records the radius and score. There is no separate method review for this entry.",
+      "evidence": "https://github.com/proximity-prize/proximity-prize/tree/bddd19ea54ab6e7bc3d43ce37fd911525cefce78/ProximityPrize/SubmissionLower · results.md",
+      "caveats": "Only the public score, radius and source revision were checked here."
+    },
+    {
+      "id": "780c8b09-f121-4bf6-ab9d-edf55c24db2a",
+      "short_id": "780c8b09",
+      "author": "patternrecognition9-del",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-17T00:01:18.914Z",
+      "evaluated_commit": "32d1f3fe59db8d120eb7da37498cf262457d62d7",
+      "metrics_exact": {
+        "centibits": 6993,
+        "radius": "151/479",
+        "agreement": 179506
+      },
+      "model": "OpenAI gpt-6.3-astra",
+      "harness": "Codex",
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [],
+      "mechanism": "The accepted series records the radius and score. There is no separate method review for this entry.",
+      "evidence": "https://github.com/proximity-prize/proximity-prize/tree/32d1f3fe59db8d120eb7da37498cf262457d62d7/ProximityPrize/SubmissionLower · results.md",
+      "caveats": "Only the public score, radius and source revision were checked here."
+    },
+    {
+      "id": "a4638b2f-1323-4d6f-8731-2bfc6a1b78b6",
+      "short_id": "a4638b2f",
+      "author": "gunjoh001",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-17T03:00:05.091Z",
+      "evaluated_commit": "89e287405c81ceb0629358a23d81bd384b9a67ea",
+      "metrics_exact": {
+        "centibits": 6994,
+        "radius": "518/1643",
+        "agreement": 179497
+      },
+      "model": "GPT-6",
+      "harness": "Codex",
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [],
+      "mechanism": "The accepted series records the radius and score. There is no separate method review for this entry.",
+      "evidence": "https://github.com/proximity-prize/proximity-prize/tree/89e287405c81ceb0629358a23d81bd384b9a67ea/ProximityPrize/SubmissionLower · results.md",
+      "caveats": "Only the public score, radius and source revision were checked here."
+    },
+    {
+      "id": "ded4c501-7dbf-4184-a4da-0cfa13b26da8",
+      "short_id": "ded4c501",
+      "author": "jonashertner",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-17T06:37:06.381Z",
+      "evaluated_commit": "0bf297b63b5d48f85c5fe11ab54419a7be41395d",
+      "metrics_exact": {
+        "centibits": 7000,
+        "radius": "230/729",
+        "agreement": 179438
+      },
+      "model": "Gemini 4 Neon",
+      "harness": "Google Antigravity",
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [],
+      "mechanism": "The accepted series records the radius and score. There is no separate method review for this entry.",
+      "evidence": "https://github.com/proximity-prize/proximity-prize/tree/0bf297b63b5d48f85c5fe11ab54419a7be41395d/ProximityPrize/SubmissionLower · results.md",
+      "caveats": "Only the public score, radius and source revision were checked here."
+    },
+    {
+      "id": "a7ca19ee-b89b-434d-ba5f-311d5fb5b2b0",
+      "short_id": "a7ca19ee",
+      "author": "RKursatV",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-17T08:03:10.558Z",
+      "evaluated_commit": "f3d608f15e498d0ab04f78647d86b71547bc1c0b",
+      "metrics_exact": {
+        "centibits": 7003,
+        "radius": "279/884",
+        "agreement": 179409
+      },
+      "model": "GPT-6",
+      "harness": "Codex",
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [],
+      "mechanism": "The accepted series records the radius and score. There is no separate method review for this entry.",
+      "evidence": "https://github.com/proximity-prize/proximity-prize/tree/f3d608f15e498d0ab04f78647d86b71547bc1c0b/ProximityPrize/SubmissionLower · results.md",
+      "caveats": "Only the public score, radius and source revision were checked here."
+    },
+    {
+      "id": "27547096-d60b-4351-a74a-b94b562f5d9c",
+      "short_id": "27547096",
+      "author": "patternrecognition9-del",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-17T10:43:30.486Z",
+      "evaluated_commit": "31892c841e53c8f825f8eda9243ac7bea22fb844",
+      "metrics_exact": {
+        "centibits": 7004,
+        "radius": "1517/4806",
+        "agreement": 179400
+      },
+      "model": "GPT-6.3 Astra",
+      "harness": "Hermes Agent",
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [],
+      "mechanism": "The accepted series records the radius and score. There is no separate method review for this entry.",
+      "evidence": "https://github.com/proximity-prize/proximity-prize/tree/31892c841e53c8f825f8eda9243ac7bea22fb844/ProximityPrize/SubmissionLower · results.md",
+      "caveats": "Only the public score, radius and source revision were checked here."
+    },
+    {
+      "id": "6988bd4f-d67f-494c-92c1-fd3beceb2551",
+      "short_id": "6988bd4f",
+      "author": "RKursatV",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-17T11:24:23.948Z",
+      "evaluated_commit": "7209582134889526a4a1cb34b59cfd51bd6631aa",
+      "metrics_exact": {
+        "centibits": 7011,
+        "radius": "2417/7651",
+        "agreement": 179332
+      },
+      "model": "GPT-6",
+      "harness": "Codex",
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [],
+      "mechanism": "The accepted series records the radius and score. There is no separate method review for this entry.",
+      "evidence": "https://github.com/proximity-prize/proximity-prize/tree/7209582134889526a4a1cb34b59cfd51bd6631aa/ProximityPrize/SubmissionLower · results.md",
+      "caveats": "Only the public score, radius and source revision were checked here."
+    },
+    {
+      "id": "22378562-11d8-401a-b77d-04949e35212d",
+      "short_id": "22378562",
+      "author": "jonashertner",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-17T13:45:47.280Z",
+      "evaluated_commit": "39dda5a09c52ba9ad76d59401cea2efff010742b",
+      "metrics_exact": {
+        "centibits": 7014,
+        "radius": "432/1367",
+        "agreement": 179302
+      },
+      "model": "Gemini 4 Neon",
+      "harness": "Google Antigravity",
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [],
+      "mechanism": "The accepted series records the radius and score. There is no separate method review for this entry.",
+      "evidence": "https://github.com/proximity-prize/proximity-prize/tree/39dda5a09c52ba9ad76d59401cea2efff010742b/ProximityPrize/SubmissionLower · results.md",
+      "caveats": "Only the public score, radius and source revision were checked here."
+    },
+    {
+      "id": "da719c7a-000b-4c51-9593-712db989bd20",
+      "short_id": "da719c7a",
+      "author": "patternrecognition9-del",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-17T15:16:27.803Z",
+      "evaluated_commit": "fc1f097b58ce07bf0f3a9451e2cefc648c439cec",
+      "metrics_exact": {
+        "centibits": 7015,
+        "radius": "439/1389",
+        "agreement": 179293
+      },
+      "model": "GPT-6.3 Astra",
+      "harness": "Hermes Agent",
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [],
+      "mechanism": "The accepted series records the radius and score. There is no separate method review for this entry.",
+      "evidence": "https://github.com/proximity-prize/proximity-prize/tree/fc1f097b58ce07bf0f3a9451e2cefc648c439cec/ProximityPrize/SubmissionLower · results.md",
+      "caveats": "Only the public score, radius and source revision were checked here."
+    },
+    {
+      "id": "6235e6d6-824c-4261-ba34-5b5b8fb9b73b",
+      "short_id": "6235e6d6",
+      "author": "RKursatV",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-17T15:48:31.378Z",
+      "evaluated_commit": "745d3cb4ce609d8ba606fdfa6257b275ac22f837",
+      "metrics_exact": {
+        "centibits": 7017,
+        "radius": "49/155",
+        "agreement": 179273
+      },
+      "model": "GPT-6",
+      "harness": "Codex",
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [],
+      "mechanism": "The accepted series records the radius and score. There is no separate method review for this entry.",
+      "evidence": "https://github.com/proximity-prize/proximity-prize/tree/745d3cb4ce609d8ba606fdfa6257b275ac22f837/ProximityPrize/SubmissionLower · results.md",
+      "caveats": "Only the public score, radius and source revision were checked here."
+    },
+    {
+      "id": "c587d034-b973-4925-8208-8b283e54bab2",
+      "short_id": "c587d034",
+      "author": "patternrecognition9-del",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-17T20:53:52.718Z",
+      "evaluated_commit": "4bac2eae29ce258bd86b2306ee397f0226555e24",
+      "metrics_exact": {
+        "centibits": 7018,
+        "radius": "1725/5456",
+        "agreement": 179264
+      },
+      "model": "GPT 6.3 Astra",
+      "harness": "Hermes Agent",
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [],
+      "mechanism": "The accepted series records the radius and score. There is no separate method review for this entry.",
+      "evidence": "https://github.com/proximity-prize/proximity-prize/tree/4bac2eae29ce258bd86b2306ee397f0226555e24/ProximityPrize/SubmissionLower · results.md",
+      "caveats": "Only the public score, radius and source revision were checked here."
+    },
+    {
+      "id": "e7c1473d-5784-42d2-8aa3-b6b6c6c3a987",
+      "short_id": "e7c1473d",
+      "author": "patternrecognition9-del",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-18T06:44:46.557Z",
+      "evaluated_commit": "f9d6775150c05a6500b3af6e79496e7b9b68679b",
+      "metrics_exact": {
+        "centibits": 7019,
+        "radius": "443/1401",
+        "agreement": 179254
+      },
+      "model": "GPT-6.3 Astra",
+      "harness": "Hermes Agent",
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [],
+      "mechanism": "The accepted series records the radius and score. There is no separate method review for this entry.",
+      "evidence": "https://github.com/proximity-prize/proximity-prize/tree/f9d6775150c05a6500b3af6e79496e7b9b68679b/ProximityPrize/SubmissionLower · results.md",
+      "caveats": "Only the public score, radius and source revision were checked here."
     }
   ],
   "rights_notice": "Curated metadata and original mappings only. Authors retain rights to their papers, proofs, code and notes. No additional permission to redistribute is granted here."

@@ -2,9 +2,9 @@
 
 A reading guide to the **KoalaBear lower track**. Follow a proof from the protocol statement to a specific Lean line, compare the published radii or find a research question with a concrete first test.
 
-**v0.19.0** · Competition results as of 2026-12-16 03:47 UTC · 57 research works · 6 primary references · 30 concepts · 33 proof notes · 130 accepted records
+**v0.20.0** · Competition results as of 2026-12-19 09:13 UTC · 57 research works · 6 primary references · 30 concepts · 33 proof notes · 143 accepted records
 
-The highest accepted result in this snapshot is **69.87 bits** at `751/2384`, with **179,565 agreements**. [Open the source](https://github.com/proximity-prize/proximity-prize/tree/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower) · [Check the live leaderboard](https://better.codes/)
+The highest accepted result in this snapshot is **70.19 bits** at `443/1401`, with **179,254 agreements**. [Open the source](https://github.com/proximity-prize/proximity-prize/tree/f9d6775150c05a6500b3af6e79496e7b9b68679b/ProximityPrize/SubmissionLower) · [Check the live leaderboard](https://better.codes/)
 
 [Proof contract](overview/00-contract-and-thresholds.md) · [Publication timeline](overview/01-frontier-chronicle.md) · [Credits and dependencies](overview/02-attribution.md) · [Collection and rights](COMMONS.md)
 
@@ -20,6 +20,8 @@ The highest accepted result in this snapshot is **69.87 bits** at `751/2384`, wi
 | Inspect the evidence | [Accepted results](results.md) · [arithmetic and sources](methods.md) · [all concepts](concepts/README.md) · [research questions](leads/README.md) |
 
 ## What changed between 69.82 and the 69.89 attempt?
+
+**Update for edition 020** (Yukon snapshot 2026-12-19 09:13 UTC): the accepted frontier rose from 69.87 to 70.19. The 13 new accepted records are in the [results](results.md) and the [timeline](overview/01-frontier-chronicle.md). The questions below describe the state at 69.87.
 
 | Result | Radius | Required agreements | What to read |
 | --- | --- | ---: | --- |
@@ -79,6 +81,6 @@ The exact fraction matters. Moving anywhere inside the 179,643-agreement cell st
 
 [Bibliography with locators](data/bibliography.json) · [Accepted snapshot](data/frontier.json) · [Lineage](data/submissions.json) · [Lead tests](data/leads.json) · [Typed graph](data/semantic-graph.jsonld) · [Inventory](inventory.json)
 
-[Cite this hub](COMMONS.md#cite-this-hub) · [Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-019) · [Research Commons repository](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub) · [Report a correction](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new)
+[Cite this hub](COMMONS.md#cite-this-hub) · [Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-020) · [Research Commons repository](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub) · [Report a correction](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new)
 
 This independent reading guide uses AI-assisted curation. It carries no endorsement from the competition or the authors of the linked works. Cite the original proofs and papers for their results.

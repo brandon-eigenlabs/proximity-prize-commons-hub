@@ -18,6 +18,19 @@ For $n=262144$, compute $A=n-\lfloor nP/Q\rfloor$. There are two distinct numeri
 | [69.85](../submissions/5b6723c7.md) | 314/997 | 179,584 | −20 |
 | [69.86](../submissions/a8a6ea55.md) | 246/781 | 179,574 | −10 |
 | [69.87](../submissions/5f282a0b.md) | 751/2384 | 179,565 | −9 |
+| [69.88](https://github.com/proximity-prize/proximity-prize/tree/45f45f840b1b6676b75fc7469edbad557142b63a/ProximityPrize/SubmissionLower) | 316/1003 | 179,555 | −10 |
+| [69.92](https://github.com/proximity-prize/proximity-prize/tree/bddd19ea54ab6e7bc3d43ce37fd911525cefce78/ProximityPrize/SubmissionLower) | 226/717 | 179,516 | −39 |
+| [69.93](https://github.com/proximity-prize/proximity-prize/tree/32d1f3fe59db8d120eb7da37498cf262457d62d7/ProximityPrize/SubmissionLower) | 151/479 | 179,506 | −10 |
+| [69.94](https://github.com/proximity-prize/proximity-prize/tree/89e287405c81ceb0629358a23d81bd384b9a67ea/ProximityPrize/SubmissionLower) | 518/1643 | 179,497 | −9 |
+| [70.00](https://github.com/proximity-prize/proximity-prize/tree/0bf297b63b5d48f85c5fe11ab54419a7be41395d/ProximityPrize/SubmissionLower) | 230/729 | 179,438 | −59 |
+| [70.03](https://github.com/proximity-prize/proximity-prize/tree/f3d608f15e498d0ab04f78647d86b71547bc1c0b/ProximityPrize/SubmissionLower) | 279/884 | 179,409 | −29 |
+| [70.04](https://github.com/proximity-prize/proximity-prize/tree/31892c841e53c8f825f8eda9243ac7bea22fb844/ProximityPrize/SubmissionLower) | 1517/4806 | 179,400 | −9 |
+| [70.11](https://github.com/proximity-prize/proximity-prize/tree/7209582134889526a4a1cb34b59cfd51bd6631aa/ProximityPrize/SubmissionLower) | 2417/7651 | 179,332 | −68 |
+| [70.14](https://github.com/proximity-prize/proximity-prize/tree/39dda5a09c52ba9ad76d59401cea2efff010742b/ProximityPrize/SubmissionLower) | 432/1367 | 179,302 | −30 |
+| [70.15](https://github.com/proximity-prize/proximity-prize/tree/fc1f097b58ce07bf0f3a9451e2cefc648c439cec/ProximityPrize/SubmissionLower) | 439/1389 | 179,293 | −9 |
+| [70.17](https://github.com/proximity-prize/proximity-prize/tree/745d3cb4ce609d8ba606fdfa6257b275ac22f837/ProximityPrize/SubmissionLower) | 49/155 | 179,273 | −20 |
+| [70.18](https://github.com/proximity-prize/proximity-prize/tree/4bac2eae29ce258bd86b2306ee397f0226555e24/ProximityPrize/SubmissionLower) | 1725/5456 | 179,264 | −9 |
+| [70.19](https://github.com/proximity-prize/proximity-prize/tree/f9d6775150c05a6500b3af6e79496e7b9b68679b/ProximityPrize/SubmissionLower) | 443/1401 | 179,254 | −10 |
 
 The [threshold table](../targets.md) tells you when the second test can pass for a given agreement count. [The worked example](../worked.md) shows how much more the first test requires. Changing a score file alone cannot produce the Lean witness.
 
