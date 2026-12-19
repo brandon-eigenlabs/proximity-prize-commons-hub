@@ -11,6 +11,7 @@ cites:
 submissions:
 - 5f282a0b-5551-473b-87a5-6b7df15cfcbe
 - 77f6590e-28a6-480e-b540-bccd544cf54a
+- 8991a39f-a753-47cb-aeb3-6ecbe7f1583e
 - be03bbed-d82a-47f2-b06f-199d027593f5
 relations:
 - rel: cites
@@ -29,7 +30,7 @@ relations:
 
 # Which blocks cover ten fewer agreements?
 
-**Exact finite-field computation, Lean certificates open**
+**Fourteen predictions matched in a later source, full proof unjudged**
 
 Which individual scalar blocks can pay for ten fewer agreements? Compare the caps in the 69.87 submission with the ranks over the challenge field. Account for an existing witness before adding its replacement.
 
@@ -38,6 +39,8 @@ Which individual scalar blocks can pay for ten fewer agreements? Compare the cap
 Start with block (67,15). Compute the rank and compare the nine-dimensional left nullspace with the single direction already used. Then check all eight proposed changes to the prefix sum.
 
 ## What the numbers or hypotheses say
+
+The [later 69.89 attempt](../submissions/8991a39f.md) includes all fourteen blocks below. The [new calculation](rank-sweep.md) checks the 76-unit prediction and locates the remaining slack.
 
 The [accepted 69.87 proof](../submissions/5f282a0b.md) saves 67 units in a bound on the rank of the first 106 groups of scalar interpolation constraints. That puts the scalar step just above zero. There is a further saving of **76** in eight blocks of the same matrix. At the agreement count for 69.88, that leaves **256,029** units of dimension. Dropping one of the 76 would leave a deficit of **6,115**.
 
@@ -175,6 +178,7 @@ Exhibit full-rank matrices of null vectors for the eight blocks. Verify their pr
 - [Extending the transition with a fixed low-height endpoint](../submissions/be03bbed.md) · Meganpark980320 · 69.79 bits · accepted
 - [Which seven blocks pay for nine agreements?](../submissions/5f282a0b.md) · gunjoh001 · 69.87 bits · accepted
 - [Common-divisor tests on the two seed coordinates](../submissions/77f6590e.md) · RKursatV · failed · 69.81 claimed
+- [How much slack is left after 26 kernel bounds?](../submissions/8991a39f.md) · gunjoh001 · failed · 69.89 claimed
 
 ## Concepts
 

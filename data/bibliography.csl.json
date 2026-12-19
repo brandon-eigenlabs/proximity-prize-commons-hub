@@ -1718,5 +1718,71 @@
     "URL": "https://stacks.math.columbia.edu/tag/00E3",
     "publisher": "Commutative Algebra and Chow Homology, 2026 source snapshot",
     "type": "webpage"
+  },
+  {
+    "id": "DPS15",
+    "title": "Computing the Rank Profile Matrix",
+    "author": [
+      {
+        "given": "Jean-Guillaume",
+        "family": "Dumas"
+      },
+      {
+        "given": "Clément",
+        "family": "Pernet"
+      },
+      {
+        "given": "Ziad",
+        "family": "Sultan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1145/2755996.2756682",
+    "page": "149-156",
+    "publisher": "Association for Computing Machinery",
+    "container-title": "Proceedings of the 2015 ACM International Symposium on Symbolic and Algebraic Computation",
+    "DOI": "10.1145/2755996.2756682",
+    "archive": "arXiv",
+    "archive_location": "1501.05239v2",
+    "type": "paper-conference"
+  },
+  {
+    "id": "DPS17",
+    "title": "Fast Computation of the Rank Profile Matrix and the Generalized Bruhat Decomposition",
+    "author": [
+      {
+        "given": "Jean-Guillaume",
+        "family": "Dumas"
+      },
+      {
+        "given": "Clément",
+        "family": "Pernet"
+      },
+      {
+        "given": "Ziad",
+        "family": "Sultan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1016/j.jsc.2016.11.011",
+    "container-title": "Journal of Symbolic Computation",
+    "volume": "83",
+    "page": "187-210",
+    "DOI": "10.1016/j.jsc.2016.11.011",
+    "archive": "arXiv",
+    "archive_location": "1601.01798v2",
+    "type": "article-journal"
   }
 ]

@@ -8,6 +8,8 @@ cites: []
 submissions: []
 relations:
 - rel: motivates
+  target: leads/rank-sweep.md
+- rel: motivates
   target: leads/scalar-blocks.md
 ---
 
@@ -47,11 +49,12 @@ Compute two bases for a small kernel by changing the pivot order. Compare nonzer
 
 ## Connected concepts
 
-[Rank bounds from null vectors](../concepts/nullspace.md)
+[Rank bounds from null vectors](../concepts/nullspace.md) · [Rank profile matrices](../concepts/rank-profile.md)
 
 ## Research questions
 
 - [Which blocks cover ten fewer agreements?](../leads/scalar-blocks.md)
+- [Can ten blocks pay for nine fewer agreements?](../leads/rank-sweep.md)
 
 ## Text consulted
 

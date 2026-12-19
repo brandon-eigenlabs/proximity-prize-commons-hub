@@ -2,7 +2,7 @@
 
 A reading guide to the **KoalaBear lower track**. Follow a proof from the protocol statement to a specific Lean line, compare the published radii or find a research question with a concrete first test.
 
-**v0.18.0** · Competition results as of 2026-12-16 02:32 UTC · 55 research works · 6 primary references · 29 concepts · 32 proof notes · 130 accepted records
+**v0.19.0** · Competition results as of 2026-12-16 03:47 UTC · 57 research works · 6 primary references · 30 concepts · 33 proof notes · 130 accepted records
 
 The highest accepted result in this snapshot is **69.87 bits** at `751/2384`, with **179,565 agreements**. [Open the source](https://github.com/proximity-prize/proximity-prize/tree/30f6cea9f729d98393a08bd5c4e77d5e91a79d31/ProximityPrize/SubmissionLower) · [Check the live leaderboard](https://better.codes/)
 
@@ -19,7 +19,7 @@ The highest accepted result in this snapshot is **69.87 bits** at `751/2384`, wi
 | Explore a better bound | [Centibit thresholds](targets.md) → [joint degrees](leads/degree-support.md) → [why direct shortening is expensive](leads/shortening.md) |
 | Inspect the evidence | [Accepted results](results.md) · [arithmetic and sources](methods.md) · [all concepts](concepts/README.md) · [research questions](leads/README.md) |
 
-## What changed between 69.82 and 69.87?
+## What changed between 69.82 and the 69.89 attempt?
 
 | Result | Radius | Required agreements | What to read |
 | --- | --- | ---: | --- |
@@ -31,8 +31,13 @@ The highest accepted result in this snapshot is **69.87 bits** at `751/2384`, wi
 | 69.86 accepted | 246/781 | 179,574 | [Why the misses count](submissions/a8a6ea55.md) |
 | 69.87 promoted | 751/2384 | 179,565 | [Seven blocks and their rank certificates](submissions/5f282a0b.md) |
 | 69.87 rejected | 751/2384 | 179,565 | [A separate charge for the amplitude](submissions/d7cb7c38.md) |
+| 69.89 failed build | 190/603 | 179,545 | [Two independently checkable estimates](submissions/8991a39f.md) |
 
 **Does the multiplicity change?** [An example with two components](leads/local-cut.md) gives lengths 7 and 0 at one prime, and 1 and 1 at the other. The new Lean check identifies which comparison applies to the [accepted proof](submissions/5f282a0b.md).
+
+**Which ten blocks cover the next scalar gap?** [Generate the kernel vectors](leads/rank-sweep.md) and test 5,989 blocks. The ten selected blocks give a surplus of 56,937 at the agreement target for 69.90. This covers one inequality. The [69.89 run](submissions/8991a39f.md) failed during the build and received no mathematical verdict.
+
+**How much of a pole charge can be removed?** [Four exact counts](leads/pole-moment.md) connect a rejected 69.84 entry to the later 69.89 attempt. They explain how to retain the Taylor tests while lowering their degree cost.
 
 **Where do seven extra powers enter?** The [Lean example](leads/short-jet.md) starts at the third derivative already stored in the jet. It proves an exact factorization of the public numerator and checks when ideal membership is preserved.
 
@@ -74,6 +79,6 @@ The exact fraction matters. Moving anywhere inside the 179,643-agreement cell st
 
 [Bibliography with locators](data/bibliography.json) · [Accepted snapshot](data/frontier.json) · [Lineage](data/submissions.json) · [Lead tests](data/leads.json) · [Typed graph](data/semantic-graph.jsonld) · [Inventory](inventory.json)
 
-[Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-018) · [Research Commons repository](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub) · [Report a correction](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new)
+[Cite this hub](COMMONS.md#cite-this-hub) · [Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-019) · [Research Commons repository](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub) · [Report a correction](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new)
 
 This independent reading guide uses AI-assisted curation. It carries no endorsement from the competition or the authors of the linked works. Cite the original proofs and papers for their results.

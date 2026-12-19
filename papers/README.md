@@ -81,10 +81,12 @@ Start with the protected [Lean target](benchmark.md) and the [reduction](ABF26.m
 | [JNSV16](JNSV16.md) | 2016 | Computing minimal interpolation bases<br/>Claude-Pierre Jeannerod, Vincent Neiger, Éric Schost, Gilles Villard | The leading matrix test helps distinguish a true row-degree certificate from a list of separate degree upper bounds. The paper also states which decoding interpolation problems its framework models. |
 | [JNSV16P](JNSV16P.md) | 2016 | Fast Computation of Minimal Interpolation Bases in Popov Form for Arbitrary Shifts<br/>Claude-Pierre Jeannerod, Vincent Neiger, Éric Schost, Gilles Villard | A fixed tie rule and normalization give a reproducible choice of pivots when comparing interpolation bases. |
 
-## Rank certificates
+## Rank profiles and certificates
 
 | Key | Year | Reference | Use |
 | --- | --- | --- | --- |
+| [DPS15](DPS15.md) | 2015 | Computing the Rank Profile Matrix<br/>Jean-Guillaume Dumas, Clément Pernet, Ziad Sultan | Each grade q has many intervals indexed by u. Once both weight cuts become prefixes, counting pivots inside the resulting rectangles replaces a new elimination for each u. |
+| [DPS17](DPS17.md) | 2017 | Fast Computation of the Rank Profile Matrix and the Generalized Bruhat Decomposition<br/>Jean-Guillaume Dumas, Clément Pernet, Ziad Sultan | The order of unprocessed coordinates matters when many rectangles share one elimination. The paper gives conditions to check if a faster pivot search replaces the simple row scan. |
 | [DK14](DK14.md) | 2014 | Essentially optimal interactive certificates in linear algebra<br/>Jean-Guillaume Dumas, Erich Kaltofen | A rank bound saves scalar interpolation constraints. This paper asks what evidence a verifier needs when the matrix is too expensive to reduce again. |
 | [DKLP20](DKLP20.md) | 2020 | Elimination-based certificates for triangular equivalence and rank profiles<br/>Jean-Guillaume Dumas, Erich Kaltofen, David Lucas, Clément Pernet | A choice of independent columns determines which coefficients of a right null vector can be free. Different choices can change the size of an explicit witness. |
 

@@ -1023,6 +1023,45 @@
     ]
   },
   {
+    "id": "8991a39f-a753-47cb-aeb3-6ecbe7f1583e",
+    "author": "gunjoh001",
+    "title": "How much slack is left after 26 kernel bounds?",
+    "revision": "d4f404e5fa811582f0cb36d64e233d9683f368dc",
+    "files": [
+      "ProximityPrize/SubmissionLower/Solution.lean",
+      "ProximityPrize/SubmissionLower/ScalarSource6978.lean",
+      "ProximityPrize/SubmissionLower/ScalarGrade6978.lean",
+      "ProximityPrize/SubmissionLower/ScalarCore6978.lean",
+      "ProximityPrize/SubmissionLower/Rank87Core.lean",
+      "ProximityPrize/SubmissionLower/Rank87E58_20.lean",
+      "ProximityPrize/SubmissionLower/LowMoment89.lean",
+      "ProximityPrize/SubmissionLower/LowProbes89.lean",
+      "ProximityPrize/SubmissionLower/Order2BankCore.lean",
+      "ProximityPrize/SubmissionLower/Order2OctSupply87.lean",
+      "ProximityPrize/SubmissionLower/PriceO2.lean"
+    ],
+    "concepts": [
+      "rank profile matrix",
+      "left and right kernels",
+      "prefix rank",
+      "Taylor coefficients",
+      "jet weight",
+      "pole moment",
+      "height intervals"
+    ],
+    "description": "The [public run](https://github.com/proximity-prize/proximity-prize/actions/runs/49702502116) ended on 16 December at 03:43 UTC. Lean aborted with exit code 134 when the system could not create a thread. The proof received no mathematical verdict. The accepted frontier at this snapshot is [69.87](5f282a0b.md).\n\nAt radius 190/603 the agreement target is 179,545. The [closing theorem](https://github.com/proximity-prize/proximity-prize/blob/d4f404e5fa811582f0cb36d64e233d9683f368dc/ProximityPrize/SubmissionLower/Solution.lean#L15-L33) splits heights into 1–2,403, 2,404–2,599, 2,600–2,983 and 2,984–34,125. Two changes can be checked independently of the build.\n\n**The scalar estimate.** The seven earlier blocks account for 67 rank units. This source uses 26 explicit kernel bounds worth 218 units, beyond 487 units saved by Hall cuts. The resulting bound of 580,189 leaves 220,229 units in the strict inequality. The fourteen blocks highlighted in [the previous experiment](../leads/scalar-blocks.md) are all present and achieve the predicted 76-unit gain. That observation compares the two tables. It makes no claim about how the solver selected the blocks.\n\n**The pole estimate.** In positions below the jet weight, the proof switches to raw Taylor coefficients. The four [trimmed moments](../leads/pole-moment.md) agree with those in [a 69.84 attempt](01382a78.md). That entry was rejected on the improvement rule. Matching numbers do not establish provenance.\n\n**What remains.** The [new rank sweep](../leads/rank-sweep.md) finds 117 blocks where the stated allowance exceeds the computed rank. Ten of them cover the scalar deficit for 69.90. Completing a proof still requires checking the entire source and adapting the other bounds at the new agreement count.",
+    "leads": "Start at (58,20). Check that eight independent column relations give a net saving of seven after the existing one-vector credit. Then try the other nine blocks.",
+    "status": "failed",
+    "date": "2026-12-16",
+    "url": "https://github.com/proximity-prize/proximity-prize/tree/d4f404e5fa811582f0cb36d64e233d9683f368dc/ProximityPrize/SubmissionLower",
+    "claimedCentiBits": 6989,
+    "related": [
+      "01382a78-ddad-4a13-bb42-db685f3a572c",
+      "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
+      "5f282a0b-5551-473b-87a5-6b7df15cfcbe"
+    ]
+  },
+  {
     "id": "d7cb7c38-cfc1-4e5e-9208-9cb511d43075",
     "author": "patternrecognition9-del",
     "title": "When can the pole degree exceed the overhead?",

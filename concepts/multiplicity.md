@@ -21,6 +21,7 @@ submissions:
 - 77f6590e-28a6-480e-b540-bccd544cf54a
 - 78870eea-f2c7-46bf-990f-c2d7c9d44bfc
 - 7c653bba-3e00-45cc-b35b-879422265b70
+- 8991a39f-a753-47cb-aeb3-6ecbe7f1583e
 - a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a
 - c749f0dd-e9f6-4c22-922f-825cca413a4b
 - d3c18418-814b-493e-ad03-baf29dad2120
@@ -40,6 +41,8 @@ relations:
   target: leads/line-rank.md
 - rel: motivates
   target: leads/local-cut.md
+- rel: motivates
+  target: leads/pole-moment.md
 - rel: motivates
   target: leads/residual-rank.md
 - rel: cites
@@ -96,6 +99,7 @@ At each layer check the residual coefficient box, the drop in local order and th
 - [Reducing repeated checking in a large multiplicity proof](../submissions/d48e9844.md) · RKursatV · cancelled · 69.82 claimed
 - [Which Taylor coefficients can be read directly?](../submissions/01382a78.md) · patternrecognition9-del · rejected · 69.84 claimed
 - [Moving the first height boundary to 2,418](../submissions/ea8ee432.md) · gunjoh001 · failed · 69.85 claimed
+- [How much slack is left after 26 kernel bounds?](../submissions/8991a39f.md) · gunjoh001 · failed · 69.89 claimed
 
 ## Research questions
 
@@ -106,6 +110,7 @@ At each layer check the residual coefficient box, the drop in local order and th
 - [What does one division by a graph save?](../leads/residual-rank.md)
 - [Which line coefficients add information?](../leads/line-rank.md)
 - [Does cancellation preserve the local length?](../leads/local-cut.md)
+- [How much does a raw Taylor test save?](../leads/pole-moment.md)
 
 ## Related concepts
 

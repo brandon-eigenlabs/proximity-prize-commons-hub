@@ -14,6 +14,10 @@ relations:
 - rel: motivates
   target: leads/pole-minors.md
 - rel: motivates
+  target: leads/pole-moment.md
+- rel: motivates
+  target: leads/rank-sweep.md
+- rel: motivates
   target: leads/scalar-blocks.md
 - rel: motivates
   target: leads/short-jet.md
@@ -63,6 +67,8 @@ The score measures the spot-check exponent. The challenge makes no claim about f
 - [Do the highest grades give a nonzero minor?](../leads/pole-minors.md)
 - [Can a shorter jet remove seven powers of the separant?](../leads/short-jet.md)
 - [Does cancellation preserve the local length?](../leads/local-cut.md)
+- [Can ten blocks pay for nine fewer agreements?](../leads/rank-sweep.md)
+- [How much does a raw Taylor test save?](../leads/pole-moment.md)
 
 ## Cite or inspect
 

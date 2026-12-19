@@ -24,6 +24,7 @@ submissions:
 - 5f282a0b-5551-473b-87a5-6b7df15cfcbe
 - 61206c71-82cd-45b9-92da-808fe3282bc1
 - 6cba90ab-6219-4de3-80af-2e03c43cd7a6
+- 8991a39f-a753-47cb-aeb3-6ecbe7f1583e
 - a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a
 - ba241ea9-2b2a-4050-bdc1-7dc048d2e49e
 - c749f0dd-e9f6-4c22-922f-825cca413a4b
@@ -103,6 +104,7 @@ Try to identify the largest loss in the rank inequality at the first failing hei
 - [Extending the low window with a pole-polynomial power](../submissions/ba241ea9.md) · gopikannappan · failed · 69.82 claimed
 - [Which Taylor coefficients can be read directly?](../submissions/01382a78.md) · patternrecognition9-del · rejected · 69.84 claimed
 - [Moving the first height boundary to 2,418](../submissions/ea8ee432.md) · gunjoh001 · failed · 69.85 claimed
+- [How much slack is left after 26 kernel bounds?](../submissions/8991a39f.md) · gunjoh001 · failed · 69.89 claimed
 - [When can the pole degree exceed the overhead?](../submissions/d7cb7c38.md) · patternrecognition9-del · rejected · 69.87 claimed
 
 ## Research questions
@@ -117,4 +119,4 @@ Try to identify the largest loss in the rank inequality at the first failing hei
 
 ## Related concepts
 
-[Multiplicity and common factors](multiplicity.md) · [Covering the overhead intervals](heights.md) · [Projection, slopes and seed degrees](geometry.md) · [Bounding the doubled list](lists.md) · [Footprints and high-order zeros](footprint.md) · [Polynomial translation in interpolation](shift.md) · [Mixed volume and coordinate boundaries](mixed.md) · [Which way does a rank bound go?](rank.md) · [What is the rank of a product of two spaces?](product-spaces.md) · [What survives division by a graph?](residuals.md) · [Directional derivatives and rank](directions.md) · [Rank over a fixed field](fixed-field.md) · [Rank bounds from null vectors](nullspace.md) · [Choosing independent columns of maximum weight](weighted-columns.md)
+[Multiplicity and common factors](multiplicity.md) · [Covering the overhead intervals](heights.md) · [Projection, slopes and seed degrees](geometry.md) · [Bounding the doubled list](lists.md) · [Footprints and high-order zeros](footprint.md) · [Polynomial translation in interpolation](shift.md) · [Mixed volume and coordinate boundaries](mixed.md) · [Which way does a rank bound go?](rank.md) · [What is the rank of a product of two spaces?](product-spaces.md) · [What survives division by a graph?](residuals.md) · [Directional derivatives and rank](directions.md) · [Rank over a fixed field](fixed-field.md) · [Rank bounds from null vectors](nullspace.md) · [Choosing independent columns of maximum weight](weighted-columns.md) · [Rank profile matrices](rank-profile.md)

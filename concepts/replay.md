@@ -14,6 +14,7 @@ submissions:
 - 5b6723c7-88c1-4778-9a21-06d1214ccc01
 - 5f282a0b-5551-473b-87a5-6b7df15cfcbe
 - 6230653b-cf38-4380-8daf-b2e7c9b81b8f
+- 8991a39f-a753-47cb-aeb3-6ecbe7f1583e
 - a4fbcd5d-a03b-40e2-957b-6a87e166c17b
 - ba241ea9-2b2a-4050-bdc1-7dc048d2e49e
 - be03bbed-d82a-47f2-b06f-199d027593f5
@@ -68,6 +69,7 @@ Compare submission ID, revision, score files and validation status. When a run f
 - [Separating proof reorganization from a mathematical gain](../submissions/c106f49f.md) · Mahmoud514 · cancelled · 69.82 claimed
 - [Reducing repeated checking in a large multiplicity proof](../submissions/d48e9844.md) · RKursatV · cancelled · 69.82 claimed
 - [What changed in the 69.81 replay?](../submissions/080a4c38.md) · terrapinelf · rejected · 69.81 claimed
+- [How much slack is left after 26 kernel bounds?](../submissions/8991a39f.md) · gunjoh001 · failed · 69.89 claimed
 - [When can the pole degree exceed the overhead?](../submissions/d7cb7c38.md) · patternrecognition9-del · rejected · 69.87 claimed
 
 ## Related concepts

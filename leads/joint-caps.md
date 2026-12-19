@@ -20,6 +20,7 @@ submissions:
 - 6cba90ab-6219-4de3-80af-2e03c43cd7a6
 - 77f6590e-28a6-480e-b540-bccd544cf54a
 - 7c653bba-3e00-45cc-b35b-879422265b70
+- 8991a39f-a753-47cb-aeb3-6ecbe7f1583e
 - a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a
 - ba241ea9-2b2a-4050-bdc1-7dc048d2e49e
 - c749f0dd-e9f6-4c22-922f-825cca413a4b
@@ -146,6 +147,7 @@ Show how the surviving triples control the actual quotient dimension on each liv
 - [Extending the low window with a pole-polynomial power](../submissions/ba241ea9.md) · gopikannappan · failed · 69.82 claimed
 - [Which Taylor coefficients can be read directly?](../submissions/01382a78.md) · patternrecognition9-del · rejected · 69.84 claimed
 - [Moving the first height boundary to 2,418](../submissions/ea8ee432.md) · gunjoh001 · failed · 69.85 claimed
+- [How much slack is left after 26 kernel bounds?](../submissions/8991a39f.md) · gunjoh001 · failed · 69.89 claimed
 - [When can the pole degree exceed the overhead?](../submissions/d7cb7c38.md) · patternrecognition9-del · rejected · 69.87 claimed
 
 ## Concepts

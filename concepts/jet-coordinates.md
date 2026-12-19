@@ -10,11 +10,15 @@ cites:
 - Zem20
 - mathlib-deriv
 submissions:
+- 01382a78-ddad-4a13-bb42-db685f3a572c
 - 5f282a0b-5551-473b-87a5-6b7df15cfcbe
+- 8991a39f-a753-47cb-aeb3-6ecbe7f1583e
 - a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a
 relations:
 - rel: motivates
   target: leads/local-cut.md
+- rel: motivates
+  target: leads/pole-moment.md
 - rel: motivates
   target: leads/short-jet.md
 - rel: cites
@@ -58,11 +62,14 @@ For S(X) = X⁵ over the field of five elements, which Hasse derivatives of posi
 
 - [Which seven blocks pay for nine agreements?](../submissions/5f282a0b.md) · gunjoh001 · 69.87 bits · accepted
 - [Why misses keep their full multiplicity](../submissions/a8a6ea55.md) · gunjoh001 · 69.86 bits · accepted
+- [Which Taylor coefficients can be read directly?](../submissions/01382a78.md) · patternrecognition9-del · rejected · 69.84 claimed
+- [How much slack is left after 26 kernel bounds?](../submissions/8991a39f.md) · gunjoh001 · failed · 69.89 claimed
 
 ## Research questions
 
 - [Can a shorter jet remove seven powers of the separant?](../leads/short-jet.md)
 - [Does cancellation preserve the local length?](../leads/local-cut.md)
+- [How much does a raw Taylor test save?](../leads/pole-moment.md)
 
 ## Related concepts
 

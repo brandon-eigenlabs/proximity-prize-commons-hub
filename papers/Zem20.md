@@ -10,6 +10,8 @@ relations:
 - rel: motivates
   target: leads/local-cut.md
 - rel: motivates
+  target: leads/pole-moment.md
+- rel: motivates
   target: leads/short-jet.md
 ---
 
@@ -52,6 +54,7 @@ Write the first two cleared derivatives of the branch as fractions. How does the
 
 - [Can a shorter jet remove seven powers of the separant?](../leads/short-jet.md)
 - [Does cancellation preserve the local length?](../leads/local-cut.md)
+- [How much does a raw Taylor test save?](../leads/pole-moment.md)
 
 ## Text consulted
 

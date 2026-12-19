@@ -9,7 +9,10 @@ cites:
 - DKLP20
 submissions:
 - 5f282a0b-5551-473b-87a5-6b7df15cfcbe
+- 8991a39f-a753-47cb-aeb3-6ecbe7f1583e
 relations:
+- rel: motivates
+  target: leads/rank-sweep.md
 - rel: motivates
   target: leads/scalar-blocks.md
 - rel: cites
@@ -44,11 +47,13 @@ Try two identical vectors in a claimed two-column certificate. Their products st
 ## Competition examples
 
 - [Which seven blocks pay for nine agreements?](../submissions/5f282a0b.md) · gunjoh001 · 69.87 bits · accepted
+- [How much slack is left after 26 kernel bounds?](../submissions/8991a39f.md) · gunjoh001 · failed · 69.89 claimed
 
 ## Research questions
 
 - [Which blocks cover ten fewer agreements?](../leads/scalar-blocks.md)
+- [Can ten blocks pay for nine fewer agreements?](../leads/rank-sweep.md)
 
 ## Related concepts
 
-[Which way does a rank bound go?](rank.md) · [Interpolation and local rank](interpolation.md) · [Reading a verification result](replay.md) · [Choosing independent columns of maximum weight](weighted-columns.md)
+[Which way does a rank bound go?](rank.md) · [Interpolation and local rank](interpolation.md) · [Reading a verification result](replay.md) · [Choosing independent columns of maximum weight](weighted-columns.md) · [Rank profile matrices](rank-profile.md)

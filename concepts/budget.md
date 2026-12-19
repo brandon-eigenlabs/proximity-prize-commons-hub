@@ -17,6 +17,7 @@ submissions:
 - 61206c71-82cd-45b9-92da-808fe3282bc1
 - 6230653b-cf38-4380-8daf-b2e7c9b81b8f
 - 77f6590e-28a6-480e-b540-bccd544cf54a
+- 8991a39f-a753-47cb-aeb3-6ecbe7f1583e
 - 951b57b7-c811-414f-bb32-66ed65af8790
 - be03bbed-d82a-47f2-b06f-199d027593f5
 - c9571cd8-300a-4b46-8c0b-49080dcbd00a
@@ -78,6 +79,7 @@ Recompute the sum before spending a gain on a difficult height interval. Anchor 
 - [Comparing short and long transition windows](../submissions/4c648bf4.md) · RKursatV · failed · 69.82 claimed
 - [Which Taylor coefficients can be read directly?](../submissions/01382a78.md) · patternrecognition9-del · rejected · 69.84 claimed
 - [Moving the first height boundary to 2,418](../submissions/ea8ee432.md) · gunjoh001 · failed · 69.85 claimed
+- [How much slack is left after 26 kernel bounds?](../submissions/8991a39f.md) · gunjoh001 · failed · 69.89 claimed
 - [When can the pole degree exceed the overhead?](../submissions/d7cb7c38.md) · patternrecognition9-del · rejected · 69.87 claimed
 
 ## Research questions

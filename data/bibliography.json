@@ -1725,7 +1725,8 @@
       ],
       "transfer_status": "positive-lead",
       "concepts": [
-        "nullspace"
+        "nullspace",
+        "rank-profile"
       ],
       "limitations": "The benchmark needs only an upper bound. A rank profile asks for the first independent positions in a fixed order and can require substantially more evidence."
     },
@@ -2090,6 +2091,74 @@
         "local-length"
       ],
       "limitations": "These tags supply the ring and cycle conventions. The specialized polynomial identity, the regularity of the curve and the coefficient field in the Lean proof each require a separate check."
+    },
+    {
+      "id": "DPS15",
+      "authors": [
+        "Jean-Guillaume Dumas",
+        "Clément Pernet",
+        "Ziad Sultan"
+      ],
+      "title": "Computing the Rank Profile Matrix",
+      "year": 2015,
+      "venue": "Proceedings of the 2015 ACM International Symposium on Symbolic and Algebraic Computation, pp. 149–156",
+      "relevance": "Each grade q has many intervals indexed by u. Once both weight cuts become prefixes, counting pivots inside the resulting rectangles replaces a new elimination for each u.",
+      "identifiers": {
+        "doi": "10.1145/2755996.2756682",
+        "arxiv": "1501.05239v2",
+        "url": "https://doi.org/10.1145/2755996.2756682"
+      },
+      "locators": [
+        {
+          "location": "Theorem 1 · PDF p. 3",
+          "claim": "Over a field, one uniquely determined sub-permutation matrix records the ranks of every leading rectangle."
+        },
+        {
+          "location": "Table 1 · PDF p. 11",
+          "claim": "The table separates pivot orders and permutations by which rank information survives elimination."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "rank-profile"
+      ],
+      "limitations": "The pivot pattern gives ranks. To certify a saving through the proof’s existing interface, supply kernel vectors and an independence check as well."
+    },
+    {
+      "id": "DPS17",
+      "authors": [
+        "Jean-Guillaume Dumas",
+        "Clément Pernet",
+        "Ziad Sultan"
+      ],
+      "title": "Fast Computation of the Rank Profile Matrix and the Generalized Bruhat Decomposition",
+      "year": 2017,
+      "venue": "Journal of Symbolic Computation 83, pp. 187–210",
+      "relevance": "The order of unprocessed coordinates matters when many rectangles share one elimination. The paper gives conditions to check if a faster pivot search replaces the simple row scan.",
+      "identifiers": {
+        "doi": "10.1016/j.jsc.2016.11.011",
+        "arxiv": "1601.01798v2",
+        "url": "https://doi.org/10.1016/j.jsc.2016.11.011"
+      },
+      "locators": [
+        {
+          "location": "Theorem 3 · PDF p. 5",
+          "claim": "The field case again identifies the unique profile that preserves all leading ranks."
+        },
+        {
+          "location": "Theorem 20 · PDF p. 12",
+          "claim": "A partial PLUQ analysis tracks how the pivot search and the order of the remaining rows and columns affect recovery of the profile."
+        },
+        {
+          "location": "Theorem 21 · PDF p. 20",
+          "claim": "A PLUQ factorization that reveals the profile yields an LEU decomposition with that profile as its middle matrix."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "rank-profile"
+      ],
+      "limitations": "The ring generalizations are unnecessary over the prime field used here. This journal version extends the conference treatment and counts as a separate bibliographic entry, not an independent replication."
     }
   ],
   "rights_notice": "Curated metadata and original mappings only. Authors retain rights to their papers, proofs, code and notes. No additional permission to redistribute is granted here."

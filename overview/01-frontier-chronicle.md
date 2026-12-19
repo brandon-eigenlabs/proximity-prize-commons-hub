@@ -21,4 +21,6 @@ The [69.85 entry](../submissions/5b6723c7.md) was accepted on its second run. Th
 
 The 69.87 submissions used the same agreement count. On 16 December, [gunjoh001’s proof](../submissions/5f282a0b.md) set the new best. Yukon rejected [the other submission](../submissions/d7cb7c38.md) for failing to improve it. The second solver’s split by pole degree remains a mathematical lead.
 
+The [69.89 attempt](../submissions/8991a39f.md) failed on 16 December when Lean could not create a thread. Its two numerical ideas can still be tested. [Recompute the prefix ranks](../leads/rank-sweep.md) or [check the reduced pole moments](../leads/pole-moment.md). The accepted score stayed at 69.87.
+
 Compare the [earlier approaches](../comparison.md), [all accepted results](../results.md), [claimed scores and validation outcomes](../submissions/README.md) and [declared dependencies](02-attribution.md).

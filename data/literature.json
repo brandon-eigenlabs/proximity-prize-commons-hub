@@ -2769,6 +2769,97 @@
       "lead": "Take a principal equation, multiply it by a seventh power, and compute the two lengths at a prime containing the multiplier. Which hypothesis breaks?",
       "checked_version": "cc65210074bb683131f64e0961288688f7791920",
       "version_note": "The year identifies the consulted version. The tag links track the live text. The two source links pin the chapters used for the comparison."
+    },
+    {
+      "id": "DPS15",
+      "title": "Computing the Rank Profile Matrix",
+      "authors": [
+        "Jean-Guillaume Dumas",
+        "Clément Pernet",
+        "Ziad Sultan"
+      ],
+      "year": 2015,
+      "venue": "Proceedings of the 2015 ACM International Symposium on Symbolic and Algebraic Computation, pp. 149–156",
+      "status": "ISSAC conference paper",
+      "urls": [
+        "https://doi.org/10.1145/2755996.2756682",
+        "https://arxiv.org/abs/1501.05239v2"
+      ],
+      "identifiers": {
+        "doi": "10.1145/2755996.2756682",
+        "arxiv": "1501.05239v2"
+      },
+      "concepts": [
+        "rank profile matrix",
+        "Gaussian elimination",
+        "pivot order",
+        "finite fields"
+      ],
+      "citations": [
+        {
+          "location": "Theorem 1 · PDF p. 3",
+          "url": "https://arxiv.org/pdf/1501.05239v2#page=3",
+          "summary": "Over a field, one uniquely determined sub-permutation matrix records the ranks of every leading rectangle."
+        },
+        {
+          "location": "Table 1 · PDF p. 11",
+          "url": "https://arxiv.org/pdf/1501.05239v2#page=11",
+          "summary": "The table separates pivot orders and permutations by which rank information survives elimination."
+        }
+      ],
+      "relevance": "Each grade q has many intervals indexed by u. Once both weight cuts become prefixes, counting pivots inside the resulting rectangles replaces a new elimination for each u.",
+      "limits": "The pivot pattern gives ranks. To certify a saving through the proof’s existing interface, supply kernel vectors and an independence check as well.",
+      "lead": "Sort rows by increasing weight, then reverse only the column order. Which threshold now selects a prefix?",
+      "checked_version": "1501.05239v2",
+      "version_note": "Page and theorem numbers refer to arXiv 1501.05239v2. The year follows the publication."
+    },
+    {
+      "id": "DPS17",
+      "title": "Fast Computation of the Rank Profile Matrix and the Generalized Bruhat Decomposition",
+      "authors": [
+        "Jean-Guillaume Dumas",
+        "Clément Pernet",
+        "Ziad Sultan"
+      ],
+      "year": 2017,
+      "venue": "Journal of Symbolic Computation 83, pp. 187–210",
+      "status": "Journal extension of DPS15",
+      "urls": [
+        "https://doi.org/10.1016/j.jsc.2016.11.011",
+        "https://arxiv.org/abs/1601.01798v2"
+      ],
+      "identifiers": {
+        "doi": "10.1016/j.jsc.2016.11.011",
+        "arxiv": "1601.01798v2"
+      },
+      "concepts": [
+        "rank profile matrix",
+        "Gaussian elimination",
+        "pivot order",
+        "finite fields"
+      ],
+      "citations": [
+        {
+          "location": "Theorem 3 · PDF p. 5",
+          "url": "https://arxiv.org/pdf/1601.01798v2#page=5",
+          "summary": "The field case again identifies the unique profile that preserves all leading ranks."
+        },
+        {
+          "location": "Theorem 20 · PDF p. 12",
+          "url": "https://arxiv.org/pdf/1601.01798v2#page=12",
+          "summary": "A partial PLUQ analysis tracks how the pivot search and the order of the remaining rows and columns affect recovery of the profile."
+        },
+        {
+          "location": "Theorem 21 · PDF p. 20",
+          "url": "https://arxiv.org/pdf/1601.01798v2#page=20",
+          "summary": "A PLUQ factorization that reveals the profile yields an LEU decomposition with that profile as its middle matrix."
+        }
+      ],
+      "relevance": "The order of unprocessed coordinates matters when many rectangles share one elimination. The paper gives conditions to check if a faster pivot search replaces the simple row scan.",
+      "limits": "The ring generalizations are unnecessary over the prime field used here. This journal version extends the conference treatment and counts as a separate bibliographic entry, not an independent replication.",
+      "lead": "Use the 2 by 2 exchange matrix. Show why the row and column rank profiles separately cannot determine the rank of the top left entry.",
+      "checked_version": "1601.01798v2",
+      "version_note": "Page and theorem numbers refer to arXiv 1601.01798v2. The year follows the publication."
     }
   ],
   "leads": [
@@ -2957,7 +3048,7 @@
         "DKLP20",
         "benchmark"
       ],
-      "status": "Exact finite-field computation, Lean certificates open",
+      "status": "Fourteen predictions matched in a later source, full proof unjudged",
       "summary": "Which individual scalar blocks can pay for ten fewer agreements? Compare the caps in the 69.87 submission with the ranks over the challenge field. Account for an existing witness before adding its replacement.",
       "next_step": "Start with block (67,15). Compute the rank and compare the nine-dimensional left nullspace with the single direction already used. Then check all eight proposed changes to the prefix sum."
     },
@@ -3009,6 +3100,28 @@
       "status": "Local equivalence proved in Lean, global degree savings open",
       "summary": "At a prime where the separant is invertible, the shorter membership test preserves the local intersection length. It also preserves the minimal-prime test and the next derivative check in the accepted 69.87 source.",
       "next_step": "In the ring of polynomials in x and y over a field, localize the ideals generated by x⁷y and by y first at (y) and then at (x). Compare lengths before looking at the code."
+    },
+    {
+      "id": "rank-sweep",
+      "sources": [
+        "DPS15",
+        "DPS17",
+        "DKLP20",
+        "benchmark"
+      ],
+      "status": "Two numerical checks, Lean certificates open",
+      "summary": "Ten blocks save 67 rank units beyond the public 69.89 estimate. This clears the scalar inequality at 179,536 agreements. The full scan identifies a limit of the same source at 69.93.",
+      "next_step": "Generate the eight independent relations for (58,20) and verify their products and free coordinates before reading the result for the other nine blocks."
+    },
+    {
+      "id": "pole-moment",
+      "sources": [
+        "benchmark",
+        "Zem20"
+      ],
+      "status": "Four exact integer checks, a further reduction open",
+      "summary": "At jet weight w, the first w Taylor coefficients admit tests with zero degree charge. Recomputing four source moments shows savings of 19.47% to 20.89% in this term.",
+      "next_step": "For the triple (2,1,1), identify the last raw Taylor test and the first ordinary one. Compute the saving before summing over the whole source."
     }
   ]
 }

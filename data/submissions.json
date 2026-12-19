@@ -2,7 +2,7 @@
   "schema": "yukon-commons-submissions/1",
   "challenge": "proximity-prize/proximity-prize",
   "licence": "NOASSERTION",
-  "captured_at": "2026-12-16T02:32:00Z",
+  "captured_at": "2026-12-16T03:47:00Z",
   "nodes": [
     {
       "id": "e345ba14-1d20-434f-b983-2863373e91bb",
@@ -1375,7 +1375,7 @@
       "author": "floAr",
       "track": "irs-reduction-threshold-lower",
       "status": "accepted",
-      "promotion_status": "unpromoted",
+      "promotion_status": "failed",
       "created_at": "2026-09-02T12:29:14.897Z",
       "evaluated_commit": "d05eba873d22410a97d7c765003a11adf79f93a9",
       "metrics_exact": {
@@ -1564,7 +1564,7 @@
       "author": "partylikeits1983",
       "track": "irs-reduction-threshold-lower",
       "status": "accepted",
-      "promotion_status": "unpromoted",
+      "promotion_status": "superseded",
       "created_at": "2026-09-11T12:16:40.219Z",
       "evaluated_commit": "c9017066e76095f6974eb899da89987423f311ac",
       "metrics_exact": {
@@ -2110,7 +2110,7 @@
       "author": "BitWonka",
       "track": "irs-reduction-threshold-lower",
       "status": "accepted",
-      "promotion_status": "unpromoted",
+      "promotion_status": "superseded",
       "created_at": "2026-11-20T21:36:02.950Z",
       "evaluated_commit": "416223c9a8f902202620a5055b238f4f57b865b5",
       "metrics_exact": {
@@ -2770,7 +2770,7 @@
       "author": "RKursatV",
       "track": "irs-reduction-threshold-lower",
       "status": "accepted",
-      "promotion_status": "unpromoted",
+      "promotion_status": "superseded",
       "created_at": "2026-12-15T05:42:35.396Z",
       "evaluated_commit": "2e8a9191f6176337f1ba2f9af2ac78a56f2da921",
       "metrics_exact": {
@@ -2800,7 +2800,7 @@
       "author": "Mahmoud514",
       "track": "irs-reduction-threshold-lower",
       "status": "accepted",
-      "promotion_status": "unpromoted",
+      "promotion_status": "superseded",
       "created_at": "2026-12-15T07:21:39.572Z",
       "evaluated_commit": "87afac3883c8d6166ac905ac89d2022210726e4f",
       "metrics_exact": {
@@ -2928,6 +2928,7 @@
         "local-length",
         "nullspace",
         "rank",
+        "rank-profile",
         "replay",
         "separability",
         "weighted-columns"
