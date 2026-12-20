@@ -61,4 +61,4 @@ Start with the [69.79 proof](be03bbed.md), or use the [worked example](../worked
 
 ## How to interpret a result
 
-Only accepted rows have official scores. A missing score can result from the execution or validation process. This label alone does not identify an incorrect mathematical step. Use the linked file at the exact commit to check a proposed idea.
+Only accepted rows in these tables have official scores. A missing score can result from the execution or validation process. This label alone does not identify an incorrect mathematical step. Use the linked file at the exact commit to check a proposed idea. Every rejected, failed and cancelled submission is listed with its outcome in [negative results](../negatives/README.md), including the official scores of the 81 verified submissions that did not beat the best.

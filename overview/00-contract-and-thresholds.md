@@ -33,6 +33,7 @@ For $n=262144$, compute $A=n-\lfloor nP/Q\rfloor$. There are two distinct numeri
 | [70.19](https://github.com/proximity-prize/proximity-prize/tree/f9d6775150c05a6500b3af6e79496e7b9b68679b/ProximityPrize/SubmissionLower) | 443/1401 | 179,254 | −10 |
 | [70.20](https://github.com/proximity-prize/proximity-prize/tree/6cbac7e3636e46c09562dcd5fefe60df0bb3be37/ProximityPrize/SubmissionLower) | 956/3023 | 179,244 | −10 |
 | [70.24](https://github.com/proximity-prize/proximity-prize/tree/61a6733d3e3d84827c0a419e343c57a056280c24/ProximityPrize/SubmissionLower) | 305/964 | 179,205 | −39 |
+| [70.29](https://github.com/proximity-prize/proximity-prize/tree/527f77c6ae2c657d4485e94a15766319c6c25610/ProximityPrize/SubmissionLower) | 170/537 | 179,157 | −48 |
 
 The [threshold table](../targets.md) tells you when the second test can pass for a given agreement count. [The worked example](../worked.md) shows how much more the first test requires. Changing a score file alone cannot produce the Lean witness.
 

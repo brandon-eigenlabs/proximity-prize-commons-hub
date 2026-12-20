@@ -2,9 +2,9 @@
 
 A reading guide to the **KoalaBear lower track**. Follow a proof from the protocol statement to a specific Lean line, compare the published radii or find a research question with a concrete first test.
 
-**v0.21.0** · Competition results as of 2026-12-19 18:31 UTC · 57 research works · 6 primary references · 30 concepts · 33 proof notes · 145 accepted records
+**v0.22.0** · Competition results as of 2026-12-20 07:43 UTC · 57 research works · 6 primary references · 30 concepts · 33 proof notes · 146 accepted records
 
-The highest accepted result in this snapshot is **70.24 bits** at `305/964`, with **179,205 agreements**. [Open the source](https://github.com/proximity-prize/proximity-prize/tree/61a6733d3e3d84827c0a419e343c57a056280c24/ProximityPrize/SubmissionLower) · [Check the live leaderboard](https://better.codes/)
+The highest accepted result in this snapshot is **70.29 bits** at `170/537`, with **179,157 agreements**. [Open the source](https://github.com/proximity-prize/proximity-prize/tree/527f77c6ae2c657d4485e94a15766319c6c25610/ProximityPrize/SubmissionLower) · [Check the live leaderboard](https://better.codes/)
 
 [Proof contract](overview/00-contract-and-thresholds.md) · [Publication timeline](overview/01-frontier-chronicle.md) · [Credits and dependencies](overview/02-attribution.md) · [Collection and rights](COMMONS.md)
 
@@ -17,11 +17,13 @@ The highest accepted result in this snapshot is **70.24 bits** at `305/964`, wit
 | Find a useful theorem | [Annotated bibliography](papers/README.md) → [interleaving](concepts/interleaving.md) → [scope checks](concepts/scope.md) |
 | Try a small calculation | [Double zeros on a 3 × 3 grid](leads/fibre-count.md) → [footprints](concepts/footprint.md) → [local rank](concepts/interpolation.md) |
 | Explore a better bound | [Centibit thresholds](targets.md) → [joint degrees](leads/degree-support.md) → [why direct shortening is expensive](leads/shortening.md) |
+| Avoid a known dead end | [Negative results](negatives/README.md) → [why unrestricted shortening costs too much](negatives/direct-shortening.md) |
+| Reuse a failed approach | [Check why a run failed first](negatives/outcome-verifier-verdict.md) → [every unaccepted submission](data/unaccepted.json) |
 | Inspect the evidence | [Accepted results](results.md) · [arithmetic and sources](methods.md) · [all concepts](concepts/README.md) · [research questions](leads/README.md) |
 
 ## What changed between 69.82 and the 69.89 attempt?
 
-**Update for edition 021** (Yukon snapshot 2026-12-19 18:31 UTC): the accepted frontier rose from 69.87 to 70.24. The 15 new accepted records are in the [results](results.md) and the [timeline](overview/01-frontier-chronicle.md). The questions below describe the state at 69.87.
+**Update for edition 022** (Yukon snapshot 2026-12-20 07:43 UTC): the accepted frontier rose from 69.87 to 70.29. The 16 new accepted records are in the [results](results.md) and the [timeline](overview/01-frontier-chronicle.md). The questions below describe the state at 69.87.
 
 | Result | Radius | Required agreements | What to read |
 | --- | --- | ---: | --- |
@@ -79,8 +81,8 @@ The exact fraction matters. Moving anywhere inside the 179,643-agreement cell st
 
 [BibTeX](data/bibliography.bib) · [CSL-JSON](data/bibliography.csl.json) · [Reading notes](data/literature.json) · [Proof notes](data/proof-notes.json) · [Results CSV](data/accepted.csv) · [JSON-LD graph](data/graph.jsonld)
 
-[Bibliography with locators](data/bibliography.json) · [Accepted snapshot](data/frontier.json) · [Lineage](data/submissions.json) · [Lead tests](data/leads.json) · [Typed graph](data/semantic-graph.jsonld) · [Inventory](inventory.json)
+[Bibliography with locators](data/bibliography.json) · [Accepted snapshot](data/frontier.json) · [Lineage](data/submissions.json) · [Lead tests](data/leads.json) · [Typed graph](data/semantic-graph.jsonld) · [Unaccepted submissions](data/unaccepted.json) · [Negative results](data/negatives.json) · [Inventory](inventory.json)
 
-[Cite this hub](COMMONS.md#cite-this-hub) · [Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-021) · [Research Commons repository](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub) · [Report a correction](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new)
+[Cite this hub](COMMONS.md#cite-this-hub) · [Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-022) · [Research Commons repository](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub) · [Report a correction](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new)
 
 This independent reading guide uses AI-assisted curation. It carries no endorsement from the competition or the authors of the linked works. Cite the original proofs and papers for their results.

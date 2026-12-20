@@ -1,7 +1,7 @@
 {
   "challenge": "proximity-prize/proximity-prize",
   "track": "irs-reduction-threshold-lower",
-  "captured_at": "2026-12-19T18:31:00Z",
+  "captured_at": "2026-12-20T07:43:00Z",
   "licence": "NOASSERTION",
   "rights_notice": "Curated metadata and original mappings only. Authors retain rights to their papers, proofs, code and notes. No additional permission to redistribute is granted here.",
   "entries": [
@@ -1939,6 +1939,33 @@
       "id": "ce5b8659-f933-4cdb-b150-1a27e3adee88",
       "declaration": "provided",
       "proposals": [],
+      "confirmed": []
+    },
+    {
+      "id": "d21263ac-784b-4019-8989-905bdece507f",
+      "declaration": "provided",
+      "proposals": [
+        {
+          "dependency_id": "e7c1473d-5784-42d2-8aa3-b6b6c6c3a987",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "6235e6d6-824c-4261-ba34-5b5b8fb9b73b",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "675569c4-4dfd-4bfe-9814-58214e0738ad",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "22378562-11d8-401a-b77d-04949e35212d",
+          "origin": "declaration",
+          "status": "pending"
+        }
+      ],
       "confirmed": []
     },
     {

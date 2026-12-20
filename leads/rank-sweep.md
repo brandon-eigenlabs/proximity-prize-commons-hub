@@ -35,7 +35,7 @@ relations:
 
 **Two numerical checks, Lean certificates open**
 
-**Update for edition 021** (Yukon snapshot 2026-12-19 18:31 UTC): the accepted frontier is now [70.24 bits](../results.md). This page describes the state at 69.87.
+**Update for edition 022** (Yukon snapshot 2026-12-20 07:43 UTC): the accepted frontier is now [70.29 bits](../results.md). This page describes the state at 69.87.
 
 Ten blocks save 67 rank units beyond the public 69.89 estimate. This clears the scalar inequality at 179,536 agreements. The full scan identifies a limit of the same source at 69.93.
 
