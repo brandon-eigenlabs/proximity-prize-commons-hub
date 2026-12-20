@@ -1,0 +1,380 @@
+{
+  "schema": "yukon-commons-negatives/1",
+  "challenge": "proximity-prize/proximity-prize",
+  "as_of": "2026-12-20",
+  "licence": "NOASSERTION",
+  "rights_notice": "Curated metadata and original mappings only. Authors retain rights to their papers, proofs, code and notes. No additional permission to redistribute is granted here.",
+  "negatives": [
+    {
+      "id": "direct-shortening",
+      "title": "Why unrestricted shortening costs too much",
+      "kind": "resource-bound",
+      "page": "negatives/direct-shortening.md",
+      "status": "refuted-negative",
+      "claim_ruled_out": "Shorten every witness in all possible ways until a residual Johnson inequality holds, then multiply a positive integer exception bound by the direct double-counting factor. This strategy already spends more than the whole error budget at each of three nearby cuts.",
+      "revisit_if": "A branch that already shares fixed coordinates might avoid the multiplier. The restricted shortening lead asks how to prove that structure.",
+      "leads": [
+        "direct-shortening",
+        "shortening"
+      ],
+      "cites": [
+        "Jo26-shortening"
+      ],
+      "submissions": [
+        "6cba90ab-6219-4de3-80af-2e03c43cd7a6"
+      ]
+    },
+    {
+      "id": "limit-boundary",
+      "title": "The boundary test finds no missed point",
+      "kind": "lead-limit",
+      "page": "leads/boundary.md",
+      "status": "active-lead",
+      "claim_ruled_out": "That the boundary example shows a missed point in the submitted four-jet proof. It is a way to test a proposed improvement, and it gives no evidence of one.",
+      "revisit_if": "A count saves a unit after the boundary cost without missing an axial solution or double counting an exceptional curve.",
+      "leads": [
+        "boundary"
+      ],
+      "cites": [],
+      "submissions": []
+    },
+    {
+      "id": "limit-fixed-rank",
+      "title": "The two-orbit test can miss independence from degree seven",
+      "kind": "lead-limit",
+      "page": "leads/fixed-rank.md",
+      "status": "active-lead",
+      "claim_ruled_out": "That the two-orbit symbolic test detects independence over the fixed field at every degree. From degree seven it can miss it, and a pair independent over the constants can be dependent over the fixed field.",
+      "revisit_if": "Scalar extension keeps the independence, and the available orbits cannot all lie in the exceptional set.",
+      "leads": [
+        "fixed-rank"
+      ],
+      "cites": [],
+      "submissions": []
+    },
+    {
+      "id": "limit-folded",
+      "title": "A nonzero minor alone cannot close the folded rank estimate",
+      "kind": "lead-limit",
+      "page": "leads/folded.md",
+      "status": "active-lead",
+      "claim_ruled_out": "That a nonvanishing minor over a rational function field alone closes the rank estimate. The computation over seven elements is an illustration and establishes no improvement to a certified prize score.",
+      "revisit_if": "An upper bound on the rank of the original map is available, not only a lower bound from a nonzero determinant.",
+      "leads": [
+        "folded"
+      ],
+      "cites": [],
+      "submissions": []
+    },
+    {
+      "id": "limit-joint-caps",
+      "title": "Fewer exponent triples do not by themselves save conditions",
+      "kind": "lead-limit",
+      "page": "leads/joint-caps.md",
+      "status": "active-lead",
+      "claim_ruled_out": "That excluding 449 exponent triples in the numerical relaxation saves 449 linear conditions. A triple can satisfy the five bounds without arising from any product of factors.",
+      "revisit_if": "A proposed saving bounds the required dimension in the correct direction.",
+      "leads": [
+        "joint-caps"
+      ],
+      "cites": [],
+      "submissions": []
+    },
+    {
+      "id": "limit-line-rank",
+      "title": "A local count alone gives no independence",
+      "kind": "lead-limit",
+      "page": "leads/line-rank.md",
+      "status": "active-lead",
+      "claim_ruled_out": "That a local count of line coefficients gives independent conditions across different points. A sparse support can lose rank sooner: on two lines it predicts twice the actual rank.",
+      "revisit_if": "The available directions determine the required coefficients.",
+      "leads": [
+        "line-rank"
+      ],
+      "cites": [],
+      "submissions": []
+    },
+    {
+      "id": "limit-pole-minors",
+      "title": "A smaller pole moment does not carry over to soundness",
+      "kind": "lead-limit",
+      "page": "leads/pole-minors.md",
+      "status": "active-lead",
+      "claim_ruled_out": "That the saving of about 0.057% of one pole moment gives a matching gain in soundness.",
+      "revisit_if": "The smaller bound is used only where a minor is known to be nonzero, carried through the local pole tests, and checked against the final budget.",
+      "leads": [
+        "pole-minors"
+      ],
+      "cites": [],
+      "submissions": []
+    },
+    {
+      "id": "limit-pole-moment",
+      "title": "A lower-degree replacement fails where the top class is independent",
+      "kind": "lead-limit",
+      "page": "leads/pole-moment.md",
+      "status": "active-lead",
+      "claim_ruled_out": "That the proposed lower-degree replacement works at every triple. It cannot work at a triple whose highest seed-degree class is independent modulo the lower probes.",
+      "revisit_if": "A lower-degree combination respects the same clipped support and still implies vanishing of the original family.",
+      "leads": [
+        "pole-moment"
+      ],
+      "cites": [],
+      "submissions": []
+    },
+    {
+      "id": "limit-product-rank",
+      "title": "A dimension count alone can fail for products",
+      "kind": "lead-limit",
+      "page": "leads/product-rank.md",
+      "status": "active-lead",
+      "claim_ruled_out": "That a dimension count alone gives the needed upper bound. Four independent products show that it can fail, and zero divisors in a local jet algebra break the injectivity argument.",
+      "revisit_if": "Every zero divisor is accounted for, the field quotient keeps a controlled kernel, and an upper bound is obtained where one is needed.",
+      "leads": [
+        "product-rank"
+      ],
+      "cites": [],
+      "submissions": []
+    },
+    {
+      "id": "limit-rank-sweep",
+      "title": "The rank sweep stops short of 69.93 for the fixed source",
+      "kind": "lead-limit",
+      "page": "leads/rank-sweep.md",
+      "status": "active-lead",
+      "claim_ruled_out": "That squeezing the ranks of the exact blocks reaches 69.93 with the scalar argument. For the fixed source the search ends at an improvement of 279 units, and 69.93 needs 293.",
+      "revisit_if": "Change the source or the other terms of the inequality.",
+      "leads": [
+        "rank-sweep"
+      ],
+      "cites": [],
+      "submissions": []
+    },
+    {
+      "id": "limit-short-jet",
+      "title": "The shorter jet gives no membership test at primes containing A",
+      "kind": "lead-limit",
+      "page": "leads/short-jet.md",
+      "status": "active-lead",
+      "claim_ruled_out": "That the factorization alone gives a membership test for the new numerator at a prime containing A, the derivative of g in the last jet coordinate.",
+      "revisit_if": "The case of a prime containing A is checked before a membership test is changed.",
+      "leads": [
+        "short-jet"
+      ],
+      "cites": [],
+      "submissions": []
+    },
+    {
+      "id": "limit-slope-test",
+      "title": "A first-order solution does not prove a branch",
+      "kind": "lead-limit",
+      "page": "leads/slope-test.md",
+      "status": "active-lead",
+      "claim_ruled_out": "That a formal first-order solution proves that a branch exists. The finite example also supplies no numerical saving for the competition.",
+      "revisit_if": "A further equation or a separate count settles each root that permits more than one first-order slope.",
+      "leads": [
+        "slope-test"
+      ],
+      "cites": [],
+      "submissions": []
+    },
+    {
+      "id": "limit-two-boxes",
+      "title": "Prize labels are not a Cartesian grid",
+      "kind": "lead-limit",
+      "page": "leads/two-boxes.md",
+      "status": "active-lead",
+      "claim_ruled_out": "That the labels can be treated as every point on a product of two independent sets. The two seed coordinates of a prize label are related by Frobenius.",
+      "revisit_if": "A proof connects the grid count to the particular quotient space.",
+      "leads": [
+        "two-boxes"
+      ],
+      "cites": [],
+      "submissions": []
+    },
+    {
+      "id": "discussion-530",
+      "title": "A local bound between 68.04 and 69.00, and what stops it from holding globally",
+      "kind": "reported",
+      "page": "negatives/README.md",
+      "status": "unaccepted-lead",
+      "claim_ruled_out": "The thread reports a bound that holds locally in this range, and an obstacle to combining the local bounds into one for the whole problem. The hub has not tested it.",
+      "revisit_if": null,
+      "leads": [],
+      "cites": [],
+      "submissions": [],
+      "url": "https://github.com/proximity-prize/proximity-prize/discussions/530"
+    },
+    {
+      "id": "discussion-558",
+      "title": "Proofs that run out of Lean's time or heartbeat allowance during verification",
+      "kind": "reported",
+      "page": "negatives/README.md",
+      "status": "unaccepted-lead",
+      "claim_ruled_out": "The thread reports proofs that exceeded Lean's limits on checking time and heartbeats, and attempts to bring them under those limits. The hub has not tested it.",
+      "revisit_if": null,
+      "leads": [],
+      "cites": [],
+      "submissions": [],
+      "url": "https://github.com/proximity-prize/proximity-prize/discussions/558"
+    },
+    {
+      "id": "discussion-560",
+      "title": "A cost count: at 68.07, each known family of witnesses needs more than the budget",
+      "kind": "reported",
+      "page": "negatives/README.md",
+      "status": "unaccepted-lead",
+      "claim_ruled_out": "The thread reports that reaching 68.07 costs more than the budget allows with each witness construction known so far. The hub has not tested it.",
+      "revisit_if": null,
+      "leads": [],
+      "cites": [],
+      "submissions": [],
+      "url": "https://github.com/proximity-prize/proximity-prize/discussions/560"
+    },
+    {
+      "id": "outcome-packaging",
+      "title": "Submissions refused before any run",
+      "kind": "outcome-class",
+      "page": "negatives/outcome-packaging.md",
+      "status": "unaccepted-lead",
+      "claim_ruled_out": "That Yukon evaluates a submission whose archive is empty, has no code changes, or expands to more than 4,194,304 bytes. Yukon refused all 25 such submissions at intake, before any run: 11 without code changes, 9 too large and 5 empty.",
+      "revisit_if": "If Yukon changes its intake rules. Before you submit, check that the archive holds your changes and expands to at most 4,194,304 bytes.",
+      "leads": [],
+      "cites": [],
+      "submissions": [],
+      "outcome_class": "packaging",
+      "rows": 25
+    },
+    {
+      "id": "outcome-claim-gate",
+      "title": "Claims that did not clear the improvement rule",
+      "kind": "outcome-class",
+      "page": "negatives/outcome-claim-gate.md",
+      "status": "unaccepted-lead",
+      "claim_ruled_out": "That a claimed score clears Yukon's improvement rule without exceeding the best accepted score. Yukon refused 26 claims at intake and cancelled 30 runs after they had started. 28 of those 30 claimed more than the best accepted score when they were submitted, and in 28 the best score rose before the outcome.",
+      "revisit_if": "Resubmit when your claim exceeds the current best accepted score. A claim that ties it is refused: d7cb7c38 tied the promoted 69.87 score. 8 of the 30 runs started more than 90 days before the snapshot. GitHub keeps Actions logs for 90 days by default, so their logs may be gone.",
+      "leads": [],
+      "cites": [],
+      "submissions": [
+        "01382a78-ddad-4a13-bb42-db685f3a572c",
+        "080a4c38-8d64-4eee-bebb-7e271db33e91",
+        "d7cb7c38-cfc1-4e5e-9208-9cb511d43075"
+      ],
+      "outcome_class": "claim-gate",
+      "rows": 56
+    },
+    {
+      "id": "outcome-below-best",
+      "title": "Verified scores that did not beat the best",
+      "kind": "outcome-class",
+      "page": "negatives/outcome-below-best.md",
+      "status": "refuted-negative",
+      "claim_ruled_out": "That these 81 verified submissions improved the best accepted score. Each was verified and has an exact official score, listed below. Against the best score when they were created, 37 equalled it, 27 were above it and 17 were below it; all 27 above it had been equalled (12) or passed (15) by the time Yukon decided.",
+      "revisit_if": "Reuse an approach from this list only after checking that its challenge version matches the current contract (v31 for the current best). To build on one, cite its submission ID and evaluated commit.",
+      "leads": [],
+      "cites": [],
+      "submissions": [],
+      "outcome_class": "below-best",
+      "rows": 81
+    },
+    {
+      "id": "outcome-verifier-verdict",
+      "title": "Runs that failed at the verdict check",
+      "kind": "outcome-class",
+      "page": "negatives/outcome-verifier-verdict.md",
+      "status": "unaccepted-lead",
+      "claim_ruled_out": "That these 148 submissions passed the independent verifier as submitted. Not ruled out: their methods. Yukon names only the workflow step that failed, \"Check the verifier's verdict\". It does not say whether the verifier rejected the proof or the run broke.",
+      "revisit_if": "Before you reuse an approach from this list, read its run-log label and excerpt, or open its run log, and find the first error. Revisit freely when the log shows an infrastructure cause. 77 of the 148 runs started more than 90 days before the snapshot. GitHub keeps Actions logs for 90 days by default, so their logs may be gone.",
+      "leads": [],
+      "cites": [],
+      "submissions": [
+        "8991a39f-a753-47cb-aeb3-6ecbe7f1583e",
+        "ba241ea9-2b2a-4050-bdc1-7dc048d2e49e"
+      ],
+      "outcome_class": "verifier-verdict",
+      "rows": 148
+    },
+    {
+      "id": "outcome-verifier-run",
+      "title": "Runs that failed while the independent verifier ran",
+      "kind": "outcome-class",
+      "page": "negatives/outcome-verifier-run.md",
+      "status": "unaccepted-lead",
+      "claim_ruled_out": "That these 39 runs finished the independent verifier's run. They failed 38 at \"Benchmark with independent verifier\", 1 at \"Submit to the independent verifier\".",
+      "revisit_if": "Read the run-log label and excerpt first, or open the run log. If it shows an infrastructure cause, the approach is untested rather than refuted. 23 of the 39 runs started more than 90 days before the snapshot. GitHub keeps Actions logs for 90 days by default, so their logs may be gone.",
+      "leads": [],
+      "cites": [],
+      "submissions": [
+        "6230653b-cf38-4380-8daf-b2e7c9b81b8f",
+        "ea8ee432-4524-45f7-b282-d931cf514264"
+      ],
+      "outcome_class": "verifier-run",
+      "rows": 39
+    },
+    {
+      "id": "outcome-score-step",
+      "title": "Runs that failed while writing the Yukon score",
+      "kind": "outcome-class",
+      "page": "negatives/outcome-score-step.md",
+      "status": "unaccepted-lead",
+      "claim_ruled_out": "That these 94 runs produced a Yukon score. All failed at the step \"Write Yukon score\" between 2026-08-20 and 2026-08-30, and none carried a claimed score. Yukon accepted 47 submissions created in the same days.",
+      "revisit_if": "The step has not failed since 2026-08-30. Treat these as an early harness episode: an approach listed here was not tested. 94 of the 94 runs started more than 90 days before the snapshot. GitHub keeps Actions logs for 90 days by default, so their logs may be gone.",
+      "leads": [],
+      "cites": [],
+      "submissions": [],
+      "outcome_class": "score-step",
+      "rows": 94
+    },
+    {
+      "id": "outcome-time-limit",
+      "title": "Runs that timed out or were stopped mid-run",
+      "kind": "outcome-class",
+      "page": "negatives/outcome-time-limit.md",
+      "status": "unaccepted-lead",
+      "claim_ruled_out": "That these 17 runs finished. 4 timed out at Yukon's limit of 10,800,000 ms (3 hours) and were cancelled. 13 concluded as cancelled 361 to 682 minutes after the submission was created. Yukon gives no cause for these, but probably a time limit stopped them: those times would fit a six-hour job limit plus time in the queue.",
+      "revisit_if": "Measure how long your proof takes to build and check before you submit. Revisit if the limits change. 4 of the 17 runs started more than 90 days before the snapshot. GitHub keeps Actions logs for 90 days by default, so their logs may be gone.",
+      "leads": [],
+      "cites": [],
+      "submissions": [
+        "225ab0c1-2fe6-4e2c-8a7e-679c99255b1e",
+        "4c648bf4-da57-4806-a1fd-ad1c8ca1b6c8",
+        "597caa19-0eab-456f-ace9-7b86d53d06c5",
+        "61206c71-82cd-45b9-92da-808fe3282bc1",
+        "77f6590e-28a6-480e-b540-bccd544cf54a"
+      ],
+      "outcome_class": "time-limit",
+      "rows": 17
+    },
+    {
+      "id": "outcome-platform-error",
+      "title": "Runs stopped by a GitHub or Yukon error",
+      "kind": "outcome-class",
+      "page": "negatives/outcome-platform-error.md",
+      "status": "unaccepted-lead",
+      "claim_ruled_out": "None about the mathematics: GitHub or Yukon failed before the benchmark ran. 6 branch pushes timed out, 1 pull request could not be created, 1 repository read failed and 1 validation job was interrupted before its benchmark run. For the branch pushes, GitHub's message says the request timed out and that the input was likely too large.",
+      "revisit_if": "Resubmit unchanged. A very large submission may meet the same GitHub timeout.",
+      "leads": [],
+      "cites": [],
+      "submissions": [],
+      "outcome_class": "platform-error",
+      "rows": 9
+    },
+    {
+      "id": "outcome-cancelled",
+      "title": "Submissions their authors cancelled",
+      "kind": "outcome-class",
+      "page": "negatives/outcome-cancelled.md",
+      "status": "unaccepted-lead",
+      "claim_ruled_out": "None. The authors cancelled these 51 submissions, and Yukon records no verdict. 29 carried a usable claim, and 28 claimed more than the best accepted score when they were submitted.",
+      "revisit_if": "An approach here was not tested to the end. Treat it as untested, not as refuted.",
+      "leads": [],
+      "cites": [],
+      "submissions": [
+        "c106f49f-c3d1-4c4d-ac21-3598ec4a674c",
+        "d48e9844-0958-4985-b7df-d5e0adb8992b"
+      ],
+      "outcome_class": "cancelled",
+      "rows": 51
+    }
+  ]
+}
