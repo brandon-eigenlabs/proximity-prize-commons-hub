@@ -21,7 +21,7 @@ relations:
 
 **Claim ruled out.** None. The authors cancelled these 51 submissions, and Yukon records no verdict. 29 carried a usable claim, and 28 claimed more than the best accepted score when they were submitted.
 
-51 submissions, created 2026-08-27 to 2026-12-17 (Aug 2026 13, Sep 2026 23, Nov 2026 7, Dec 2026 8). Rows can be withheld at a solver's request; the counts count the listed rows. 11 rows belong to an attempt that Yukon accepted on another run; the table marks them. 3 notes have a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-20 07:43 UTC.
+51 submissions, created 2026-08-27 to 2026-12-17 (Aug 2026 13, Sep 2026 23, Nov 2026 7, Dec 2026 8). Rows can be withheld at a solver's request; the counts count the listed rows. 11 rows belong to an attempt that Yukon accepted on another run; the table marks them. 3 notes have a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-20 15:30 UTC.
 
 ## Evidence
 

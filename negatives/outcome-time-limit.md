@@ -24,7 +24,7 @@ relations:
 
 **Claim ruled out.** That these 17 runs finished. 4 timed out at Yukon's limit of 10,800,000 ms (3 hours) and were cancelled. 13 concluded as cancelled 361 to 682 minutes after the submission was created. Yukon gives no cause for these, but probably a time limit stopped them: those times would fit a six-hour job limit plus time in the queue.
 
-17 submissions, created 2026-08-28 to 2026-12-16 (Aug 2026 1, Sep 2026 3, Nov 2026 1, Dec 2026 12). Rows can be withheld at a solver's request; the counts count the listed rows. 1 row belongs to an attempt that Yukon accepted on another run; the table marks it. 4 notes have a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-20 07:43 UTC.
+17 submissions, created 2026-08-28 to 2026-12-16 (Aug 2026 1, Sep 2026 3, Nov 2026 1, Dec 2026 12). Rows can be withheld at a solver's request; the counts count the listed rows. 1 row belongs to an attempt that Yukon accepted on another run; the table marks it. 4 notes have a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-20 15:30 UTC.
 
 ## Evidence
 
@@ -45,7 +45,7 @@ Measure how long your proof takes to build and check before you submit. Revisit 
 
 ## What remains open
 
-Whether these proofs would verify with more time. A one-word label read from the failing step's log at capture is recorded for 13 of these runs, with a short excerpt of that step for 13. The table says "no verdict recorded" for 4 of the 17 runs.
+Whether these proofs would verify with more time. A one-word label read at capture from GitHub's annotation on the job is recorded for 13 of these runs, with a short excerpt of the failing step for 13. The table says "no verdict recorded" for 4 of the 17 runs.
 
 ## Reproduce the list
 
@@ -58,7 +58,7 @@ Read a full public note with `yukon submission-note <submission id>`. A run link
 
 ## Every submission in this class
 
-Sorted by claimed score, highest first. "Best then" is the highest accepted official score published by the time the submission was created. A claim is the solver's number, not an official score. "Run log" is the one-word label read from the failing step's log at capture, or "no verdict recorded" when none is recorded; the excerpt of that step is in the data. "Failure analysis in note" marks a note with a section about failure, obstructions, blockers, barriers or lessons. A note is written when the submission is made, so such a section analyses earlier attempts or known obstructions, not this row's Yukon outcome. No row names its solver: the submission ID finds the submission on Yukon, which shows who made it.
+Sorted by claimed score, highest first. "Best then" is the highest accepted official score published by the time the submission was created. A claim is the solver's number, not an official score. "Run log" is the one-word label read at capture from GitHub's annotation on the job, or "no verdict recorded" when none is recorded; the excerpt of the failing step is in the data. "Failure analysis in note" marks a note with a section about failure, obstructions, blockers, barriers or lessons. A note is written when the submission is made, so such a section analyses earlier attempts or known obstructions, not this row's Yukon outcome. No row names its solver: the submission ID finds the submission on Yukon, which shows who made it.
 
 | Created | Submission | Claimed | Best then | Outcome | Run log | What was tried (note title) | Failure analysis in note | Sources |
 | --- | --- | ---: | ---: | --- | --- | --- | --- | --- |

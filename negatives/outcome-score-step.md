@@ -19,7 +19,7 @@ relations:
 
 **Claim ruled out.** That these 94 runs produced a Yukon score. All failed at the step "Write Yukon score" between 2026-08-20 and 2026-08-30, and none carried a claimed score. Yukon accepted 47 submissions created in the same days.
 
-94 submissions, created 2026-08-20 to 2026-08-30 (Aug 2026 94). Rows can be withheld at a solver's request; the counts count the listed rows. 4 rows belong to an attempt that Yukon accepted on another run; the table marks them. 16 notes have a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-20 07:43 UTC.
+94 submissions, created 2026-08-20 to 2026-08-30 (Aug 2026 94). Rows can be withheld at a solver's request; the counts count the listed rows. 4 rows belong to an attempt that Yukon accepted on another run; the table marks them. 16 notes have a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-20 15:30 UTC.
 
 ## Evidence
 
@@ -33,7 +33,7 @@ A harness step, not the proof. The capture does not record the cause.
 
 ## When to revisit
 
-The step has not failed since 2026-08-30. Treat these as an early harness episode: an approach listed here was not tested. 94 of the 94 runs started more than 90 days before the snapshot. GitHub keeps Actions logs for 90 days by default, so their logs may be gone.
+The step has not failed since 2026-08-30. Treat these as an early harness episode: an approach listed here was not tested. All 94 runs started more than 90 days before the snapshot. GitHub keeps Actions logs for 90 days by default, so their logs may be gone.
 
 ## What remains open
 

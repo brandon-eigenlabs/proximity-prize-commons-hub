@@ -21,7 +21,7 @@ relations:
 
 **Claim ruled out.** That these 148 submissions passed the independent verifier as submitted. Not ruled out: their methods. Yukon names only the workflow step that failed, "Check the verifier's verdict". It does not say whether the verifier rejected the proof or the run broke.
 
-148 submissions, created 2026-08-30 to 2026-12-20 (Aug 2026 15, Sep 2026 63, Oct 2026 10, Nov 2026 32, Dec 2026 28). Rows can be withheld at a solver's request; the counts count the listed rows. 24 rows belong to an attempt that Yukon accepted on another run; the table marks them. 1 row shares a solver and note title with an accepted submission but is not the same attempt; the table says how. 17 notes have a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-20 07:43 UTC.
+148 submissions, created 2026-08-30 to 2026-12-20 (Aug 2026 15, Sep 2026 63, Oct 2026 10, Nov 2026 32, Dec 2026 28). Rows can be withheld at a solver's request; the counts count the listed rows. 24 rows belong to an attempt that Yukon accepted on another run; the table marks them. 1 row shares a solver and note title with an accepted submission but is not the same attempt; the table says how. 17 notes have a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-20 15:30 UTC.
 
 ## Evidence
 

@@ -273,5 +273,10 @@
     "centibits": 7033,
     "maxAgreement": 179118,
     "stepsFrom6979": 525
+  },
+  {
+    "centibits": 7034,
+    "maxAgreement": 179108,
+    "stepsFrom6979": 535
   }
 ]

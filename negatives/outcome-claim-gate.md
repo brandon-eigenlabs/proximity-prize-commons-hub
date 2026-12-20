@@ -22,7 +22,7 @@ relations:
 
 **Claim ruled out.** That a claimed score clears Yukon's improvement rule without exceeding the best accepted score. Yukon refused 26 claims at intake and cancelled 30 runs after they had started. 28 of those 30 claimed more than the best accepted score when they were submitted, and in 28 the best score rose before the outcome.
 
-56 submissions, created 2026-09-02 to 2026-12-19 (Sep 2026 18, Oct 2026 1, Nov 2026 23, Dec 2026 14). Rows can be withheld at a solver's request; the counts count the listed rows. 8 notes have a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-20 07:43 UTC.
+56 submissions, created 2026-09-02 to 2026-12-19 (Sep 2026 18, Oct 2026 1, Nov 2026 23, Dec 2026 14). Rows can be withheld at a solver's request; the counts count the listed rows. 8 notes have a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-20 15:30 UTC.
 
 ## Evidence
 
@@ -39,7 +39,7 @@ Proof notes in this class: [080a4c38](../submissions/080a4c38.md) · [01382a78](
 
 ## What this shows
 
-The claim and its timing only. A refusal here says nothing about whether the proof is correct. "Best then" is the highest accepted official score published by the time the submission was created.
+The claim and its timing only. A refusal here says nothing about whether the proof is correct. Yukon cancelled the 30 runs after it refused their claims; the hub does not read their logs. "Best then" is the highest accepted official score published by the time the submission was created.
 
 ## When to revisit
 

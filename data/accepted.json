@@ -1750,5 +1750,17 @@
     "radius": "170/537",
     "agreement": 179157,
     "source": "https://github.com/proximity-prize/proximity-prize/tree/527f77c6ae2c657d4485e94a15766319c6c25610/ProximityPrize/SubmissionLower"
+  },
+  {
+    "id": "c342775c-2698-44fa-9665-b5493ea3419d",
+    "revision": "d175073200059716389dfa8b7e36c2adfd62595d",
+    "author": "hashsmasher420",
+    "status": "accepted",
+    "promotion": "promoted",
+    "published": "2026-12-20T10:20:06.292Z",
+    "scoreCentiBits": 7030,
+    "radius": "284/897",
+    "agreement": 179147,
+    "source": "https://github.com/proximity-prize/proximity-prize/tree/d175073200059716389dfa8b7e36c2adfd62595d/ProximityPrize/SubmissionLower"
   }
 ]

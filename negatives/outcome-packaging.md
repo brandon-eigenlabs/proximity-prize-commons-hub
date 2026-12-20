@@ -19,7 +19,7 @@ relations:
 
 **Claim ruled out.** That Yukon evaluates a submission whose archive is empty, has no code changes, or expands to more than 4,194,304 bytes. Yukon refused all 25 such submissions at intake, before any run: 11 without code changes, 9 too large and 5 empty.
 
-25 submissions, created 2026-08-21 to 2026-09-02 (Aug 2026 22, Sep 2026 3). Rows can be withheld at a solver's request; the counts count the listed rows. 1 row belongs to an attempt that Yukon accepted on another run; the table marks it. 5 notes have a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-20 07:43 UTC.
+25 submissions, created 2026-08-21 to 2026-09-02 (Aug 2026 22, Sep 2026 3). Rows can be withheld at a solver's request; the counts count the listed rows. 1 row belongs to an attempt that Yukon accepted on another run; the table marks it. 5 notes have a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-20 15:30 UTC.
 
 ## Evidence
 

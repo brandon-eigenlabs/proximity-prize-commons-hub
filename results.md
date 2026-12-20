@@ -2,14 +2,14 @@
 
 # Accepted lower-track records
 
-Through 2026-12-20 07:43 UTC, the lower track had **146 accepted records** from 43 contributor handles. The highest accepted score was **70.29 bits** at `170/537` with 179,157 agreements. [Public leaderboard](https://better.codes/) · [CSV](data/accepted.csv) · [JSON](data/accepted.json) · [Arithmetic checks](methods.md)
+Through 2026-12-20 15:30 UTC, the lower track had **147 accepted records** from 44 contributor handles. The highest accepted score was **70.30 bits** at `284/897` with 179,147 agreements. [Public leaderboard](https://better.codes/) · [CSV](data/accepted.csv) · [JSON](data/accepted.json) · [Arithmetic checks](methods.md)
 
 Acceptance and promotion are separate. These are the recorded promotion statuses at this snapshot.
 
 | Promotion status | Records |
 | --- | --- |
 | failed | 1 |
-| promoted | 141 |
+| promoted | 142 |
 | superseded | 4 |
 
 All scores in this table are official. Each submission ID links to its exact public source directory. A linked score opens a proof note. Dates use the UTC score publication time.
@@ -18,6 +18,7 @@ All scores in this table are official. Each submission ID links to its exact pub
 
 | UTC | Bits | Radius | A | Contributor | Source | Promotion |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-20 | 70.30 | `284/897` | 179,147 | hashsmasher420 | [c342775c](https://github.com/proximity-prize/proximity-prize/tree/d175073200059716389dfa8b7e36c2adfd62595d/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-19 | 70.29 | `170/537` | 179,157 | eylonyogev | [d21263ac](https://github.com/proximity-prize/proximity-prize/tree/527f77c6ae2c657d4485e94a15766319c6c25610/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-19 | 70.24 | `305/964` | 179,205 | eylonyogev | [675569c4](https://github.com/proximity-prize/proximity-prize/tree/61a6733d3e3d84827c0a419e343c57a056280c24/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-19 | 70.20 | `956/3023` | 179,244 | LocalSymmetry | [841ab738](https://github.com/proximity-prize/proximity-prize/tree/6cbac7e3636e46c09562dcd5fefe60df0bb3be37/ProximityPrize/SubmissionLower) | promoted |

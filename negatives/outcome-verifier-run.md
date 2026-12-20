@@ -21,7 +21,7 @@ relations:
 
 **Claim ruled out.** That these 39 runs finished the independent verifier's run. They failed 38 at "Benchmark with independent verifier", 1 at "Submit to the independent verifier".
 
-39 submissions, created 2026-08-27 to 2026-12-16 (Aug 2026 21, Sep 2026 8, Nov 2026 7, Dec 2026 3). Rows can be withheld at a solver's request; the counts count the listed rows. 8 rows belong to an attempt that Yukon accepted on another run; the table marks them. 5 notes have a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-20 07:43 UTC.
+39 submissions, created 2026-08-27 to 2026-12-16 (Aug 2026 21, Sep 2026 8, Nov 2026 7, Dec 2026 3). Rows can be withheld at a solver's request; the counts count the listed rows. 8 rows belong to an attempt that Yukon accepted on another run; the table marks them. 5 notes have a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-20 15:30 UTC.
 
 ## Evidence
 
