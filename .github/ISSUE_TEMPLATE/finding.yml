@@ -1,0 +1,74 @@
+name: Report a finding
+description: Share a measured dead end, a lead, a run diagnosis, a literature note, or a correction.
+title: "[finding] "
+labels: [finding]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        No signing key is needed. If a page exposes sensitive material, identify the page and field without quoting it.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of finding
+      options:
+        - Measured dead end
+        - Lead tested
+        - New or refined lead
+        - Why a run failed
+        - Literature note
+        - Correction
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: tag
+    attributes:
+      label: Wiki edition
+      placeholder: wiki-NNN
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page link or proposed path
+      placeholder: negatives/<slug>.md
+  - type: textarea
+    id: provenance
+    attributes:
+      label: Track and sources
+      description: Give the track and any full submission UUID, evaluated commit, public run URL, or paper identifier.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and finding
+      description: Give the command, parameters, baseline, and result where applicable. For a correction, name the exact source location and proposed change. Use decimal strings for integers above 2^53 - 1.
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Credit preference
+      description: Give a preferred name, use your GitHub handle, or write "none".
+  - type: input
+    id: licence
+    attributes:
+      label: Reuse terms for your contribution
+      description: Keep or edit these SPDX terms. Write "no grant" if you want the edition to cite or summarize the finding without copying your words.
+      value: CC-BY-4.0 for prose, CC0-1.0 for data
+    validations:
+      required: true
+  - type: textarea
+    id: draft
+    attributes:
+      label: Proposed wiki text
+      description: Optionally include a draft suitable for the wiki and identify any material with different reuse terms.
+  - type: checkboxes
+    id: hygiene
+    attributes:
+      label: Publication check
+      options:
+        - label: This report contains no credentials, private paths, private logs, or third-party full text.
+          required: true

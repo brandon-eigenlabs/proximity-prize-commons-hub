@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Read the contribution process
+    url: https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/next/README.md#contribute-back
+    about: See what the hub captures and how it reviews and credits contributions.
+  - name: Read the Yukon collaborator guide
+    url: https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/main/docs/06-collaborator-workflow.md#4-contributing-back-to-the-hub
+    about: Find the contribution routes and submission evidence that Yukon hubs use.
