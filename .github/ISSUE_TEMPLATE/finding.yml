@@ -1,0 +1,78 @@
+name: Report a finding
+description: Share research or report sensitive material by location only. Never repeat the value.
+title: "[finding] "
+labels: [finding]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        No signing key is needed. For sensitive material, report only the page or row and field. Never repeat the value. Choose **Sensitive material**. Give the location in the page field or the report. Omit all optional text beyond that location. Enter `N/A` for other required fields that do not apply. For a general question choose **Other** and use `N/A` where needed.
+        To correct or remove a credit, open a README-only pull request against `next`. Add a short note under **Contribute back** with the edition, full submission ID, field and requested change. Use public evidence only. Leave personal details and logs out.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of finding
+      options:
+        - Measured dead end
+        - Lead tested
+        - New or refined lead
+        - Why a run failed
+        - Literature note
+        - Research correction (not a credit change)
+        - Sensitive material
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: tag
+    attributes:
+      label: Wiki edition
+      description: Enter N/A if the edition is unknown or irrelevant.
+      placeholder: wiki-NNN
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page link or proposed path
+      description: For sensitive material, give only the path or row and field. Do not paste a URL containing the value.
+      placeholder: negatives/<slug>.md
+  - type: textarea
+    id: provenance
+    attributes:
+      label: Track and sources
+      description: For sensitive material give only the page or row and field, or N/A if already supplied. Never repeat the value. Otherwise give the track and any full submission UUID, evaluated commit, public run URL, or paper identifier.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and finding
+      description: For sensitive material give only the page or row and field, or N/A if already supplied. Never repeat the value. Otherwise give the command, parameters, baseline, and result where applicable. For a research correction, name the exact source location and proposed change. Use decimal strings for integers above 2^53 - 1.
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Credit for this report (separate from submission credit)
+      description: For research reports, choose your public handle or write "none". Leave this blank for sensitive material.
+  - type: input
+    id: licence
+    attributes:
+      label: Reuse terms for your contribution
+      description: Enter N/A for sensitive material. Otherwise enter the terms you grant for your own work. Write "no grant" if you want the edition to cite or summarize the finding without copying your words.
+      placeholder: CC-BY-4.0 for prose, CC0-1.0 for data, or no grant
+    validations:
+      required: true
+  - type: textarea
+    id: draft
+    attributes:
+      label: Proposed wiki text
+      description: For research reports, optionally include wiki text and identify material with different reuse terms. Leave this blank for sensitive material.
+  - type: checkboxes
+    id: hygiene
+    attributes:
+      label: Publication check
+      options:
+        - label: I have not included personal details, credentials, private paths, private logs, exposed values or third-party full text.
+          required: true
