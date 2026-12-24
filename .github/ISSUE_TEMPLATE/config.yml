@@ -1,5 +1,8 @@
-blank_issues_enabled: true
+blank_issues_enabled: false
 contact_links:
+  - name: Correct or remove a credit
+    url: https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/next/README.md#contribute-back
+    about: Open a README-only pull request against next. Use only public evidence.
   - name: Read the contribution process
     url: https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/next/README.md#contribute-back
     about: See what the hub captures and how it reviews and credits contributions.

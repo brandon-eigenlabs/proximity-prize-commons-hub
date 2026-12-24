@@ -1,12 +1,13 @@
 name: Report a finding
-description: Share a measured dead end, a lead, a run diagnosis, a literature note, or a correction.
+description: Share research or report sensitive material by location only. Never repeat the value.
 title: "[finding] "
 labels: [finding]
 body:
   - type: markdown
     attributes:
       value: |
-        No signing key is needed. If a page exposes sensitive material, identify the page and field without quoting it.
+        No signing key is needed. For sensitive material, report only the page or row and field. Never repeat the value. Choose **Sensitive material**. Give the location in the page field or the report. Omit all optional text beyond that location. Enter `N/A` for other required fields that do not apply. For a general question choose **Other** and use `N/A` where needed.
+        To correct or remove a credit, open a README-only pull request against `next`. Add a short note under **Contribute back** with the edition, full submission ID, field and requested change. Use public evidence only. Leave personal details and logs out.
   - type: dropdown
     id: kind
     attributes:
@@ -17,7 +18,8 @@ body:
         - New or refined lead
         - Why a run failed
         - Literature note
-        - Correction
+        - Research correction (not a credit change)
+        - Sensitive material
         - Other
     validations:
       required: true
@@ -25,6 +27,7 @@ body:
     id: tag
     attributes:
       label: Wiki edition
+      description: Enter N/A if the edition is unknown or irrelevant.
       placeholder: wiki-NNN
     validations:
       required: true
@@ -32,43 +35,44 @@ body:
     id: page
     attributes:
       label: Page link or proposed path
+      description: For sensitive material, give only the path or row and field. Do not paste a URL containing the value.
       placeholder: negatives/<slug>.md
   - type: textarea
     id: provenance
     attributes:
       label: Track and sources
-      description: Give the track and any full submission UUID, evaluated commit, public run URL, or paper identifier.
+      description: For sensitive material give only the page or row and field, or N/A if already supplied. Never repeat the value. Otherwise give the track and any full submission UUID, evaluated commit, public run URL, or paper identifier.
     validations:
       required: true
   - type: textarea
     id: evidence
     attributes:
       label: Evidence and finding
-      description: Give the command, parameters, baseline, and result where applicable. For a correction, name the exact source location and proposed change. Use decimal strings for integers above 2^53 - 1.
+      description: For sensitive material give only the page or row and field, or N/A if already supplied. Never repeat the value. Otherwise give the command, parameters, baseline, and result where applicable. For a research correction, name the exact source location and proposed change. Use decimal strings for integers above 2^53 - 1.
     validations:
       required: true
   - type: input
     id: credit
     attributes:
-      label: Credit preference
-      description: Give a preferred name, use your GitHub handle, or write "none".
+      label: Credit for this report (separate from submission credit)
+      description: For research reports, choose your public handle or write "none". Leave this blank for sensitive material.
   - type: input
     id: licence
     attributes:
       label: Reuse terms for your contribution
-      description: Keep or edit these SPDX terms. Write "no grant" if you want the edition to cite or summarize the finding without copying your words.
-      value: CC-BY-4.0 for prose, CC0-1.0 for data
+      description: Enter N/A for sensitive material. Otherwise enter the terms you grant for your own work. Write "no grant" if you want the edition to cite or summarize the finding without copying your words.
+      placeholder: CC-BY-4.0 for prose, CC0-1.0 for data, or no grant
     validations:
       required: true
   - type: textarea
     id: draft
     attributes:
       label: Proposed wiki text
-      description: Optionally include a draft suitable for the wiki and identify any material with different reuse terms.
+      description: For research reports, optionally include wiki text and identify material with different reuse terms. Leave this blank for sensitive material.
   - type: checkboxes
     id: hygiene
     attributes:
       label: Publication check
       options:
-        - label: This report contains no credentials, private paths, private logs, or third-party full text.
+        - label: I have not included personal details, credentials, private paths, private logs, exposed values or third-party full text.
           required: true
