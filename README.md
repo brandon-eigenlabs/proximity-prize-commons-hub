@@ -4,10 +4,14 @@
 
 This [Research Commons](https://github.com/research-common/research-commons/tree/next) hub follows the KoalaBear soundness lower track of the [Proximity Prize](https://proximityprize.org/). It connects particular theorem statements and proof revisions to concrete tests for improving the bound. The `wiki` branch is the reading copy. The default `next` branch holds the signed collection.
 
+### What changed in edition 024
+
+Eleven acceptances raised the highest score to 71.02 bits. [Compare public scores and promotion times](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki-024/overview/01-frontier-chronicle.md) and [check the source for each result](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki-024/overview/02-attribution.md#revisions-and-status). The 158 accepted records have no reported evaluated commit. The wiki now distinguishes that field from the revision supplied with the metrics. [Public outcome credits](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki-024/data/submission-credits.json) cover the other 528 records.
+
 ### Where to start
 
 * **Read the proof.** The [contract and thresholds](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/overview/00-contract-and-thresholds.md) separate the extractor proof from the arithmetic score. [Compare the 69.79 and 69.80 arguments](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/comparison.md), then see [what changed between two 69.85 runs](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/submissions/5b6723c7.md).
-* **Test a lead.** [Ten blocks and 68 kernel vectors](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/leads/rank-sweep.md) clear one scalar inequality for 69.90. The [69.89 attempt](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/submissions/8991a39f.md) failed during its build and received no mathematical verdict. These leads date from when the [promoted 69.87 proof](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/submissions/5f282a0b.md) was the highest accepted result; the highest accepted result in this snapshot is 70.30 bits.
+* **Test a lead.** [Ten blocks and 68 kernel vectors](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/leads/rank-sweep.md) clear one scalar inequality for 69.90. The [69.89 attempt](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/submissions/8991a39f.md) failed during its build and received no mathematical verdict. These leads date from when the [promoted 69.87 proof](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/submissions/5f282a0b.md) was the highest accepted result; the highest accepted result in this snapshot is 71.02 bits.
 * **Compare two solvers.** [A Taylor coefficient calculation](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/leads/pole-moment.md) shows why four moments match across two attempts and how much each source saves.
 * **Check a multiplicity.** [Two components of one equation](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/leads/local-cut.md) show exactly when removing a factor changes a length. The Lean example carries the local comparison through the simple cut and the terminal condition in the accepted proof.
 * **Check a Lean proof.** [An exact factorization](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/leads/short-jet.md) removes seven powers of the separant from the public recurrence and explains where cancellation is valid.
@@ -19,14 +23,14 @@ This [Research Commons](https://github.com/research-common/research-commons/tree
 
 ### Current snapshot
 
-**[v0.23.0](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-023)** · 2026-12-20 15:30 UTC · 63 references · 33 annotated submissions · 147 accepted results
+**[edition-024](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-024)** · 2026-12-25 06:17 UTC · 63 references · 33 annotated submissions · 158 accepted results
 
-The highest accepted result in this snapshot is [70.30 bits](https://github.com/proximity-prize/proximity-prize/tree/d175073200059716389dfa8b7e36c2adfd62595d/ProximityPrize/SubmissionLower) at `284/897`. Its promotion status was `promoted`. [Live standings](https://better.codes/) and [methods](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/methods.md) explain which dates and statuses to compare. Unaccepted submissions are research leads only.
+The highest accepted result in this snapshot is [71.02 bits](https://github.com/proximity-prize/proximity-prize/tree/1146f1bcdd9772cefc2678d4ee1b45dfc356d30a/ProximityPrize/SubmissionLower) at `280/877`. Its promotion status was `promoted`. [Live standings](https://better.codes/) and [methods](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/methods.md) explain which dates and statuses to compare. Unaccepted submissions are research leads only.
 
-- **Edition tag:** [`edition-023`](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/edition-023) · **Wiki tag:** [`wiki-023`](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-023) · **Captured:** `2026-12-20T15:30:00Z`
+- **Edition tag:** [`edition-024`](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/edition-024) · **Wiki tag:** [`wiki-024`](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-024) · **Captured:** `2026-12-25T06:17:42Z`
 - **Collection resource ID:** `e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934bba79bb6d0a8c6`
-- **Current edition ID:** `fad60b84b8ca8c1b48173a45fa42381e6387585d36fe66e2c1f0708dab6fa1a3` (approval statement `bbd51bf48c7a9cc013b29bd965f428298a05fc279e95c3eb7e121d56a8512eb6`)
-- **Signed inventory (`inventory.json`):** `sha256:3d789eaa4de7ef51db176a30638937b682dedd94cfee1ed062850f85dda497b7`
+- **Current edition ID:** `b3cbf8ef9600773b92e2cdfa093a19c04bd47ce8706a99860196e7bdc2df7d8c` (approval statement `4deff2ac04b8f6b4195c52513f09cfdd02c477f0ed9e07c0000296d24a6f29d7`)
+- **Signed inventory (`inventory.json`):** `sha256:4f3ec05f76ea449192fdabc9b53708bd1a27b9bd7755dd7e8e94a2d166f13bff`
 - **Curator authority:** `ed25519:65d6f0d9352cf30bf8faa7d86bd95360255537c471fdd9b05a84935180cf7ff8` *(see [`COMMONS.md`](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/COMMONS.md) for signing tier, disclosures, and R13 recovery policy)*
 
 [BibTeX](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/data/bibliography.bib) · [CSL-JSON](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/data/bibliography.csl.json) · [Reading records](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/data/literature.json) · [Proof metadata](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/data/proof-notes.json) · [CSV](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/data/accepted.csv) · [Typed graph](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/data/semantic-graph.jsonld) · [Inventory](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki/inventory.json)
@@ -38,7 +42,7 @@ The highest accepted result in this snapshot is [70.30 bits](https://github.com/
 Suggested citation for the current edition, for a public Yukon submission note (`yukon submit --note-file`) or a Discussion about work this hub informed (its reading, leads, negative results, thresholds or literature):
 
 ```markdown
-- **Commons Hub:** [brandon-eigenlabs/proximity-prize-commons-hub](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-023) (pinned wiki tag: `wiki-023`, paired store tag: `edition-023`, collection ID: `e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934bba79bb6d0a8c6`)
+- **Commons Hub:** [brandon-eigenlabs/proximity-prize-commons-hub](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-024) (pinned wiki tag: `wiki-024`, paired store tag: `edition-024`, collection ID: `e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934bba79bb6d0a8c6`)
 ```
 
 This copy is not signed and names the newest edition. From the first edition that carries it, each `wiki-NNN` tag has the line for its own edition under **Cite this hub** in its `README.md` or `COMMONS.md`; for an earlier edition, use its number from [Editions](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tags). A citation is not a Yukon dependency: prior Yukon submissions that a submission reuses are declared in its `--dependencies-file`. The Yukon hub guide has a fuller [collaborator template](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/main/templates/collaborator/submission-note-hub-section.md.tmpl) and explains [how to use a hub](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/main/docs/06-collaborator-workflow.md).
@@ -60,6 +64,7 @@ See the [Yukon Commons Hub Guide's contributor workflow](https://github.com/bran
 
 | Edition | Wiki Tag | Captured (UTC) | Members | Edition ID | Approval Statement ID |
 |---|---|---|---:|---|---|
+| [`edition-024`](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/edition-024) | [`wiki-024`](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-024) | `2026-12-25T06:17:42Z` | 195 | `b3cbf8ef9600773b92e2cdfa093a19c04bd47ce8706a99860196e7bdc2df7d8c` | `4deff2ac04b8f6b4195c52513f09cfdd02c477f0ed9e07c0000296d24a6f29d7` |
 | [`edition-023`](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/edition-023) | [`wiki-023`](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-023) | `2026-12-20T15:30:00Z` | 193 | `fad60b84b8ca8c1b48173a45fa42381e6387585d36fe66e2c1f0708dab6fa1a3` | `bbd51bf48c7a9cc013b29bd965f428298a05fc279e95c3eb7e121d56a8512eb6` |
 | [`edition-022`](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/edition-022) | [`wiki-022`](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-022) | `2026-12-20T07:43:00Z` | 193 | `c2da169ae8eee2c40428619a06c4a8dfb604c654528d59bf0a38b7d5c3719736` | `69d958f3f5c9d11b1283fcc6a9b8039a9f8cb22e0761126f605e84f83be659fe` |
 | [`edition-021`](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/edition-021) | [`wiki-021`](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-021) | `2026-12-19T18:31:00Z` | 181 | `bd36275c567fe93658c89db7d6eb9e3242bcfe2305f1a385b3eb5ead48a33778` | `a5d337ab2005642907057bfd28d11d9d92ebce0ce7b8b1012af8e6db02ee7e82` |
@@ -84,63 +89,40 @@ See the [Yukon Commons Hub Guide's contributor workflow](https://github.com/bran
 | [`edition-002`](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/edition-002) | [`wiki-002`](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-002) | `2026-12-15T09:07:00Z` | 88 | `1182be26e81ced3ef5fb946fffea30be516262e2663098adb3699825b720ebe3` | `dd04ceefbd7e547dabe27a3ef82290c0b0ba87d1c451cf4824c5008e3a90c2d1` |
 | [`edition-001`](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/edition-001) | [`wiki-001`](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-001) | `2026-12-15T08:43:00Z` | 70 | `5c8c42ea227c65512550d1453206a1fc5315a63d49c22b194ca10214f821ddf8` | `3ba1cdbb113a0d45ff77b388636645c2982daff544f706a8e8309d5a2c652d3f` |
 
-The stable collection ID is `e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934bba79bb6d0a8c6`. Each numbered pair pins the signed data commit and the byte-identical reading copy. The v0.x.0 tags also include the reader instructions. The `inventory` member pairs paths with digests for every other member. All referenced bytes are in `blobs/sha256`. The edition ID differs from the approving statement ID.
+The stable collection ID is `e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934bba79bb6d0a8c6`. Each numbered pair pins the signed data commit and the byte-identical reading copy. The `inventory` member pairs paths with digests for every other member. All referenced bytes are in `blobs/sha256`. The edition ID differs from the approving statement ID.
 
 ### Verify the snapshot
 
-These commands use the [Research Commons CLI](https://github.com/research-common/research-commons/tree/60eab7694d0139f4589a48de874fce1e8c75d974) at version 1.0.0-rc.1. Reading requires no signing key. Run in a fresh directory.
-
-The IDs on this page and in the tag message tell you where to look. They are not evidence: the signed statements are. `commons verify` decides whether the edition is one the collection's controllers approved, and the inventory digest is read from that answer, not copied from here.
+Use the [Research Commons CLI](https://github.com/research-common/research-commons/tree/9acf9885ec22147fa160745b83bc6400daf23ac4) at commit `9acf9885ec22147fa160745b83bc6400daf23ac4`. Reading requires no signing key. Check this collection and the approval with a trusted source. Tags help locate the files. The approval identifies the authorized edition, whose inventory identifies the bytes.
 
 ```sh
-git clone --branch v0.23.0 --single-branch https://github.com/brandon-eigenlabs/proximity-prize-commons-hub.git proximity-prize-commons-hub
+git clone --branch edition-024 --single-branch https://github.com/brandon-eigenlabs/proximity-prize-commons-hub.git proximity-prize-commons-hub
 cd proximity-prize-commons-hub
+git fetch origin refs/tags/wiki-024:refs/tags/wiki-024
 commons fsck
 commons hub check
-commons verify bbd51bf48c7a9cc013b29bd965f428298a05fc279e95c3eb7e121d56a8512eb6  # exit 0: the check passed; the output names the edition and who approved it
-commons show e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934bba79bb6d0a8c6  # the collection, its controllers and its current edition
-commons show fad60b84b8ca8c1b48173a45fa42381e6387585d36fe66e2c1f0708dab6fa1a3  # the edition's members; the inventory is the member with role inventory
-commons verify sha256:3d789eaa4de7ef51db176a30638937b682dedd94cfee1ed062850f85dda497b7  # that member's bytes, held in this checkout
+commons verify 4deff2ac04b8f6b4195c52513f09cfdd02c477f0ed9e07c0000296d24a6f29d7
+commons show e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934bba79bb6d0a8c6
+commons show b3cbf8ef9600773b92e2cdfa093a19c04bd47ce8706a99860196e7bdc2df7d8c
 ```
 
-Check that every file in `wiki-023` is the file that edition selects (no code from this repository is run):
+Check that the approval selects `b3cbf8ef9600773b92e2cdfa093a19c04bd47ce8706a99860196e7bdc2df7d8c` for this collection and the signed inventory member is `sha256:4f3ec05f76ea449192fdabc9b53708bd1a27b9bd7755dd7e8e94a2d166f13bff`. To verify that the full tagged reading tree matches the authorized bytes, run these checks in the same directory with Python and the pinned [Hub Guide](https://github.com/brandon-eigenlabs/yukon-hub-guide/tree/79f5fe5a71268bc251668dcfc336679833191c8c).
 
 ```sh
-git fetch origin refs/tags/wiki-023:refs/tags/wiki-023
 git clone https://github.com/brandon-eigenlabs/yukon-hub-guide.git ../yukon-hub-guide
+git -C ../yukon-hub-guide checkout --detach 79f5fe5a71268bc251668dcfc336679833191c8c
 python3 ../yukon-hub-guide/scripts/verify_hub_and_wiki.py \
-  --store . --pin bbd51bf48c7a9cc013b29bd965f428298a05fc279e95c3eb7e121d56a8512eb6 --wiki-git-ref wiki-023
+  --store . --pin 4deff2ac04b8f6b4195c52513f09cfdd02c477f0ed9e07c0000296d24a6f29d7 --wiki-git-ref wiki-024
 ```
 
-The script checks that the signed inventory names this collection, lists all other edition members, and matches the tagged wiki tree in both directions. The current `next` branch runs the pinned [`hub-check` workflow](.github/workflows/hub-check.yml). The historical `v0.23.0` tag predates that workflow, so running the script from the tagged checkout should report a missing gate there. To check the current control plane, run the same command from `next` with the same edition pin and wiki tag.
-
-Without the guide's script, the commands below compare the reading copy with the inventory whose digest is written into them. First check that it is the digest of the inventory member that `commons show` listed above. They read the tagged Git tree and hash each file without executing its contents.
-
-```sh
-git fetch origin refs/tags/wiki-v0.23.0:refs/tags/wiki-v0.23.0
-python3 - <<'PY'
-import hashlib, json, pathlib, subprocess
-inventory = pathlib.Path("blobs/sha256/3d789eaa4de7ef51db176a30638937b682dedd94cfee1ed062850f85dda497b7").read_bytes()
-def read(path):
-    return subprocess.check_output(["git", "show", "wiki-v0.23.0:" + path])
-if read("inventory.json") != inventory:
-    raise SystemExit("Inventory mismatch")
-for item in json.loads(inventory)["files"]:
-    digest = "sha256:" + hashlib.sha256(read(item["path"])).hexdigest()
-    if digest != item["content"]:
-        raise SystemExit(item["path"])
-print("Verified all 193 reading files")
-PY
-```
-
-To read the hub without Git, download the archive of the `edition-023` tag from GitHub, extract it, and pull the extracted folder (the one that holds `rc-store`) into a store of your own:
+You can also download [the edition archive](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/archive/refs/tags/edition-024.tar.gz), extract it and import the directory that contains the store.
 
 ```sh
 commons init reader && cd reader
-commons pull ../proximity-prize-commons-hub-edition-023
+commons pull ../proximity-prize-commons-hub-edition-024
 ```
 
-Pull the folder, not the archive file. GitHub wraps the tree in an enclosing folder, which `commons pull` refuses in an archive, and an archive is read only up to 10,000 members where a folder is not limited that way. Files that are not part of the store, such as this `README.md`, are reported as not applied; that is expected.
+The import does not include the separate reading branch. Use the Git instructions to audit both.
 
 The curator uses a dedicated unanchored Ed25519 key. Signatures connect the content and its history to that key. They do not replace competition validation or establish a real-world identity. This independent, AI-assisted collection includes original summaries and bibliographic metadata. Please cite the linked authors for their work.
 
