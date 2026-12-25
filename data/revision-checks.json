@@ -1,6 +1,6 @@
 {
-  "captured_at": "2026-12-25T14:13:51Z",
-  "checked_at": "2026-12-25T14:14:22+00:00",
+  "captured_at": "2026-12-25T20:05:44Z",
+  "checked_at": "2026-12-25T20:03:16+00:00",
   "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
   "repository": "https://github.com/proximity-prize/proximity-prize",
   "directory": "ProximityPrize/SubmissionLower",
@@ -1615,6 +1615,16 @@
       "promoted_tree": "5800d2b6ea6bf7a95b429bcf0e7cefcfce29fbc7",
       "promoted_submission_lower_tree": "39de515c6f00e4dc94a6f5ccf2412df7fa89627e",
       "comparison": "same tree"
+    },
+    {
+      "id": "39494b28-9009-4275-bef4-edf4eed54854",
+      "metrics_commit": "1fb1aadff0f1cc496b3f1a0d7bb2e703434dbf39",
+      "tree": "ada2afccef862de65f23864c0dba0255743ef4de",
+      "submission_lower_tree": "3909f0b1cf2d8a81a2d6d921fb96d4688cec8648",
+      "promoted": "1fb1aadff0f1cc496b3f1a0d7bb2e703434dbf39",
+      "promoted_tree": "ada2afccef862de65f23864c0dba0255743ef4de",
+      "promoted_submission_lower_tree": "3909f0b1cf2d8a81a2d6d921fb96d4688cec8648",
+      "comparison": "same commit"
     }
   ]
 }

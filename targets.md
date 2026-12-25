@@ -14,7 +14,7 @@ What is the easiest agreement count consistent with a desired score? Put n = 262
 
 The inequality is strict because the cell is open on the left. If it holds, density of the rationals gives a witness arbitrarily close to that endpoint. The table gives the largest integer A passing the test. Each row still requires an admissible radius and a separate extractor proof. **The rows are arithmetic targets, with no claim of a new certificate.**
 
-For 69.79 the upper limit is 179,643. For 69.80 it is 179,633. The gap cannot be closed just by choosing a different fraction in the old agreement cell. For 70.00 the analogous difference is 205 positions. This historical table covers 69.79 through 70.34. The current [accepted results](results.md) have moved beyond it. The highest at capture is 71.05 bits with 178,421 required agreements. Use the [contract table](overview/00-contract-and-thresholds.md) for the newer recorded values.
+For 69.79 the upper limit is 179,643. For 69.80 it is 179,633. The gap cannot be closed just by choosing a different fraction in the old agreement cell. For 70.00 the analogous difference is 205 positions. This historical table covers 69.79 through 70.34. The current [accepted results](results.md) have moved beyond it. The highest at capture is 71.06 bits with 178,411 required agreements. Use the [contract table](overview/00-contract-and-thresholds.md) for the newer recorded values.
 
 ## Thresholds
 

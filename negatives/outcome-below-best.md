@@ -19,7 +19,7 @@ relations:
 
 **Claim ruled out.** That these 81 verified submissions improved the best accepted score. Each was verified and has an exact official score, listed below. Against the best score when they were created, 37 equalled it, 27 were above it and 17 were below it; all 27 above it had been equalled (12) or passed (15) by the time Yukon decided.
 
-81 submissions, created 2026-08-20 to 2026-09-11 (Aug 2026 71, Sep 2026 10). Public credit follows the submission listing. [Request a correction or removal](../COMMONS.md#contribute-back) by pull request. 21 notes have a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-25 14:13 UTC.
+81 submissions, created 2026-08-20 to 2026-09-11 (Aug 2026 71, Sep 2026 10). Public credit follows the submission listing. [Request a correction or removal](../COMMONS.md#contribute-back) by pull request. 21 notes have a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-25 20:05 UTC.
 
 ## Evidence
 

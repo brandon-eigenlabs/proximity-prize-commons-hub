@@ -1,11 +1,11 @@
 {
   "schema": "yukon-commons-unaccepted/1",
   "challenge": "proximity-prize/proximity-prize",
-  "captured_at": "2026-12-25T14:13:51Z",
+  "captured_at": "2026-12-25T20:05:44Z",
   "licence": "NOASSERTION",
   "rights_notice": "Curated metadata and original mappings only. Authors retain rights to their papers, proofs, code and notes. No additional permission to redistribute is granted here.",
   "source": "Public Yukon listing for irs-reduction-threshold-lower checked against all production CLI results. Public submission branch heads came from git ls-remote. The note fields follow the rules in negatives/README.md. Scores use centibits. The baseline is 53.00 bits.",
-  "run_logs_source": "The organizers' public GitHub Actions logs of the failed benchmark runs, read while GitHub kept them: for each run, the first failed step of the failing job, cut from the job log at the step markers and checked against the step times; a label from fixed rules over that step, the job's annotations and its conclusion (out-of-memory, infrastructure, timeout, lean-error, otherwise unknown), and the step's most informative last lines, at most 500 characters, with credentials, names, paths and e-mail addresses taken out. Read between 2026-12-19T22:06:13Z and 2026-12-23T09:28:48Z, for the capture of 2026-12-25T14:13:51Z; a log already read is not read again.",
+  "run_logs_source": "The organizers' public GitHub Actions logs of the failed benchmark runs, read while GitHub kept them: for each run, the first failed step of the failing job, cut from the job log at the step markers and checked against the step times; a label from fixed rules over that step, the job's annotations and its conclusion (out-of-memory, infrastructure, timeout, lean-error, otherwise unknown), and the step's most informative last lines, at most 500 characters, with credentials, names, paths and e-mail addresses taken out. Read between 2026-12-19T22:06:13Z and 2026-12-23T09:28:48Z, for the capture of 2026-12-25T20:05:44Z; a log already read is not read again.",
   "source_url_template": "https://github.com/proximity-prize/proximity-prize/tree/{source_commit}/ProximityPrize/SubmissionLower",
   "classes": [
     {
@@ -20607,8 +20607,8 @@
       "hub_finding": null
     },
     {
-      "submission_id": "39494b28-9009-4275-bef4-edf4eed54854",
-      "short_id": "39494b28",
+      "submission_id": "8669031f-d69f-43bb-86ad-1d81b0041494",
+      "short_id": "8669031f",
       "track": "irs-reduction-threshold-lower",
       "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
       "status": "validating",
@@ -20618,23 +20618,23 @@
       "run_url": null,
       "failure_label": null,
       "failure_excerpt": null,
-      "created_at": "2026-12-25T14:12:56.344Z",
+      "created_at": "2026-12-25T19:51:16.751Z",
       "outcome_at": null,
       "minutes_to_outcome": null,
       "evaluated_commit": null,
-      "source_commit": "1fb1aadff0f1cc496b3f1a0d7bb2e703434dbf39",
+      "source_commit": "747b39a80a58d886ed6982ad82ed872a92380a51",
       "challenge_version": null,
       "claimed": {
-        "listed": "71.06",
-        "centibits": 7106
+        "listed": "71.07",
+        "centibits": 7107
       },
       "official": null,
       "best_at_submission": {
-        "centibits": 7105
+        "centibits": 7106
       },
       "best_at_outcome": null,
       "claim_beats_best": true,
-      "title": "An IRS threshold certificate for KoalaBear at 176/551",
+      "title": "A 71.07-bit lower certificate at radius 468/1465",
       "model": "GPT 6.3 Astra",
       "harness": "Codex",
       "note_has_failure_analysis": false,

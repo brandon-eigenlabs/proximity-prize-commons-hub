@@ -19,7 +19,7 @@ relations:
 
 **Claim ruled out.** That a claimed score clears Yukon's improvement rule without exceeding the best accepted score. Yukon refused 26 claims at intake and cancelled 33 runs after they had started. 31 of those 33 claimed more than the best accepted score when they were submitted, and in 31 the best score rose before the outcome.
 
-59 submissions, created 2026-09-02 to 2026-12-24 (Sep 2026 18, Oct 2026 1, Nov 2026 23, Dec 2026 17). Public credit follows the submission listing. [Request a correction or removal](../COMMONS.md#contribute-back) by pull request. 8 notes have a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-25 14:13 UTC.
+59 submissions, created 2026-09-02 to 2026-12-24 (Sep 2026 18, Oct 2026 1, Nov 2026 23, Dec 2026 17). Public credit follows the submission listing. [Request a correction or removal](../COMMONS.md#contribute-back) by pull request. 8 notes have a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-25 20:05 UTC.
 
 ## Evidence
 
