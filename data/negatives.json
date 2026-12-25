@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-negatives/1",
   "challenge": "proximity-prize/proximity-prize",
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-25T06:17:42Z",
   "licence": "NOASSERTION",
   "rights_notice": "Curated metadata and original mappings only. Authors retain rights to their papers, proofs, code and notes. No additional permission to redistribute is granted here.",
   "negatives": [
@@ -251,8 +251,8 @@
       "kind": "outcome-class",
       "page": "negatives/outcome-claim-gate.md",
       "status": "unaccepted-lead",
-      "claim_ruled_out": "That a claimed score clears Yukon's improvement rule without exceeding the best accepted score. Yukon refused 26 claims at intake and cancelled 30 runs after they had started. 28 of those 30 claimed more than the best accepted score when they were submitted, and in 28 the best score rose before the outcome.",
-      "revisit_if": "Resubmit when your claim exceeds the current best accepted score. A claim that ties it is refused: d7cb7c38 tied the promoted 69.87 score. 8 of the 30 runs started more than 90 days before the snapshot. GitHub keeps Actions logs for 90 days by default, so their logs may be gone.",
+      "claim_ruled_out": "That a claimed score clears Yukon's improvement rule without exceeding the best accepted score. Yukon refused 26 claims at intake and cancelled 33 runs after they had started. 31 of those 33 claimed more than the best accepted score when they were submitted, and in 31 the best score rose before the outcome.",
+      "revisit_if": "Resubmit when your claim exceeds the current best accepted score. A claim that ties it is refused: d7cb7c38 tied the promoted 69.87 score. 8 of the 33 submissions with run links were created more than 90 days before the snapshot. Use 90 days as a rough retention window. The submission date can precede the job start. Check the run link for availability.",
       "leads": [],
       "cites": [],
       "submissions": [
@@ -261,7 +261,7 @@
         "d7cb7c38-cfc1-4e5e-9208-9cb511d43075"
       ],
       "outcome_class": "claim-gate",
-      "rows": 56
+      "rows": 59
     },
     {
       "id": "outcome-below-best",
@@ -270,7 +270,7 @@
       "page": "negatives/outcome-below-best.md",
       "status": "refuted-negative",
       "claim_ruled_out": "That these 81 verified submissions improved the best accepted score. Each was verified and has an exact official score, listed below. Against the best score when they were created, 37 equalled it, 27 were above it and 17 were below it; all 27 above it had been equalled (12) or passed (15) by the time Yukon decided.",
-      "revisit_if": "Reuse an approach from this list only after checking that its challenge version matches the current contract (v31 for the current best). To build on one, cite its submission ID and evaluated commit.",
+      "revisit_if": "Reuse an approach from this list only after checking that its challenge version matches the current contract (v32 for the current best). To cite a result, use its submission ID and the source recorded with its official metrics. Yukon leaves the evaluated revision blank.",
       "leads": [],
       "cites": [],
       "submissions": [],
@@ -283,8 +283,8 @@
       "kind": "outcome-class",
       "page": "negatives/outcome-verifier-verdict.md",
       "status": "unaccepted-lead",
-      "claim_ruled_out": "That these 148 submissions passed the independent verifier as submitted. Not ruled out: their methods. Yukon names only the workflow step that failed, \"Check the verifier's verdict\". It does not say whether the verifier rejected the proof or the run broke.",
-      "revisit_if": "Before you reuse an approach from this list, read its run-log label and excerpt, or open its run log, and find the first error. Revisit freely when the log shows an infrastructure cause. 77 of the 148 runs started more than 90 days before the snapshot. GitHub keeps Actions logs for 90 days by default, so their logs may be gone.",
+      "claim_ruled_out": "That these 153 submissions passed the independent verifier as submitted. Not ruled out: their methods. Yukon names only the workflow step that failed, \"Check the verifier's verdict\". It does not say whether the verifier rejected the proof or the run broke.",
+      "revisit_if": "Before you reuse an approach from this list, read its run-log label and excerpt, or open its run log, and find the first error. Revisit freely when the log shows an infrastructure cause. 77 of the 153 submissions with run links were created more than 90 days before the snapshot. Use 90 days as a rough retention window. The submission date can precede the job start. Check the run link for availability.",
       "leads": [],
       "cites": [],
       "submissions": [
@@ -292,7 +292,7 @@
         "ba241ea9-2b2a-4050-bdc1-7dc048d2e49e"
       ],
       "outcome_class": "verifier-verdict",
-      "rows": 148
+      "rows": 153
     },
     {
       "id": "outcome-verifier-run",
@@ -301,7 +301,7 @@
       "page": "negatives/outcome-verifier-run.md",
       "status": "unaccepted-lead",
       "claim_ruled_out": "That these 39 runs finished the independent verifier's run. They failed 38 at \"Benchmark with independent verifier\", 1 at \"Submit to the independent verifier\".",
-      "revisit_if": "Read the run-log label and excerpt first, or open the run log. If it shows an infrastructure cause, the approach is untested rather than refuted. 23 of the 39 runs started more than 90 days before the snapshot. GitHub keeps Actions logs for 90 days by default, so their logs may be gone.",
+      "revisit_if": "Read the run-log label and excerpt first, or open the run log. If it shows an infrastructure cause, the approach is untested rather than refuted. 29 of the 39 submissions with run links were created more than 90 days before the snapshot. Use 90 days as a rough retention window. The submission date can precede the job start. Check the run link for availability.",
       "leads": [],
       "cites": [],
       "submissions": [
@@ -318,7 +318,7 @@
       "page": "negatives/outcome-score-step.md",
       "status": "unaccepted-lead",
       "claim_ruled_out": "That these 94 runs produced a Yukon score. All failed at the step \"Write Yukon score\" between 2026-08-20 and 2026-08-30, and none carried a claimed score. Yukon accepted 47 submissions created in the same days.",
-      "revisit_if": "The step has not failed since 2026-08-30. Treat these as an early harness episode: an approach listed here was not tested. All 94 runs started more than 90 days before the snapshot. GitHub keeps Actions logs for 90 days by default, so their logs may be gone.",
+      "revisit_if": "The step has not failed since 2026-08-30. Treat these as an early harness episode: an approach listed here was not tested. All 94 submissions with run links were created more than 90 days before the snapshot. Use 90 days as a rough retention window. The submission date can precede the job start. Check the run link for availability.",
       "leads": [],
       "cites": [],
       "submissions": [],
@@ -332,7 +332,7 @@
       "page": "negatives/outcome-time-limit.md",
       "status": "unaccepted-lead",
       "claim_ruled_out": "That these 17 runs finished. 4 timed out at Yukon's limit of 10,800,000 ms (3 hours) and were cancelled. 13 concluded as cancelled 361 to 682 minutes after the submission was created. Yukon gives no cause for these, but probably a time limit stopped them: those times would fit a six-hour job limit plus time in the queue.",
-      "revisit_if": "Measure how long your proof takes to build and check before you submit. Revisit if the limits change. 4 of the 17 runs started more than 90 days before the snapshot. GitHub keeps Actions logs for 90 days by default, so their logs may be gone.",
+      "revisit_if": "Measure how long your proof takes to build and check before you submit. Revisit if the limits change. 4 of the 17 submissions with run links were created more than 90 days before the snapshot. Use 90 days as a rough retention window. The submission date can precede the job start. Check the run link for availability.",
       "leads": [],
       "cites": [],
       "submissions": [

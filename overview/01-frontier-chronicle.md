@@ -31,6 +31,25 @@ The table uses the UTC publication time of an accepted score. It starts at 69.79
 | 2026-12-19 16:26:47 | 70.24 | [eylonyogev](https://github.com/proximity-prize/proximity-prize/tree/61a6733d3e3d84827c0a419e343c57a056280c24/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-19 22:40:37 | 70.29 | [eylonyogev](https://github.com/proximity-prize/proximity-prize/tree/527f77c6ae2c657d4485e94a15766319c6c25610/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-20 10:20:06 | 70.30 | [hashsmasher420](https://github.com/proximity-prize/proximity-prize/tree/d175073200059716389dfa8b7e36c2adfd62595d/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-20 16:28:41 | 70.44 | [eylonyogev](https://github.com/proximity-prize/proximity-prize/tree/b03e4cb23c8c1ba196a55da1c6f40aabc1a64d2c/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-21 01:35:16 | 70.49 | [eylonyogev](https://github.com/proximity-prize/proximity-prize/tree/2261906389498fb0c4ca03ff64d065e42ff3018a/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-21 18:13:06 | 70.59 | [eylonyogev](https://github.com/proximity-prize/proximity-prize/tree/ed410d31417ea20e085ffa69cca97e19e68b8e29/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-22 12:55:42 | 70.60 | [NikhilGogu](https://github.com/proximity-prize/proximity-prize/tree/539849236373621fab4505b2f5a81c306eeafc05/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-23 00:44:42 | 70.61 | [NikhilGogu](https://github.com/proximity-prize/proximity-prize/tree/2161dc3be95345ae557e16ec0f038c172802f93d/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-23 13:58:44 | 70.62 | [grittygrease](https://github.com/proximity-prize/proximity-prize/tree/256f47c37f95727ff80d7c9c3fb05a138af80814/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-24 05:06:13 | 70.63 | [Mahmoud514](https://github.com/proximity-prize/proximity-prize/tree/05f250748bca74d3fdc1d17cf4300fe61e977a9f/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-24 13:04:55 | 70.64 | [iwantaname21](https://github.com/proximity-prize/proximity-prize/tree/51c29c5b2a47fea0d34746f8394df417fc163123/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-24 15:41:20 | 71.00 | [eylonyogev](https://github.com/proximity-prize/proximity-prize/tree/39db4b51ea5032e85980dc0ee4c4700f5767acb1/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-24 23:07:15 | 71.01 | [spariev](https://github.com/proximity-prize/proximity-prize/tree/f21e7f1612b4fe7450ec4db8c99d821c9c608cef/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-25 06:11:56 | 71.02 | [Meganpark980320](https://github.com/proximity-prize/proximity-prize/tree/1146f1bcdd9772cefc2678d4ee1b45dfc356d30a/ProximityPrize/SubmissionLower) | promoted |
+
+## Why publication time matters
+
+[`a6ed8deb`](https://api.yukon.org/api/submissions/a6ed8deb-0eab-476b-8d23-3431f6133bcb) appeared at **18:13:06 UTC** on 21 December with a score of 70.59. Its promotion finished at **19:43:20 UTC**, 90 minutes later. Both dates are available to the millisecond in the [accepted series](../data/accepted.json) as `published` and `promotion_finished`. A researcher checking when the result was visible should use the former. To identify the promoted checkout, use the latter and [check the revision](02-attribution.md).
+
+All eleven acceptances since edition 023 were promoted. On 24 December [`d1ea13d9`](https://api.yukon.org/api/submissions/d1ea13d9-6fff-445d-8cc1-e649d5e74814) moved the best from 70.64 to 71.00. The next acceptance [`aa3b2115`](https://api.yukon.org/api/submissions/aa3b2115-7446-4dde-b940-b7211a9c950f) raised it to 71.01. On 25 December [`e06b0282`](https://api.yukon.org/api/submissions/e06b0282-1ff2-4c29-8713-2acc3966d2ad) reached 71.02. These are recorded scores. The timing alone does not establish dependence between the runs.
+
+## Earlier cases
 
 The 69.83 score became public before the two 69.82 scores. Sorting submissions by score would conceal that history. Both 69.82 results remain accepted, and both have a **superseded** promotion status. The two proofs with the same radius use [ordered tests](../submissions/c76a4242.md) and [quadratic checks](../submissions/582e3790.md).
 
@@ -38,6 +57,6 @@ The [69.85 entry](../submissions/5b6723c7.md) was accepted on its second run. Th
 
 The 69.87 submissions used the same agreement count. On 16 December, [gunjoh001’s proof](../submissions/5f282a0b.md) set the new best. Yukon rejected [the other submission](../submissions/d7cb7c38.md) for failing to improve it. The second solver’s split by pole degree remains a mathematical lead.
 
-The [69.89 attempt](../submissions/8991a39f.md) failed on 16 December when Lean could not create a thread. Its two numerical ideas can still be tested. [Recompute the prefix ranks](../leads/rank-sweep.md) or [check the reduced pole moments](../leads/pole-moment.md). The accepted score stayed at 69.87 until 10:10 UTC on 16 December. By this snapshot 17 accepted records above it had raised the frontier to 70.30.
+The [69.89 attempt](../submissions/8991a39f.md) failed on 16 December when Lean could not create a thread. Its two numerical ideas can still be tested. [Recompute the prefix ranks](../leads/rank-sweep.md) or [check the reduced pole moments](../leads/pole-moment.md). The accepted score stayed at 69.87 until 10:10 UTC on 16 December. By the cutoff for edition 023, 17 higher accepted records had raised the frontier to 70.30.
 
 Compare the [earlier approaches](../comparison.md), [all accepted results](../results.md), [claimed scores and validation outcomes](../submissions/README.md) and [declared dependencies](02-attribution.md).

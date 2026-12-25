@@ -1,0 +1,1590 @@
+{
+  "captured_at": "2026-12-25T06:17:42Z",
+  "checked_at": "2026-12-25T06:20:01+00:00",
+  "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+  "repository": "https://github.com/proximity-prize/proximity-prize",
+  "directory": "ProximityPrize/SubmissionLower",
+  "source": "The metrics_commit column copies officialMetrics.commit. The promoted column copies promotedSourceRef. A null promoted revision leaves both promoted trees unknown. Comparisons use the two named commits directly. No execution is inferred.",
+  "rows": [
+    {
+      "id": "e345ba14-1d20-434f-b983-2863373e91bb",
+      "metrics_commit": "207eb2212d947e27871c25e60dd3c1ad927955a1",
+      "tree": "c6d9a734063ee763e9ad4a52968463d1e208faac",
+      "submission_lower_tree": "cbe020d1d1b44df845d00caec3a287c2ab68efc9",
+      "promoted": "207eb2212d947e27871c25e60dd3c1ad927955a1",
+      "promoted_tree": "c6d9a734063ee763e9ad4a52968463d1e208faac",
+      "promoted_submission_lower_tree": "cbe020d1d1b44df845d00caec3a287c2ab68efc9",
+      "comparison": "same commit"
+    },
+    {
+      "id": "98f11d80-1264-44d2-a2e0-e25142af4c01",
+      "metrics_commit": "4153de48531d6c3c495ad955d56a7ed4e6ce2006",
+      "tree": "7a441fe248ca6c317fd9a9393226372f43b96c9a",
+      "submission_lower_tree": "0b2b8a10708629930ffd7f015402b39e3b57a114",
+      "promoted": "4153de48531d6c3c495ad955d56a7ed4e6ce2006",
+      "promoted_tree": "7a441fe248ca6c317fd9a9393226372f43b96c9a",
+      "promoted_submission_lower_tree": "0b2b8a10708629930ffd7f015402b39e3b57a114",
+      "comparison": "same commit"
+    },
+    {
+      "id": "3c213f23-4ea2-4334-a42e-1487788f59b1",
+      "metrics_commit": "e4c8dfbf73ba1cc152e72d67c63435aae1021397",
+      "tree": "70ca215bee72d1be1beb3d3a314e616c0e0fe33c",
+      "submission_lower_tree": "c170fb28cf32278746fb57861d77f1f988aa734e",
+      "promoted": "e4c8dfbf73ba1cc152e72d67c63435aae1021397",
+      "promoted_tree": "70ca215bee72d1be1beb3d3a314e616c0e0fe33c",
+      "promoted_submission_lower_tree": "c170fb28cf32278746fb57861d77f1f988aa734e",
+      "comparison": "same commit"
+    },
+    {
+      "id": "b4c14d0b-b44c-43b1-81f1-aa974985c126",
+      "metrics_commit": "9cde12c5d2e5fee15bee0e6fa4c6d23ca9d9b1e0",
+      "tree": "6984fcbffe2c97372e712347f3433ec8542abade",
+      "submission_lower_tree": "dc1f4abfa1bfa4ec7cbf453ae1f2127ecf1bb39e",
+      "promoted": "9cde12c5d2e5fee15bee0e6fa4c6d23ca9d9b1e0",
+      "promoted_tree": "6984fcbffe2c97372e712347f3433ec8542abade",
+      "promoted_submission_lower_tree": "dc1f4abfa1bfa4ec7cbf453ae1f2127ecf1bb39e",
+      "comparison": "same commit"
+    },
+    {
+      "id": "ffbac02e-0fd5-42e0-a054-5a507bd69d8f",
+      "metrics_commit": "25c5da296bc3b4403d0801798b8d107b372fd8f6",
+      "tree": "12af23f312b81646c33db20b7b5f458fa7580484",
+      "submission_lower_tree": "1825b207c7626da3b6e00f89711aa9097f414afc",
+      "promoted": "25c5da296bc3b4403d0801798b8d107b372fd8f6",
+      "promoted_tree": "12af23f312b81646c33db20b7b5f458fa7580484",
+      "promoted_submission_lower_tree": "1825b207c7626da3b6e00f89711aa9097f414afc",
+      "comparison": "same commit"
+    },
+    {
+      "id": "667a8739-12ba-42da-bb36-45ee0727ec20",
+      "metrics_commit": "ce0719cfd2e47bada696793958997087cee84660",
+      "tree": "7bb335fffb0ba5e7e77f25923d8ed2702e87fcf0",
+      "submission_lower_tree": "4e0cf21eea0deb20f31aff416723646bd3adcf62",
+      "promoted": "5221e12428fb3d9e91e785ab3ca222041901a76a",
+      "promoted_tree": "7bb335fffb0ba5e7e77f25923d8ed2702e87fcf0",
+      "promoted_submission_lower_tree": "4e0cf21eea0deb20f31aff416723646bd3adcf62",
+      "comparison": "same tree"
+    },
+    {
+      "id": "7399b560-05d2-4c3c-bf0a-35c6f3fb81ff",
+      "metrics_commit": "9af43b58783a3e24574c3296da270488c379b138",
+      "tree": "63aedb3843b9ce808d05d2bec6af09e377a889dc",
+      "submission_lower_tree": "6c498f3dc0f58ae04c2a5be52bbf86b56e8f4ce9",
+      "promoted": "9af43b58783a3e24574c3296da270488c379b138",
+      "promoted_tree": "63aedb3843b9ce808d05d2bec6af09e377a889dc",
+      "promoted_submission_lower_tree": "6c498f3dc0f58ae04c2a5be52bbf86b56e8f4ce9",
+      "comparison": "same commit"
+    },
+    {
+      "id": "2ea42c57-b479-4171-b63d-e6e89989381a",
+      "metrics_commit": "adb0ec321bf4ce572b7150ee13f921e3c6f679f9",
+      "tree": "82e918fe28b727e57ca90299c3f86327144f2d96",
+      "submission_lower_tree": "45da50ef97e74c54d4ac6bbf210fbfa46fa2662f",
+      "promoted": "55cb73006c43a5fa7f113de7c994b714a2f0f03f",
+      "promoted_tree": "82e918fe28b727e57ca90299c3f86327144f2d96",
+      "promoted_submission_lower_tree": "45da50ef97e74c54d4ac6bbf210fbfa46fa2662f",
+      "comparison": "same tree"
+    },
+    {
+      "id": "0a3774e7-63f2-4f4d-8f27-ea7c9caa2463",
+      "metrics_commit": "19bc7d3e21b2261257e1961acd720b2c395d87e1",
+      "tree": "abd31bdaca7b1689a9872b96eb7899d568b366ea",
+      "submission_lower_tree": "3024ef57d15e8aeafe408270971a842161d98802",
+      "promoted": "19bc7d3e21b2261257e1961acd720b2c395d87e1",
+      "promoted_tree": "abd31bdaca7b1689a9872b96eb7899d568b366ea",
+      "promoted_submission_lower_tree": "3024ef57d15e8aeafe408270971a842161d98802",
+      "comparison": "same commit"
+    },
+    {
+      "id": "8800aba4-5769-40b0-bde5-b1b099689c81",
+      "metrics_commit": "b3fac81ad2b1ee609672b04bd3c3ee1ca5c06884",
+      "tree": "e016ec15953b4974978dbd4b8e564318ee6c3d37",
+      "submission_lower_tree": "7ed37285970b1f369db7a2e1e45fa3778e1d953d",
+      "promoted": "b3fac81ad2b1ee609672b04bd3c3ee1ca5c06884",
+      "promoted_tree": "e016ec15953b4974978dbd4b8e564318ee6c3d37",
+      "promoted_submission_lower_tree": "7ed37285970b1f369db7a2e1e45fa3778e1d953d",
+      "comparison": "same commit"
+    },
+    {
+      "id": "61a36232-9878-450d-ab1c-424d376377b5",
+      "metrics_commit": "4c2f897ffc98de3fff64ff41c86f164b81bbc270",
+      "tree": "519882cb8b19b82e7c7d34c14b881fba6b7da1e8",
+      "submission_lower_tree": "6a5ae048310b01331b57651360f28a32f41162e1",
+      "promoted": "4c2f897ffc98de3fff64ff41c86f164b81bbc270",
+      "promoted_tree": "519882cb8b19b82e7c7d34c14b881fba6b7da1e8",
+      "promoted_submission_lower_tree": "6a5ae048310b01331b57651360f28a32f41162e1",
+      "comparison": "same commit"
+    },
+    {
+      "id": "850f190d-2e73-4d3f-af6e-7e6afea9c3c9",
+      "metrics_commit": "de4ef80ab50e8d492da63042af938d6d7bebc06c",
+      "tree": "ea62676f20716bead142d32b76b6347ff8ccdd89",
+      "submission_lower_tree": "fc7d93b030d5844d95d6dcfdf3b3bdaa0a35886c",
+      "promoted": "de4ef80ab50e8d492da63042af938d6d7bebc06c",
+      "promoted_tree": "ea62676f20716bead142d32b76b6347ff8ccdd89",
+      "promoted_submission_lower_tree": "fc7d93b030d5844d95d6dcfdf3b3bdaa0a35886c",
+      "comparison": "same commit"
+    },
+    {
+      "id": "a66f9670-bef6-419a-a629-c142a1017887",
+      "metrics_commit": "b55c8175d1fa796faf151ef83a72885d41515831",
+      "tree": "fb9355df9790c95e8681a41c81205b361ec8d8db",
+      "submission_lower_tree": "4ee83244ebadf801db70e2ede2bf0c1b7dab3c24",
+      "promoted": "e5716a4de5aaf5efe13908670554128ab5311f72",
+      "promoted_tree": "fb9355df9790c95e8681a41c81205b361ec8d8db",
+      "promoted_submission_lower_tree": "4ee83244ebadf801db70e2ede2bf0c1b7dab3c24",
+      "comparison": "same tree"
+    },
+    {
+      "id": "9ebb0531-0b05-4262-8c44-b9437e173fa3",
+      "metrics_commit": "f3580223b640afbedb43f9045a6ef199b207f2a6",
+      "tree": "cf6da2d42036eda44d14b2bb490d335e630dfccf",
+      "submission_lower_tree": "418668806d8470fe34167b3c3cc804af2380cfc1",
+      "promoted": "0ce51d1692f72f7e5f6558719a811732dc9aec00",
+      "promoted_tree": "cf6da2d42036eda44d14b2bb490d335e630dfccf",
+      "promoted_submission_lower_tree": "418668806d8470fe34167b3c3cc804af2380cfc1",
+      "comparison": "same tree"
+    },
+    {
+      "id": "ad536b05-acfe-4ecc-aef1-1a82cec29e71",
+      "metrics_commit": "5895910f31e9052b6f00845214ece35fcd4e8f8e",
+      "tree": "74d7380bb4b355ba540a799562c7c9938d755c81",
+      "submission_lower_tree": "a723a239fd31a675c90ef0473e805eb403a1721d",
+      "promoted": "5895910f31e9052b6f00845214ece35fcd4e8f8e",
+      "promoted_tree": "74d7380bb4b355ba540a799562c7c9938d755c81",
+      "promoted_submission_lower_tree": "a723a239fd31a675c90ef0473e805eb403a1721d",
+      "comparison": "same commit"
+    },
+    {
+      "id": "00bd9eea-f7bd-45e8-9801-0c7d3a142768",
+      "metrics_commit": "575ceeb9d945b56d79b90cd53f90cc17994a0f34",
+      "tree": "5e25ef07f452dc40f645df7bca51a954d41ae11c",
+      "submission_lower_tree": "1bd97e720cfffea8c71f3191863d9509d3937210",
+      "promoted": "a888bbdcd77ec5e6860909b0b8ca64d5462dfeb4",
+      "promoted_tree": "5e25ef07f452dc40f645df7bca51a954d41ae11c",
+      "promoted_submission_lower_tree": "1bd97e720cfffea8c71f3191863d9509d3937210",
+      "comparison": "same tree"
+    },
+    {
+      "id": "6fba103a-00ad-496d-bafe-cbf894a26528",
+      "metrics_commit": "370deaf250d6f81fe07acbadc7079550bb7fc59b",
+      "tree": "106144f3284649b1bcde93c8473f5ab9ca4c7c67",
+      "submission_lower_tree": "60314b98b291eb408254dd0b02f54cd81e7c234b",
+      "promoted": "370deaf250d6f81fe07acbadc7079550bb7fc59b",
+      "promoted_tree": "106144f3284649b1bcde93c8473f5ab9ca4c7c67",
+      "promoted_submission_lower_tree": "60314b98b291eb408254dd0b02f54cd81e7c234b",
+      "comparison": "same commit"
+    },
+    {
+      "id": "9ef9477c-482c-4155-841e-4f6910e10fd8",
+      "metrics_commit": "503fc2f477b294ed07845e5d3f5459962d9e94fb",
+      "tree": "36508a0c8042b71db6bfcbacbd9d9a54531c6451",
+      "submission_lower_tree": "fc988c55a443884a2ff7fb705321bdce009c163b",
+      "promoted": "dbbb5610bce8702b1830746193bae9083546a4b2",
+      "promoted_tree": "36508a0c8042b71db6bfcbacbd9d9a54531c6451",
+      "promoted_submission_lower_tree": "fc988c55a443884a2ff7fb705321bdce009c163b",
+      "comparison": "same tree"
+    },
+    {
+      "id": "5582fb75-b06b-4fe1-88d0-17f434b8bd1a",
+      "metrics_commit": "cd5399ab8ac4e90446c562c28a1ce1a2c11baccb",
+      "tree": "2316cf1edc1a095ae954d4cd32e6ee9e6675d1b0",
+      "submission_lower_tree": "7f0d05d9f0b0b552be9ef0a4d44f72f588446eb8",
+      "promoted": "cd5399ab8ac4e90446c562c28a1ce1a2c11baccb",
+      "promoted_tree": "2316cf1edc1a095ae954d4cd32e6ee9e6675d1b0",
+      "promoted_submission_lower_tree": "7f0d05d9f0b0b552be9ef0a4d44f72f588446eb8",
+      "comparison": "same commit"
+    },
+    {
+      "id": "9c14fde4-34c8-44d7-952e-d9a28556cb64",
+      "metrics_commit": "fbad76c8cbd8beb23407639842f237ebee9cbd3f",
+      "tree": "4a019420fa09d44bc773f58fa42bab3fa709c30f",
+      "submission_lower_tree": "274d755cb59f1e7a2b90c7c961eed5fdc0c4f1c3",
+      "promoted": "fbad76c8cbd8beb23407639842f237ebee9cbd3f",
+      "promoted_tree": "4a019420fa09d44bc773f58fa42bab3fa709c30f",
+      "promoted_submission_lower_tree": "274d755cb59f1e7a2b90c7c961eed5fdc0c4f1c3",
+      "comparison": "same commit"
+    },
+    {
+      "id": "ace75188-41eb-4f89-8df4-fd1be77d1a5f",
+      "metrics_commit": "2275a4d88051f34f87d9d44097b2b86b716220c6",
+      "tree": "2c21096178603c8ec94f4f9a2b1ead1c956da936",
+      "submission_lower_tree": "6c39fabaa0c641e3e61ee9c8bc95f420efc6c0b0",
+      "promoted": "2275a4d88051f34f87d9d44097b2b86b716220c6",
+      "promoted_tree": "2c21096178603c8ec94f4f9a2b1ead1c956da936",
+      "promoted_submission_lower_tree": "6c39fabaa0c641e3e61ee9c8bc95f420efc6c0b0",
+      "comparison": "same commit"
+    },
+    {
+      "id": "dfddd67e-138a-4e9b-93b2-3c2212e33881",
+      "metrics_commit": "a2326a9a560dba4d996476137013dca8ea1f947e",
+      "tree": "98a5bc69c89ab2852ab24fc4d6845e9a4578d4e0",
+      "submission_lower_tree": "c28f96d25502525368d24a1a65a9fceea6f0e9a9",
+      "promoted": "b796cf0b13070f87b55f1aea9af09b91ad252474",
+      "promoted_tree": "98a5bc69c89ab2852ab24fc4d6845e9a4578d4e0",
+      "promoted_submission_lower_tree": "c28f96d25502525368d24a1a65a9fceea6f0e9a9",
+      "comparison": "same tree"
+    },
+    {
+      "id": "1305cec3-caef-46a3-9b72-e2a4391f364b",
+      "metrics_commit": "2e19c354e0aadeedf0b3ff85d39e213bdcaa8ce8",
+      "tree": "7f324cb011ffb6210a2189791c288ba6318cc1f7",
+      "submission_lower_tree": "6ba4d9cfec64091b5d4ebeb8df68730d984f3c7c",
+      "promoted": "2e19c354e0aadeedf0b3ff85d39e213bdcaa8ce8",
+      "promoted_tree": "7f324cb011ffb6210a2189791c288ba6318cc1f7",
+      "promoted_submission_lower_tree": "6ba4d9cfec64091b5d4ebeb8df68730d984f3c7c",
+      "comparison": "same commit"
+    },
+    {
+      "id": "f992b986-79b4-45a8-ad08-253a44719595",
+      "metrics_commit": "1faab677f52f2465c681ad12ce44fafd26173a03",
+      "tree": "fcb552a918e9e2e806011d0500d83f37068d3037",
+      "submission_lower_tree": "2657a1e3c82e51d86f6b21b712eee5ce413588a3",
+      "promoted": "1faab677f52f2465c681ad12ce44fafd26173a03",
+      "promoted_tree": "fcb552a918e9e2e806011d0500d83f37068d3037",
+      "promoted_submission_lower_tree": "2657a1e3c82e51d86f6b21b712eee5ce413588a3",
+      "comparison": "same commit"
+    },
+    {
+      "id": "e9d9fa90-d38c-402c-9a2f-e3c19b1885ff",
+      "metrics_commit": "075fa89dbbd5a11fcce0e4250b5e9448d7ee7c19",
+      "tree": "c68983e34a955fd3d14ad756bed95d9dfc50907b",
+      "submission_lower_tree": "541a9ddc14919d56e042f3048f849273b07e9d35",
+      "promoted": "075fa89dbbd5a11fcce0e4250b5e9448d7ee7c19",
+      "promoted_tree": "c68983e34a955fd3d14ad756bed95d9dfc50907b",
+      "promoted_submission_lower_tree": "541a9ddc14919d56e042f3048f849273b07e9d35",
+      "comparison": "same commit"
+    },
+    {
+      "id": "f5c32a6b-812f-42c7-b86b-1768657b2974",
+      "metrics_commit": "86fe70ce041b819a4d6bf651d117ffac667398c3",
+      "tree": "1766532b6b02b3a3a41f3cecbf6d0079d488cff2",
+      "submission_lower_tree": "4ca46aa4519d7e7df90924a2928242f25369bfe0",
+      "promoted": "86fe70ce041b819a4d6bf651d117ffac667398c3",
+      "promoted_tree": "1766532b6b02b3a3a41f3cecbf6d0079d488cff2",
+      "promoted_submission_lower_tree": "4ca46aa4519d7e7df90924a2928242f25369bfe0",
+      "comparison": "same commit"
+    },
+    {
+      "id": "cb1a90ba-86b7-4ac4-bf40-04ef0d332695",
+      "metrics_commit": "6f2353a4130cc46f2776f92595ac66b5fd18ee14",
+      "tree": "5269c9bee0fbb5302af0891a518dd4ecb766b7c2",
+      "submission_lower_tree": "eef2d949656ad5a335368f2fe0535716ab25e59d",
+      "promoted": "6f2353a4130cc46f2776f92595ac66b5fd18ee14",
+      "promoted_tree": "5269c9bee0fbb5302af0891a518dd4ecb766b7c2",
+      "promoted_submission_lower_tree": "eef2d949656ad5a335368f2fe0535716ab25e59d",
+      "comparison": "same commit"
+    },
+    {
+      "id": "4ea11011-d987-447a-9637-55b273e3bb2d",
+      "metrics_commit": "8df254f4bc7b8c91f85e4b48e5a27e9758ffbd0c",
+      "tree": "469a81da169934f2958118399c8cd2db6648071f",
+      "submission_lower_tree": "0af7573907d700f590aacf9176d781875550b530",
+      "promoted": "8df254f4bc7b8c91f85e4b48e5a27e9758ffbd0c",
+      "promoted_tree": "469a81da169934f2958118399c8cd2db6648071f",
+      "promoted_submission_lower_tree": "0af7573907d700f590aacf9176d781875550b530",
+      "comparison": "same commit"
+    },
+    {
+      "id": "7fbc89fb-7697-4426-95a6-213cdd97175c",
+      "metrics_commit": "a35b31c89ca9236cb2d4a4f9810e5840d16f5378",
+      "tree": "b09d58a028dd7aeb728de7ec047150c16a4aa510",
+      "submission_lower_tree": "3bdd3e5fcb452ade1a636a987864eccef8541b01",
+      "promoted": "a35b31c89ca9236cb2d4a4f9810e5840d16f5378",
+      "promoted_tree": "b09d58a028dd7aeb728de7ec047150c16a4aa510",
+      "promoted_submission_lower_tree": "3bdd3e5fcb452ade1a636a987864eccef8541b01",
+      "comparison": "same commit"
+    },
+    {
+      "id": "9660f72b-3a24-40aa-b5ba-a31c8083df9c",
+      "metrics_commit": "41d6b4f66b015cd1f88d0f5199be2be87d2174f6",
+      "tree": "104c39eeddff995889644b3fc8a0560fcc475b46",
+      "submission_lower_tree": "b0b7976b017d622cc2f343a037cfc9364e3650ca",
+      "promoted": "41d6b4f66b015cd1f88d0f5199be2be87d2174f6",
+      "promoted_tree": "104c39eeddff995889644b3fc8a0560fcc475b46",
+      "promoted_submission_lower_tree": "b0b7976b017d622cc2f343a037cfc9364e3650ca",
+      "comparison": "same commit"
+    },
+    {
+      "id": "ff295c9c-a217-4cd1-9162-df73d0ead248",
+      "metrics_commit": "29dd62f8e136fdcb33a506eab548e8d0c8445c94",
+      "tree": "d82bc7c498f59f401d4028baa92fc29c923b4388",
+      "submission_lower_tree": "466fbdb388b9d88b31df06904fbe943de22a47c8",
+      "promoted": "29dd62f8e136fdcb33a506eab548e8d0c8445c94",
+      "promoted_tree": "d82bc7c498f59f401d4028baa92fc29c923b4388",
+      "promoted_submission_lower_tree": "466fbdb388b9d88b31df06904fbe943de22a47c8",
+      "comparison": "same commit"
+    },
+    {
+      "id": "2d64792b-ee85-4d26-8c9b-4802f68fae6b",
+      "metrics_commit": "a9b9386312f00dd52e575c33f055fb98db8ae5a6",
+      "tree": "8ebb2d9508f96ebc16218f95c4d5f991735fe94a",
+      "submission_lower_tree": "449b74be201a2a28f3c8137f77844af63c30a27b",
+      "promoted": "a9b9386312f00dd52e575c33f055fb98db8ae5a6",
+      "promoted_tree": "8ebb2d9508f96ebc16218f95c4d5f991735fe94a",
+      "promoted_submission_lower_tree": "449b74be201a2a28f3c8137f77844af63c30a27b",
+      "comparison": "same commit"
+    },
+    {
+      "id": "3d0cf152-c974-4d01-9dab-acdeca8c9136",
+      "metrics_commit": "20c52526326d3897a8e3fc23828b472ad718ea53",
+      "tree": "d5b94e81ee09b24bc56503e9d922243a678f0b5c",
+      "submission_lower_tree": "a21ccde4d1e1cdd3a95be4513c8fcb548fcf320d",
+      "promoted": "20c52526326d3897a8e3fc23828b472ad718ea53",
+      "promoted_tree": "d5b94e81ee09b24bc56503e9d922243a678f0b5c",
+      "promoted_submission_lower_tree": "a21ccde4d1e1cdd3a95be4513c8fcb548fcf320d",
+      "comparison": "same commit"
+    },
+    {
+      "id": "8ee8f143-961e-44c0-bdcf-75284b49699f",
+      "metrics_commit": "25a4faf7b4bd2334281636d0a1bacdfc25cd7ee2",
+      "tree": "8634d03dd63de1107130f1ac92fe90fb3f62ad0a",
+      "submission_lower_tree": "56f9218cfe736eea275733a0bfbbf9db2368dadc",
+      "promoted": "25a4faf7b4bd2334281636d0a1bacdfc25cd7ee2",
+      "promoted_tree": "8634d03dd63de1107130f1ac92fe90fb3f62ad0a",
+      "promoted_submission_lower_tree": "56f9218cfe736eea275733a0bfbbf9db2368dadc",
+      "comparison": "same commit"
+    },
+    {
+      "id": "eda33ad3-10c0-4ccc-88fb-acbe4d2499cd",
+      "metrics_commit": "e482ff00afcd5df997ffafa370d3635745f4aabe",
+      "tree": "087870cfee9bcecb36530dd0738329efba85cccc",
+      "submission_lower_tree": "cf56f6723eb635a0d30145065fea480ff9fba0b5",
+      "promoted": "695ff8319bdf7d0666149d8db84daaa30f8b88eb",
+      "promoted_tree": "087870cfee9bcecb36530dd0738329efba85cccc",
+      "promoted_submission_lower_tree": "cf56f6723eb635a0d30145065fea480ff9fba0b5",
+      "comparison": "same tree"
+    },
+    {
+      "id": "fa077cfa-f418-4e50-a78c-e5cf88612be3",
+      "metrics_commit": "4e1259bd2fcc2d1c7080c5c6060e335ef7382ead",
+      "tree": "de6af7c315ae4d1bce99b58ef6e47abfec309a20",
+      "submission_lower_tree": "ee5d1e746b31ce3532eb2694755daf7c55abc0e3",
+      "promoted": "4e1259bd2fcc2d1c7080c5c6060e335ef7382ead",
+      "promoted_tree": "de6af7c315ae4d1bce99b58ef6e47abfec309a20",
+      "promoted_submission_lower_tree": "ee5d1e746b31ce3532eb2694755daf7c55abc0e3",
+      "comparison": "same commit"
+    },
+    {
+      "id": "7adc422e-5bd8-4dd3-83ce-58035320bb65",
+      "metrics_commit": "b0f1caa19d9266f185d23681bcfe703a4f48f5bd",
+      "tree": "3009d16cbcaba9d1230653b0e332b4f38a193d7e",
+      "submission_lower_tree": "9c18cb231a5db902ace90f201b5076faf0671d0e",
+      "promoted": "b0f1caa19d9266f185d23681bcfe703a4f48f5bd",
+      "promoted_tree": "3009d16cbcaba9d1230653b0e332b4f38a193d7e",
+      "promoted_submission_lower_tree": "9c18cb231a5db902ace90f201b5076faf0671d0e",
+      "comparison": "same commit"
+    },
+    {
+      "id": "65ee0b38-1750-4823-be2d-b0957ea36ede",
+      "metrics_commit": "baf2c0c2a54fbb4072e4c7006c09660b546def26",
+      "tree": "af338f57f5baf73116cc0509f6a4c5aa5e99f196",
+      "submission_lower_tree": "af510b8dd055cba7c13b2cbaff873cac855144c0",
+      "promoted": "baf2c0c2a54fbb4072e4c7006c09660b546def26",
+      "promoted_tree": "af338f57f5baf73116cc0509f6a4c5aa5e99f196",
+      "promoted_submission_lower_tree": "af510b8dd055cba7c13b2cbaff873cac855144c0",
+      "comparison": "same commit"
+    },
+    {
+      "id": "3c4a91cd-39fb-49db-8b66-9f18b5547be9",
+      "metrics_commit": "973ec7ef583986d504d946371ac65ff89b845f70",
+      "tree": "35430e4b9f12371b859791c185bffda7078994b5",
+      "submission_lower_tree": "657c5c541b91841312afd1e3cd5fffb91b193030",
+      "promoted": "973ec7ef583986d504d946371ac65ff89b845f70",
+      "promoted_tree": "35430e4b9f12371b859791c185bffda7078994b5",
+      "promoted_submission_lower_tree": "657c5c541b91841312afd1e3cd5fffb91b193030",
+      "comparison": "same commit"
+    },
+    {
+      "id": "ea3d9996-d02e-4756-b5f9-f79aea5e82f4",
+      "metrics_commit": "fe40c648e7bfc8c9f586b21dac606cdbd37cd50a",
+      "tree": "be5456fda5c82f2bf0d0eb60c39f39f37b9791f5",
+      "submission_lower_tree": "dd80878b99317d564630fc85cdcea5fe2049101c",
+      "promoted": "fe40c648e7bfc8c9f586b21dac606cdbd37cd50a",
+      "promoted_tree": "be5456fda5c82f2bf0d0eb60c39f39f37b9791f5",
+      "promoted_submission_lower_tree": "dd80878b99317d564630fc85cdcea5fe2049101c",
+      "comparison": "same commit"
+    },
+    {
+      "id": "21997658-c9e7-4337-b0ed-d21aa2b655b2",
+      "metrics_commit": "dfd7b315f826b02faef3a8f6e495bda016b16dbe",
+      "tree": "e50095e662f86ff8dcea85afacd61a79819b59c9",
+      "submission_lower_tree": "21c6e7d67264a79e2630c67053f182e9489aae91",
+      "promoted": "dfd7b315f826b02faef3a8f6e495bda016b16dbe",
+      "promoted_tree": "e50095e662f86ff8dcea85afacd61a79819b59c9",
+      "promoted_submission_lower_tree": "21c6e7d67264a79e2630c67053f182e9489aae91",
+      "comparison": "same commit"
+    },
+    {
+      "id": "51b14554-1b93-4a9d-9b4c-8d81d057aa33",
+      "metrics_commit": "ffb75b2a2a81d09d4a53ca8d7a91d3a471ea5cdb",
+      "tree": "1263eb11b307978a9eced5fc6237591d3230d7b8",
+      "submission_lower_tree": "0ab5adcf2261abdd3cf71c1e954df709940a5186",
+      "promoted": "ffb75b2a2a81d09d4a53ca8d7a91d3a471ea5cdb",
+      "promoted_tree": "1263eb11b307978a9eced5fc6237591d3230d7b8",
+      "promoted_submission_lower_tree": "0ab5adcf2261abdd3cf71c1e954df709940a5186",
+      "comparison": "same commit"
+    },
+    {
+      "id": "780c9579-42a2-4de2-a2b7-67ba4eea3072",
+      "metrics_commit": "dbdb09a05881f77192438197a90ab547be33d32b",
+      "tree": "fcb94919af516789b9824962ecfafec934fb7816",
+      "submission_lower_tree": "fc425d33a738ac47358a2843870e83d6ecca28cf",
+      "promoted": "cd376ed9243ca0747f83aee21fb6eaed1d3c876c",
+      "promoted_tree": "fcb94919af516789b9824962ecfafec934fb7816",
+      "promoted_submission_lower_tree": "fc425d33a738ac47358a2843870e83d6ecca28cf",
+      "comparison": "same tree"
+    },
+    {
+      "id": "972df6c6-f850-40a7-9de4-310fe49d8bfc",
+      "metrics_commit": "b6f09ed98ce52de87d2fbd5160c70aed46d0695d",
+      "tree": "ae3c0de494a8228bf2338b2026051d0e04fdb257",
+      "submission_lower_tree": "323f233d5fe5d37965d7957f7aef01755e02633e",
+      "promoted": "b6f09ed98ce52de87d2fbd5160c70aed46d0695d",
+      "promoted_tree": "ae3c0de494a8228bf2338b2026051d0e04fdb257",
+      "promoted_submission_lower_tree": "323f233d5fe5d37965d7957f7aef01755e02633e",
+      "comparison": "same commit"
+    },
+    {
+      "id": "35fe6ef6-6985-4062-8ee7-81fdb2ba944b",
+      "metrics_commit": "fa3f8be2dbd82cb24eb9659258c2d112c250747d",
+      "tree": "523e428bd742df29f590ad78d5852f5bd312df2d",
+      "submission_lower_tree": "f191bab843c3f7d392e65d81aa9e821ae2189419",
+      "promoted": "fa3f8be2dbd82cb24eb9659258c2d112c250747d",
+      "promoted_tree": "523e428bd742df29f590ad78d5852f5bd312df2d",
+      "promoted_submission_lower_tree": "f191bab843c3f7d392e65d81aa9e821ae2189419",
+      "comparison": "same commit"
+    },
+    {
+      "id": "40f7be84-5fa8-4f86-8953-25a1d8c0249d",
+      "metrics_commit": "3b52d121bb9317d0eb1d45287cbb2dac1d981397",
+      "tree": "fc3587886322f0abffce67752bf1ddc6e16603b6",
+      "submission_lower_tree": "fcbffb696ebddfce1305e7a8ee0b41fc647ec5a1",
+      "promoted": "3b52d121bb9317d0eb1d45287cbb2dac1d981397",
+      "promoted_tree": "fc3587886322f0abffce67752bf1ddc6e16603b6",
+      "promoted_submission_lower_tree": "fcbffb696ebddfce1305e7a8ee0b41fc647ec5a1",
+      "comparison": "same commit"
+    },
+    {
+      "id": "16492c12-803f-48c7-a882-1beb468f525e",
+      "metrics_commit": "2b3a4878f304d981da3da7bf7e0d3dc1d87f8dfe",
+      "tree": "4629c9dda97b732adbf3be4f3db74c00adcf4b91",
+      "submission_lower_tree": "dc017c52f77f268f0ae98c5dc0e6899fbf4d17f8",
+      "promoted": "e62d62c29217655a94a3f327245a45970fa5e85b",
+      "promoted_tree": "4629c9dda97b732adbf3be4f3db74c00adcf4b91",
+      "promoted_submission_lower_tree": "dc017c52f77f268f0ae98c5dc0e6899fbf4d17f8",
+      "comparison": "same tree"
+    },
+    {
+      "id": "206ee1bc-b4ec-4402-b321-833eb4bea893",
+      "metrics_commit": "f4392a3903ffcd44e3cf27a40318894e44898c1e",
+      "tree": "51ace0627d39b2ace08dac05bc521336b1e03a0f",
+      "submission_lower_tree": "eb68fcf2b17cc252be979745425babbd0e1f9828",
+      "promoted": "f4392a3903ffcd44e3cf27a40318894e44898c1e",
+      "promoted_tree": "51ace0627d39b2ace08dac05bc521336b1e03a0f",
+      "promoted_submission_lower_tree": "eb68fcf2b17cc252be979745425babbd0e1f9828",
+      "comparison": "same commit"
+    },
+    {
+      "id": "f3524f04-4ca6-4722-bc31-93d10bebbbd4",
+      "metrics_commit": "fb2f0832cf33f2386a3a38a9eb540188f8c16cba",
+      "tree": "d4bb9a2af84eb485500d5fa0b103704a170d4093",
+      "submission_lower_tree": "8c4fc33e1370da820bcb391ee8e8c68ae297d702",
+      "promoted": "fb2f0832cf33f2386a3a38a9eb540188f8c16cba",
+      "promoted_tree": "d4bb9a2af84eb485500d5fa0b103704a170d4093",
+      "promoted_submission_lower_tree": "8c4fc33e1370da820bcb391ee8e8c68ae297d702",
+      "comparison": "same commit"
+    },
+    {
+      "id": "5d6927a1-4f5a-4676-9494-421740199e3e",
+      "metrics_commit": "4fd6f30fe21a9d5816dc2bb0221470285e26c24a",
+      "tree": "1d1333df45b5aa6a443f2943b62808517851199c",
+      "submission_lower_tree": "7102cf890bb41047d418b01364d087b3437b4af3",
+      "promoted": "4fd6f30fe21a9d5816dc2bb0221470285e26c24a",
+      "promoted_tree": "1d1333df45b5aa6a443f2943b62808517851199c",
+      "promoted_submission_lower_tree": "7102cf890bb41047d418b01364d087b3437b4af3",
+      "comparison": "same commit"
+    },
+    {
+      "id": "19c86081-1a35-42ae-85fa-af0b618303a9",
+      "metrics_commit": "625f2c09c8ac826ba67c1f336b15348f87f52d4d",
+      "tree": "89a0cd334b988aa4c8fa888a75eb5a7910ecfd21",
+      "submission_lower_tree": "26b81440dbc5c448b233fd6463d86af0208c39b2",
+      "promoted": "625f2c09c8ac826ba67c1f336b15348f87f52d4d",
+      "promoted_tree": "89a0cd334b988aa4c8fa888a75eb5a7910ecfd21",
+      "promoted_submission_lower_tree": "26b81440dbc5c448b233fd6463d86af0208c39b2",
+      "comparison": "same commit"
+    },
+    {
+      "id": "64237d5f-fb52-4564-a14e-dc669461f3da",
+      "metrics_commit": "42364a74d210aafbb2b5f357c7fbd2173fdb097a",
+      "tree": "0bce8106da014ed2b4ba3cd0cfcfa6fa001fe825",
+      "submission_lower_tree": "c533a3c97b937e0f60f59c7fa664ebf7455249f5",
+      "promoted": "42364a74d210aafbb2b5f357c7fbd2173fdb097a",
+      "promoted_tree": "0bce8106da014ed2b4ba3cd0cfcfa6fa001fe825",
+      "promoted_submission_lower_tree": "c533a3c97b937e0f60f59c7fa664ebf7455249f5",
+      "comparison": "same commit"
+    },
+    {
+      "id": "0dec70ca-a4bc-4afa-b4cc-cc870b7378bd",
+      "metrics_commit": "4b084c549824d8b31a22018cad85c1e5dc4a05c1",
+      "tree": "d523c5106638cbe67597ec0aa07cc655e55a2de0",
+      "submission_lower_tree": "04fa9da72eb61b9cbe100137c1cbbf02e17bee66",
+      "promoted": "4b084c549824d8b31a22018cad85c1e5dc4a05c1",
+      "promoted_tree": "d523c5106638cbe67597ec0aa07cc655e55a2de0",
+      "promoted_submission_lower_tree": "04fa9da72eb61b9cbe100137c1cbbf02e17bee66",
+      "comparison": "same commit"
+    },
+    {
+      "id": "9263cba8-a248-4406-a3dd-229d58632a88",
+      "metrics_commit": "d375771f839b077a2a4d48aa0fb8f75d37058f19",
+      "tree": "460c61c1e7ff892b9b87b7fca0bac9530479387b",
+      "submission_lower_tree": "36306331717452e4d3390dced7ceb516dac376d0",
+      "promoted": "d375771f839b077a2a4d48aa0fb8f75d37058f19",
+      "promoted_tree": "460c61c1e7ff892b9b87b7fca0bac9530479387b",
+      "promoted_submission_lower_tree": "36306331717452e4d3390dced7ceb516dac376d0",
+      "comparison": "same commit"
+    },
+    {
+      "id": "66847f55-3d80-4b2e-838c-28230668bbab",
+      "metrics_commit": "ec6f4f493655c61c900961685275334f709edcfe",
+      "tree": "d817f812a03972745a144692ce400a41d7f4c37c",
+      "submission_lower_tree": "fdd39cfcac297e91ee3cf82e469f047268bf2c16",
+      "promoted": "ec6f4f493655c61c900961685275334f709edcfe",
+      "promoted_tree": "d817f812a03972745a144692ce400a41d7f4c37c",
+      "promoted_submission_lower_tree": "fdd39cfcac297e91ee3cf82e469f047268bf2c16",
+      "comparison": "same commit"
+    },
+    {
+      "id": "dc6fcf57-2a03-4785-b9a4-929f4ba8fbf1",
+      "metrics_commit": "40a16bda0452d7ae67294c4058d33af3567f7b42",
+      "tree": "e1aa2bdf278c815baba2c38914879a3f7bed8504",
+      "submission_lower_tree": "baae5a7fc646891d44de12c28f2b8552a79b135c",
+      "promoted": "148605a38c526f91c14d0c13b742e5c11f027996",
+      "promoted_tree": "e1aa2bdf278c815baba2c38914879a3f7bed8504",
+      "promoted_submission_lower_tree": "baae5a7fc646891d44de12c28f2b8552a79b135c",
+      "comparison": "same tree"
+    },
+    {
+      "id": "c0c6349e-9cde-4edb-bf91-abd47d212559",
+      "metrics_commit": "de2469b23ad4d94a6eaa52d326d791cb2b8fbfb7",
+      "tree": "8c88c6d54b07b61f544d6e3598720a28b57d363d",
+      "submission_lower_tree": "b9b9c73a7f9c4f1ff10d5f73a434f7fafde75834",
+      "promoted": "de2469b23ad4d94a6eaa52d326d791cb2b8fbfb7",
+      "promoted_tree": "8c88c6d54b07b61f544d6e3598720a28b57d363d",
+      "promoted_submission_lower_tree": "b9b9c73a7f9c4f1ff10d5f73a434f7fafde75834",
+      "comparison": "same commit"
+    },
+    {
+      "id": "1e5f7f54-e6bb-409b-8e6b-d6ee15bc4f1c",
+      "metrics_commit": "b955129e29997e5c1d8701423112c146cda4f3ce",
+      "tree": "d8b8be064ad905f50ad9faeff4808fb09be71529",
+      "submission_lower_tree": "b1cd4e0cb8bcd7d01c876f857d0bfef7a7090beb",
+      "promoted": "b955129e29997e5c1d8701423112c146cda4f3ce",
+      "promoted_tree": "d8b8be064ad905f50ad9faeff4808fb09be71529",
+      "promoted_submission_lower_tree": "b1cd4e0cb8bcd7d01c876f857d0bfef7a7090beb",
+      "comparison": "same commit"
+    },
+    {
+      "id": "dd9df767-6176-42a2-89d1-3fcca369db42",
+      "metrics_commit": "2afbe6f7a894459a215d679c69ba19dc06a58cb5",
+      "tree": "dc932e63303652f35fb4b06c53d5fdf53a5dc500",
+      "submission_lower_tree": "04e937a123bd493f4dc82f5f2090ada691a6a86b",
+      "promoted": "2afbe6f7a894459a215d679c69ba19dc06a58cb5",
+      "promoted_tree": "dc932e63303652f35fb4b06c53d5fdf53a5dc500",
+      "promoted_submission_lower_tree": "04e937a123bd493f4dc82f5f2090ada691a6a86b",
+      "comparison": "same commit"
+    },
+    {
+      "id": "a16d9890-c56f-487d-b5ef-8ba21c3f1f2e",
+      "metrics_commit": "01c1a60466db35eb1c0e0afea103f02de7051135",
+      "tree": "068365ad20e90dd2e49e12e377e7753ec8be32bd",
+      "submission_lower_tree": "fc0129ed9862e34f6fef69fa9a57b85dc3a71b8e",
+      "promoted": "01c1a60466db35eb1c0e0afea103f02de7051135",
+      "promoted_tree": "068365ad20e90dd2e49e12e377e7753ec8be32bd",
+      "promoted_submission_lower_tree": "fc0129ed9862e34f6fef69fa9a57b85dc3a71b8e",
+      "comparison": "same commit"
+    },
+    {
+      "id": "74100aca-b7b3-49c3-8e55-3a5aaf6bfa94",
+      "metrics_commit": "49925450bb54d4791180865b8a58d4e110f6442d",
+      "tree": "a192fc15adf54de15270d9632dc0d2803b1dcdc4",
+      "submission_lower_tree": "69f57c9b5630a655ab8e2701c5c5c405af321126",
+      "promoted": "49925450bb54d4791180865b8a58d4e110f6442d",
+      "promoted_tree": "a192fc15adf54de15270d9632dc0d2803b1dcdc4",
+      "promoted_submission_lower_tree": "69f57c9b5630a655ab8e2701c5c5c405af321126",
+      "comparison": "same commit"
+    },
+    {
+      "id": "2bf17023-3603-4509-a91b-9f0d1e66b754",
+      "metrics_commit": "4a4110c62736264fa86532c6a7f4d95dea9f4f6f",
+      "tree": "f7b6f31a241992010649580380d6dc582493bf71",
+      "submission_lower_tree": "780dd670ee9e5e4d56b87754592a546e68e62553",
+      "promoted": "4a4110c62736264fa86532c6a7f4d95dea9f4f6f",
+      "promoted_tree": "f7b6f31a241992010649580380d6dc582493bf71",
+      "promoted_submission_lower_tree": "780dd670ee9e5e4d56b87754592a546e68e62553",
+      "comparison": "same commit"
+    },
+    {
+      "id": "66abca8f-5eb2-4dc2-bafd-2e7724c70a95",
+      "metrics_commit": "87972ffc0b134d672021013c287870e2d87d9756",
+      "tree": "93fdc5540ccf9e177f1b24bfefd005f93c304b4d",
+      "submission_lower_tree": "4ede8980d471178e1d7658f4829bb9fcbc9bb414",
+      "promoted": "87972ffc0b134d672021013c287870e2d87d9756",
+      "promoted_tree": "93fdc5540ccf9e177f1b24bfefd005f93c304b4d",
+      "promoted_submission_lower_tree": "4ede8980d471178e1d7658f4829bb9fcbc9bb414",
+      "comparison": "same commit"
+    },
+    {
+      "id": "8aab1b73-c3cb-4cd9-a382-f1ed2c2dadc2",
+      "metrics_commit": "db5c25937e3edd068c063e92a847b645c1f16c88",
+      "tree": "086ab092ac9ebbec5d92cdad88bb1fab5739a8d0",
+      "submission_lower_tree": "ed2a98487de2ac3d0fe37d067110cef8bbe1864e",
+      "promoted": "db5c25937e3edd068c063e92a847b645c1f16c88",
+      "promoted_tree": "086ab092ac9ebbec5d92cdad88bb1fab5739a8d0",
+      "promoted_submission_lower_tree": "ed2a98487de2ac3d0fe37d067110cef8bbe1864e",
+      "comparison": "same commit"
+    },
+    {
+      "id": "30b9e860-f392-46fa-8461-d3129513d4a3",
+      "metrics_commit": "9202efb4f739415e4a94c0b1bc5bd22e9d73779c",
+      "tree": "6b511644eb451d6d7c19efef009f5ff75ef73a97",
+      "submission_lower_tree": "06457aba8319d455013b206ef4d367d5f5503011",
+      "promoted": "9202efb4f739415e4a94c0b1bc5bd22e9d73779c",
+      "promoted_tree": "6b511644eb451d6d7c19efef009f5ff75ef73a97",
+      "promoted_submission_lower_tree": "06457aba8319d455013b206ef4d367d5f5503011",
+      "comparison": "same commit"
+    },
+    {
+      "id": "af92c9f3-1d45-4f97-8ad1-1bf7b248ac1b",
+      "metrics_commit": "d05eba873d22410a97d7c765003a11adf79f93a9",
+      "tree": "a26e943140fa34ec56c920fb36a9a03e2b20fa90",
+      "submission_lower_tree": "70b12109f356d673c228d4939872f8ac9d7ced59",
+      "promoted": null,
+      "promoted_tree": null,
+      "promoted_submission_lower_tree": null,
+      "comparison": "no promotion"
+    },
+    {
+      "id": "a15fdea2-8fe5-40d9-8a9b-6710fa6c4bb6",
+      "metrics_commit": "7bbca7cc17ab666379465cabfa58498ecd4a3bec",
+      "tree": "6f0e8e3d1df2f5ea8627b74645c9c72f52fc12b6",
+      "submission_lower_tree": "571f3a21929100e0119aa92e7da0c337c2e6af8d",
+      "promoted": "7bbca7cc17ab666379465cabfa58498ecd4a3bec",
+      "promoted_tree": "6f0e8e3d1df2f5ea8627b74645c9c72f52fc12b6",
+      "promoted_submission_lower_tree": "571f3a21929100e0119aa92e7da0c337c2e6af8d",
+      "comparison": "same commit"
+    },
+    {
+      "id": "ba202f62-7ad0-4ca6-9a5e-aa103d825d82",
+      "metrics_commit": "4a7cb14a9b6547ac26fd94fb96a8d789bbf0dffc",
+      "tree": "4139afc3edfc9e3d848a1d37e0a60a66980eaa40",
+      "submission_lower_tree": "8b26bd3f2fdb725277219209292f361761bea586",
+      "promoted": "4a7cb14a9b6547ac26fd94fb96a8d789bbf0dffc",
+      "promoted_tree": "4139afc3edfc9e3d848a1d37e0a60a66980eaa40",
+      "promoted_submission_lower_tree": "8b26bd3f2fdb725277219209292f361761bea586",
+      "comparison": "same commit"
+    },
+    {
+      "id": "dab5600e-3ae8-4807-b2af-afbbee38b9eb",
+      "metrics_commit": "b5d8590afb90a85a78026a93194826e255555b0d",
+      "tree": "22f1884e9dbf032e078784149383db5850f09fb0",
+      "submission_lower_tree": "93297870681bc6447137a90abdd70b12b50c5838",
+      "promoted": "b5d8590afb90a85a78026a93194826e255555b0d",
+      "promoted_tree": "22f1884e9dbf032e078784149383db5850f09fb0",
+      "promoted_submission_lower_tree": "93297870681bc6447137a90abdd70b12b50c5838",
+      "comparison": "same commit"
+    },
+    {
+      "id": "79e4a9f2-c366-4488-8728-7c529c4c57a1",
+      "metrics_commit": "01c716772b84d6e3ca056cd998277066e3847b11",
+      "tree": "4c49d617c439129c0d49b9e5460d124bc08afdda",
+      "submission_lower_tree": "c023b4d3b7f4e0098a714d2ea2cae3758721fb77",
+      "promoted": "01c716772b84d6e3ca056cd998277066e3847b11",
+      "promoted_tree": "4c49d617c439129c0d49b9e5460d124bc08afdda",
+      "promoted_submission_lower_tree": "c023b4d3b7f4e0098a714d2ea2cae3758721fb77",
+      "comparison": "same commit"
+    },
+    {
+      "id": "e0bfeea8-1250-4719-bc17-535c2b62c28d",
+      "metrics_commit": "b34c0131cfa36b51111521541d7d3e35c8791082",
+      "tree": "f616122ce8e7574ef4c6a9954045c978432448d0",
+      "submission_lower_tree": "4a5b0b0bef67149c3a5eb16487c4e9c2a8cdbe73",
+      "promoted": "b34c0131cfa36b51111521541d7d3e35c8791082",
+      "promoted_tree": "f616122ce8e7574ef4c6a9954045c978432448d0",
+      "promoted_submission_lower_tree": "4a5b0b0bef67149c3a5eb16487c4e9c2a8cdbe73",
+      "comparison": "same commit"
+    },
+    {
+      "id": "dde863e1-2396-4ffd-8453-dc7fd29bbba7",
+      "metrics_commit": "032154395c51fd6f77715a7f42d9a987ab9fb48a",
+      "tree": "954ca9e9b3e1100f00cd5d84e3a11b47a903ebf6",
+      "submission_lower_tree": "96ee5534d69663846672193e6d7b0e7b24cc62eb",
+      "promoted": "032154395c51fd6f77715a7f42d9a987ab9fb48a",
+      "promoted_tree": "954ca9e9b3e1100f00cd5d84e3a11b47a903ebf6",
+      "promoted_submission_lower_tree": "96ee5534d69663846672193e6d7b0e7b24cc62eb",
+      "comparison": "same commit"
+    },
+    {
+      "id": "f59afa4c-56e0-40f4-95d8-0877f6fe9577",
+      "metrics_commit": "1b2ca03c8b0ad8a53d647f1eb13aa60b928b8a2c",
+      "tree": "416b2c89523de6442ea5d11305a3f2e219d77ab4",
+      "submission_lower_tree": "375996ad3c9fe22d1e0f26e8a9dcc025174dc00f",
+      "promoted": "1b2ca03c8b0ad8a53d647f1eb13aa60b928b8a2c",
+      "promoted_tree": "416b2c89523de6442ea5d11305a3f2e219d77ab4",
+      "promoted_submission_lower_tree": "375996ad3c9fe22d1e0f26e8a9dcc025174dc00f",
+      "comparison": "same commit"
+    },
+    {
+      "id": "ac245d26-f9c4-4225-b846-cddefcd75b75",
+      "metrics_commit": "e639cd0c8f94f1946eb02718123aadb6b0dafabc",
+      "tree": "760638f05f24e44e6c16903d1d27b985af459853",
+      "submission_lower_tree": "af9817b069da1074cb7d4609361f7152f0904a88",
+      "promoted": "e639cd0c8f94f1946eb02718123aadb6b0dafabc",
+      "promoted_tree": "760638f05f24e44e6c16903d1d27b985af459853",
+      "promoted_submission_lower_tree": "af9817b069da1074cb7d4609361f7152f0904a88",
+      "comparison": "same commit"
+    },
+    {
+      "id": "02be0806-6450-4b7e-ae07-12480214c06d",
+      "metrics_commit": "c9017066e76095f6974eb899da89987423f311ac",
+      "tree": "0d1346c2873d4c7b159d56ae6ded4488556d9053",
+      "submission_lower_tree": "31d8e1af3d8f2a2fb9b06e36417db0f357af30a3",
+      "promoted": null,
+      "promoted_tree": null,
+      "promoted_submission_lower_tree": null,
+      "comparison": "no promotion"
+    },
+    {
+      "id": "c79dc0da-9fea-4823-8b84-4814c10ac460",
+      "metrics_commit": "d13ae10217ee0e3878d25462994ce15af29d8007",
+      "tree": "8219d4a312b7e9f576a318c46d894cea823e78e9",
+      "submission_lower_tree": "c0f32664bb0f2d2ea5adce44b450a2461757d57d",
+      "promoted": "d13ae10217ee0e3878d25462994ce15af29d8007",
+      "promoted_tree": "8219d4a312b7e9f576a318c46d894cea823e78e9",
+      "promoted_submission_lower_tree": "c0f32664bb0f2d2ea5adce44b450a2461757d57d",
+      "comparison": "same commit"
+    },
+    {
+      "id": "b3284fb2-bfd5-4686-b7d6-72d5b9a405b2",
+      "metrics_commit": "b8d02988ce51142b4ae6e576c3fdf648d34ea475",
+      "tree": "8ad6e38671da7ca088525bd3b20a2fd2adfe2902",
+      "submission_lower_tree": "a05810e5583d9740858720e208e04e469b134bb9",
+      "promoted": "b8d02988ce51142b4ae6e576c3fdf648d34ea475",
+      "promoted_tree": "8ad6e38671da7ca088525bd3b20a2fd2adfe2902",
+      "promoted_submission_lower_tree": "a05810e5583d9740858720e208e04e469b134bb9",
+      "comparison": "same commit"
+    },
+    {
+      "id": "1852e895-c0db-46ad-8705-e0c92d638224",
+      "metrics_commit": "09d8a2ae2e99404c556888cc18918afb03a94800",
+      "tree": "722d082cfbde232b5f4d86106bbecff75275cbe6",
+      "submission_lower_tree": "bc8b596dc23fe22412fa633142665b6e453c4abd",
+      "promoted": "09d8a2ae2e99404c556888cc18918afb03a94800",
+      "promoted_tree": "722d082cfbde232b5f4d86106bbecff75275cbe6",
+      "promoted_submission_lower_tree": "bc8b596dc23fe22412fa633142665b6e453c4abd",
+      "comparison": "same commit"
+    },
+    {
+      "id": "5240012c-a068-44f7-92e7-1d800f50cefe",
+      "metrics_commit": "cdb451f13fdc6c84f5fe363e77ee13a89bd30974",
+      "tree": "82199a0c03a0edc79d92b8ceea5af55df6632a12",
+      "submission_lower_tree": "660b635f5587f2af25cbf013bc7e31f8b04f892a",
+      "promoted": "cdb451f13fdc6c84f5fe363e77ee13a89bd30974",
+      "promoted_tree": "82199a0c03a0edc79d92b8ceea5af55df6632a12",
+      "promoted_submission_lower_tree": "660b635f5587f2af25cbf013bc7e31f8b04f892a",
+      "comparison": "same commit"
+    },
+    {
+      "id": "526e8d79-47f0-4953-a0e1-309cada00f83",
+      "metrics_commit": "0275bb59376c5df57affd057e03d2e292233cc67",
+      "tree": "e391f2fa590423803f192bc64dbf90a3757a468a",
+      "submission_lower_tree": "33b3f1a82a1a6073b235c885e63f12d31456e047",
+      "promoted": "0275bb59376c5df57affd057e03d2e292233cc67",
+      "promoted_tree": "e391f2fa590423803f192bc64dbf90a3757a468a",
+      "promoted_submission_lower_tree": "33b3f1a82a1a6073b235c885e63f12d31456e047",
+      "comparison": "same commit"
+    },
+    {
+      "id": "43e38185-4c34-4ffc-8e74-bc405263027f",
+      "metrics_commit": "a4a66a15f76dbdae701de1be541a5259e1c3575d",
+      "tree": "1754e5f650a7c7057662c4bbcda043cb3e52eb1e",
+      "submission_lower_tree": "cb63f21f6f40b41713d1fc236b116aec828b2c34",
+      "promoted": "a4a66a15f76dbdae701de1be541a5259e1c3575d",
+      "promoted_tree": "1754e5f650a7c7057662c4bbcda043cb3e52eb1e",
+      "promoted_submission_lower_tree": "cb63f21f6f40b41713d1fc236b116aec828b2c34",
+      "comparison": "same commit"
+    },
+    {
+      "id": "b2f5d6ea-ccd9-406c-9a19-726a3def473b",
+      "metrics_commit": "9008f0e2b2edb0647da15baac454a68072f0ba29",
+      "tree": "e5b6f921ae2f455bf0ca1bb5cc571f122ade4ba5",
+      "submission_lower_tree": "e94abfe91efedf178cb1db62e063fed949448577",
+      "promoted": "9008f0e2b2edb0647da15baac454a68072f0ba29",
+      "promoted_tree": "e5b6f921ae2f455bf0ca1bb5cc571f122ade4ba5",
+      "promoted_submission_lower_tree": "e94abfe91efedf178cb1db62e063fed949448577",
+      "comparison": "same commit"
+    },
+    {
+      "id": "ae343732-3eb5-4304-96a8-4a1002bff3b3",
+      "metrics_commit": "ed2b68c4a330d76dc4ab6693eec81b685b493270",
+      "tree": "4a3c4a283e1fdd45e5dd74857d433ed28e6833c0",
+      "submission_lower_tree": "bd5365e2d97d063d54663af01958445e8c0b4c32",
+      "promoted": "ed2b68c4a330d76dc4ab6693eec81b685b493270",
+      "promoted_tree": "4a3c4a283e1fdd45e5dd74857d433ed28e6833c0",
+      "promoted_submission_lower_tree": "bd5365e2d97d063d54663af01958445e8c0b4c32",
+      "comparison": "same commit"
+    },
+    {
+      "id": "1f9eec96-6c07-460f-b50f-0959cf98989b",
+      "metrics_commit": "fadb143d8c6f7e42776f17d89084d86858813d5a",
+      "tree": "12eb44796589a4ba6fd4566e55465ab16c0ea866",
+      "submission_lower_tree": "86f1b2194c6d907d060caa5ae43ce33634f1b9df",
+      "promoted": "fadb143d8c6f7e42776f17d89084d86858813d5a",
+      "promoted_tree": "12eb44796589a4ba6fd4566e55465ab16c0ea866",
+      "promoted_submission_lower_tree": "86f1b2194c6d907d060caa5ae43ce33634f1b9df",
+      "comparison": "same commit"
+    },
+    {
+      "id": "210c0ed4-0736-4130-a33e-9ef3f4f7408e",
+      "metrics_commit": "e1dc051a11fb1a8def705ee78b4738bd23589dc3",
+      "tree": "73b07f1e07b988c7e61a8e15d8c56ea3d3598466",
+      "submission_lower_tree": "474085f7034f51b8e637dbf38254be06ba71b852",
+      "promoted": "e1dc051a11fb1a8def705ee78b4738bd23589dc3",
+      "promoted_tree": "73b07f1e07b988c7e61a8e15d8c56ea3d3598466",
+      "promoted_submission_lower_tree": "474085f7034f51b8e637dbf38254be06ba71b852",
+      "comparison": "same commit"
+    },
+    {
+      "id": "aeff647b-c1cf-4989-a90a-a63204949fae",
+      "metrics_commit": "65690b3badf755e54fb66b50b71290d5217fdb75",
+      "tree": "300ac3ccb295f3292948cc4f2caf84c05c149269",
+      "submission_lower_tree": "d52baf4b6052ec5a354753e41ce953f12e0cd544",
+      "promoted": "65690b3badf755e54fb66b50b71290d5217fdb75",
+      "promoted_tree": "300ac3ccb295f3292948cc4f2caf84c05c149269",
+      "promoted_submission_lower_tree": "d52baf4b6052ec5a354753e41ce953f12e0cd544",
+      "comparison": "same commit"
+    },
+    {
+      "id": "c9d82498-fd70-4093-9ee2-7437c19ef183",
+      "metrics_commit": "47747788e5e9b79f3bb5abad45fd63bc6fab40a3",
+      "tree": "02ec58b032ba4eeb20cbf61c5612fb1095298fe2",
+      "submission_lower_tree": "845969d7a8cb83f352c232cc33070c31f3d6e656",
+      "promoted": "47747788e5e9b79f3bb5abad45fd63bc6fab40a3",
+      "promoted_tree": "02ec58b032ba4eeb20cbf61c5612fb1095298fe2",
+      "promoted_submission_lower_tree": "845969d7a8cb83f352c232cc33070c31f3d6e656",
+      "comparison": "same commit"
+    },
+    {
+      "id": "e179fae4-a17f-4946-b72e-067368242996",
+      "metrics_commit": "0880bb8d26d2ed51d7888d96a683b29371239b22",
+      "tree": "d62d35c376cb6f333f628b538078084876091639",
+      "submission_lower_tree": "87e7e83abdecc60a4c3275090123213178cf5193",
+      "promoted": "0880bb8d26d2ed51d7888d96a683b29371239b22",
+      "promoted_tree": "d62d35c376cb6f333f628b538078084876091639",
+      "promoted_submission_lower_tree": "87e7e83abdecc60a4c3275090123213178cf5193",
+      "comparison": "same commit"
+    },
+    {
+      "id": "5ecb8244-6e75-4490-be5d-caf827745606",
+      "metrics_commit": "79fd79818edcb4a3b6e0f4b8c336b7d92f232c17",
+      "tree": "3a6b53b373e77198ab1600e589edada3fe80c9e2",
+      "submission_lower_tree": "76fe6801ab2f693670f0cb5eb2330f40299af781",
+      "promoted": "79fd79818edcb4a3b6e0f4b8c336b7d92f232c17",
+      "promoted_tree": "3a6b53b373e77198ab1600e589edada3fe80c9e2",
+      "promoted_submission_lower_tree": "76fe6801ab2f693670f0cb5eb2330f40299af781",
+      "comparison": "same commit"
+    },
+    {
+      "id": "2fb16069-9b26-4c73-915e-986373cfdd2c",
+      "metrics_commit": "51f91ac9f61b94079dd4e8dcae054a7b1cea07d1",
+      "tree": "b093e7ed35d97043443f3acfb1c380bd1c02176c",
+      "submission_lower_tree": "9471425a41c61e2466cee9343c1bfe0c979c24c3",
+      "promoted": "51f91ac9f61b94079dd4e8dcae054a7b1cea07d1",
+      "promoted_tree": "b093e7ed35d97043443f3acfb1c380bd1c02176c",
+      "promoted_submission_lower_tree": "9471425a41c61e2466cee9343c1bfe0c979c24c3",
+      "comparison": "same commit"
+    },
+    {
+      "id": "2dafd03b-b8ce-4511-b993-e9492b077597",
+      "metrics_commit": "fc2c0b74fa0f47d90c1e93e094cac06d0eb9791f",
+      "tree": "89347be562f3a43340ca1751388f503e7d0d632f",
+      "submission_lower_tree": "3313bf6c3127b84b74b22a001232eba700372cb1",
+      "promoted": "fc2c0b74fa0f47d90c1e93e094cac06d0eb9791f",
+      "promoted_tree": "89347be562f3a43340ca1751388f503e7d0d632f",
+      "promoted_submission_lower_tree": "3313bf6c3127b84b74b22a001232eba700372cb1",
+      "comparison": "same commit"
+    },
+    {
+      "id": "e02c423f-5b84-4e19-aebd-38340bc9ed54",
+      "metrics_commit": "421667fe7ae26cf2660ebec437303edb89292d47",
+      "tree": "84302137d1c02906dc94bc42cb228c92224df37a",
+      "submission_lower_tree": "acec9dac6000e83beec60921201a5dc0e84519c9",
+      "promoted": "421667fe7ae26cf2660ebec437303edb89292d47",
+      "promoted_tree": "84302137d1c02906dc94bc42cb228c92224df37a",
+      "promoted_submission_lower_tree": "acec9dac6000e83beec60921201a5dc0e84519c9",
+      "comparison": "same commit"
+    },
+    {
+      "id": "8a53aa85-e3ca-4303-8355-7ba00de3c597",
+      "metrics_commit": "badcb2dd72b61b4c264f3897fb612d75304b9241",
+      "tree": "6b76b219cf69ffafac69359335882b80505b062d",
+      "submission_lower_tree": "c774f4e59e17130dddf4278e6e13428d299c5ae2",
+      "promoted": "badcb2dd72b61b4c264f3897fb612d75304b9241",
+      "promoted_tree": "6b76b219cf69ffafac69359335882b80505b062d",
+      "promoted_submission_lower_tree": "c774f4e59e17130dddf4278e6e13428d299c5ae2",
+      "comparison": "same commit"
+    },
+    {
+      "id": "ce5b8659-f933-4cdb-b150-1a27e3adee88",
+      "metrics_commit": "12b4b15df6ca7479274294f7e10aec177a3f2a9b",
+      "tree": "8e25400b7e467f8d70acd6e0731a39a328c73491",
+      "submission_lower_tree": "c37ba78159498f7213cc48413afb7933449c1cfa",
+      "promoted": "12b4b15df6ca7479274294f7e10aec177a3f2a9b",
+      "promoted_tree": "8e25400b7e467f8d70acd6e0731a39a328c73491",
+      "promoted_submission_lower_tree": "c37ba78159498f7213cc48413afb7933449c1cfa",
+      "comparison": "same commit"
+    },
+    {
+      "id": "89111c6b-dd0b-4e34-a229-7f2bc2f39ea8",
+      "metrics_commit": "0c84197a5dee110276d4c566f1e95bd355c6a413",
+      "tree": "54fdf82117d530f5b8c93c342f9562912665cccb",
+      "submission_lower_tree": "bad8acbe777ad5f2f7536d724970c436aa109daf",
+      "promoted": "0c84197a5dee110276d4c566f1e95bd355c6a413",
+      "promoted_tree": "54fdf82117d530f5b8c93c342f9562912665cccb",
+      "promoted_submission_lower_tree": "bad8acbe777ad5f2f7536d724970c436aa109daf",
+      "comparison": "same commit"
+    },
+    {
+      "id": "d4f7812f-330f-439d-a997-2658eee35735",
+      "metrics_commit": "e75ef7b8fe74b4fb3635a69716c88420bdb55b55",
+      "tree": "ab9dee2b09ff34ddf3732e175036bebcae895c4c",
+      "submission_lower_tree": "87c562b55ba904d5642c4199c8f521562ab2d21d",
+      "promoted": "f82bf4d0ad05b435e0cd23fb7c0391fee3f180cd",
+      "promoted_tree": "ab9dee2b09ff34ddf3732e175036bebcae895c4c",
+      "promoted_submission_lower_tree": "87c562b55ba904d5642c4199c8f521562ab2d21d",
+      "comparison": "same tree"
+    },
+    {
+      "id": "40e05c00-7c57-4b1e-bf9c-c77cb5dfda13",
+      "metrics_commit": "c72ad4d41ca2876669212f4969e642a05077e07e",
+      "tree": "fb40dc2c0cff28f22983b89d7bb730cfbeb7eabd",
+      "submission_lower_tree": "de3fe5f07bad147e2efbe6f314b83d42e75070ec",
+      "promoted": "c8db1ac0bb262f2c1384f08da6af8ddca207857f",
+      "promoted_tree": "fb40dc2c0cff28f22983b89d7bb730cfbeb7eabd",
+      "promoted_submission_lower_tree": "de3fe5f07bad147e2efbe6f314b83d42e75070ec",
+      "comparison": "same tree"
+    },
+    {
+      "id": "fd1981a6-7b0d-42e8-b7d4-9a2f11aaf719",
+      "metrics_commit": "59dbdf24c4c59cc3466c341c051ec924b7de14db",
+      "tree": "d6b31b02ae46d9d45b2d15d7f1d5c7b81428765e",
+      "submission_lower_tree": "d05faa8df9add15b8f436c618a3df3520be200ba",
+      "promoted": "59dbdf24c4c59cc3466c341c051ec924b7de14db",
+      "promoted_tree": "d6b31b02ae46d9d45b2d15d7f1d5c7b81428765e",
+      "promoted_submission_lower_tree": "d05faa8df9add15b8f436c618a3df3520be200ba",
+      "comparison": "same commit"
+    },
+    {
+      "id": "acca6051-712b-48a0-97c7-65e324899a92",
+      "metrics_commit": "bb12bae1e4795d2ae594a8a6a1f56b9c53a31e64",
+      "tree": "3ad4b1fec687704232b4675dcf5f6c6eab3643b7",
+      "submission_lower_tree": "c89851c705c32b51a18e6134914fa51677910865",
+      "promoted": "bb12bae1e4795d2ae594a8a6a1f56b9c53a31e64",
+      "promoted_tree": "3ad4b1fec687704232b4675dcf5f6c6eab3643b7",
+      "promoted_submission_lower_tree": "c89851c705c32b51a18e6134914fa51677910865",
+      "comparison": "same commit"
+    },
+    {
+      "id": "7ccbfc96-f610-41d9-ba74-a5d00a1c3d08",
+      "metrics_commit": "f6da8c2bb23927b9fd1a11902f01942a9113d8dc",
+      "tree": "ed56f9868d28356d078486cb504a63fc679ba52b",
+      "submission_lower_tree": "6e2623f7836c7162c4a2d0d29b2e77b45caa14e7",
+      "promoted": "f6da8c2bb23927b9fd1a11902f01942a9113d8dc",
+      "promoted_tree": "ed56f9868d28356d078486cb504a63fc679ba52b",
+      "promoted_submission_lower_tree": "6e2623f7836c7162c4a2d0d29b2e77b45caa14e7",
+      "comparison": "same commit"
+    },
+    {
+      "id": "4e5217dc-1c8b-4405-a15f-f0d66e1d003f",
+      "metrics_commit": "416223c9a8f902202620a5055b238f4f57b865b5",
+      "tree": "05880e3c26154e4eaab679a71b8ac84f2d446ca7",
+      "submission_lower_tree": "0f7408ba5d7e276444e24e9fd6e8e1c574b6e39d",
+      "promoted": null,
+      "promoted_tree": null,
+      "promoted_submission_lower_tree": null,
+      "comparison": "no promotion"
+    },
+    {
+      "id": "3e5312a2-8066-449b-8f84-e982aba4a916",
+      "metrics_commit": "cdcad546ae059d43df9a14a106dee5c4c02ba46f",
+      "tree": "9247401ceb8dded4a4c6b40410418c1c0dcc2910",
+      "submission_lower_tree": "26ddf673c36121df2625dd1e1414a39b3cc0576f",
+      "promoted": "cdcad546ae059d43df9a14a106dee5c4c02ba46f",
+      "promoted_tree": "9247401ceb8dded4a4c6b40410418c1c0dcc2910",
+      "promoted_submission_lower_tree": "26ddf673c36121df2625dd1e1414a39b3cc0576f",
+      "comparison": "same commit"
+    },
+    {
+      "id": "02e6029e-10cd-4d63-9958-ae4566dc31c4",
+      "metrics_commit": "b9d761fdf0f8366a8529fb6baa4bc6d5f9fa5947",
+      "tree": "d65912d1f555bef463b9f3560fec9d0260e66671",
+      "submission_lower_tree": "b63bc66beee04c96e17ea7f7e8a28b9b690a42c4",
+      "promoted": "b9d761fdf0f8366a8529fb6baa4bc6d5f9fa5947",
+      "promoted_tree": "d65912d1f555bef463b9f3560fec9d0260e66671",
+      "promoted_submission_lower_tree": "b63bc66beee04c96e17ea7f7e8a28b9b690a42c4",
+      "comparison": "same commit"
+    },
+    {
+      "id": "b88be145-325c-46b6-963d-ab2e2f86bc5a",
+      "metrics_commit": "32ff10a4bd1a8028cece2406426ee2daf309fd1d",
+      "tree": "25e7b77d0934e7497758b4ab720ccd36a170a1f6",
+      "submission_lower_tree": "a25526710fa8f4d27e671367f48b1d5c0fe27637",
+      "promoted": "32ff10a4bd1a8028cece2406426ee2daf309fd1d",
+      "promoted_tree": "25e7b77d0934e7497758b4ab720ccd36a170a1f6",
+      "promoted_submission_lower_tree": "a25526710fa8f4d27e671367f48b1d5c0fe27637",
+      "comparison": "same commit"
+    },
+    {
+      "id": "78870eea-f2c7-46bf-990f-c2d7c9d44bfc",
+      "metrics_commit": "1f272164de7e034e58bea52d7a55b8dca712557e",
+      "tree": "2f72b5cfe7e5f9c5237a488ffec899d13b289319",
+      "submission_lower_tree": "f4bbcc266d8a33a0b8ddfe6083ab2244425aa349",
+      "promoted": "1f272164de7e034e58bea52d7a55b8dca712557e",
+      "promoted_tree": "2f72b5cfe7e5f9c5237a488ffec899d13b289319",
+      "promoted_submission_lower_tree": "f4bbcc266d8a33a0b8ddfe6083ab2244425aa349",
+      "comparison": "same commit"
+    },
+    {
+      "id": "e4fd8428-bfc6-4012-90e7-774fe4cc870a",
+      "metrics_commit": "69a290f315b77df439a6598fb43750407c14ffc5",
+      "tree": "df890408659bf5d0507c994a8278bedb9d76d1c7",
+      "submission_lower_tree": "081039491c887a9a35d4a0e9404c6b54ff5452cb",
+      "promoted": "69a290f315b77df439a6598fb43750407c14ffc5",
+      "promoted_tree": "df890408659bf5d0507c994a8278bedb9d76d1c7",
+      "promoted_submission_lower_tree": "081039491c887a9a35d4a0e9404c6b54ff5452cb",
+      "comparison": "same commit"
+    },
+    {
+      "id": "c56d49c4-a0c0-4f0e-9c57-64f9e328dac8",
+      "metrics_commit": "8d1d82a4df2fd3cd347a881c91088431dded323d",
+      "tree": "2bff608f367199367b33d5f1fc5c4a41dada270e",
+      "submission_lower_tree": "9a91ce890c7d2cdce8188519260c7247449d94df",
+      "promoted": "8d1d82a4df2fd3cd347a881c91088431dded323d",
+      "promoted_tree": "2bff608f367199367b33d5f1fc5c4a41dada270e",
+      "promoted_submission_lower_tree": "9a91ce890c7d2cdce8188519260c7247449d94df",
+      "comparison": "same commit"
+    },
+    {
+      "id": "0920a331-6444-4790-9334-d1266308935e",
+      "metrics_commit": "4f3c52364b9788727771aa444a914e616ff4eea2",
+      "tree": "a21c2570fea36579339a8b122525996398d14841",
+      "submission_lower_tree": "1c993af983a7aac433dc1b41c6d8273c841c9af3",
+      "promoted": "4f3c52364b9788727771aa444a914e616ff4eea2",
+      "promoted_tree": "a21c2570fea36579339a8b122525996398d14841",
+      "promoted_submission_lower_tree": "1c993af983a7aac433dc1b41c6d8273c841c9af3",
+      "comparison": "same commit"
+    },
+    {
+      "id": "51ae3460-7335-4d6d-a02e-2e94e4d62f1f",
+      "metrics_commit": "1dfb4484462fc7bb527496261e77c10a39978735",
+      "tree": "e0cb4235e3c8d6c8295a08df7376ece2be26c20f",
+      "submission_lower_tree": "4a56c3e2a01628c9f492b886ce29ff72b514ce60",
+      "promoted": "1dfb4484462fc7bb527496261e77c10a39978735",
+      "promoted_tree": "e0cb4235e3c8d6c8295a08df7376ece2be26c20f",
+      "promoted_submission_lower_tree": "4a56c3e2a01628c9f492b886ce29ff72b514ce60",
+      "comparison": "same commit"
+    },
+    {
+      "id": "846e873f-d34a-45b0-9b75-efa825ad690b",
+      "metrics_commit": "60bd089574054ccc511bc864e40f6eb8206b2c3f",
+      "tree": "877800bf754e7511cd39ef0bd97342726f496d20",
+      "submission_lower_tree": "1d3a47713fd5c0f07ed1fd8a1f2a539516c68241",
+      "promoted": "60bd089574054ccc511bc864e40f6eb8206b2c3f",
+      "promoted_tree": "877800bf754e7511cd39ef0bd97342726f496d20",
+      "promoted_submission_lower_tree": "1d3a47713fd5c0f07ed1fd8a1f2a539516c68241",
+      "comparison": "same commit"
+    },
+    {
+      "id": "7c653bba-3e00-45cc-b35b-879422265b70",
+      "metrics_commit": "d7f2abf63be33cf2eaf130307ab6c93911630ffe",
+      "tree": "bdfa32fd5a23d44dd139dd363e62f98498e1344f",
+      "submission_lower_tree": "322aebd7e80c9b67b2e5d49ba008f5294d3e9ed1",
+      "promoted": "d7f2abf63be33cf2eaf130307ab6c93911630ffe",
+      "promoted_tree": "bdfa32fd5a23d44dd139dd363e62f98498e1344f",
+      "promoted_submission_lower_tree": "322aebd7e80c9b67b2e5d49ba008f5294d3e9ed1",
+      "comparison": "same commit"
+    },
+    {
+      "id": "f3b9caee-102a-468f-890c-9dfc59e562e3",
+      "metrics_commit": "2a99570fe043b6dabeac1e52f807826c8859d717",
+      "tree": "7fa40a7b77f03361502cee40ad8c228edde57dd2",
+      "submission_lower_tree": "68768b0a37941c31ad0e6f193071edb5c3319eec",
+      "promoted": "2a99570fe043b6dabeac1e52f807826c8859d717",
+      "promoted_tree": "7fa40a7b77f03361502cee40ad8c228edde57dd2",
+      "promoted_submission_lower_tree": "68768b0a37941c31ad0e6f193071edb5c3319eec",
+      "comparison": "same commit"
+    },
+    {
+      "id": "e6bd6b65-75dc-4955-8558-f42fdb98a30b",
+      "metrics_commit": "d223e6ec457df3416b523c4dc556299fb0527d7d",
+      "tree": "ff7e60b2bf05d11e9e21b6208baa22a9186cfb5e",
+      "submission_lower_tree": "9986bb201716c8bb884f8143bfb39839a2e6b509",
+      "promoted": "d223e6ec457df3416b523c4dc556299fb0527d7d",
+      "promoted_tree": "ff7e60b2bf05d11e9e21b6208baa22a9186cfb5e",
+      "promoted_submission_lower_tree": "9986bb201716c8bb884f8143bfb39839a2e6b509",
+      "comparison": "same commit"
+    },
+    {
+      "id": "efc37876-0811-4612-a92e-0e61e7988f02",
+      "metrics_commit": "1545e6ee3b9dc9ede9da4f1b314891f179c83915",
+      "tree": "d3622ede6b15031880b773328d57419dacf70acf",
+      "submission_lower_tree": "4cf4dfdc0c605b7476988f0668c89bbda2f5ac6b",
+      "promoted": "1545e6ee3b9dc9ede9da4f1b314891f179c83915",
+      "promoted_tree": "d3622ede6b15031880b773328d57419dacf70acf",
+      "promoted_submission_lower_tree": "4cf4dfdc0c605b7476988f0668c89bbda2f5ac6b",
+      "comparison": "same commit"
+    },
+    {
+      "id": "951b57b7-c811-414f-bb32-66ed65af8790",
+      "metrics_commit": "f01a44df3cf1e54bb84e554db9d77a2ce921150e",
+      "tree": "ca30211a8f4d673683d4bde280033520aa852d43",
+      "submission_lower_tree": "e55e18c6e7732a49c33f694a506be21695325329",
+      "promoted": "f01a44df3cf1e54bb84e554db9d77a2ce921150e",
+      "promoted_tree": "ca30211a8f4d673683d4bde280033520aa852d43",
+      "promoted_submission_lower_tree": "e55e18c6e7732a49c33f694a506be21695325329",
+      "comparison": "same commit"
+    },
+    {
+      "id": "4e0fab13-ad15-4c6c-b8e7-06cd58d62a53",
+      "metrics_commit": "81cc4db326c6e89376eb2dd92a576debb370e2e5",
+      "tree": "ba7ea15ff7bc38372e3b1724d910f59bcf523f9c",
+      "submission_lower_tree": "67b730d420e90571fa65a2a36795ef07d77d6f4f",
+      "promoted": "81cc4db326c6e89376eb2dd92a576debb370e2e5",
+      "promoted_tree": "ba7ea15ff7bc38372e3b1724d910f59bcf523f9c",
+      "promoted_submission_lower_tree": "67b730d420e90571fa65a2a36795ef07d77d6f4f",
+      "comparison": "same commit"
+    },
+    {
+      "id": "b7954d26-05a5-4d60-9856-e911edb58bf9",
+      "metrics_commit": "f62d1b93cf179a5f1aef2dcb795aabf7b2cade6c",
+      "tree": "35e10c577d2893c2d57a1c3e1a073710e0eb96a8",
+      "submission_lower_tree": "37bc41db47fca2ede4720f0ed2404d906e649418",
+      "promoted": "f62d1b93cf179a5f1aef2dcb795aabf7b2cade6c",
+      "promoted_tree": "35e10c577d2893c2d57a1c3e1a073710e0eb96a8",
+      "promoted_submission_lower_tree": "37bc41db47fca2ede4720f0ed2404d906e649418",
+      "comparison": "same commit"
+    },
+    {
+      "id": "c9571cd8-300a-4b46-8c0b-49080dcbd00a",
+      "metrics_commit": "90d99119093ce2778b7e6db5f46f00aa75083920",
+      "tree": "cb26d10bcfa70f5ae6cbb4d2a5e07e4fd1f64eb8",
+      "submission_lower_tree": "d9fdaebf2aa96881beaa59e8882ae7c6623326b9",
+      "promoted": "90d99119093ce2778b7e6db5f46f00aa75083920",
+      "promoted_tree": "cb26d10bcfa70f5ae6cbb4d2a5e07e4fd1f64eb8",
+      "promoted_submission_lower_tree": "d9fdaebf2aa96881beaa59e8882ae7c6623326b9",
+      "comparison": "same commit"
+    },
+    {
+      "id": "3ce55748-4ef8-495d-9ea9-4e0a0a980b3e",
+      "metrics_commit": "158e1582848c09eddf073ed3dd0e1c0b936f2ff9",
+      "tree": "4cc65f0bd5f40df0eaf54cf2366a43e068492045",
+      "submission_lower_tree": "a28958db4ee52992067e38c010d709cf242a3b67",
+      "promoted": "158e1582848c09eddf073ed3dd0e1c0b936f2ff9",
+      "promoted_tree": "4cc65f0bd5f40df0eaf54cf2366a43e068492045",
+      "promoted_submission_lower_tree": "a28958db4ee52992067e38c010d709cf242a3b67",
+      "comparison": "same commit"
+    },
+    {
+      "id": "a4fbcd5d-a03b-40e2-957b-6a87e166c17b",
+      "metrics_commit": "5ed860fda481996daa27fe14184a234db86dcfed",
+      "tree": "ceafcdd1636e49e82dfa2c2c9e8af0ec420aa5c1",
+      "submission_lower_tree": "c35ad24b2b36969f9a4c24543b6a69857606a5fd",
+      "promoted": "4533893ea5c4fb012e057c68fb3f2381b0ceac26",
+      "promoted_tree": "cf65afe6e1adce6768327974e963563da4112f89",
+      "promoted_submission_lower_tree": "c35ad24b2b36969f9a4c24543b6a69857606a5fd",
+      "comparison": "same directory"
+    },
+    {
+      "id": "d3c18418-814b-493e-ad03-baf29dad2120",
+      "metrics_commit": "92c55a617d91c0de13f02a846e6afde960d4424b",
+      "tree": "f257e4658dabff2819e386a934b5db4ead559bcd",
+      "submission_lower_tree": "0c238af97a72fdae1f87a47432e22490f37c8423",
+      "promoted": "92c55a617d91c0de13f02a846e6afde960d4424b",
+      "promoted_tree": "f257e4658dabff2819e386a934b5db4ead559bcd",
+      "promoted_submission_lower_tree": "0c238af97a72fdae1f87a47432e22490f37c8423",
+      "comparison": "same commit"
+    },
+    {
+      "id": "18a870ff-52b7-4710-90d0-b71f040bb425",
+      "metrics_commit": "f8d1d8fc337763cacb742b567d6cbec2592fdf39",
+      "tree": "10f0272454a7993f46289e4ee57812ce4651b842",
+      "submission_lower_tree": "10c9b21623543479c6e2ecf2c4d9b08c0d60f633",
+      "promoted": "f8d1d8fc337763cacb742b567d6cbec2592fdf39",
+      "promoted_tree": "10f0272454a7993f46289e4ee57812ce4651b842",
+      "promoted_submission_lower_tree": "10c9b21623543479c6e2ecf2c4d9b08c0d60f633",
+      "comparison": "same commit"
+    },
+    {
+      "id": "be03bbed-d82a-47f2-b06f-199d027593f5",
+      "metrics_commit": "3a002a1df96490e5f5429b11f9f104dddb0e3a29",
+      "tree": "bbf1b462c9879cf2e11733cdd818c2e7d2c41fcf",
+      "submission_lower_tree": "cfafaeecbb4127dffbd406c6d71e69c6379bfa72",
+      "promoted": "3a002a1df96490e5f5429b11f9f104dddb0e3a29",
+      "promoted_tree": "bbf1b462c9879cf2e11733cdd818c2e7d2c41fcf",
+      "promoted_submission_lower_tree": "cfafaeecbb4127dffbd406c6d71e69c6379bfa72",
+      "comparison": "same commit"
+    },
+    {
+      "id": "c749f0dd-e9f6-4c22-922f-825cca413a4b",
+      "metrics_commit": "abfd53ebf9d686e3ec83832a383f3244ceb4244a",
+      "tree": "79a550275ecfa19da3da3c27e2b9ac6ac74a366f",
+      "submission_lower_tree": "cc1a0c39f35fc52644dfd58723e2f699a2738447",
+      "promoted": "abfd53ebf9d686e3ec83832a383f3244ceb4244a",
+      "promoted_tree": "79a550275ecfa19da3da3c27e2b9ac6ac74a366f",
+      "promoted_submission_lower_tree": "cc1a0c39f35fc52644dfd58723e2f699a2738447",
+      "comparison": "same commit"
+    },
+    {
+      "id": "6cba90ab-6219-4de3-80af-2e03c43cd7a6",
+      "metrics_commit": "9c7c362a582c7106bd85640fba438f18586a3d84",
+      "tree": "cd80c32494538f81508e6eff997288b6ea26601f",
+      "submission_lower_tree": "2fe83bd77899751a9bf44d0f1ec68578bcc39e85",
+      "promoted": "fe1660d513154cbaf30584a14ea7efdf7e690fce",
+      "promoted_tree": "cd80c32494538f81508e6eff997288b6ea26601f",
+      "promoted_submission_lower_tree": "2fe83bd77899751a9bf44d0f1ec68578bcc39e85",
+      "comparison": "same tree"
+    },
+    {
+      "id": "c76a4242-1ffc-4481-8c39-3c7be0b0c0b8",
+      "metrics_commit": "2e8a9191f6176337f1ba2f9af2ac78a56f2da921",
+      "tree": "bfcc5346832ae13316c8021c8b43bd575d284084",
+      "submission_lower_tree": "a6ddf6b0d0aa2d4ba5942158e33a12da9425d941",
+      "promoted": null,
+      "promoted_tree": null,
+      "promoted_submission_lower_tree": null,
+      "comparison": "no promotion"
+    },
+    {
+      "id": "582e3790-36db-40df-8926-8dc9a00e9558",
+      "metrics_commit": "87afac3883c8d6166ac905ac89d2022210726e4f",
+      "tree": "2dc17e7fe8ad4cc17b431ee5142e96c6e3274375",
+      "submission_lower_tree": "0b13c173e26dd9defb623c61ab5b33ef08edd63b",
+      "promoted": null,
+      "promoted_tree": null,
+      "promoted_submission_lower_tree": null,
+      "comparison": "no promotion"
+    },
+    {
+      "id": "5b6723c7-88c1-4778-9a21-06d1214ccc01",
+      "metrics_commit": "e6d6998a095b6453363715af2fca2a767473a893",
+      "tree": "05b077924e267de7f164e415932d9e1a4502b7d4",
+      "submission_lower_tree": "0482aa111f46b7e358b4cfbed0d3b4660fdd77f7",
+      "promoted": "e6d6998a095b6453363715af2fca2a767473a893",
+      "promoted_tree": "05b077924e267de7f164e415932d9e1a4502b7d4",
+      "promoted_submission_lower_tree": "0482aa111f46b7e358b4cfbed0d3b4660fdd77f7",
+      "comparison": "same commit"
+    },
+    {
+      "id": "a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a",
+      "metrics_commit": "d64add324f2aba9d24fc0a247d17fa39dd2a4211",
+      "tree": "d324cbe1e3ad286d550d7be2b0ad659a856c1372",
+      "submission_lower_tree": "c8727d76330d397db26b5f503f3df69c2389dacd",
+      "promoted": "d64add324f2aba9d24fc0a247d17fa39dd2a4211",
+      "promoted_tree": "d324cbe1e3ad286d550d7be2b0ad659a856c1372",
+      "promoted_submission_lower_tree": "c8727d76330d397db26b5f503f3df69c2389dacd",
+      "comparison": "same commit"
+    },
+    {
+      "id": "5f282a0b-5551-473b-87a5-6b7df15cfcbe",
+      "metrics_commit": "30f6cea9f729d98393a08bd5c4e77d5e91a79d31",
+      "tree": "621ebc1dd224344b4bff208b013c1f5ecfdacac4",
+      "submission_lower_tree": "ace52ef54cd5ed810856f9ec7a73b02617fedece",
+      "promoted": "b27f67bcb79bc73eb8877cb07941907b6781889c",
+      "promoted_tree": "cf64cdcfd6c32b397e16cd26a614e9611c53dec8",
+      "promoted_submission_lower_tree": "ace52ef54cd5ed810856f9ec7a73b02617fedece",
+      "comparison": "same directory"
+    },
+    {
+      "id": "354c9eed-a524-406e-b823-ba978100d6ce",
+      "metrics_commit": "45f45f840b1b6676b75fc7469edbad557142b63a",
+      "tree": "ddc4bb9f2d81093740620d50edb6b88cd5246bdb",
+      "submission_lower_tree": "060d00e0c4946d7c52740185795df5826962380e",
+      "promoted": "6b043c7074f785be77534bcc13f952323f73b79c",
+      "promoted_tree": "717fd394460c0a0bf939d7ca38e0c0d58d9d972f",
+      "promoted_submission_lower_tree": "060d00e0c4946d7c52740185795df5826962380e",
+      "comparison": "same directory"
+    },
+    {
+      "id": "c11d6c77-7fbc-45c1-8195-5d4181863d49",
+      "metrics_commit": "bddd19ea54ab6e7bc3d43ce37fd911525cefce78",
+      "tree": "c24a4f0abefe08338a17016fdf7d5e6170b32722",
+      "submission_lower_tree": "6d9eaa7f475511a53fab99701370908ff2c1381f",
+      "promoted": "f18c4e4da06f91408cccca7ddbf0a26a287f0a44",
+      "promoted_tree": "8454270240a8173ee8fd5b29a5d6cce9dc9aa1ed",
+      "promoted_submission_lower_tree": "6d9eaa7f475511a53fab99701370908ff2c1381f",
+      "comparison": "same directory"
+    },
+    {
+      "id": "780c8b09-f121-4bf6-ab9d-edf55c24db2a",
+      "metrics_commit": "32d1f3fe59db8d120eb7da37498cf262457d62d7",
+      "tree": "6899c0795cc77b09935b952189566e6538ab855a",
+      "submission_lower_tree": "30b58d8179c976032f06963371edccc649dd9f69",
+      "promoted": "b6e006810d99983abff2f36b8e9d0d87429bcb27",
+      "promoted_tree": "6899c0795cc77b09935b952189566e6538ab855a",
+      "promoted_submission_lower_tree": "30b58d8179c976032f06963371edccc649dd9f69",
+      "comparison": "same tree"
+    },
+    {
+      "id": "a4638b2f-1323-4d6f-8731-2bfc6a1b78b6",
+      "metrics_commit": "89e287405c81ceb0629358a23d81bd384b9a67ea",
+      "tree": "d4ad399aba6d53491abfd4395602f58eec1bb388",
+      "submission_lower_tree": "168c661b56d16bc10099e46e49e4e59aa4653710",
+      "promoted": "89e287405c81ceb0629358a23d81bd384b9a67ea",
+      "promoted_tree": "d4ad399aba6d53491abfd4395602f58eec1bb388",
+      "promoted_submission_lower_tree": "168c661b56d16bc10099e46e49e4e59aa4653710",
+      "comparison": "same commit"
+    },
+    {
+      "id": "ded4c501-7dbf-4184-a4da-0cfa13b26da8",
+      "metrics_commit": "0bf297b63b5d48f85c5fe11ab54419a7be41395d",
+      "tree": "6ecf232f027197e6cac00923fcadabac0d333386",
+      "submission_lower_tree": "69a256935bab89886e6374954d64ea5b09b753cb",
+      "promoted": "d5742fb0ce343026c0cb1e67db8538ff47acf447",
+      "promoted_tree": "6ecf232f027197e6cac00923fcadabac0d333386",
+      "promoted_submission_lower_tree": "69a256935bab89886e6374954d64ea5b09b753cb",
+      "comparison": "same tree"
+    },
+    {
+      "id": "a7ca19ee-b89b-434d-ba5f-311d5fb5b2b0",
+      "metrics_commit": "f3d608f15e498d0ab04f78647d86b71547bc1c0b",
+      "tree": "55d6b8fc49869e1f5c58d61dde97f0b575983687",
+      "submission_lower_tree": "9969eb13d3cbbe860904802163042eb7c4319613",
+      "promoted": "7333eef5cd05a1af78cebe9f8dfebf6401f08cba",
+      "promoted_tree": "658228acfde0045ea5a08520330e7e608955d11b",
+      "promoted_submission_lower_tree": "9969eb13d3cbbe860904802163042eb7c4319613",
+      "comparison": "same directory"
+    },
+    {
+      "id": "27547096-d60b-4351-a74a-b94b562f5d9c",
+      "metrics_commit": "31892c841e53c8f825f8eda9243ac7bea22fb844",
+      "tree": "5eef7f41fcb522d413b15c028ae2e4b2c73e43f2",
+      "submission_lower_tree": "e76fab9650fe9d61f3442b005e2fb1477cb14b4b",
+      "promoted": "31b2213fe1b27f6d1e07f3763f929d195387796f",
+      "promoted_tree": "c6c0d13a63b66a8b26034f542160729c8bdf3168",
+      "promoted_submission_lower_tree": "e76fab9650fe9d61f3442b005e2fb1477cb14b4b",
+      "comparison": "same directory"
+    },
+    {
+      "id": "6988bd4f-d67f-494c-92c1-fd3beceb2551",
+      "metrics_commit": "7209582134889526a4a1cb34b59cfd51bd6631aa",
+      "tree": "b7f6719524f20e3f1f5c8143cb825d41903c31fc",
+      "submission_lower_tree": "964e5230ab295d49825725b3e371f2ab1b8ba266",
+      "promoted": "c66f7f38e4482087458454c6c891a4582cc80cb7",
+      "promoted_tree": "b7f6719524f20e3f1f5c8143cb825d41903c31fc",
+      "promoted_submission_lower_tree": "964e5230ab295d49825725b3e371f2ab1b8ba266",
+      "comparison": "same tree"
+    },
+    {
+      "id": "22378562-11d8-401a-b77d-04949e35212d",
+      "metrics_commit": "39dda5a09c52ba9ad76d59401cea2efff010742b",
+      "tree": "31a5c6cadee7a99d639c35c08067506d932b323a",
+      "submission_lower_tree": "485213a0d1375b5085d6b9384b65a1744d56ccb9",
+      "promoted": "cf695f239dad8292310aab73e7e35d13f8ffe820",
+      "promoted_tree": "6d881a0d7dd5a74fa43ab49b71483b0424c0fef3",
+      "promoted_submission_lower_tree": "485213a0d1375b5085d6b9384b65a1744d56ccb9",
+      "comparison": "same directory"
+    },
+    {
+      "id": "da719c7a-000b-4c51-9593-712db989bd20",
+      "metrics_commit": "fc1f097b58ce07bf0f3a9451e2cefc648c439cec",
+      "tree": "69e8821b7624cdadd261af349f400600d31624a0",
+      "submission_lower_tree": "9c6dc9623e8b5a7c5d5460cd8fd239cfc73f3337",
+      "promoted": "2a4ea735d37fe9ec4c1eb81e38cb4345759bdf54",
+      "promoted_tree": "5b343d68831a438732447314c0540905438c7777",
+      "promoted_submission_lower_tree": "9c6dc9623e8b5a7c5d5460cd8fd239cfc73f3337",
+      "comparison": "same directory"
+    },
+    {
+      "id": "6235e6d6-824c-4261-ba34-5b5b8fb9b73b",
+      "metrics_commit": "745d3cb4ce609d8ba606fdfa6257b275ac22f837",
+      "tree": "9b692689101cc81dde4499231ca2efc51a7e24ec",
+      "submission_lower_tree": "7f200b56824ded0efa1e97d276c4275300e17c34",
+      "promoted": "04fed818a07a327b01f8de3d2ee29c27ee8aa0b0",
+      "promoted_tree": "a7c7ea6eec5c8e1dde68b3f2bf76028d7adc580f",
+      "promoted_submission_lower_tree": "7f200b56824ded0efa1e97d276c4275300e17c34",
+      "comparison": "same directory"
+    },
+    {
+      "id": "c587d034-b973-4925-8208-8b283e54bab2",
+      "metrics_commit": "4bac2eae29ce258bd86b2306ee397f0226555e24",
+      "tree": "59736f2968f6346d2b04b6727ecc780adfcc868d",
+      "submission_lower_tree": "8ecc50e2a65fbb64352899bd9ef840fae3270796",
+      "promoted": "0a0873c0b659be0500f4678f97876c5999801838",
+      "promoted_tree": "8c6b92efbc4d841faa52ccdac086f7b7bb50f356",
+      "promoted_submission_lower_tree": "8ecc50e2a65fbb64352899bd9ef840fae3270796",
+      "comparison": "same directory"
+    },
+    {
+      "id": "e7c1473d-5784-42d2-8aa3-b6b6c6c3a987",
+      "metrics_commit": "f9d6775150c05a6500b3af6e79496e7b9b68679b",
+      "tree": "a3d83a1d68ea19e9922e6a08ce4fb1695a3a0865",
+      "submission_lower_tree": "7fff6e01ed239f8c3b7c31b98d47efa5b78d5227",
+      "promoted": "f9d6775150c05a6500b3af6e79496e7b9b68679b",
+      "promoted_tree": "a3d83a1d68ea19e9922e6a08ce4fb1695a3a0865",
+      "promoted_submission_lower_tree": "7fff6e01ed239f8c3b7c31b98d47efa5b78d5227",
+      "comparison": "same commit"
+    },
+    {
+      "id": "841ab738-25ad-4c38-a33f-822c5612fb7f",
+      "metrics_commit": "6cbac7e3636e46c09562dcd5fefe60df0bb3be37",
+      "tree": "01c509cf96decfabcfa336daf2ac1cb0878fb976",
+      "submission_lower_tree": "330621df5b91803333eb4172897b121d7cfab6e1",
+      "promoted": "7032e04d0ba73ae98b95adee0ac98adc2a08504e",
+      "promoted_tree": "880772239b73395aa35a81ac42009644f2f3ad92",
+      "promoted_submission_lower_tree": "330621df5b91803333eb4172897b121d7cfab6e1",
+      "comparison": "same directory"
+    },
+    {
+      "id": "675569c4-4dfd-4bfe-9814-58214e0738ad",
+      "metrics_commit": "61a6733d3e3d84827c0a419e343c57a056280c24",
+      "tree": "81159adb098d5be277874201a298b56b83323b77",
+      "submission_lower_tree": "5754284fb3c4fdb9915e2367fc34cd3d3a346c18",
+      "promoted": "da17ca7b4d49edfcdf1eef092a3f6f4803fd1020",
+      "promoted_tree": "81159adb098d5be277874201a298b56b83323b77",
+      "promoted_submission_lower_tree": "5754284fb3c4fdb9915e2367fc34cd3d3a346c18",
+      "comparison": "same tree"
+    },
+    {
+      "id": "d21263ac-784b-4019-8989-905bdece507f",
+      "metrics_commit": "527f77c6ae2c657d4485e94a15766319c6c25610",
+      "tree": "40d7ec46786b903608912bc1c3bbaa8a0f0cfebf",
+      "submission_lower_tree": "0342a19b1540576cbe89545565cb43daa848e7d0",
+      "promoted": "527f77c6ae2c657d4485e94a15766319c6c25610",
+      "promoted_tree": "40d7ec46786b903608912bc1c3bbaa8a0f0cfebf",
+      "promoted_submission_lower_tree": "0342a19b1540576cbe89545565cb43daa848e7d0",
+      "comparison": "same commit"
+    },
+    {
+      "id": "c342775c-2698-44fa-9665-b5493ea3419d",
+      "metrics_commit": "d175073200059716389dfa8b7e36c2adfd62595d",
+      "tree": "6dd260cce9149eb7d990a6d3da289ecb76cbbcfd",
+      "submission_lower_tree": "cd627322acef30c5099d433e2aad6857c884cf04",
+      "promoted": "25aa4b3e7cbf1fc81623a1986d7c5c4f4cd84eec",
+      "promoted_tree": "6dd260cce9149eb7d990a6d3da289ecb76cbbcfd",
+      "promoted_submission_lower_tree": "cd627322acef30c5099d433e2aad6857c884cf04",
+      "comparison": "same tree"
+    },
+    {
+      "id": "8d860619-6f35-426f-a3e1-cd8ec097a7a0",
+      "metrics_commit": "b03e4cb23c8c1ba196a55da1c6f40aabc1a64d2c",
+      "tree": "5ea0eb902204085184c648a26227702d3caa6da6",
+      "submission_lower_tree": "8513976409770136bd6631b2857058c46f115150",
+      "promoted": "3029043c3a6af391e74a65fa69bf49163c88e29c",
+      "promoted_tree": "5ea0eb902204085184c648a26227702d3caa6da6",
+      "promoted_submission_lower_tree": "8513976409770136bd6631b2857058c46f115150",
+      "comparison": "same tree"
+    },
+    {
+      "id": "ed1ee3da-55c0-40cf-9ce7-50a6b9bbeb9f",
+      "metrics_commit": "2261906389498fb0c4ca03ff64d065e42ff3018a",
+      "tree": "5e827f22f77107126340945ade36bdbc1b67787f",
+      "submission_lower_tree": "1a3bfe9049a6cf1b22f9db5c59f23096c53460d7",
+      "promoted": "2261906389498fb0c4ca03ff64d065e42ff3018a",
+      "promoted_tree": "5e827f22f77107126340945ade36bdbc1b67787f",
+      "promoted_submission_lower_tree": "1a3bfe9049a6cf1b22f9db5c59f23096c53460d7",
+      "comparison": "same commit"
+    },
+    {
+      "id": "a6ed8deb-0eab-476b-8d23-3431f6133bcb",
+      "metrics_commit": "ed410d31417ea20e085ffa69cca97e19e68b8e29",
+      "tree": "13fa01f670cf5c644b10228f30151338d14ca55a",
+      "submission_lower_tree": "b9fb2a3218ec34f08ddf05c7f701d82a35dd4578",
+      "promoted": "ed410d31417ea20e085ffa69cca97e19e68b8e29",
+      "promoted_tree": "13fa01f670cf5c644b10228f30151338d14ca55a",
+      "promoted_submission_lower_tree": "b9fb2a3218ec34f08ddf05c7f701d82a35dd4578",
+      "comparison": "same commit"
+    },
+    {
+      "id": "0053b6bc-c928-4e96-b433-433c31ad5ee7",
+      "metrics_commit": "539849236373621fab4505b2f5a81c306eeafc05",
+      "tree": "4f1b91069636f513677c15d5d32cb07837934ff8",
+      "submission_lower_tree": "d1e89a936f0cd8c0f9b3ec6e43ccdc018c2dffb1",
+      "promoted": "539849236373621fab4505b2f5a81c306eeafc05",
+      "promoted_tree": "4f1b91069636f513677c15d5d32cb07837934ff8",
+      "promoted_submission_lower_tree": "d1e89a936f0cd8c0f9b3ec6e43ccdc018c2dffb1",
+      "comparison": "same commit"
+    },
+    {
+      "id": "48198977-1eac-48e3-8288-8d1b49541fed",
+      "metrics_commit": "2161dc3be95345ae557e16ec0f038c172802f93d",
+      "tree": "73794f0cffef46e5c6db1c94d153b7097a239b41",
+      "submission_lower_tree": "797cce5c8185f2f8bddd0c4b41da0718b5df6b49",
+      "promoted": "2161dc3be95345ae557e16ec0f038c172802f93d",
+      "promoted_tree": "73794f0cffef46e5c6db1c94d153b7097a239b41",
+      "promoted_submission_lower_tree": "797cce5c8185f2f8bddd0c4b41da0718b5df6b49",
+      "comparison": "same commit"
+    },
+    {
+      "id": "8ae3c7d1-e9e8-42b3-bd4a-b3a8c5cd36b1",
+      "metrics_commit": "256f47c37f95727ff80d7c9c3fb05a138af80814",
+      "tree": "19cf8b510ecd9f5f2f53e3e82bfe53426c66ed6d",
+      "submission_lower_tree": "f48008a81e00317cae31349531accda4b9d61857",
+      "promoted": "256f47c37f95727ff80d7c9c3fb05a138af80814",
+      "promoted_tree": "19cf8b510ecd9f5f2f53e3e82bfe53426c66ed6d",
+      "promoted_submission_lower_tree": "f48008a81e00317cae31349531accda4b9d61857",
+      "comparison": "same commit"
+    },
+    {
+      "id": "b37d3ef7-230d-4f88-9ac7-a766df2931ab",
+      "metrics_commit": "05f250748bca74d3fdc1d17cf4300fe61e977a9f",
+      "tree": "f2f4aa7bc095ed40aaa1e3656bc3ba45b5ec1ebd",
+      "submission_lower_tree": "264fd5ea15e76ba588c65e81660f3e3c7fc0ddca",
+      "promoted": "f3134231718a304edef6bba1288ee1797fb13d32",
+      "promoted_tree": "ed4ef1e617dc32d7190269295c230a3b5cef22b3",
+      "promoted_submission_lower_tree": "264fd5ea15e76ba588c65e81660f3e3c7fc0ddca",
+      "comparison": "same directory"
+    },
+    {
+      "id": "93d03a63-ac1a-4238-9c4c-018f42195bbc",
+      "metrics_commit": "51c29c5b2a47fea0d34746f8394df417fc163123",
+      "tree": "d6c8394ecd26e6ca31dcaf7c9570b48214f956f1",
+      "submission_lower_tree": "cc32007e565e655ecca42b990008e95e3a364a8b",
+      "promoted": "51c29c5b2a47fea0d34746f8394df417fc163123",
+      "promoted_tree": "d6c8394ecd26e6ca31dcaf7c9570b48214f956f1",
+      "promoted_submission_lower_tree": "cc32007e565e655ecca42b990008e95e3a364a8b",
+      "comparison": "same commit"
+    },
+    {
+      "id": "d1ea13d9-6fff-445d-8cc1-e649d5e74814",
+      "metrics_commit": "39db4b51ea5032e85980dc0ee4c4700f5767acb1",
+      "tree": "514e36882c6c9704797d9368849e3f2f65429a16",
+      "submission_lower_tree": "146bcf3e35a02e9cb8d7688b4a9ed56e1d2de598",
+      "promoted": "dffabcc2bc434129fdc31a42e23c208334a497fa",
+      "promoted_tree": "514e36882c6c9704797d9368849e3f2f65429a16",
+      "promoted_submission_lower_tree": "146bcf3e35a02e9cb8d7688b4a9ed56e1d2de598",
+      "comparison": "same tree"
+    },
+    {
+      "id": "aa3b2115-7446-4dde-b940-b7211a9c950f",
+      "metrics_commit": "f21e7f1612b4fe7450ec4db8c99d821c9c608cef",
+      "tree": "33925c60d7c645070f354b0242f257309b4848f4",
+      "submission_lower_tree": "557350e07c2a0fda76c460c30617b61e1f4f822a",
+      "promoted": "718d1441bd6045f0df49a5d1038d201fabc76412",
+      "promoted_tree": "cfa523a03be9f10f89e3b69bfdfbb2dd08836fb4",
+      "promoted_submission_lower_tree": "557350e07c2a0fda76c460c30617b61e1f4f822a",
+      "comparison": "same directory"
+    },
+    {
+      "id": "e06b0282-1ff2-4c29-8713-2acc3966d2ad",
+      "metrics_commit": "1146f1bcdd9772cefc2678d4ee1b45dfc356d30a",
+      "tree": "02ccc360be9f8e00867eed091f4e7a568ab24d29",
+      "submission_lower_tree": "7c89a68e7f55ab7c5c381dff6b93d7ee1cb89506",
+      "promoted": "1146f1bcdd9772cefc2678d4ee1b45dfc356d30a",
+      "promoted_tree": "02ccc360be9f8e00867eed091f4e7a568ab24d29",
+      "promoted_submission_lower_tree": "7c89a68e7f55ab7c5c381dff6b93d7ee1cb89506",
+      "comparison": "same commit"
+    }
+  ]
+}

@@ -1,3 +1,9 @@
+---
+id: worked
+title: "How the 69.79 proof closes"
+role: guide
+---
+
 [Home](README.md) · [Concepts](concepts/README.md) · [Bibliography](papers/README.md) · [Proof notes](submissions/README.md) · [Results](results.md) · [Open questions](leads/README.md) · [Methods](methods.md)
 
 # How the 69.79 proof closes

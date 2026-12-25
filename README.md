@@ -2,9 +2,17 @@
 
 A reading guide to the **KoalaBear lower track**. Follow a proof from the protocol statement to a specific Lean line, compare the published radii or find a research question with a concrete first test.
 
-**v0.23.0** · Competition results as of 2026-12-20 15:30 UTC · 57 research works · 6 primary references · 30 concepts · 33 proof notes · 147 accepted records
+**Edition 024** · 25 December 2026 at 06:17 UTC · 57 research works · 6 primary references · 30 concepts · 33 proof notes · 158 accepted records
 
-The highest accepted result in this snapshot is **70.30 bits** at `284/897`, with **179,147 agreements**. [Open the source](https://github.com/proximity-prize/proximity-prize/tree/d175073200059716389dfa8b7e36c2adfd62595d/ProximityPrize/SubmissionLower) · [Check the live leaderboard](https://better.codes/)
+**71.02 bits** is the highest accepted score at this cutoff. Yukon published the result by **Meganpark980320** at 06:11:56 UTC on 25 December and completed promotion 9 seconds later, to the nearest second. The record gives a radius of `280/877` and 178,450 required agreements. [`e06b0282`](https://api.yukon.org/api/submissions/e06b0282-1ff2-4c29-8713-2acc3966d2ad) · [Inspect the source](https://github.com/proximity-prize/proximity-prize/tree/1146f1bcdd9772cefc2678d4ee1b45dfc356d30a/ProximityPrize/SubmissionLower) · [Check the live board](https://better.codes/)
+
+### Since edition 023
+
+Eleven new acceptances took the best score from 70.30 to 71.02. All eleven were promoted. The largest step was from 70.64 to 71.00, followed by two steps of one centibit each. [Read the timeline](overview/01-frontier-chronicle.md) or [compare the public files](results.md).
+
+**Which revision should I cite?** The public branch for 34 accepted runs points to a different commit from the one recorded with the metrics. All 34 pairs have identical `SubmissionLower` directories. Use the [revision checks](overview/02-attribution.md#revisions-and-status) to decide which claim the evidence supports.
+
+Of 686 submissions, 158 were accepted and 528 had another final outcome. [See all other outcomes](negatives/README.md) and [public credits](data/submission-credits.json).
 
 [Proof contract](overview/00-contract-and-thresholds.md) · [Publication timeline](overview/01-frontier-chronicle.md) · [Credits and dependencies](overview/02-attribution.md) · [Collection and rights](COMMONS.md)
 
@@ -17,13 +25,14 @@ The highest accepted result in this snapshot is **70.30 bits** at `284/897`, wit
 | Find a useful theorem | [Annotated bibliography](papers/README.md) → [interleaving](concepts/interleaving.md) → [scope checks](concepts/scope.md) |
 | Try a small calculation | [Double zeros on a 3 × 3 grid](leads/fibre-count.md) → [footprints](concepts/footprint.md) → [local rank](concepts/interpolation.md) |
 | Explore a better bound | [Centibit thresholds](targets.md) → [joint degrees](leads/degree-support.md) → [why direct shortening is expensive](leads/shortening.md) |
+| Check an accepted result | [Inspect the source](data/revision-checks.json) → [check the published arithmetic](methods.md) → [read the historical thresholds](targets.md) |
 | Avoid a known dead end | [Negative results](negatives/README.md) → [why unrestricted shortening costs too much](negatives/direct-shortening.md) |
 | Reuse a failed approach | [Check why a run failed first](negatives/outcome-verifier-verdict.md) → [every unaccepted submission](data/unaccepted.json) |
 | Inspect the evidence | [Accepted results](results.md) · [arithmetic and sources](methods.md) · [all concepts](concepts/README.md) · [research questions](leads/README.md) |
 
-## What changed between 69.82 and the 69.89 attempt?
+## From the archive · 69.82 and the 69.89 attempt
 
-**Update for edition 023** (Yukon snapshot 2026-12-20 15:30 UTC): the accepted frontier rose from 69.87 to 70.30. The 17 new accepted records are in the [results](results.md) and the [timeline](overview/01-frontier-chronicle.md). The questions below describe the state at 69.87.
+This section describes the earlier 69.87 frontier. Its examples remain here to explain what researchers tried. Check the [timeline](overview/01-frontier-chronicle.md) before using any score as a baseline.
 
 | Result | Radius | Required agreements | What to read |
 | --- | --- | ---: | --- |
@@ -83,6 +92,6 @@ The exact fraction matters. Moving anywhere inside the 179,643-agreement cell st
 
 [Bibliography with locators](data/bibliography.json) · [Accepted snapshot](data/frontier.json) · [Lineage](data/submissions.json) · [Lead tests](data/leads.json) · [Typed graph](data/semantic-graph.jsonld) · [Unaccepted submissions](data/unaccepted.json) · [Negative results](data/negatives.json) · [Inventory](inventory.json)
 
-[Cite this hub](COMMONS.md#cite-this-hub) · [Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-023) · [Research Commons repository](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub) · [Report a correction](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/issues/new)
+[Cite this Hub](COMMONS.md#cite-this-hub) · [Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-024) · [Signed store](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/edition-024) · [Contribute or correct a credit](COMMONS.md#contribute-back)
 
 This independent reading guide uses AI-assisted curation. It carries no endorsement from the competition or the authors of the linked works. Cite the original proofs and papers for their results.

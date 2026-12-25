@@ -32,7 +32,7 @@ relations:
 
 **Fourteen predictions matched in a later source, full proof unjudged**
 
-**Update for edition 023** (Yukon snapshot 2026-12-20 15:30 UTC): the accepted frontier is now [70.30 bits](../results.md). This page describes the state at 69.87.
+**Edition 024** · The [accepted series](../results.md) reached 71.02 bits by 25 December at 06:17 UTC. This page describes the state at 69.87.
 
 Which individual scalar blocks can pay for ten fewer agreements? Compare the caps in the 69.87 submission with the ranks over the challenge field. Account for an existing witness before adding its replacement.
 

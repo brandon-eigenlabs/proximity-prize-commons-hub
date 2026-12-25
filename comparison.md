@@ -1,3 +1,9 @@
+---
+id: comparison
+title: "From 69.79 to 69.80"
+role: guide
+---
+
 [Home](README.md) · [Concepts](concepts/README.md) · [Bibliography](papers/README.md) · [Proof notes](submissions/README.md) · [Results](results.md) · [Open questions](leads/README.md) · [Methods](methods.md)
 
 # From 69.79 to 69.80

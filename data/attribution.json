@@ -1,10 +1,57 @@
 {
   "challenge": "proximity-prize/proximity-prize",
   "track": "irs-reduction-threshold-lower",
-  "captured_at": "2026-12-20T15:30:00Z",
+  "captured_at": "2026-12-25T06:17:42Z",
   "licence": "NOASSERTION",
   "rights_notice": "Curated metadata and original mappings only. Authors retain rights to their papers, proofs, code and notes. No additional permission to redistribute is granted here.",
   "entries": [
+    {
+      "id": "0053b6bc-c928-4e96-b433-433c31ad5ee7",
+      "declaration": "provided",
+      "proposals": [
+        {
+          "dependency_id": "a6ed8deb-0eab-476b-8d23-3431f6133bcb",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "6235e6d6-824c-4261-ba34-5b5b8fb9b73b",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "8d860619-6f35-426f-a3e1-cd8ec097a7a0",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "675569c4-4dfd-4bfe-9814-58214e0738ad",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "d21263ac-784b-4019-8989-905bdece507f",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "ed1ee3da-55c0-40cf-9ce7-50a6b9bbeb9f",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "e7c1473d-5784-42d2-8aa3-b6b6c6c3a987",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "22378562-11d8-401a-b77d-04949e35212d",
+          "origin": "declaration",
+          "status": "pending"
+        }
+      ],
+      "confirmed": []
+    },
     {
       "id": "00bd9eea-f7bd-45e8-9801-0c7d3a142768",
       "declaration": "not_provided",
@@ -460,6 +507,58 @@
       "id": "43e38185-4c34-4ffc-8e74-bc405263027f",
       "declaration": "not_provided",
       "proposals": [],
+      "confirmed": []
+    },
+    {
+      "id": "48198977-1eac-48e3-8288-8d1b49541fed",
+      "declaration": "provided",
+      "proposals": [
+        {
+          "dependency_id": "a6ed8deb-0eab-476b-8d23-3431f6133bcb",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "ed1ee3da-55c0-40cf-9ce7-50a6b9bbeb9f",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "22378562-11d8-401a-b77d-04949e35212d",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "0053b6bc-c928-4e96-b433-433c31ad5ee7",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "6235e6d6-824c-4261-ba34-5b5b8fb9b73b",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "d21263ac-784b-4019-8989-905bdece507f",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "e7c1473d-5784-42d2-8aa3-b6b6c6c3a987",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "8d860619-6f35-426f-a3e1-cd8ec097a7a0",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "675569c4-4dfd-4bfe-9814-58214e0738ad",
+          "origin": "declaration",
+          "status": "pending"
+        }
+      ],
       "confirmed": []
     },
     {
@@ -1295,6 +1394,90 @@
       "confirmed": []
     },
     {
+      "id": "8ae3c7d1-e9e8-42b3-bd4a-b3a8c5cd36b1",
+      "declaration": "provided",
+      "proposals": [
+        {
+          "dependency_id": "ed1ee3da-55c0-40cf-9ce7-50a6b9bbeb9f",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "0053b6bc-c928-4e96-b433-433c31ad5ee7",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "d21263ac-784b-4019-8989-905bdece507f",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "e7c1473d-5784-42d2-8aa3-b6b6c6c3a987",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "6235e6d6-824c-4261-ba34-5b5b8fb9b73b",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "22378562-11d8-401a-b77d-04949e35212d",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "8d860619-6f35-426f-a3e1-cd8ec097a7a0",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "a6ed8deb-0eab-476b-8d23-3431f6133bcb",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "675569c4-4dfd-4bfe-9814-58214e0738ad",
+          "origin": "declaration",
+          "status": "pending"
+        }
+      ],
+      "confirmed": []
+    },
+    {
+      "id": "8d860619-6f35-426f-a3e1-cd8ec097a7a0",
+      "declaration": "provided",
+      "proposals": [
+        {
+          "dependency_id": "d21263ac-784b-4019-8989-905bdece507f",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "22378562-11d8-401a-b77d-04949e35212d",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "e7c1473d-5784-42d2-8aa3-b6b6c6c3a987",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "675569c4-4dfd-4bfe-9814-58214e0738ad",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "6235e6d6-824c-4261-ba34-5b5b8fb9b73b",
+          "origin": "declaration",
+          "status": "pending"
+        }
+      ],
+      "confirmed": []
+    },
+    {
       "id": "8ee8f143-961e-44c0-bdcf-75284b49699f",
       "declaration": "not_provided",
       "proposals": [],
@@ -1304,6 +1487,18 @@
       "id": "9263cba8-a248-4406-a3dd-229d58632a88",
       "declaration": "not_provided",
       "proposals": [],
+      "confirmed": []
+    },
+    {
+      "id": "93d03a63-ac1a-4238-9c4c-018f42195bbc",
+      "declaration": "provided",
+      "proposals": [
+        {
+          "dependency_id": "b37d3ef7-230d-4f88-9ac7-a766df2931ab",
+          "origin": "declaration",
+          "status": "pending"
+        }
+      ],
       "confirmed": []
     },
     {
@@ -1436,6 +1631,48 @@
       "confirmed": []
     },
     {
+      "id": "a6ed8deb-0eab-476b-8d23-3431f6133bcb",
+      "declaration": "provided",
+      "proposals": [
+        {
+          "dependency_id": "d21263ac-784b-4019-8989-905bdece507f",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "22378562-11d8-401a-b77d-04949e35212d",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "ed1ee3da-55c0-40cf-9ce7-50a6b9bbeb9f",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "6235e6d6-824c-4261-ba34-5b5b8fb9b73b",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "8d860619-6f35-426f-a3e1-cd8ec097a7a0",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "e7c1473d-5784-42d2-8aa3-b6b6c6c3a987",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "675569c4-4dfd-4bfe-9814-58214e0738ad",
+          "origin": "declaration",
+          "status": "pending"
+        }
+      ],
+      "confirmed": []
+    },
+    {
       "id": "a7ca19ee-b89b-434d-ba5f-311d5fb5b2b0",
       "declaration": "provided",
       "proposals": [
@@ -1513,6 +1750,33 @@
         },
         {
           "dependency_id": "5b6723c7-88c1-4778-9a21-06d1214ccc01",
+          "origin": "declaration",
+          "status": "pending"
+        }
+      ],
+      "confirmed": []
+    },
+    {
+      "id": "aa3b2115-7446-4dde-b940-b7211a9c950f",
+      "declaration": "provided",
+      "proposals": [
+        {
+          "dependency_id": "ed1ee3da-55c0-40cf-9ce7-50a6b9bbeb9f",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "a6ed8deb-0eab-476b-8d23-3431f6133bcb",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "d1ea13d9-6fff-445d-8cc1-e649d5e74814",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "8d860619-6f35-426f-a3e1-cd8ec097a7a0",
           "origin": "declaration",
           "status": "pending"
         }
@@ -1613,6 +1877,18 @@
       "id": "b3284fb2-bfd5-4686-b7d6-72d5b9a405b2",
       "declaration": "not_provided",
       "proposals": [],
+      "confirmed": []
+    },
+    {
+      "id": "b37d3ef7-230d-4f88-9ac7-a766df2931ab",
+      "declaration": "provided",
+      "proposals": [
+        {
+          "dependency_id": "8ae3c7d1-e9e8-42b3-bd4a-b3a8c5cd36b1",
+          "origin": "declaration",
+          "status": "pending"
+        }
+      ],
       "confirmed": []
     },
     {
@@ -1954,6 +2230,113 @@
       "confirmed": []
     },
     {
+      "id": "d1ea13d9-6fff-445d-8cc1-e649d5e74814",
+      "declaration": "provided",
+      "proposals": [
+        {
+          "dependency_id": "efc37876-0811-4612-a92e-0e61e7988f02",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "c9571cd8-300a-4b46-8c0b-49080dcbd00a",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "f3b9caee-102a-468f-890c-9dfc59e562e3",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "d21263ac-784b-4019-8989-905bdece507f",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "4e0fab13-ad15-4c6c-b8e7-06cd58d62a53",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "a4fbcd5d-a03b-40e2-957b-6a87e166c17b",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "846e873f-d34a-45b0-9b75-efa825ad690b",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "ded4c501-7dbf-4184-a4da-0cfa13b26da8",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "22378562-11d8-401a-b77d-04949e35212d",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "675569c4-4dfd-4bfe-9814-58214e0738ad",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "7c653bba-3e00-45cc-b35b-879422265b70",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "e4fd8428-bfc6-4012-90e7-774fe4cc870a",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "e7c1473d-5784-42d2-8aa3-b6b6c6c3a987",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "a6ed8deb-0eab-476b-8d23-3431f6133bcb",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "ed1ee3da-55c0-40cf-9ce7-50a6b9bbeb9f",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "6988bd4f-d67f-494c-92c1-fd3beceb2551",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "8d860619-6f35-426f-a3e1-cd8ec097a7a0",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "6235e6d6-824c-4261-ba34-5b5b8fb9b73b",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "ce5b8659-f933-4cdb-b150-1a27e3adee88",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "7ccbfc96-f610-41d9-ba74-a5d00a1c3d08",
+          "origin": "declaration",
+          "status": "pending"
+        }
+      ],
+      "confirmed": []
+    },
+    {
       "id": "d21263ac-784b-4019-8989-905bdece507f",
       "declaration": "provided",
       "proposals": [
@@ -2127,6 +2510,33 @@
       "confirmed": []
     },
     {
+      "id": "e06b0282-1ff2-4c29-8713-2acc3966d2ad",
+      "declaration": "provided",
+      "proposals": [
+        {
+          "dependency_id": "d1ea13d9-6fff-445d-8cc1-e649d5e74814",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "93d03a63-ac1a-4238-9c4c-018f42195bbc",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "aa3b2115-7446-4dde-b940-b7211a9c950f",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "b37d3ef7-230d-4f88-9ac7-a766df2931ab",
+          "origin": "declaration",
+          "status": "pending"
+        }
+      ],
+      "confirmed": []
+    },
+    {
       "id": "e0bfeea8-1250-4719-bc17-535c2b62c28d",
       "declaration": "not_provided",
       "proposals": [],
@@ -2221,6 +2631,43 @@
         },
         {
           "dependency_id": "18a870ff-52b7-4710-90d0-b71f040bb425",
+          "origin": "declaration",
+          "status": "pending"
+        }
+      ],
+      "confirmed": []
+    },
+    {
+      "id": "ed1ee3da-55c0-40cf-9ce7-50a6b9bbeb9f",
+      "declaration": "provided",
+      "proposals": [
+        {
+          "dependency_id": "6235e6d6-824c-4261-ba34-5b5b8fb9b73b",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "8d860619-6f35-426f-a3e1-cd8ec097a7a0",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "22378562-11d8-401a-b77d-04949e35212d",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "e7c1473d-5784-42d2-8aa3-b6b6c6c3a987",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "d21263ac-784b-4019-8989-905bdece507f",
+          "origin": "declaration",
+          "status": "pending"
+        },
+        {
+          "dependency_id": "675569c4-4dfd-4bfe-9814-58214e0738ad",
           "origin": "declaration",
           "status": "pending"
         }

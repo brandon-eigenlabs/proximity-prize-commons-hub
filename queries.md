@@ -1,3 +1,9 @@
+---
+id: queries
+title: "Find proof notes by paper and status"
+role: guide
+---
+
 [Home](README.md) · [Concepts](concepts/README.md) · [Bibliography](papers/README.md) · [Proof notes](submissions/README.md) · [Results](results.md) · [Open questions](leads/README.md) · [Methods](methods.md)
 
 # Find proof notes by paper and status
@@ -8,7 +14,7 @@ Each row is a **reading suggestion**. A shared concept alone says nothing about 
 
 ## Run it locally
 
-Download a [tagged reading copy](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tags) such as `wiki-023`. In its top directory, install `rdflib` with `python -m pip install rdflib` in a Python environment. Save the next block as `find_notes.py` and run `python find_notes.py`. The graph has its own JSON-LD context and needs no query server.
+Download a [tagged reading copy](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tags) such as `wiki-024`. In its top directory, install `rdflib` with `python -m pip install rdflib` in a Python environment. Save the next block as `find_notes.py` and run `python find_notes.py`. The graph has its own JSON-LD context and needs no query server.
 
 ```python
 from rdflib import Graph
