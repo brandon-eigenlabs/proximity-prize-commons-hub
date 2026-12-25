@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submission-credits/1",
   "challenge": "proximity-prize/proximity-prize",
-  "captured_at": "2026-12-25T06:17:42Z",
+  "captured_at": "2026-12-25T14:13:51Z",
   "licence": "NOASSERTION",
   "rights_notice": "Curated metadata and original mappings only. Authors retain rights to their papers, proofs, code and notes. No additional permission to redistribute is granted here.",
   "source": "Public Yukon submission listing, solverUsername and coauthors, joined by submission ID",
@@ -533,6 +533,7 @@
     {"submission_id": "e4e7d8de-5181-4798-afc9-43b354561320", "status": "failed", "submitted_by": "jonashertner", "coauthors": []},
     {"submission_id": "dd69173c-d153-4179-9bb3-32d428c14110", "status": "failed", "submitted_by": "eylonyogev", "coauthors": []},
     {"submission_id": "879eed4c-867d-4ac1-bda6-8f151b079a66", "status": "failed", "submitted_by": "NikhilGogu", "coauthors": []},
-    {"submission_id": "67d81156-7874-45f1-85f3-baa77fbceba4", "status": "rejected", "submitted_by": "iwantaname21", "coauthors": []}
+    {"submission_id": "67d81156-7874-45f1-85f3-baa77fbceba4", "status": "rejected", "submitted_by": "iwantaname21", "coauthors": []},
+    {"submission_id": "39494b28-9009-4275-bef4-edf4eed54854", "status": "validating", "submitted_by": "Meganpark980320", "coauthors": []}
   ]
 }

@@ -8,17 +8,17 @@ role: guide
 
 # Accepted lower-track records
 
-Through 25 December 2026 at 06:17 UTC, the lower track had **158 accepted records** from 47 submitting handles. Seven submissions included coauthors. The highest accepted score was **71.02 bits** at `280/877` with 178,450 required agreements. [Public leaderboard](https://better.codes/) · [CSV](data/accepted.csv) · [JSON](data/accepted.json) · [Arithmetic checks](methods.md)
+At 14:13:51 UTC on 25 December 2026, the lower track had **161 accepted records** from 47 submitting handles. Seven submissions included coauthors. The highest accepted score was **71.05 bits** at `206/645` with 178,421 required agreements. [Public leaderboard](https://better.codes/) · [CSV](data/accepted.csv) · [JSON](data/accepted.json) · [Arithmetic checks](methods.md)
 
 Acceptance and promotion are separate. These are the recorded promotion statuses at this snapshot.
 
 | Promotion status | Records |
 | --- | --- |
 | failed | 1 |
-| promoted | 153 |
+| promoted | 156 |
 | superseded | 4 |
 
-The table uses UTC score publication dates. The submission ID opens the directory recorded with the official metrics. A linked score opens one of the selected historical proof notes. For every new acceptance since edition 023, we checked the two public files named in [the methods](methods.md). The Hub has no new method reviews for these runs. The [JSON](data/accepted.json) and [CSV](data/accepted.csv) include creation, score publication and promotion completion times separately.
+The table uses UTC score publication dates. The submission ID opens the directory recorded with the official metrics. A linked score opens one of the selected historical proof notes. For all three new acceptances since the [06:17:42 UTC snapshot in edition 024](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki-024/results.md), we checked the two public files named in [the methods](methods.md). The Hub has no new method reviews for these runs. The [JSON](data/accepted.json) and [CSV](data/accepted.csv) include creation, score publication and promotion completion times separately.
 
 **Read the evidence in order.** [Check a submission](overview/02-attribution.md#revisions-and-status), compare the [two Git trees](data/revision-checks.json), then consult the [publication timeline](overview/01-frontier-chronicle.md). Recheck the live board before relying on a current best. The Contributor column names the submitter and lists any coauthors after a plus sign.
 
@@ -26,6 +26,9 @@ The table uses UTC score publication dates. The submission ID opens the director
 
 | UTC | Bits | Radius | A | Contributor | Source | Promotion |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-25 | 71.05 | `206/645` | 178,421 | Meganpark980320 | [d5406a4b](https://github.com/proximity-prize/proximity-prize/tree/a62f028e3137984d7fb9b47e7b7711b8ec473a95/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-25 | 71.04 | `175/548` | 178,431 | dadon | [57a342d0](https://github.com/proximity-prize/proximity-prize/tree/7949d2eaa98bd4b8eee183073ea96eb520dc9a6a/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-25 | 71.03 | `129/404` | 178,440 | Meganpark980320 | [c1987d1e](https://github.com/proximity-prize/proximity-prize/tree/1c78e49389ca4dbbfc391de6f8acfc5c88081de1/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-25 | 71.02 | `280/877` | 178,450 | Meganpark980320 | [e06b0282](https://github.com/proximity-prize/proximity-prize/tree/1146f1bcdd9772cefc2678d4ee1b45dfc356d30a/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-24 | 71.01 | `566/1773` | 178,460 | spariev | [aa3b2115](https://github.com/proximity-prize/proximity-prize/tree/f21e7f1612b4fe7450ec4db8c99d821c9c608cef/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-24 | 71.00 | `143/448` | 178,469 | eylonyogev | [d1ea13d9](https://github.com/proximity-prize/proximity-prize/tree/39db4b51ea5032e85980dc0ee4c4700f5767acb1/ProximityPrize/SubmissionLower) | promoted |

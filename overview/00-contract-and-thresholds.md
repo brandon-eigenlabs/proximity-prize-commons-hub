@@ -46,6 +46,9 @@ For $n=262144$, compute $A=n-\lfloor nP/Q\rfloor$. There are two distinct numeri
 | [71.00](https://github.com/proximity-prize/proximity-prize/tree/39db4b51ea5032e85980dc0ee4c4700f5767acb1/ProximityPrize/SubmissionLower) | 143/448 | 178,469 | −349 |
 | [71.01](https://github.com/proximity-prize/proximity-prize/tree/f21e7f1612b4fe7450ec4db8c99d821c9c608cef/ProximityPrize/SubmissionLower) | 566/1773 | 178,460 | −9 |
 | [71.02](https://github.com/proximity-prize/proximity-prize/tree/1146f1bcdd9772cefc2678d4ee1b45dfc356d30a/ProximityPrize/SubmissionLower) | 280/877 | 178,450 | −10 |
+| [71.03](https://github.com/proximity-prize/proximity-prize/tree/1c78e49389ca4dbbfc391de6f8acfc5c88081de1/ProximityPrize/SubmissionLower) | 129/404 | 178,440 | −10 |
+| [71.04](https://github.com/proximity-prize/proximity-prize/tree/7949d2eaa98bd4b8eee183073ea96eb520dc9a6a/ProximityPrize/SubmissionLower) | 175/548 | 178,431 | −9 |
+| [71.05](https://github.com/proximity-prize/proximity-prize/tree/a62f028e3137984d7fb9b47e7b7711b8ec473a95/ProximityPrize/SubmissionLower) | 206/645 | 178,421 | −10 |
 
 The [historical threshold table through 70.34](../targets.md) tells you when the second test can pass for a given agreement count. [The worked example](../worked.md) shows how much more the first test requires. Changing a score file alone cannot produce the Lean witness.
 

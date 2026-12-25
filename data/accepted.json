@@ -2390,5 +2390,50 @@
     "created": "2026-12-25T03:20:52.261Z",
     "promotion_finished": "2026-12-25T06:12:05.144Z",
     "coauthors": []
+  },
+  {
+    "id": "c1987d1e-dfc8-481e-bf73-a201755f6395",
+    "revision": "1c78e49389ca4dbbfc391de6f8acfc5c88081de1",
+    "author": "Meganpark980320",
+    "status": "accepted",
+    "promotion": "promoted",
+    "published": "2026-12-25T11:08:10.978Z",
+    "scoreCentiBits": 7103,
+    "radius": "129/404",
+    "agreement": 178440,
+    "source": "https://github.com/proximity-prize/proximity-prize/tree/1c78e49389ca4dbbfc391de6f8acfc5c88081de1/ProximityPrize/SubmissionLower",
+    "created": "2026-12-25T08:15:47.623Z",
+    "promotion_finished": "2026-12-25T11:08:17.728Z",
+    "coauthors": []
+  },
+  {
+    "id": "57a342d0-a993-420b-b172-c776173c7957",
+    "revision": "7949d2eaa98bd4b8eee183073ea96eb520dc9a6a",
+    "author": "dadon",
+    "status": "accepted",
+    "promotion": "promoted",
+    "published": "2026-12-25T13:58:27.053Z",
+    "scoreCentiBits": 7104,
+    "radius": "175/548",
+    "agreement": 178431,
+    "source": "https://github.com/proximity-prize/proximity-prize/tree/7949d2eaa98bd4b8eee183073ea96eb520dc9a6a/ProximityPrize/SubmissionLower",
+    "created": "2026-12-25T11:01:48.741Z",
+    "promotion_finished": "2026-12-25T13:58:42.708Z",
+    "coauthors": []
+  },
+  {
+    "id": "d5406a4b-6459-4550-aeb3-e968ab95e2b9",
+    "revision": "a62f028e3137984d7fb9b47e7b7711b8ec473a95",
+    "author": "Meganpark980320",
+    "status": "accepted",
+    "promotion": "promoted",
+    "published": "2026-12-25T14:11:14.332Z",
+    "scoreCentiBits": 7105,
+    "radius": "206/645",
+    "agreement": 178421,
+    "source": "https://github.com/proximity-prize/proximity-prize/tree/a62f028e3137984d7fb9b47e7b7711b8ec473a95/ProximityPrize/SubmissionLower",
+    "created": "2026-12-25T11:10:21.357Z",
+    "promotion_finished": "2026-12-25T14:11:29.788Z",
+    "coauthors": []
   }
 ]

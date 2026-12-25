@@ -42,12 +42,27 @@ The table uses the UTC publication time of an accepted score. It starts at 69.79
 | 2026-12-24 15:41:20 | 71.00 | [eylonyogev](https://github.com/proximity-prize/proximity-prize/tree/39db4b51ea5032e85980dc0ee4c4700f5767acb1/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-24 23:07:15 | 71.01 | [spariev](https://github.com/proximity-prize/proximity-prize/tree/f21e7f1612b4fe7450ec4db8c99d821c9c608cef/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-25 06:11:56 | 71.02 | [Meganpark980320](https://github.com/proximity-prize/proximity-prize/tree/1146f1bcdd9772cefc2678d4ee1b45dfc356d30a/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-25 11:08:10 | 71.03 | [Meganpark980320](https://github.com/proximity-prize/proximity-prize/tree/1c78e49389ca4dbbfc391de6f8acfc5c88081de1/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-25 13:58:27 | 71.04 | [dadon](https://github.com/proximity-prize/proximity-prize/tree/7949d2eaa98bd4b8eee183073ea96eb520dc9a6a/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-25 14:11:14 | 71.05 | [Meganpark980320](https://github.com/proximity-prize/proximity-prize/tree/a62f028e3137984d7fb9b47e7b7711b8ec473a95/ProximityPrize/SubmissionLower) | promoted |
 
 ## Why publication time matters
 
+The three new scores in edition 025 were published on 25 December 2026. All times below are UTC that day. The table above shows publication times to the second.
+
+| Submission | Submitted by | Created | Score public | Promotion finished | Bits |
+| --- | --- | --- | --- | --- | --- |
+| [`c1987d1e`](https://api.yukon.org/api/submissions/c1987d1e-dfc8-481e-bf73-a201755f6395) | Meganpark980320 | 08:15:47.623 | 11:08:10.978 | 11:08:17.728 | 71.03 |
+| [`57a342d0`](https://api.yukon.org/api/submissions/57a342d0-a993-420b-b172-c776173c7957) | dadon | 11:01:48.741 | 13:58:27.053 | 13:58:42.708 | 71.04 |
+| [`d5406a4b`](https://api.yukon.org/api/submissions/d5406a4b-6459-4550-aeb3-e968ab95e2b9) | Meganpark980320 | 11:10:21.357 | 14:11:14.332 | 14:11:29.788 | 71.05 |
+
+The 71.04 submission was already in the queue when the 71.03 score appeared. The 71.05 submission was in the queue before 71.04 appeared. Adjacent scores alone tell us little about which work informed a submission. Check [declarations and confirmed relationships](02-attribution.md) separately.
+
+### Earlier publication times
+
 [`a6ed8deb`](https://api.yukon.org/api/submissions/a6ed8deb-0eab-476b-8d23-3431f6133bcb) appeared at **18:13:06 UTC** on 21 December with a score of 70.59. Its promotion finished at **19:43:20 UTC**, 90 minutes later. Both dates are available to the millisecond in the [accepted series](../data/accepted.json) as `published` and `promotion_finished`. A researcher checking when the result was visible should use the former. To identify the promoted checkout, use the latter and [check the revision](02-attribution.md).
 
-All eleven acceptances since edition 023 were promoted. On 24 December [`d1ea13d9`](https://api.yukon.org/api/submissions/d1ea13d9-6fff-445d-8cc1-e649d5e74814) moved the best from 70.64 to 71.00. The next acceptance [`aa3b2115`](https://api.yukon.org/api/submissions/aa3b2115-7446-4dde-b940-b7211a9c950f) raised it to 71.01. On 25 December [`e06b0282`](https://api.yukon.org/api/submissions/e06b0282-1ff2-4c29-8713-2acc3966d2ad) reached 71.02. These are recorded scores. The timing alone does not establish dependence between the runs.
+All eleven acceptances added in edition 024 were promoted. On 24 December [`d1ea13d9`](https://api.yukon.org/api/submissions/d1ea13d9-6fff-445d-8cc1-e649d5e74814) moved the best from 70.64 to 71.00. The next acceptance [`aa3b2115`](https://api.yukon.org/api/submissions/aa3b2115-7446-4dde-b940-b7211a9c950f) raised it to 71.01. On 25 December [`e06b0282`](https://api.yukon.org/api/submissions/e06b0282-1ff2-4c29-8713-2acc3966d2ad) reached 71.02. These are recorded scores. The timing alone does not establish dependence between the runs.
 
 ## Earlier cases
 

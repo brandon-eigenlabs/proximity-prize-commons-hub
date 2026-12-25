@@ -1,6 +1,6 @@
 {
-  "captured_at": "2026-12-25T06:17:42Z",
-  "checked_at": "2026-12-25T06:20:01+00:00",
+  "captured_at": "2026-12-25T14:13:51Z",
+  "checked_at": "2026-12-25T14:14:22+00:00",
   "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
   "repository": "https://github.com/proximity-prize/proximity-prize",
   "directory": "ProximityPrize/SubmissionLower",
@@ -1585,6 +1585,36 @@
       "promoted_tree": "02ccc360be9f8e00867eed091f4e7a568ab24d29",
       "promoted_submission_lower_tree": "7c89a68e7f55ab7c5c381dff6b93d7ee1cb89506",
       "comparison": "same commit"
+    },
+    {
+      "id": "c1987d1e-dfc8-481e-bf73-a201755f6395",
+      "metrics_commit": "1c78e49389ca4dbbfc391de6f8acfc5c88081de1",
+      "tree": "e890113c56abb6568ec690a94ddd675a5949c99a",
+      "submission_lower_tree": "87fc020c8514d5e4d5143ef95916e5cb08fe6b4e",
+      "promoted": "1c78e49389ca4dbbfc391de6f8acfc5c88081de1",
+      "promoted_tree": "e890113c56abb6568ec690a94ddd675a5949c99a",
+      "promoted_submission_lower_tree": "87fc020c8514d5e4d5143ef95916e5cb08fe6b4e",
+      "comparison": "same commit"
+    },
+    {
+      "id": "57a342d0-a993-420b-b172-c776173c7957",
+      "metrics_commit": "7949d2eaa98bd4b8eee183073ea96eb520dc9a6a",
+      "tree": "aefd53af2f56bc050ee9019695c5a4046dc58c05",
+      "submission_lower_tree": "6e62b5cdfabacadea396febbb1a86b1815779abf",
+      "promoted": "caf843cbf5f4f9632ee520785da2f15f7dc7c657",
+      "promoted_tree": "aefd53af2f56bc050ee9019695c5a4046dc58c05",
+      "promoted_submission_lower_tree": "6e62b5cdfabacadea396febbb1a86b1815779abf",
+      "comparison": "same tree"
+    },
+    {
+      "id": "d5406a4b-6459-4550-aeb3-e968ab95e2b9",
+      "metrics_commit": "a62f028e3137984d7fb9b47e7b7711b8ec473a95",
+      "tree": "5800d2b6ea6bf7a95b429bcf0e7cefcfce29fbc7",
+      "submission_lower_tree": "39de515c6f00e4dc94a6f5ccf2412df7fa89627e",
+      "promoted": "b2a9499a96b5ce6eb547e2d6487bea109c9d7213",
+      "promoted_tree": "5800d2b6ea6bf7a95b429bcf0e7cefcfce29fbc7",
+      "promoted_submission_lower_tree": "39de515c6f00e4dc94a6f5ccf2412df7fa89627e",
+      "comparison": "same tree"
     }
   ]
 }

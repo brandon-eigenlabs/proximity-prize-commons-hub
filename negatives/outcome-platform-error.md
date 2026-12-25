@@ -19,7 +19,7 @@ relations:
 
 **Claim ruled out.** None about the mathematics: GitHub or Yukon failed before the benchmark ran. 6 branch pushes timed out, 1 pull request could not be created, 1 repository read failed and 1 validation job was interrupted before its benchmark run. For the branch pushes, GitHub's message says the request timed out and that the input was likely too large.
 
-9 submissions, created 2026-08-28 to 2026-09-02 (Aug 2026 4, Sep 2026 5). Public credit follows the submission listing. [Request a correction or removal](../COMMONS.md#contribute-back) by pull request. 1 row belongs to an attempt that Yukon accepted on another run; the table marks it. 1 note has a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-25 06:17 UTC.
+9 submissions, created 2026-08-28 to 2026-09-02 (Aug 2026 4, Sep 2026 5). Public credit follows the submission listing. [Request a correction or removal](../COMMONS.md#contribute-back) by pull request. 1 row belongs to an attempt that Yukon accepted on another run; the table marks it. 1 note has a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-25 14:13 UTC.
 
 ## Evidence
 

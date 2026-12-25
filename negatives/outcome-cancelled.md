@@ -19,7 +19,7 @@ relations:
 
 **Claim ruled out.** None. The authors cancelled these 51 submissions, and Yukon records no verdict. 29 carried a usable claim, and 28 claimed more than the best accepted score when they were submitted.
 
-51 submissions, created 2026-08-27 to 2026-12-17 (Aug 2026 13, Sep 2026 23, Nov 2026 7, Dec 2026 8). Public credit follows the submission listing. [Request a correction or removal](../COMMONS.md#contribute-back) by pull request. 11 rows belong to an attempt that Yukon accepted on another run; the table marks them. 3 notes have a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-25 06:17 UTC.
+51 submissions, created 2026-08-27 to 2026-12-17 (Aug 2026 13, Sep 2026 23, Nov 2026 7, Dec 2026 8). Public credit follows the submission listing. [Request a correction or removal](../COMMONS.md#contribute-back) by pull request. 11 rows belong to an attempt that Yukon accepted on another run; the table marks them. 3 notes have a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-25 14:13 UTC.
 
 ## Evidence
 

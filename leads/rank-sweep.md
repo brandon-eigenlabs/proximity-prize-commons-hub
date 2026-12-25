@@ -35,7 +35,7 @@ relations:
 
 **Two numerical checks, Lean certificates open**
 
-**Edition 024** · The [accepted series](../results.md) reached 71.02 bits by 25 December at 06:17 UTC. This page describes the state at 69.87.
+**Edition 025** · The [accepted series](../results.md) reached 71.05 bits by 25 December at 14:13 UTC. This page describes the state at 69.87.
 
 Ten blocks save 67 rank units beyond the public 69.89 estimate. This clears the scalar inequality at 179,536 agreements. The full scan identifies a limit of the same source at 69.93.
 

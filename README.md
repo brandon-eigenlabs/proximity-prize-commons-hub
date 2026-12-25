@@ -2,17 +2,17 @@
 
 A reading guide to the **KoalaBear lower track**. Follow a proof from the protocol statement to a specific Lean line, compare the published radii or find a research question with a concrete first test.
 
-**Edition 024** · 25 December 2026 at 06:17 UTC · 57 research works · 6 primary references · 30 concepts · 33 proof notes · 158 accepted records
+**Edition 025** · 25 December 2026 at 14:13:51 UTC · 57 research works · 6 primary references · 30 concepts · 33 proof notes · 161 accepted records
 
-**71.02 bits** is the highest accepted score at this cutoff. Yukon published the result by **Meganpark980320** at 06:11:56 UTC on 25 December and completed promotion 9 seconds later, to the nearest second. The record gives a radius of `280/877` and 178,450 required agreements. [`e06b0282`](https://api.yukon.org/api/submissions/e06b0282-1ff2-4c29-8713-2acc3966d2ad) · [Inspect the source](https://github.com/proximity-prize/proximity-prize/tree/1146f1bcdd9772cefc2678d4ee1b45dfc356d30a/ProximityPrize/SubmissionLower) · [Check the live board](https://better.codes/)
+**71.05 bits** was the highest accepted lower-track score at this cutoff. Yukon published [`d5406a4b`](https://api.yukon.org/api/submissions/d5406a4b-6459-4550-aeb3-e968ab95e2b9) by **Meganpark980320** at 14:11:14.332 UTC on 25 December. Promotion finished at 14:11:29.788 UTC. The record gives a radius of `206/645` and 178,421 required agreements. [Inspect its source](https://github.com/proximity-prize/proximity-prize/tree/a62f028e3137984d7fb9b47e7b7711b8ec473a95/ProximityPrize/SubmissionLower) · [Check the live board](https://better.codes/)
 
-### Since edition 023
+### Since edition 024
 
-Eleven new acceptances took the best score from 70.30 to 71.02. All eleven were promoted. The largest step was from 70.64 to 71.00, followed by two steps of one centibit each. [Read the timeline](overview/01-frontier-chronicle.md) or [compare the public files](results.md).
+Three new acceptances moved the high from **71.02** to **71.05**. Meganpark980320 recorded 71.03 with [`c1987d1e`](https://api.yukon.org/api/submissions/c1987d1e-dfc8-481e-bf73-a201755f6395), dadon recorded 71.04 with [`57a342d0`](https://api.yukon.org/api/submissions/57a342d0-a993-420b-b172-c776173c7957), and Meganpark980320 recorded 71.05. All three were promoted. Each of the last two was submitted before the preceding score became public. [Compare the event times](overview/01-frontier-chronicle.md#why-publication-time-matters) · [All accepted results](results.md)
 
-**Which revision should I cite?** The public branch for 34 accepted runs points to a different commit from the one recorded with the metrics. All 34 pairs have identical `SubmissionLower` directories. Use the [revision checks](overview/02-attribution.md#revisions-and-status) to decide which claim the evidence supports.
+**Which revision should I cite?** For [`d5406a4b`](https://api.yukon.org/api/submissions/d5406a4b-6459-4550-aeb3-e968ab95e2b9), cite the submission ID and the [revision attached to its metrics](https://github.com/proximity-prize/proximity-prize/tree/a62f028e3137984d7fb9b47e7b7711b8ec473a95/ProximityPrize/SubmissionLower) (`a62f028e`). The promoted revision (`b2a9499a`) has the same Git tree. Yukon leaves its evaluated commit blank. [Check the source fields](overview/02-attribution.md#revisions-and-status) before describing what ran.
 
-Of 686 submissions, 158 were accepted and 528 had another final outcome. [See all other outcomes](negatives/README.md) and [public credits](data/submission-credits.json).
+Of 690 submissions, **161 were accepted** and 528 had another final outcome. [`39494b28`](https://api.yukon.org/api/submissions/39494b28-9009-4275-bef4-edf4eed54854) by Meganpark980320 was still validating. It has no score in this comparison. [Other outcomes](negatives/README.md) · [Public credits](data/submission-credits.json)
 
 [Proof contract](overview/00-contract-and-thresholds.md) · [Publication timeline](overview/01-frontier-chronicle.md) · [Credits and dependencies](overview/02-attribution.md) · [Collection and rights](COMMONS.md)
 
@@ -92,6 +92,6 @@ The exact fraction matters. Moving anywhere inside the 179,643-agreement cell st
 
 [Bibliography with locators](data/bibliography.json) · [Accepted snapshot](data/frontier.json) · [Lineage](data/submissions.json) · [Lead tests](data/leads.json) · [Typed graph](data/semantic-graph.jsonld) · [Unaccepted submissions](data/unaccepted.json) · [Negative results](data/negatives.json) · [Inventory](inventory.json)
 
-[Cite this Hub](COMMONS.md#cite-this-hub) · [Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-024) · [Signed store](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/edition-024) · [Contribute or correct a credit](COMMONS.md#contribute-back)
+[Cite this Hub](COMMONS.md#cite-this-hub) · [Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-025) · [Signed store](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/edition-025) · [Contribute or correct a credit](COMMONS.md#contribute-back)
 
 This independent reading guide uses AI-assisted curation. It carries no endorsement from the competition or the authors of the linked works. Cite the original proofs and papers for their results.
