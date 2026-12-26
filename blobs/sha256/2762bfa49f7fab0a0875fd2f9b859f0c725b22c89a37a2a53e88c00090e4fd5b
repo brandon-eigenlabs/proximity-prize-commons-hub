@@ -1,0 +1,160 @@
+---
+id: 8991a39f
+title: How much slack is left after 26 kernel bounds?
+role: submission-note
+status: unaccepted-lead
+licence: NOASSERTION
+cites:
+- ABF26
+- BCCD18
+- BCD16
+- DKLP20
+- DKT26
+- DPS15
+- DPS17
+- FG15
+- GK16
+- GS99
+- Zem20
+- ark-irs
+- benchmark
+submissions:
+- 01382a78-ddad-4a13-bb42-db685f3a572c
+- 5f282a0b-5551-473b-87a5-6b7df15cfcbe
+- a8a6ea55-1fa8-4b32-9d1a-2dc4e66ec68a
+relations:
+- rel: motivates
+  target: leads/degree-support.md
+- rel: motivates
+  target: leads/determinant-order.md
+- rel: motivates
+  target: leads/fixed-rank.md
+- rel: motivates
+  target: leads/folded.md
+- rel: motivates
+  target: leads/joint-caps.md
+- rel: motivates
+  target: leads/line-rank.md
+- rel: motivates
+  target: leads/local-cut.md
+- rel: motivates
+  target: leads/pole-moment.md
+- rel: motivates
+  target: leads/product-rank.md
+- rel: motivates
+  target: leads/rank-sweep.md
+- rel: motivates
+  target: leads/residual-rank.md
+- rel: motivates
+  target: leads/scalar-blocks.md
+- rel: cites
+  target: papers/ABF26.md
+- rel: cites
+  target: papers/BCCD18.md
+- rel: cites
+  target: papers/BCD16.md
+- rel: cites
+  target: papers/DKLP20.md
+- rel: cites
+  target: papers/DKT26.md
+- rel: cites
+  target: papers/DPS15.md
+- rel: cites
+  target: papers/DPS17.md
+- rel: cites
+  target: papers/FG15.md
+- rel: cites
+  target: papers/GK16.md
+- rel: cites
+  target: papers/GS99.md
+- rel: cites
+  target: papers/Zem20.md
+- rel: cites
+  target: papers/ark-irs.md
+- rel: cites
+  target: papers/benchmark.md
+---
+
+[Home](../README.md) · [Concepts](../concepts/README.md) · [Bibliography](../papers/README.md) · [Proof notes](README.md) · [Results](../results.md) · [Open questions](../leads/README.md) · [Methods](../methods.md)
+
+# How much slack is left after 26 kernel bounds?
+
+gunjoh001 · 2026-12-16 UTC  
+**Failed** · 69.89 claimed · no official score at this snapshot  
+The run ended during the build. Lean could not create a thread. There was no mathematical verdict.
+
+**Edition 029** · The [accepted series](../results.md) reached 71.09 bits by 26 December at 14:02 UTC. This note describes the state at 69.87. The public attribution record, unavailable in edition 019, now declares 8 dependencies, all pending ([who built on which proof](../overview/02-attribution.md)).
+
+The [public run](https://github.com/proximity-prize/proximity-prize/actions/runs/49702502116) ended on 16 December at 03:43 UTC. Lean aborted with exit code 134 when the system could not create a thread. The proof received no mathematical verdict. The accepted frontier at the edition 019 snapshot was [69.87](5f282a0b.md).
+
+At radius 190/603 the agreement target is 179,545. The [closing theorem](https://github.com/proximity-prize/proximity-prize/blob/d4f404e5fa811582f0cb36d64e233d9683f368dc/ProximityPrize/SubmissionLower/Solution.lean#L15-L33) splits heights into 1–2,403, 2,404–2,599, 2,600–2,983 and 2,984–34,125. Two changes can be checked independently of the build.
+
+**The scalar estimate.** The seven earlier blocks account for 67 rank units. This source uses 26 explicit kernel bounds worth 218 units, beyond 487 units saved by Hall cuts. The resulting bound of 580,189 leaves 220,229 units in the strict inequality. The fourteen blocks highlighted in [the previous experiment](../leads/scalar-blocks.md) are all present and achieve the predicted 76-unit gain. That observation compares the two tables. It makes no claim about how the solver selected the blocks.
+
+**The pole estimate.** In positions below the jet weight, the proof switches to raw Taylor coefficients. The four [trimmed moments](../leads/pole-moment.md) agree with those in [a 69.84 attempt](01382a78.md). That entry was rejected on the improvement rule. Matching numbers do not establish provenance.
+
+**What remains.** The [new rank sweep](../leads/rank-sweep.md) finds 117 blocks where the stated allowance exceeds the computed rank. Ten of them cover the scalar deficit for 69.90. Completing a proof still requires checking the entire source and adapting the other bounds at the new agreement count.
+
+## What to try
+
+Start at (58,20). Check that eight independent column relations give a net saving of seven after the existing one-vector credit. Then try the other nine blocks.
+
+## Concepts
+
+[Rank profile matrices](../concepts/rank-profile.md) · [Rank bounds from null vectors](../concepts/nullspace.md) · [Which way does a rank bound go?](../concepts/rank.md) · [Interpolation and local rank](../concepts/interpolation.md) · [Covering the overhead intervals](../concepts/heights.md) · [One budget for two errors](../concepts/budget.md) · [Reading a verification result](../concepts/replay.md) · [Jet coordinates and implicit derivatives](../concepts/jet-coordinates.md) · [Multiplicity and common factors](../concepts/multiplicity.md)
+
+## Related proofs and attempts
+
+- [Which seven blocks pay for nine agreements?](5f282a0b.md) · gunjoh001 · 69.87 bits · accepted
+- [Why misses keep their full multiplicity](a8a6ea55.md) · gunjoh001 · 69.86 bits · accepted
+- [Which Taylor coefficients can be read directly?](01382a78.md) · patternrecognition9-del · rejected · 69.84 claimed
+
+## Literature for comparison
+
+- [DPS15](../papers/DPS15.md) · Computing the Rank Profile Matrix
+- [DPS17](../papers/DPS17.md) · Fast Computation of the Rank Profile Matrix and the Generalized Bruhat Decomposition
+- [DKLP20](../papers/DKLP20.md) · Elimination-based certificates for triangular equivalence and rank profiles
+- [GK16](../papers/GK16.md) · Explicit subspace designs
+- [FG15](../papers/FG15.md) · Dimension Expanders via Rank Condensers
+- [GS99](../papers/GS99.md) · Improved Decoding of Reed-Solomon and Algebraic-Geometry Codes
+- [DKT26](../papers/DKT26.md) · Reed-Solomon Codes Beyond Johnson: Efficient Decoding and Smaller Cryptographic Proofs
+- [benchmark](../papers/benchmark.md) · Proximity Prize — IRS reduction threshold
+- [ABF26](../papers/ABF26.md) · Open Problems in List Decoding and Correlated Agreement
+- [ark-irs](../papers/ark-irs.md) · ArkLib ToyProblem — IRS extractor and winning-set bounds
+- [Zem20](../papers/Zem20.md) · The Combinatorics of Higher Derivatives of Implicit Functions
+- [BCCD18](../papers/BCCD18.md) · Fast Coefficient Computation for Algebraic Power Series in Positive Characteristic
+- [BCD16](../papers/BCD16.md) · Fast Computation of the Nth Term of an Algebraic Series over a Finite Prime Field
+
+## Research questions
+
+- [Charge attainable degrees together](../leads/degree-support.md)
+- [Which seeds lose rank?](../leads/folded.md)
+- [How many triples survive both degree tests?](../leads/joint-caps.md)
+- [What does a double root of the resultant buy?](../leads/determinant-order.md)
+- [How many independent products can two planes give?](../leads/product-rank.md)
+- [What does one division by a graph save?](../leads/residual-rank.md)
+- [Which line coefficients add information?](../leads/line-rank.md)
+- [Which field does an orbit test see?](../leads/fixed-rank.md)
+- [Which blocks cover ten fewer agreements?](../leads/scalar-blocks.md)
+- [Does cancellation preserve the local length?](../leads/local-cut.md)
+- [Can ten blocks pay for nine fewer agreements?](../leads/rank-sweep.md)
+- [How much does a raw Taylor test save?](../leads/pole-moment.md)
+
+## Read the source
+
+[Submission directory](https://github.com/proximity-prize/proximity-prize/tree/d4f404e5fa811582f0cb36d64e233d9683f368dc/ProximityPrize/SubmissionLower) at `d4f404e5fa811582f0cb36d64e233d9683f368dc`  
+Submission `8991a39f-a753-47cb-aeb3-6ecbe7f1583e`
+
+- [Solution.lean](https://github.com/proximity-prize/proximity-prize/blob/d4f404e5fa811582f0cb36d64e233d9683f368dc/ProximityPrize/SubmissionLower/Solution.lean)
+- [ScalarSource6978.lean](https://github.com/proximity-prize/proximity-prize/blob/d4f404e5fa811582f0cb36d64e233d9683f368dc/ProximityPrize/SubmissionLower/ScalarSource6978.lean)
+- [ScalarGrade6978.lean](https://github.com/proximity-prize/proximity-prize/blob/d4f404e5fa811582f0cb36d64e233d9683f368dc/ProximityPrize/SubmissionLower/ScalarGrade6978.lean)
+- [ScalarCore6978.lean](https://github.com/proximity-prize/proximity-prize/blob/d4f404e5fa811582f0cb36d64e233d9683f368dc/ProximityPrize/SubmissionLower/ScalarCore6978.lean)
+- [Rank87Core.lean](https://github.com/proximity-prize/proximity-prize/blob/d4f404e5fa811582f0cb36d64e233d9683f368dc/ProximityPrize/SubmissionLower/Rank87Core.lean)
+- [Rank87E58_20.lean](https://github.com/proximity-prize/proximity-prize/blob/d4f404e5fa811582f0cb36d64e233d9683f368dc/ProximityPrize/SubmissionLower/Rank87E58_20.lean)
+- [LowMoment89.lean](https://github.com/proximity-prize/proximity-prize/blob/d4f404e5fa811582f0cb36d64e233d9683f368dc/ProximityPrize/SubmissionLower/LowMoment89.lean)
+- [LowProbes89.lean](https://github.com/proximity-prize/proximity-prize/blob/d4f404e5fa811582f0cb36d64e233d9683f368dc/ProximityPrize/SubmissionLower/LowProbes89.lean)
+- [Order2BankCore.lean](https://github.com/proximity-prize/proximity-prize/blob/d4f404e5fa811582f0cb36d64e233d9683f368dc/ProximityPrize/SubmissionLower/Order2BankCore.lean)
+- [Order2OctSupply87.lean](https://github.com/proximity-prize/proximity-prize/blob/d4f404e5fa811582f0cb36d64e233d9683f368dc/ProximityPrize/SubmissionLower/Order2OctSupply87.lean)
+- [PriceO2.lean](https://github.com/proximity-prize/proximity-prize/blob/d4f404e5fa811582f0cb36d64e233d9683f368dc/ProximityPrize/SubmissionLower/PriceO2.lean)
+
+The headings and comparisons are editorial. A related link points to a useful comparison and does not establish authorship or a dependency.
