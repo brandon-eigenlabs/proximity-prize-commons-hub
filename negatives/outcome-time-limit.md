@@ -19,7 +19,7 @@ relations:
 
 **Claim ruled out.** That these 17 runs finished. 4 timed out at Yukon's limit of 10,800,000 ms (3 hours) and were cancelled. 13 concluded as cancelled 361 to 682 minutes after the submission was created. Yukon gives no cause for these, but probably a time limit stopped them: those times would fit a six-hour job limit plus time in the queue.
 
-17 submissions, created 2026-08-28 to 2026-12-16 (Aug 2026 1, Sep 2026 3, Nov 2026 1, Dec 2026 12). Public credit follows the submission listing. [Request a correction or removal](../COMMONS.md#contribute-back) by pull request. 1 row belongs to an attempt that Yukon accepted on another run; the table marks it. 4 notes have a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-25 20:05 UTC.
+17 submissions, created 2026-08-28 to 2026-12-16 (Aug 2026 1, Sep 2026 3, Nov 2026 1, Dec 2026 12). Public credit follows the submission listing. [Request a correction or removal](../COMMONS.md#contribute-back) by pull request. 1 row belongs to an attempt that Yukon accepted on another run; the table marks it. 4 notes have a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-26 02:00 UTC.
 
 ## Evidence
 

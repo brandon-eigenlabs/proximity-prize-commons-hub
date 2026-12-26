@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-negatives/1",
   "challenge": "proximity-prize/proximity-prize",
-  "as_of": "2026-12-25T20:05:44Z",
+  "as_of": "2026-12-26T02:00:31Z",
   "licence": "NOASSERTION",
   "rights_notice": "Curated metadata and original mappings only. Authors retain rights to their papers, proofs, code and notes. No additional permission to redistribute is granted here.",
   "negatives": [
@@ -318,7 +318,7 @@
       "page": "negatives/outcome-score-step.md",
       "status": "unaccepted-lead",
       "claim_ruled_out": "That these 94 runs produced a Yukon score. All failed at the step \"Write Yukon score\" between 2026-08-20 and 2026-08-30, and none carried a claimed score. Yukon accepted 47 submissions created in the same days.",
-      "revisit_if": "The step has not failed since 2026-08-30. Treat these as an early harness episode: an approach listed here was not tested. All 94 submissions with run links were created more than 90 days before the snapshot. Use 90 days as a rough retention window. The submission date can precede the job start. Check the run link for availability.",
+      "revisit_if": "Before retrying an approach, check any surviving verifier output and compare the accepted sibling where one exists. The last recorded failure at this step was on 2026-08-30. All 94 submissions with run links were created more than 90 days before the snapshot. Use 90 days as a rough retention window. The submission date can precede the job start. Check the run link for availability.",
       "leads": [],
       "cites": [],
       "submissions": [],

@@ -46,8 +46,11 @@ The table uses the UTC publication time of an accepted score. It starts at 69.79
 | 2026-12-25 13:58:27 | 71.04 | [dadon](https://github.com/proximity-prize/proximity-prize/tree/7949d2eaa98bd4b8eee183073ea96eb520dc9a6a/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-25 14:11:14 | 71.05 | [Meganpark980320](https://github.com/proximity-prize/proximity-prize/tree/a62f028e3137984d7fb9b47e7b7711b8ec473a95/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-25 17:16:11 | 71.06 | [Meganpark980320](https://github.com/proximity-prize/proximity-prize/tree/1fb1aadff0f1cc496b3f1a0d7bb2e703434dbf39/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-25 21:58:58 | 71.07 | [Meganpark980320](https://github.com/proximity-prize/proximity-prize/tree/747b39a80a58d886ed6982ad82ed872a92380a51/ProximityPrize/SubmissionLower) | promoted |
 
 ## Why publication time matters
+
+Meganpark980320 submitted [`8669031f`](https://api.yukon.org/api/submissions/8669031f-d69f-43bb-86ad-1d81b0041494) at 19:51:16.751 UTC on 25 December. At the [026 cutoff](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki-026/COMMONS.md) at 20:05:44 UTC the verdict was pending. The high rose from 71.06 to 71.07 when Yukon published the score at 21:58:58.136 UTC. Promotion completed 12.294 seconds later, at 21:59:10.430 UTC. Use the first time for the score change and the second for the promotion.
 
 Meganpark980320 submitted [`39494b28`](https://api.yukon.org/api/submissions/39494b28-9009-4275-bef4-edf4eed54854) at 14:12:56.344 UTC on 25 December, before [025 closed its snapshot](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki-025/COMMONS.md) at 14:13:51 UTC. The 71.06 score first became public at 17:16:11.559 UTC. Promotion finished at 17:16:18.864 UTC. At the earlier cutoff, 71.05 was still the highest published score.
 

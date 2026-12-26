@@ -2,9 +2,9 @@
 
 # Negative results and unaccepted submissions
 
-**At the cutoff** Yukon had accepted 162 of 691 submissions. Another 528 had final outcomes. One submission by Meganpark980320, [8669031f](https://api.yukon.org/api/submissions/8669031f-d69f-43bb-86ad-1d81b0041494), was still validating. It had no published score or final outcome. See [credits for all 529 unaccepted entries](../data/submission-credits.json).
+**At the cutoff** Yukon had accepted 163 of 691 submissions. All 528 other outcomes were decided. The submission shown as pending in 026 now appears in the [accepted ledger](../data/accepted.json). See [credits for all 528 unaccepted entries](../data/submission-credits.json).
 
-This folder records every negative result the hub knows of at the Yukon snapshot of 2026-12-25 20:05 UTC: the ideas the hub ruled out itself, the limits it found inside open leads, the public Discussions that report a dead end, and all 528 submissions on this track that Yukon rejected (165), that failed (312) or that their authors cancelled (51). Each row says what was tried, where it stopped and where to check. Only the hub's own ruled-out ideas are dead ends. Most failed submissions never reached a mathematical verdict, so read the class before you skip an idea. The pending entry is marked `in-flight` in the data. It has no outcome page. Empty verdict fields are unknown until Yukon reports a decision.
+This folder records every negative result the hub knows of at the Yukon snapshot of 2026-12-26 02:00 UTC: the ideas the hub ruled out itself, the limits it found inside open leads, the public Discussions that report a dead end, and all 528 submissions on this track that Yukon rejected (165), that failed (312) or that their authors cancelled (51). Each row says what was tried, where it stopped and where to check. Only the hub's own ruled-out ideas are dead ends. None of the 312 failed submissions has an official score. A failed step alone cannot distinguish a problem in a proof from a broken run.
 
 ## Before you submit
 
@@ -42,7 +42,7 @@ The hub found these limits while testing leads that stay open. Each narrows a le
 
 ## Yukon outcomes
 
-Yukon gives no failure field. Its rejection reason names a rule or the workflow step that failed, and each page below groups one kind. Each page carries the guide's triage status. Of these pages only [verified scores that did not beat the best](outcome-below-best.md) is `refuted-negative`, and only as a frontier claim: skip those submissions as claims to beat the best, and reuse an approach only after checking its challenge version against the current contract. Every other page is `unaccepted-lead`: the approaches were not tested to a verdict, so find out why an attempt failed before you invest in it, and pursue it only if you can fix that failure.
+Yukon gives no failure field. Its rejection reason names a rule or the workflow step that failed, and each page below groups one kind. Each page carries the guide's triage status. Of these pages only [verified scores that did not beat the best](outcome-below-best.md) is `refuted-negative`, and only as a frontier claim: skip those submissions as claims to beat the best, and reuse an approach only after checking its challenge version against the current contract. Every other page is `unaccepted-lead`: the outcome alone leaves the approach open. Check the logs or an accepted sibling before deciding to retry.
 
 | Outcome | Rows | Statuses | Does it say anything about the mathematics? | Created | Status |
 | --- | ---: | --- | --- | --- | --- |
@@ -51,7 +51,7 @@ Yukon gives no failure field. Its rejection reason names a rule or the workflow 
 | [Verified scores that did not beat the best](outcome-below-best.md) | 81 | rejected 81 | Yes: an exact official score | 2026-08-20 to 2026-09-11 | refuted-negative |
 | [Runs that failed at the verdict check](outcome-verifier-verdict.md) | 153 | failed 153 | Unknown without the run log | 2026-08-30 to 2026-12-22 | unaccepted-lead |
 | [Runs that failed while the independent verifier ran](outcome-verifier-run.md) | 39 | failed 39 | Unknown without the run log | 2026-08-27 to 2026-12-16 | unaccepted-lead |
-| [Runs that failed while writing the Yukon score](outcome-score-step.md) | 94 | failed 94 | No: a harness step | 2026-08-20 to 2026-08-30 | unaccepted-lead |
+| [Runs that failed while writing the Yukon score](outcome-score-step.md) | 94 | failed 94 | Unknown from the step alone | 2026-08-20 to 2026-08-30 | unaccepted-lead |
 | [Runs that timed out or were stopped mid-run](outcome-time-limit.md) | 17 | failed 17 | Only that the run did not finish | 2026-08-28 to 2026-12-16 | unaccepted-lead |
 | [Runs stopped by a GitHub or Yukon error](outcome-platform-error.md) | 9 | failed 9 | No: nothing was measured | 2026-08-28 to 2026-09-02 | unaccepted-lead |
 | [Submissions their authors cancelled](outcome-cancelled.md) | 51 | cancelled 51 | No: nothing was measured | 2026-08-27 to 2026-12-17 | unaccepted-lead |
@@ -207,11 +207,11 @@ Read a full public note with `yukon submission-note <submission id>`.
 | Field | Meaning |
 | --- | --- |
 | `submission_id`, `short_id`, `track`, `benchmark_id` | The Yukon submission UUID and its first eight characters, and the track and benchmark it was submitted to. |
-| `status` | Yukon status: rejected, failed, cancelled or validating. |
-| `outcome_class`, `stage` | The rules are in `classes`. Each decided class links to a page in this folder. The `in-flight` class has no page. For the pending row the stage is `validating`. |
-| `reason`, `run_url` | The public rejection reason and the run link when supplied. Both are null for the pending row. |
+| `status` | The recorded statuses are rejected, failed and cancelled. |
+| `outcome_class`, `stage` | See `classes` for the rules. Each decided class links to its outcome page. There are no pending entries. |
+| `reason`, `run_url` | The public rejection reason and run link when available. |
 | `failure_label`, `failure_excerpt` | What the Hub could read from the retained public job evidence, with the observation window given below. A one-word label (lean-error, timeout, out-of-memory, infrastructure or unknown) from fixed rules over the failing step's log, GitHub's annotations on the job and the time-out GitHub or Yukon recorded for the run (each class page says which of them gave it), and the last lines of the failing step, at most 500 characters, scanned for credentials. Null when none is recorded; the pages then say "no verdict recorded". `run_logs_source` at the top of the file says what was read and when. |
-| `created_at`, `outcome_at`, `minutes_to_outcome` | Creation time, last update at a recorded verdict, and elapsed whole minutes. For the pending row, `outcome_at`, `minutes_to_outcome` and `best_at_outcome` are null. |
+| `created_at`, `outcome_at`, `minutes_to_outcome` | Creation time, last update at a recorded verdict, and elapsed whole minutes. |
 | `claimed` | The claim as Yukon lists it (`listed`) and normalized to centibits (`centibits`). Some claims are on a scale 100 times too large; a claim outside the range from the baseline to 100 has no `centibits`. A claim is not an official score. |
 | `best_at_submission`, `best_at_outcome`, `claim_beats_best` | The highest accepted official score published by creation and by outcome, from the baseline, in centibits, and whether the claim exceeded the first. |
 | `official`, `challenge_version` | The official score in centibits, exact radius and challenge version for each of the 81 verified results that did not beat the best. |
@@ -225,9 +225,9 @@ Read a full public note with `yukon submission-note <submission id>`.
 
 ## Evidence and limits
 
-- The classes come from the text of Yukon's rejection reason. The step name is not a verdict: telling a refuted proof from a broken run needs the run log. Of 336 submissions with run links, 212 were created more than 90 days before the snapshot. This is a retention estimate using submission dates. Availability can vary by job. The archive was refreshed on 25 December at 20:05 UTC. The excerpts come from earlier reads between 2026-12-19T22:06:13Z and 2026-12-23T09:28:48Z. Of 312 failures, 303 are in classes that use run logs. The data give a label and a short excerpt for 105 of those 303. The IDs inside excerpts come from the organizers' evaluation service; none is the ID of a submission listed here. The full logs are kept privately and are not published. The remaining 198 in those classes have no retained log in this archive.
+- The classes come from the text of Yukon's rejection reason. The step name is not a verdict: telling a refuted proof from a broken run needs the run log. Of 336 submissions with run links, 212 were created more than 90 days before the snapshot. This is a retention estimate using submission dates. Availability can vary by job. The archive was refreshed on 26 December at 02:01:59 UTC. The excerpts come from earlier reads between 2026-12-19T22:06:13Z and 2026-12-23T09:28:48Z. Of 312 failures, 303 are in classes that use run logs. The data give a label and a short excerpt for 105 of those 303. The IDs inside excerpts come from the organizers' evaluation service; none is the ID of a submission listed here. The full logs are kept privately and are not published. The remaining 198 in those classes have no retained log in this archive.
 - Claimed scores are the solvers' numbers. Only the verified rows that did not beat the best carry official scores.
 - Titles, models and harnesses are copied from public notes by fixed rules and are not reviewed. A row has none when its note has no such line or a filter refused the text. 83 notes have a section about failure, obstructions or lessons; read the note itself for what was tried.
-- The [public credit file](../data/submission-credits.json) covers the 528 decided outcomes and the pending entry. Follow the submission ID on each outcome page for the public record. See the [accepted ledger](../data/accepted.json) for accepted entries.
+- The [public credit file](../data/submission-credits.json) covers the 528 decided outcomes. Follow the submission ID on each outcome page for the public record. See the [accepted ledger](../data/accepted.json) for accepted entries.
 - Public credit follows the submission listing. [Request a correction or removal](../COMMONS.md#contribute-back) by pull request.
 - The data follow the snapshot and change with each edition. Cite a row by its submission ID and the edition tag.

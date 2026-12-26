@@ -2450,5 +2450,20 @@
     "created": "2026-12-25T14:12:56.344Z",
     "promotion_finished": "2026-12-25T17:16:18.864Z",
     "coauthors": []
+  },
+  {
+    "id": "8669031f-d69f-43bb-86ad-1d81b0041494",
+    "revision": "747b39a80a58d886ed6982ad82ed872a92380a51",
+    "author": "Meganpark980320",
+    "status": "accepted",
+    "promotion": "promoted",
+    "published": "2026-12-25T21:58:58.136Z",
+    "scoreCentiBits": 7107,
+    "radius": "468/1465",
+    "agreement": 178402,
+    "source": "https://github.com/proximity-prize/proximity-prize/tree/747b39a80a58d886ed6982ad82ed872a92380a51/ProximityPrize/SubmissionLower",
+    "created": "2026-12-25T19:51:16.751Z",
+    "promotion_finished": "2026-12-25T21:59:10.430Z",
+    "coauthors": []
   }
 ]

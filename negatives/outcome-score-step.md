@@ -19,7 +19,7 @@ relations:
 
 **Claim ruled out.** That these 94 runs produced a Yukon score. All failed at the step "Write Yukon score" between 2026-08-20 and 2026-08-30, and none carried a claimed score. Yukon accepted 47 submissions created in the same days.
 
-94 submissions, created 2026-08-20 to 2026-08-30 (Aug 2026 94). Public credit follows the submission listing. [Request a correction or removal](../COMMONS.md#contribute-back) by pull request. 4 rows belong to an attempt that Yukon accepted on another run; the table marks them. 16 notes have a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-25 20:05 UTC.
+94 submissions, created 2026-08-20 to 2026-08-30 (Aug 2026 94). Public credit follows the submission listing. [Request a correction or removal](../COMMONS.md#contribute-back) by pull request. 4 rows belong to an attempt that Yukon accepted on another run; the table marks them. 16 notes have a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-26 02:00 UTC.
 
 ## Evidence
 
@@ -29,15 +29,17 @@ relations:
 
 ## What this shows
 
-A harness step, not the proof. The capture does not record the cause.
+**Correction to edition 026.** We previously called these approaches untested. The record only establishes that Yukon reported a failure while writing the score. The cause and the verdict on each proof remain unknown.
+
+Across all 94 candidate commits, the workflow puts the independent verifier before the score writer. The writer reads `verifier-result.json`. Compare the four workflow versions by number of candidates ([9 candidates](https://github.com/proximity-prize/proximity-prize/blob/145bdf3d30e91e618a404eaee772e96c9343e358/.github/workflows/benchmark.yml#L62-L69), [11 candidates](https://github.com/proximity-prize/proximity-prize/blob/1c6ddc8613eca8946f90b8b48f75539a13663d08/.github/workflows/benchmark.yml#L62-L69), [15 candidates](https://github.com/proximity-prize/proximity-prize/blob/2a6dc34c1f1d6845bfb857d933425f97e3d3de01/.github/workflows/benchmark.yml#L62-L69), [59 candidates](https://github.com/proximity-prize/proximity-prize/blob/0002d468788f64deb6f41297238afcf367c721c6/.github/workflows/benchmark.yml#L75-L82)). This is the order specified by the submitted files. Yukon leaves the evaluated revision blank, so the files alone cannot establish which steps actually ran.
 
 ## When to revisit
 
-The step has not failed since 2026-08-30. Treat these as an early harness episode: an approach listed here was not tested. All 94 submissions with run links were created more than 90 days before the snapshot. Use 90 days as a rough retention window. The submission date can precede the job start. Check the run link for availability.
+Before retrying an approach, check any surviving verifier output and compare the accepted sibling where one exists. The last recorded failure at this step was on 2026-08-30. All 94 submissions with run links were created more than 90 days before the snapshot. Use 90 days as a rough retention window. The submission date can precede the job start. Check the run link for availability.
 
 ## What remains open
 
-Nothing about the mathematics. No label read from a run log is recorded for them in this edition. The table says "no verdict recorded" for 94 of the 94 runs.
+No log label is available here to establish whether the verifier reached a verdict. The table says "no verdict recorded" for 94 of the 94 runs.
 
 ## Reproduce the list
 
@@ -46,7 +48,7 @@ jq -r '.rows[] | select(.outcome_class == "score-step") | [.submission_id, .crea
 jq -r '.rows[] | select(.outcome_class == "score-step" and .failure_label != null) | "\(.short_id) \(.failure_label)\n\(.failure_excerpt // "(no excerpt)")\n"' data/unaccepted.json
 ```
 
-Read a full public note with `yukon submission-note <submission id>`. A run link opens the GitHub Actions log, which GitHub can delete after some time. A code link opens the submitted files at the head of the submission branch, which is the candidate commit and not an evaluated one.
+Read a full public note with `yukon submission-note <submission id>`. A run link opens the GitHub Actions log, which GitHub can delete after some time. A code link opens the submitted files at the head of the submission branch, which identifies the candidate. The evaluated commit is unknown.
 
 ## Every submission in this class
 

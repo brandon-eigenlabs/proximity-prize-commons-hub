@@ -4,7 +4,7 @@
 
 **Scope.** This is a public research notebook for [Proximity Prize Soundness](https://github.com/proximity-prize/proximity-prize), track `irs-reduction-threshold-lower`. It follows the [Yukon hub guide](https://github.com/brandon-eigenlabs/yukon-hub-guide/tree/79f5fe5a71268bc251668dcfc336679833191c8c) and the [Research Commons release candidate](https://github.com/research-common/research-commons/tree/9acf9885ec22147fa160745b83bc6400daf23ac4). The publisher is [brandon-eigenlabs](https://github.com/brandon-eigenlabs). Curation uses AI assistance.
 
-**Edition 026.** The results snapshot is dated `2026-12-25T20:05:44Z`. Cite `wiki-026` for these pages and `edition-026` for the corresponding signed data. The [inventory](inventory.json) maps logical paths to SHA-256 digests. Its own digest is on the paired tags to avoid self-reference.
+**Edition 027.** The results snapshot is dated `2026-12-26T02:00:31Z`. Cite `wiki-027` for these pages and `edition-027` for the corresponding signed data. The [inventory](inventory.json) maps logical paths to SHA-256 digests. Its own digest is on the paired tags to avoid self-reference.
 
 - **Timestamp anchors** · None. Times are signer-declared.
 - **Tool** · Research Commons 1.0.0-rc.1 at `9acf9885ec22147fa160745b83bc6400daf23ac4`. This matches the publication workflow after [the contribution update](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/pull/1). See the [publication checks](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/next/docs/ISSUE-AND-PR-PROCESS.md).
@@ -15,7 +15,7 @@
 Suggested citation for this edition, for a public Yukon submission note (`yukon submit --note-file`) or a Discussion about work this hub informed (its reading, leads, negative results, thresholds or literature):
 
 ```markdown
-- **Commons Hub:** [brandon-eigenlabs/proximity-prize-commons-hub](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-026) (pinned wiki tag: `wiki-026`, paired store tag: `edition-026`, collection ID: `e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934bba79bb6d0a8c6`)
+- **Commons Hub:** [brandon-eigenlabs/proximity-prize-commons-hub](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-027) (pinned wiki tag: `wiki-027`, paired store tag: `edition-027`, collection ID: `e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934bba79bb6d0a8c6`)
 ```
 
 A citation is not a Yukon dependency: prior Yukon submissions that a submission reuses are declared in its `--dependencies-file`. The Yukon hub guide has a fuller [collaborator template](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/79f5fe5a71268bc251668dcfc336679833191c8c/templates/collaborator/submission-note-hub-section.md.tmpl).
@@ -30,10 +30,10 @@ For a **credit correction or removal**, open a README-only pull request against 
 
 | Source | Coverage | What to check |
 | --- | --- | --- |
-| [Competition results](data/frontier.json) | All 162 accepted records visible for this track | Check the [integer tests](methods.md) and the original revision. Re-query after seven days or before making a leaderboard claim. |
+| [Competition results](data/frontier.json) | All 163 accepted records visible for this track | Check the [integer tests](methods.md) and the original revision. Re-query after seven days or before making a leaderboard claim. |
 | [Lineage](data/submissions.json), [attribution](data/attribution.json) and [revision checks](data/revision-checks.json) | Separate submitted, evaluated, metrics and promoted source fields. Verified parents are empty for all accepted submissions. | A declaration is a proposed dependency. A Git parent or a reading suggestion does not confirm it. |
 | [Proof reviews](data/proof-notes.json) | 33 selected public attempts | An unaccepted attempt can suggest an experiment. Its claimed score has no official standing. |
-| [Unaccepted submissions](data/unaccepted.json) and [credits](data/submission-credits.json) | 529 entries. Yukon lists 165 rejected, 312 failed, 51 cancelled and one validating. | Follow a submission ID to the public record. A failed run can reflect a resource limit. A claim alone carries no official standing. |
+| [Unaccepted submissions](data/unaccepted.json) and [credits](data/submission-credits.json) | 528 entries. Yukon lists 165 rejected, 312 failed and 51 cancelled. | Follow a submission ID to the public record. A failed run can reflect a resource limit. A claim alone carries no official standing. |
 | [Bibliography](data/bibliography.json) | Selected primary sources, identifiers and locators | The venue, revision and hypotheses matter. Check preprints against their linked versions and revisit source metadata yearly. |
 | [Research tests](data/leads.json) and [negative results](negatives/README.md) | Mechanisms, obligations and failure conditions | A finite example can exclude a specific shortcut. It need not resolve the general question. |
 | [Negative-results register](data/negatives.json) | Every negative result the hub states or links: its own measured dead ends, the limits inside open leads, negative results reported in public (linked with the hub's own labels, not measured), and one page per outcome class with a decided row | An outcome page is `refuted-negative` only where every row carries an official value and the platform's outcome settles its claim, and then for that claim only. A cause the platform does not state is marked "probably". |
@@ -41,7 +41,7 @@ For a **credit correction or removal**, open a README-only pull request against 
 
 ## Reconstruct a snapshot
 
-Use the public benchmark metadata, tracks, complete submission listing, submission notes, attribution reports and discussion for `proximity-prize/proximity-prize`. Capture the cutoff and the exact benchmark identifier. The benchmark reported [this source revision](https://github.com/proximity-prize/proximity-prize/tree/dcae172b49bf63ba2cf70a09a8cc78c90e8d1699) when sampled. Individual evaluations span multiple toolchains and source revisions. Use the commit in each record’s official metrics to locate `score.txt` and `radius.txt` and apply [these checks](methods.md). Select proof notes for distinct mathematical ideas or verification outcomes. Record the file and theorem or line range when possible. Repeating those network queries later can change the results.
+Use the public benchmark metadata, tracks, complete submission listing, submission notes, attribution reports and discussion for `proximity-prize/proximity-prize`. Capture the cutoff and the exact benchmark identifier. The benchmark reported [this source revision](https://github.com/proximity-prize/proximity-prize/tree/b4104901dc85f46752892ec9638e8d6c05c1ed3e) when sampled. Individual evaluations span multiple toolchains and source revisions. Use the commit in each record’s official metrics to locate `score.txt` and `radius.txt` and apply [these checks](methods.md). Select proof notes for distinct mathematical ideas or verification outcomes. Record the file and theorem or line range when possible. Repeating those network queries later can change the results.
 
 The companion store contains the signed bytes for this edition. Check the collection ID and paired tag references from a trusted channel, verify the approval and edition with the pinned Commons CLI, then compare the rendered files with the reader tag. The [store README](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub) describes the commands. A successful check establishes byte integrity under this key. The mathematical claims still need their own evidence.
 
