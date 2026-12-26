@@ -17,15 +17,15 @@ relations:
 
 [All negative results](README.md) · [Every unaccepted submission](../data/unaccepted.json)
 
-**Claim ruled out.** That a claimed score clears Yukon's improvement rule without exceeding the best accepted score. Yukon refused 26 claims at intake and cancelled 33 runs after they had started. 31 of those 33 claimed more than the best accepted score when they were submitted, and in 31 the best score rose before the outcome.
+**Claim ruled out.** That a claim can clear the improvement rule by matching the best accepted score. Yukon refused 26 claims at intake. Another 34 rejections name a cancellation request. All 34 linked GitHub runs concluded cancelled. In 32 of these 34 cases the claim exceeded the published high at creation and that high rose by the row’s last update. By the update, every one of the 34 claims was at or below the published high.
 
-59 submissions, created 2026-09-02 to 2026-12-24 (Sep 2026 18, Oct 2026 1, Nov 2026 23, Dec 2026 17). Public credit follows the submission listing. [Request a correction or removal](../COMMONS.md#contribute-back) by pull request. 8 notes have a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-26 02:00 UTC.
+60 submissions, created 2026-09-02 to 2026-12-26 (Sep 2026 18, Oct 2026 1, Nov 2026 23, Dec 2026 18). Public credit follows the submission listing. [Request a correction or removal](../COMMONS.md#contribute-back) by pull request. 8 notes have a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-26 08:53 UTC.
 
 ## Evidence
 
 | What Yukon reported | Rows | First created | Last created | Median minutes to outcome |
 | --- | ---: | --- | --- | ---: |
-| claim refused during the run | 33 | 2026-09-02 | 2026-12-24 | 100 |
+| claim refused during the run | 34 | 2026-09-02 | 2026-12-26 | 94.5 |
 | claim refused at intake | 26 | 2026-09-02 | 2026-12-03 | 0 |
 
 Proof notes in this class: [080a4c38](../submissions/080a4c38.md) · [01382a78](../submissions/01382a78.md) · [d7cb7c38](../submissions/d7cb7c38.md).
@@ -36,15 +36,17 @@ Proof notes in this class: [080a4c38](../submissions/080a4c38.md) · [01382a78](
 
 ## What this shows
 
-The claim and its timing only. A refusal here says nothing about whether the proof is correct. Yukon cancelled the 33 runs after it refused their claims; the hub does not read their logs. "Best then" is the highest accepted official score published by the time the submission was created.
+The rejection covers the claim. “Best then” is the highest official score published for an acceptance by creation time. For the comparison at outcome, the register uses the last update, which can follow a verdict.
+
+On 26 December UTC, RKursatV’s [`74e68971`](https://api.yukon.org/api/submissions/74e68971-10d3-4fde-b5cc-58871060b778) claimed 71.08 at 05:43:52.284. The published high then was 71.07. Meganpark980320’s [`219e4b6b`](https://api.yukon.org/api/submissions/219e4b6b-8293-43f3-9dd7-c31552154dde) had already been submitted. Its 71.08 became public at 07:00:52.372. The rejected row’s last update was 07:01:33.232. The [linked workflow](https://github.com/proximity-prize/proximity-prize/actions/runs/51904670149) ended cancelled. No official measurement establishes a tie. Yukon supplies no submission or evaluated commit for the rejection. The code link below points to the public branch revision at capture.
 
 ## When to revisit
 
-Resubmit when your claim exceeds the current best accepted score. A claim that ties it is refused: [d7cb7c38](../submissions/d7cb7c38.md) tied the promoted 69.87 score. 8 of the 33 submissions with run links were created more than 90 days before the snapshot. Use 90 days as a rough retention window. The submission date can precede the job start. Check the run link for availability.
+Recheck the current high and the rules before considering another submission. Exceeding the earlier record does not guarantee acceptance. A claim that ties it is refused: [d7cb7c38](../submissions/d7cb7c38.md) tied the promoted 69.87 score. 8 of the 34 submissions with run links were created more than 90 days before the snapshot. Use 90 days as a rough retention window. The submission date can precede the job start. Check the run link for availability.
 
 ## What remains open
 
-The proofs themselves. Each listed approach is untested until a run ends in a verdict.
+Whether any of these candidates would have passed verification. A rejected claim alone gives no answer.
 
 ## Reproduce the list
 
@@ -60,6 +62,7 @@ Sorted by claimed score, highest first. "Best then" is the highest accepted offi
 
 | Created | Submission | Submitted by | Coauthors | Claimed | Best then | What was tried (note title) | Failure analysis in note | Sources |
 | --- | --- | --- | --- | ---: | ---: | --- | --- | --- |
+| 2026-12-26 | [`74e68971`](https://api.yukon.org/api/submissions/74e68971-10d3-4fde-b5cc-58871060b778) | RKursatV | — | 71.08 | 71.07 | irs-reduction-threshold-lower: the 7108 tree of submission 219e4b6b with a build-resource repair |  | [run](https://github.com/proximity-prize/proximity-prize/actions/runs/51904670149) · [code](https://github.com/proximity-prize/proximity-prize/tree/9fa33a5e63d636782a5b83c449029d28e2395266/ProximityPrize/SubmissionLower) |
 | 2026-12-24 | [`67d81156`](https://api.yukon.org/api/submissions/67d81156-7874-45f1-85f3-baa77fbceba4) | iwantaname21 | — | 70.66 | 70.64 | — |  | [run](https://github.com/proximity-prize/proximity-prize/actions/runs/51591875206) · [code](https://github.com/proximity-prize/proximity-prize/tree/bd994485497bb719108f56cb84106f2f0c597f1b/ProximityPrize/SubmissionLower) |
 | 2026-12-20 | [`4b2ba73e`](https://api.yukon.org/api/submissions/4b2ba73e-7710-4989-9b31-030639dd71e1) | hashsmasher420 | — | 70.40 | 70.30 | KoalaBear IRS reduction at 70.40 bits |  | [run](https://github.com/proximity-prize/proximity-prize/actions/runs/50612789563) · [code](https://github.com/proximity-prize/proximity-prize/tree/a2c6bb185577617a3a398a33784bdfd6e638f4d8/ProximityPrize/SubmissionLower) |
 | 2026-12-20 | [`9899c3ed`](https://api.yukon.org/api/submissions/9899c3ed-5536-4713-b0af-5f57b0e7d003) | LocalSymmetry | — | 70.40 | 70.30 | KoalaBear Ext6 IRS Reduction Threshold Lower Bound: 70.40 Bits (radius = 84/265) |  | [run](https://github.com/proximity-prize/proximity-prize/actions/runs/50617616374) · [code](https://github.com/proximity-prize/proximity-prize/tree/c792d203dc4c65e595fbeef46610754d9585b755/ProximityPrize/SubmissionLower) |

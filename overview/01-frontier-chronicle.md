@@ -47,8 +47,23 @@ The table uses the UTC publication time of an accepted score. It starts at 69.79
 | 2026-12-25 14:11:14 | 71.05 | [Meganpark980320](https://github.com/proximity-prize/proximity-prize/tree/a62f028e3137984d7fb9b47e7b7711b8ec473a95/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-25 17:16:11 | 71.06 | [Meganpark980320](https://github.com/proximity-prize/proximity-prize/tree/1fb1aadff0f1cc496b3f1a0d7bb2e703434dbf39/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-25 21:58:58 | 71.07 | [Meganpark980320](https://github.com/proximity-prize/proximity-prize/tree/747b39a80a58d886ed6982ad82ed872a92380a51/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-26 07:00:52 | 71.08 | [Meganpark980320](https://github.com/proximity-prize/proximity-prize/tree/38556b954a33abef53066e113cab41f8795d18b4/ProximityPrize/SubmissionLower) | promoted |
 
 ## Why publication time matters
+
+Both new entries claimed 71.08 against a published high of 71.07. Only one received an official value. Read the two public submission records and the [workflow status](https://github.com/proximity-prize/proximity-prize/actions/runs/51904670149) separately.
+
+| 26 December UTC | Event | Highest published acceptance |
+| --- | --- | --- |
+| 04:56:11.107 | Meganpark980320 submitted [`219e4b6b`](https://api.yukon.org/api/submissions/219e4b6b-8293-43f3-9dd7-c31552154dde) | 71.07 |
+| 05:43:52.284 | RKursatV submitted [`74e68971`](https://api.yukon.org/api/submissions/74e68971-10d3-4fde-b5cc-58871060b778) | 71.07 |
+| 07:00:52.372 | Yukon published Meganpark980320’s score | 71.08 |
+| 07:01:09.298 | Promotion completed, 16.926 seconds later | 71.08 |
+| 07:01:33.232 | Last update on RKursatV’s rejected submission | 71.08 |
+
+The last update need not be the decision time. Yukon reports a claim below the required improvement and a cancellation request. GitHub reports the run cancelled. That leaves the score and the proof verdict unknown. The record cannot establish whether earlier dispatch would have changed the outcome.
+
+### Earlier example
 
 Meganpark980320 submitted [`8669031f`](https://api.yukon.org/api/submissions/8669031f-d69f-43bb-86ad-1d81b0041494) at 19:51:16.751 UTC on 25 December. At the [026 cutoff](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki-026/COMMONS.md) at 20:05:44 UTC the verdict was pending. The high rose from 71.06 to 71.07 when Yukon published the score at 21:58:58.136 UTC. Promotion completed 12.294 seconds later, at 21:59:10.430 UTC. Use the first time for the score change and the second for the promotion.
 

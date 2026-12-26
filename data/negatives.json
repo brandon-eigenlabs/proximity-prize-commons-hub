@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-negatives/1",
   "challenge": "proximity-prize/proximity-prize",
-  "as_of": "2026-12-26T02:00:31Z",
+  "as_of": "2026-12-26T08:53:33Z",
   "licence": "NOASSERTION",
   "rights_notice": "Curated metadata and original mappings only. Authors retain rights to their papers, proofs, code and notes. No additional permission to redistribute is granted here.",
   "negatives": [
@@ -251,8 +251,8 @@
       "kind": "outcome-class",
       "page": "negatives/outcome-claim-gate.md",
       "status": "unaccepted-lead",
-      "claim_ruled_out": "That a claimed score clears Yukon's improvement rule without exceeding the best accepted score. Yukon refused 26 claims at intake and cancelled 33 runs after they had started. 31 of those 33 claimed more than the best accepted score when they were submitted, and in 31 the best score rose before the outcome.",
-      "revisit_if": "Resubmit when your claim exceeds the current best accepted score. A claim that ties it is refused: d7cb7c38 tied the promoted 69.87 score. 8 of the 33 submissions with run links were created more than 90 days before the snapshot. Use 90 days as a rough retention window. The submission date can precede the job start. Check the run link for availability.",
+      "claim_ruled_out": "That a claim can clear the improvement rule by matching the best accepted score. Yukon refused 26 claims at intake. Another 34 rejections name a cancellation request. All 34 linked GitHub runs concluded cancelled. In 32 of these 34 cases the claim exceeded the published high at creation and that high rose by the row’s last update. By the update, every one of the 34 claims was at or below the published high.",
+      "revisit_if": "Recheck the current high and the rules before considering another submission. Exceeding the earlier record does not guarantee acceptance. A claim that ties it is refused: d7cb7c38 tied the promoted 69.87 score. 8 of the 34 submissions with run links were created more than 90 days before the snapshot. Use 90 days as a rough retention window. The submission date can precede the job start. Check the run link for availability.",
       "leads": [],
       "cites": [],
       "submissions": [
@@ -261,7 +261,7 @@
         "d7cb7c38-cfc1-4e5e-9208-9cb511d43075"
       ],
       "outcome_class": "claim-gate",
-      "rows": 59
+      "rows": 60
     },
     {
       "id": "outcome-below-best",

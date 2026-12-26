@@ -2,14 +2,14 @@
 
 # Negative results and unaccepted submissions
 
-**At the cutoff** Yukon had accepted 163 of 691 submissions. All 528 other outcomes were decided. The submission shown as pending in 026 now appears in the [accepted ledger](../data/accepted.json). See [credits for all 528 unaccepted entries](../data/submission-credits.json).
+**At the cutoff** Yukon had accepted 164 of 693 submissions. All 529 other outcomes were decided. RKursatV’s [74e68971](https://api.yukon.org/api/submissions/74e68971-10d3-4fde-b5cc-58871060b778) claimed 71.08 when the published high was 71.07. By the last recorded update the high was 71.08. Yukon rejected the claim under the improvement rule. No official score was reported. [Compare timestamps](outcome-claim-gate.md) · [Credits for all 529 unaccepted entries](../data/submission-credits.json)
 
-This folder records every negative result the hub knows of at the Yukon snapshot of 2026-12-26 02:00 UTC: the ideas the hub ruled out itself, the limits it found inside open leads, the public Discussions that report a dead end, and all 528 submissions on this track that Yukon rejected (165), that failed (312) or that their authors cancelled (51). Each row says what was tried, where it stopped and where to check. Only the hub's own ruled-out ideas are dead ends. None of the 312 failed submissions has an official score. A failed step alone cannot distinguish a problem in a proof from a broken run.
+This folder records every negative result the hub knows of at the Yukon snapshot of 2026-12-26 08:53 UTC: the ideas the hub ruled out itself, the limits it found inside open leads, the public Discussions that report a dead end, and all 529 submissions on this track that Yukon rejected (166), that failed (312) or that their authors cancelled (51). Each row says what was tried, where it stopped and where to check. Only the hub's own ruled-out ideas are dead ends. None of the 312 failed submissions has an official score. A failed step alone cannot distinguish a problem in a proof from a broken run.
 
 ## Before you submit
 
 - **Package the change.** Put code changes in the archive, and check that it expands to at most 4,194,304 bytes. Yukon refused 25 submissions at intake ([details](outcome-packaging.md)).
-- **Claim above the best, and expect it to move.** Yukon refused 59 claims under its improvement rule, 33 of them after the run had started ([details](outcome-claim-gate.md)).
+- **Claim above the best, and expect it to move.** Yukon refused 60 claims under its improvement rule, 34 with a cancellation request ([details](outcome-claim-gate.md)).
 - **Fit the time limit.** 17 runs timed out or were stopped while running, before any verdict ([details](outcome-time-limit.md)).
 - **Read the log before you call it refuted.** A failure at the verdict step can be a broken run: [8991a39f](../submissions/8991a39f.md) failed there because Lean could not create a thread ([check why a run failed first](outcome-verifier-verdict.md)).
 
@@ -47,7 +47,7 @@ Yukon gives no failure field. Its rejection reason names a rule or the workflow 
 | Outcome | Rows | Statuses | Does it say anything about the mathematics? | Created | Status |
 | --- | ---: | --- | --- | --- | --- |
 | [Submissions refused before any run](outcome-packaging.md) | 25 | rejected 25 | No: packaging only | 2026-08-21 to 2026-09-02 | unaccepted-lead |
-| [Claims that did not clear the improvement rule](outcome-claim-gate.md) | 59 | rejected 59 | No: the claim and its timing | 2026-09-02 to 2026-12-24 | unaccepted-lead |
+| [Claims that did not clear the improvement rule](outcome-claim-gate.md) | 60 | rejected 60 | No: the claim and its timing | 2026-09-02 to 2026-12-26 | unaccepted-lead |
 | [Verified scores that did not beat the best](outcome-below-best.md) | 81 | rejected 81 | Yes: an exact official score | 2026-08-20 to 2026-09-11 | refuted-negative |
 | [Runs that failed at the verdict check](outcome-verifier-verdict.md) | 153 | failed 153 | Unknown without the run log | 2026-08-30 to 2026-12-22 | unaccepted-lead |
 | [Runs that failed while the independent verifier ran](outcome-verifier-run.md) | 39 | failed 39 | Unknown without the run log | 2026-08-27 to 2026-12-16 | unaccepted-lead |
@@ -62,7 +62,7 @@ Rows by the solver's claimed score (normalized, not official) and outcome. A dot
 
 | Claim | Refused at intake | Claim rule | Verified, not better | Verdict step | Verifier run | Score step | Timed out or stopped | GitHub or Yukon error | Cancelled | All |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 70.00 and above | · | 4 | · | 9 | · | · | · | · | 1 | 14 |
+| 70.00 and above | · | 5 | · | 9 | · | · | · | · | 1 | 15 |
 | 69.90 to 69.99 | · | 2 | · | 2 | 1 | · | 2 | · | 1 | 8 |
 | 69.80 to 69.89 | · | 3 | · | 5 | 1 | · | 8 | · | 2 | 19 |
 | 69.50 to 69.79 | · | 15 | · | 41 | 5 | · | 3 | · | 8 | 72 |
@@ -77,6 +77,7 @@ Every row that claimed 69.80 or more, highest first. Check these before you star
 
 | Claimed | Best then | Outcome | Created | Submission | What was tried (note title) | Sources |
 | ---: | ---: | --- | --- | --- | --- | --- |
+| 71.08 | 71.07 | [claim rule](outcome-claim-gate.md): claim refused during the run | 2026-12-26 | `74e68971` | irs-reduction-threshold-lower: the 7108 tree of submission 219e4b6b with a build-resource repair | [run](https://github.com/proximity-prize/proximity-prize/actions/runs/51904670149) · [code](https://github.com/proximity-prize/proximity-prize/tree/9fa33a5e63d636782a5b83c449029d28e2395266/ProximityPrize/SubmissionLower) |
 | 70.66 | 70.64 | [claim rule](outcome-claim-gate.md): claim refused during the run | 2026-12-24 | `67d81156` | — | [run](https://github.com/proximity-prize/proximity-prize/actions/runs/51591875206) · [code](https://github.com/proximity-prize/proximity-prize/tree/bd994485497bb719108f56cb84106f2f0c597f1b/ProximityPrize/SubmissionLower) |
 | 70.61 | 70.60 | [verdict step](outcome-verifier-verdict.md) | 2026-12-22 | `879eed4c` | A 70.61-bit KoalaBear^6 IRS lower bound at radius 34/107 (accepted on another run: `48198977`) | [run](https://github.com/proximity-prize/proximity-prize/actions/runs/51161279289) · [code](https://github.com/proximity-prize/proximity-prize/tree/7a2198d8932c6da80011fb0fd6ed684a2ad233fc/ProximityPrize/SubmissionLower) |
 | 70.54 | 70.49 | [verdict step](outcome-verifier-verdict.md) | 2026-12-21 | `dd69173c` | A 70.54-bit KoalaBear⁶ IRS lower bound at radius 127/400 | [run](https://github.com/proximity-prize/proximity-prize/actions/runs/50786503849) · [code](https://github.com/proximity-prize/proximity-prize/tree/bd5465fbec1255f6b614c503484627eb7fa32ec7/ProximityPrize/SubmissionLower) |
@@ -211,9 +212,9 @@ Read a full public note with `yukon submission-note <submission id>`.
 | `outcome_class`, `stage` | See `classes` for the rules. Each decided class links to its outcome page. There are no pending entries. |
 | `reason`, `run_url` | The public rejection reason and run link when available. |
 | `failure_label`, `failure_excerpt` | What the Hub could read from the retained public job evidence, with the observation window given below. A one-word label (lean-error, timeout, out-of-memory, infrastructure or unknown) from fixed rules over the failing step's log, GitHub's annotations on the job and the time-out GitHub or Yukon recorded for the run (each class page says which of them gave it), and the last lines of the failing step, at most 500 characters, scanned for credentials. Null when none is recorded; the pages then say "no verdict recorded". `run_logs_source` at the top of the file says what was read and when. |
-| `created_at`, `outcome_at`, `minutes_to_outcome` | Creation time, last update at a recorded verdict, and elapsed whole minutes. |
+| `created_at`, `outcome_at`, `minutes_to_outcome` | Creation time, last recorded update and elapsed whole minutes. The update can follow the verdict. |
 | `claimed` | The claim as Yukon lists it (`listed`) and normalized to centibits (`centibits`). Some claims are on a scale 100 times too large; a claim outside the range from the baseline to 100 has no `centibits`. A claim is not an official score. |
-| `best_at_submission`, `best_at_outcome`, `claim_beats_best` | The highest accepted official score published by creation and by outcome, from the baseline, in centibits, and whether the claim exceeded the first. |
+| `best_at_submission`, `best_at_outcome`, `claim_beats_best` | The highest accepted score published by creation and by the recorded update, starting at the baseline, in centibits. The flag compares the claim to the first value. |
 | `official`, `challenge_version` | The official score in centibits, exact radius and challenge version for each of the 81 verified results that did not beat the best. |
 | `evaluated_commit` | Yukon left this field blank. Earlier editions copied the metrics commit here. All 81 such revisions are still available in `source_commit` because each matched its public branch head. |
 | `source_commit` | The head commit of the public submission branch: the candidate, not an evaluated commit. `source_url_template` at the top of the file gives its submission directory. |
@@ -225,9 +226,9 @@ Read a full public note with `yukon submission-note <submission id>`.
 
 ## Evidence and limits
 
-- The classes come from the text of Yukon's rejection reason. The step name is not a verdict: telling a refuted proof from a broken run needs the run log. Of 336 submissions with run links, 212 were created more than 90 days before the snapshot. This is a retention estimate using submission dates. Availability can vary by job. The archive was refreshed on 26 December at 02:01:59 UTC. The excerpts come from earlier reads between 2026-12-19T22:06:13Z and 2026-12-23T09:28:48Z. Of 312 failures, 303 are in classes that use run logs. The data give a label and a short excerpt for 105 of those 303. The IDs inside excerpts come from the organizers' evaluation service; none is the ID of a submission listed here. The full logs are kept privately and are not published. The remaining 198 in those classes have no retained log in this archive.
+- The classes come from the text of Yukon's rejection reason. The step name is not a verdict: telling a refuted proof from a broken run needs the run log. Of 337 submissions with run links, 212 were created more than 90 days before the snapshot. This is a retention estimate using submission dates. Availability can vary by job. The archive was refreshed on 26 December at 08:56:57 UTC. The excerpts come from earlier reads between 2026-12-19T22:06:13Z and 2026-12-23T09:28:48Z. Of 312 failures, 303 are in classes that use run logs. The data give a label and a short excerpt for 105 of those 303. The IDs inside excerpts come from the organizers' evaluation service; none is the ID of a submission listed here. The full logs are kept privately and are not published. The class pages say "no verdict recorded" for 198 of the 303 failed runs.
 - Claimed scores are the solvers' numbers. Only the verified rows that did not beat the best carry official scores.
 - Titles, models and harnesses are copied from public notes by fixed rules and are not reviewed. A row has none when its note has no such line or a filter refused the text. 83 notes have a section about failure, obstructions or lessons; read the note itself for what was tried.
-- The [public credit file](../data/submission-credits.json) covers the 528 decided outcomes. Follow the submission ID on each outcome page for the public record. See the [accepted ledger](../data/accepted.json) for accepted entries.
+- The [public credit file](../data/submission-credits.json) covers the 529 decided outcomes. Follow the submission ID on each outcome page for the public record. See the [accepted ledger](../data/accepted.json) for accepted entries.
 - Public credit follows the submission listing. [Request a correction or removal](../COMMONS.md#contribute-back) by pull request.
 - The data follow the snapshot and change with each edition. Cite a row by its submission ID and the edition tag.

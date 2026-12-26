@@ -6,7 +6,7 @@ These notes follow public revisions of the KoalaBear lower track. The dates are 
 
 Start with the [69.79 proof](be03bbed.md), or use the [worked example](../worked.md) to see how a transition count reaches the target.
 
-The 33 notes cover 19 accepted records and 14 other attempts. The [complete ledger](../results.md) now includes one more accepted record since edition 026. We checked the reported score and source. The notes cover the same historical selection.
+The 33 notes cover 19 accepted records and 14 other attempts. The [complete ledger](../results.md) now includes one more accepted record since edition 027. We checked the reported score and source. The notes cover the same historical selection.
 
 ## Accepted proofs
 

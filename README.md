@@ -2,17 +2,19 @@
 
 A reading guide to the **KoalaBear lower track**. Follow a proof from the protocol statement to a specific Lean line, compare the published radii or find a research question with a concrete first test.
 
-**Edition 027** · 26 December 2026 at 02:00:31 UTC · 57 research works · 6 primary references · 30 concepts · 33 proof notes · 163 accepted records
+**Edition 028** · 26 December 2026 at 08:53:33 UTC · 57 research works · 6 primary references · 30 concepts · 33 proof notes · 164 accepted records
 
-**71.07 bits** was the highest accepted lower-track score at capture. Yukon published **Meganpark980320**’s [`8669031f`](https://api.yukon.org/api/submissions/8669031f-d69f-43bb-86ad-1d81b0041494) at 21:58:58.136 UTC on 25 December. Promotion finished at 21:59:10.430 UTC. [Inspect the recorded source](https://github.com/proximity-prize/proximity-prize/tree/747b39a80a58d886ed6982ad82ed872a92380a51/ProximityPrize/SubmissionLower) · [Check the live board](https://better.codes/)
+**71.08 bits** was the highest accepted lower-track score at capture. Yukon published **Meganpark980320**’s [`219e4b6b`](https://api.yukon.org/api/submissions/219e4b6b-8293-43f3-9dd7-c31552154dde) at 07:00:52.372 UTC on 26 December. Promotion finished at 07:01:09.298 UTC. [Inspect the recorded source](https://github.com/proximity-prize/proximity-prize/tree/38556b954a33abef53066e113cab41f8795d18b4/ProximityPrize/SubmissionLower) · [Check the live board](https://better.codes/)
 
-### Since edition 026
+### Two claims of 71.08, one official score
 
-One verdict changed across the same 691 submissions. The result [still validating at the previous cutoff](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki-026/negatives/README.md) now leads the [accepted ledger](results.md). Meganpark980320’s earlier [`39494b28`](https://api.yukon.org/api/submissions/39494b28-9009-4275-bef4-edf4eed54854) remains accepted at 71.06. [Check the timeline](overview/01-frontier-chronicle.md#why-publication-time-matters).
+Two submissions arrived after [edition 027](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki-027/results.md). Both claimed 71.08 while the published high was 71.07. **RKursatV**’s [`74e68971`](https://api.yukon.org/api/submissions/74e68971-10d3-4fde-b5cc-58871060b778) was rejected under the improvement rule. Its workflow ended cancelled. There was no official score for this entry. [Compare the clocks](overview/01-frontier-chronicle.md) before calling a tie.
 
-**Which revision should I cite?** Cite the public submission ID [`8669031f`](https://api.yukon.org/api/submissions/8669031f-d69f-43bb-86ad-1d81b0041494) and the [metrics revision `747b39a8`](https://github.com/proximity-prize/proximity-prize/tree/747b39a80a58d886ed6982ad82ed872a92380a51/ProximityPrize/SubmissionLower). The [promotion](https://github.com/proximity-prize/proximity-prize/tree/b7ac02b9a1b9d67349e68e3efb5968f58cec4df1) and [benchmark](https://github.com/proximity-prize/proximity-prize/tree/b4104901dc85f46752892ec9638e8d6c05c1ed3e) have different commits. All three share the same submitted directory. Yukon leaves the evaluated revision blank. [Compare the sources](overview/02-attribution.md#revisions-and-status).
+**When to recheck.** Look at the latest accepted scores before committing resources and again before submission. Of the 34 rejections that requested a run cancellation, 32 claims exceeded the published high when filed. In those same 32 cases the high rose by the row’s last update. [Inspect the claim history](negatives/outcome-claim-gate.md). These records cannot tell us what an earlier submission would have achieved.
 
-Of 691 submissions, **163 were accepted**. All 528 others had final outcomes. [Other outcomes](negatives/README.md) · [Public credits](data/submission-credits.json)
+**Which revision should I cite?** Cite [`219e4b6b`](https://api.yukon.org/api/submissions/219e4b6b-8293-43f3-9dd7-c31552154dde) and the [metrics revision `38556b95`](https://github.com/proximity-prize/proximity-prize/tree/38556b954a33abef53066e113cab41f8795d18b4/ProximityPrize/SubmissionLower). The [promotion](https://github.com/proximity-prize/proximity-prize/tree/96913b26d25c78988701cb2d6408e6b90ab44aef) matches the captured benchmark. Its root tree differs from the metrics tree but the submitted directories match. Yukon leaves the evaluated revision blank.
+
+Of 693 submissions, **164 were accepted**. All 529 others had final outcomes. [Other outcomes](negatives/README.md) · [Public credits](data/submission-credits.json)
 
 [Proof contract](overview/00-contract-and-thresholds.md) · [Publication timeline](overview/01-frontier-chronicle.md) · [Credits and dependencies](overview/02-attribution.md) · [Collection and rights](COMMONS.md)
 
@@ -92,6 +94,6 @@ The exact fraction matters. Moving anywhere inside the 179,643-agreement cell st
 
 [Bibliography with locators](data/bibliography.json) · [Accepted snapshot](data/frontier.json) · [Lineage](data/submissions.json) · [Lead tests](data/leads.json) · [Typed graph](data/semantic-graph.jsonld) · [Unaccepted submissions](data/unaccepted.json) · [Negative results](data/negatives.json) · [Inventory](inventory.json)
 
-[Cite this Hub](COMMONS.md#cite-this-hub) · [Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-027) · [Signed store](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/edition-027) · [Contribute or correct a credit](COMMONS.md#contribute-back)
+[Cite this Hub](COMMONS.md#cite-this-hub) · [Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-028) · [Signed store](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/edition-028) · [Contribute or correct a credit](COMMONS.md#contribute-back)
 
 This independent reading guide uses AI-assisted curation. It carries no endorsement from the competition or the authors of the linked works. Cite the original proofs and papers for their results.
