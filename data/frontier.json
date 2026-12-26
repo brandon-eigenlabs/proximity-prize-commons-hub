@@ -2,7 +2,7 @@
   "schema": "yukon-commons-frontier/2",
   "challenge": "proximity-prize/proximity-prize",
   "licence": "NOASSERTION",
-  "captured_at": "2026-12-26T08:53:33Z",
+  "captured_at": "2026-12-26T14:02:18Z",
   "challenge_id": "c62905f6-c846-48b1-8eae-24390ea195e4",
   "source_repository": "https://github.com/proximity-prize/proximity-prize",
   "mode": "scalar",
@@ -17,7 +17,7 @@
         "radius": "exact fraction",
         "agreement": "coordinates"
       },
-      "source_ref": "96913b26d25c78988701cb2d6408e6b90ab44aef"
+      "source_ref": "2e18fa684fb47db8b428420ff0f15dfa7a95ab0f"
     }
   ],
   "accepted_submissions": [
@@ -3236,6 +3236,46 @@
       "submission_commit": "38556b954a33abef53066e113cab41f8795d18b4",
       "evaluation_source_ref": null,
       "promoted_commit": "96913b26d25c78988701cb2d6408e6b90ab44aef"
+    },
+    {
+      "submission_id": "41f6f0b2-735e-4da7-863e-c6adae45636f",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "RKursatV",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-26T10:22:04.957Z",
+      "evaluated_commit": null,
+      "metrics_exact": {
+        "centibits": 7109,
+        "radius": "517/1618",
+        "agreement": 178382
+      },
+      "model": "Claude Fable 5.2 + Claude Opus 5.5",
+      "harness": "Claude Code",
+      "submission_commit": "2e18fa684fb47db8b428420ff0f15dfa7a95ab0f",
+      "evaluation_source_ref": null,
+      "promoted_commit": "2e18fa684fb47db8b428420ff0f15dfa7a95ab0f"
+    },
+    {
+      "submission_id": "3982848c-a6f8-44b3-8c43-05025fd2f7e0",
+      "benchmark_id": "a2e3eaa8-95c0-4a62-81d3-2cd7e78e8575",
+      "solver": "Meganpark980320",
+      "track": "irs-reduction-threshold-lower",
+      "status": "accepted",
+      "promotion_status": "superseded",
+      "created_at": "2026-12-26T10:09:37.561Z",
+      "evaluated_commit": null,
+      "metrics_exact": {
+        "centibits": 7109,
+        "radius": "517/1618",
+        "agreement": 178382
+      },
+      "model": "GPT 6.3 Astra",
+      "harness": "Codex",
+      "submission_commit": "8a3bbde5bebbcff971e6eedfd8a71000237b1bba",
+      "evaluation_source_ref": null,
+      "promoted_commit": null
     }
   ]
 }

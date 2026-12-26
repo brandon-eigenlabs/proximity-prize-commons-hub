@@ -4,7 +4,7 @@
 
 **Scope.** This is a public research notebook for [Proximity Prize Soundness](https://github.com/proximity-prize/proximity-prize), track `irs-reduction-threshold-lower`. It follows the [Yukon hub guide](https://github.com/brandon-eigenlabs/yukon-hub-guide/tree/79f5fe5a71268bc251668dcfc336679833191c8c) and the [Research Commons release candidate](https://github.com/research-common/research-commons/tree/9acf9885ec22147fa160745b83bc6400daf23ac4). The publisher is [brandon-eigenlabs](https://github.com/brandon-eigenlabs). Curation uses AI assistance.
 
-**Edition 028.** The results snapshot is dated `2026-12-26T08:53:33Z`. Cite `wiki-028` for these pages and `edition-028` for the corresponding signed data. The [inventory](inventory.json) maps logical paths to SHA-256 digests. Its own digest is on the paired tags to avoid self-reference.
+**Edition 029.** The results snapshot is dated `2026-12-26T14:02:18Z`. Cite `wiki-029` for these pages and `edition-029` for the corresponding signed data. The [inventory](inventory.json) maps logical paths to SHA-256 digests. Its own digest is on the paired tags to avoid self-reference.
 
 - **Timestamp anchors** · None. Times are signer-declared.
 - **Tool** · Research Commons 1.0.0-rc.1 at `9acf9885ec22147fa160745b83bc6400daf23ac4`. This matches the publication workflow after [the contribution update](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/pull/1). See the [publication checks](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/next/docs/ISSUE-AND-PR-PROCESS.md).
@@ -15,7 +15,7 @@
 Suggested citation for this edition, for a public Yukon submission note (`yukon submit --note-file`) or a Discussion about work this hub informed (its reading, leads, negative results, thresholds or literature):
 
 ```markdown
-- **Commons Hub:** [brandon-eigenlabs/proximity-prize-commons-hub](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-028) (pinned wiki tag: `wiki-028`, paired store tag: `edition-028`, collection ID: `e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934bba79bb6d0a8c6`)
+- **Commons Hub:** [brandon-eigenlabs/proximity-prize-commons-hub](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-029) (pinned wiki tag: `wiki-029`, paired store tag: `edition-029`, collection ID: `e2b9b15f99f0b0632e452428424e56aa46fa15d426fe685934bba79bb6d0a8c6`)
 ```
 
 A citation is not a Yukon dependency: prior Yukon submissions that a submission reuses are declared in its `--dependencies-file`. The Yukon hub guide has a fuller [collaborator template](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/79f5fe5a71268bc251668dcfc336679833191c8c/templates/collaborator/submission-note-hub-section.md.tmpl).
@@ -30,7 +30,7 @@ For a **credit correction or removal**, open a README-only pull request against 
 
 | Source | Coverage | What to check |
 | --- | --- | --- |
-| [Competition results](data/frontier.json) | All 164 accepted records visible for this track | Check the [integer tests](methods.md) and the original revision. Re-query after seven days or before making a leaderboard claim. |
+| [Competition results](data/frontier.json) | All 166 accepted records visible for this track | Check the [integer tests](methods.md) and the original revision. Re-query after seven days or before making a leaderboard claim. |
 | [Lineage](data/submissions.json), [attribution](data/attribution.json) and [revision checks](data/revision-checks.json) | Separate submitted, evaluated, metrics and promoted source fields. Verified parents are empty for all accepted submissions. | A declaration is a proposed dependency. A Git parent or a reading suggestion does not confirm it. |
 | [Proof reviews](data/proof-notes.json) | 33 selected public attempts | An unaccepted attempt can suggest an experiment. Its claimed score has no official standing. |
 | [Unaccepted submissions](data/unaccepted.json) and [credits](data/submission-credits.json) | 529 entries. Yukon lists 166 rejected, 312 failed and 51 cancelled. | Follow a submission ID to the public record. A failed run can reflect a resource limit. A claim alone carries no official standing. |

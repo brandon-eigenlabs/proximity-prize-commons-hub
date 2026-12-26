@@ -52,6 +52,10 @@ For $n=262144$, compute $A=n-\lfloor nP/Q\rfloor$. There are two distinct numeri
 | [71.06](https://github.com/proximity-prize/proximity-prize/tree/1fb1aadff0f1cc496b3f1a0d7bb2e703434dbf39/ProximityPrize/SubmissionLower) | 176/551 | 178,411 | −10 |
 | [71.07](https://github.com/proximity-prize/proximity-prize/tree/747b39a80a58d886ed6982ad82ed872a92380a51/ProximityPrize/SubmissionLower) | 468/1465 | 178,402 | −9 |
 | [71.08](https://github.com/proximity-prize/proximity-prize/tree/38556b954a33abef53066e113cab41f8795d18b4/ProximityPrize/SubmissionLower) | 377/1180 | 178,392 | −10 |
+| [71.09](https://github.com/proximity-prize/proximity-prize/tree/2e18fa684fb47db8b428420ff0f15dfa7a95ab0f/ProximityPrize/SubmissionLower) | 517/1618 | 178,382 | −10 |
+| [71.09](https://github.com/proximity-prize/proximity-prize/tree/8a3bbde5bebbcff971e6eedfd8a71000237b1bba/ProximityPrize/SubmissionLower) | 517/1618 | 178,382 | 0 |
+
+The two 71.09 rows follow [publication order](01-frontier-chronicle.md). RKursatV’s was promoted. Meganpark980320’s was accepted and superseded.
 
 The [historical threshold table through 70.34](../targets.md) tells you when the second test can pass for a given agreement count. [The worked example](../worked.md) shows how much more the first test requires. Changing a score file alone cannot produce the Lean witness.
 

@@ -2,19 +2,21 @@
 
 A reading guide to the **KoalaBear lower track**. Follow a proof from the protocol statement to a specific Lean line, compare the published radii or find a research question with a concrete first test.
 
-**Edition 028** · 26 December 2026 at 08:53:33 UTC · 57 research works · 6 primary references · 30 concepts · 33 proof notes · 164 accepted records
+**Edition 029** · 26 December 2026 at 14:02:18 UTC · 57 research works · 6 primary references · 30 concepts · 33 proof notes · 166 accepted records
 
-**71.08 bits** was the highest accepted lower-track score at capture. Yukon published **Meganpark980320**’s [`219e4b6b`](https://api.yukon.org/api/submissions/219e4b6b-8293-43f3-9dd7-c31552154dde) at 07:00:52.372 UTC on 26 December. Promotion finished at 07:01:09.298 UTC. [Inspect the recorded source](https://github.com/proximity-prize/proximity-prize/tree/38556b954a33abef53066e113cab41f8795d18b4/ProximityPrize/SubmissionLower) · [Check the live board](https://better.codes/)
+**Two submissions earned 71.09 bits. Which one is the benchmark?** Yukon promoted **RKursatV**’s [`41f6f0b2`](https://api.yukon.org/api/submissions/41f6f0b2-735e-4da7-863e-c6adae45636f). **Meganpark980320**’s [`3982848c`](https://api.yukon.org/api/submissions/3982848c-a6f8-44b3-8c43-05025fd2f7e0) was also accepted and has promotion status `superseded`. Both report radius `517/1618` and 178,382 required agreements. The submission directories differ.
 
-### Two claims of 71.08, one official score
+| To check | Start with |
+| --- | --- |
+| The benchmark at capture | [RKursatV’s promoted revision](https://github.com/proximity-prize/proximity-prize/tree/2e18fa684fb47db8b428420ff0f15dfa7a95ab0f/ProximityPrize/SubmissionLower) |
+| The other accepted result | [Meganpark980320’s metrics revision](https://github.com/proximity-prize/proximity-prize/tree/8a3bbde5bebbcff971e6eedfd8a71000237b1bba/ProximityPrize/SubmissionLower) |
+| Which appeared first | [Filing, score and promotion times](overview/01-frontier-chronicle.md) |
 
-Two submissions arrived after [edition 027](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki-027/results.md). Both claimed 71.08 while the published high was 71.07. **RKursatV**’s [`74e68971`](https://api.yukon.org/api/submissions/74e68971-10d3-4fde-b5cc-58871060b778) was rejected under the improvement rule. Its workflow ended cancelled. There was no official score for this entry. [Compare the clocks](overview/01-frontier-chronicle.md) before calling a tie.
+Meganpark980320 filed first. RKursatV’s score appeared first. Both scores were public before either promotion decision finished. [Edition 028](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/blob/wiki-028/overview/01-frontier-chronicle.md) recorded a different outcome for two equal claims at 71.08. Only one had a published score then. Check both the official result and the promotion field before choosing a reference. The timing alone cannot establish the tie rule or whether filing earlier would have changed either result.
 
-**When to recheck.** Look at the latest accepted scores before committing resources and again before submission. Of the 34 rejections that requested a run cancellation, 32 claims exceeded the published high when filed. In those same 32 cases the high rose by the row’s last update. [Inspect the claim history](negatives/outcome-claim-gate.md). These records cannot tell us what an earlier submission would have achieved.
+**How to cite a result.** Use its own submission ID and the revision named in its official metrics. If your comparison depends on the benchmark, record the benchmark revision as well. Check the live listing before a run or a submission. Yukon leaves the evaluated revisions blank.
 
-**Which revision should I cite?** Cite [`219e4b6b`](https://api.yukon.org/api/submissions/219e4b6b-8293-43f3-9dd7-c31552154dde) and the [metrics revision `38556b95`](https://github.com/proximity-prize/proximity-prize/tree/38556b954a33abef53066e113cab41f8795d18b4/ProximityPrize/SubmissionLower). The [promotion](https://github.com/proximity-prize/proximity-prize/tree/96913b26d25c78988701cb2d6408e6b90ab44aef) matches the captured benchmark. Its root tree differs from the metrics tree but the submitted directories match. Yukon leaves the evaluated revision blank.
-
-Of 693 submissions, **164 were accepted**. All 529 others had final outcomes. [Other outcomes](negatives/README.md) · [Public credits](data/submission-credits.json)
+Of 695 submissions, **166 were accepted**. All 529 others had final outcomes. [Other outcomes](negatives/README.md) · [Public credits](data/submission-credits.json)
 
 [Proof contract](overview/00-contract-and-thresholds.md) · [Publication timeline](overview/01-frontier-chronicle.md) · [Credits and dependencies](overview/02-attribution.md) · [Collection and rights](COMMONS.md)
 
@@ -94,6 +96,6 @@ The exact fraction matters. Moving anywhere inside the 179,643-agreement cell st
 
 [Bibliography with locators](data/bibliography.json) · [Accepted snapshot](data/frontier.json) · [Lineage](data/submissions.json) · [Lead tests](data/leads.json) · [Typed graph](data/semantic-graph.jsonld) · [Unaccepted submissions](data/unaccepted.json) · [Negative results](data/negatives.json) · [Inventory](inventory.json)
 
-[Cite this Hub](COMMONS.md#cite-this-hub) · [Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-028) · [Signed store](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/edition-028) · [Contribute or correct a credit](COMMONS.md#contribute-back)
+[Cite this Hub](COMMONS.md#cite-this-hub) · [Pin this edition](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/wiki-029) · [Signed store](https://github.com/brandon-eigenlabs/proximity-prize-commons-hub/tree/edition-029) · [Contribute or correct a credit](COMMONS.md#contribute-back)
 
 This independent reading guide uses AI-assisted curation. It carries no endorsement from the competition or the authors of the linked works. Cite the original proofs and papers for their results.

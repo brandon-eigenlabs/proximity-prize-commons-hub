@@ -48,10 +48,29 @@ The table uses the UTC publication time of an accepted score. It starts at 69.79
 | 2026-12-25 17:16:11 | 71.06 | [Meganpark980320](https://github.com/proximity-prize/proximity-prize/tree/1fb1aadff0f1cc496b3f1a0d7bb2e703434dbf39/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-25 21:58:58 | 71.07 | [Meganpark980320](https://github.com/proximity-prize/proximity-prize/tree/747b39a80a58d886ed6982ad82ed872a92380a51/ProximityPrize/SubmissionLower) | promoted |
 | 2026-12-26 07:00:52 | 71.08 | [Meganpark980320](https://github.com/proximity-prize/proximity-prize/tree/38556b954a33abef53066e113cab41f8795d18b4/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-26 12:29:27 | 71.09 | [RKursatV](https://github.com/proximity-prize/proximity-prize/tree/2e18fa684fb47db8b428420ff0f15dfa7a95ab0f/ProximityPrize/SubmissionLower) | promoted |
+| 2026-12-26 12:49:22 | 71.09 | [Meganpark980320](https://github.com/proximity-prize/proximity-prize/tree/8a3bbde5bebbcff971e6eedfd8a71000237b1bba/ProximityPrize/SubmissionLower) | superseded |
 
 ## Why publication time matters
 
-Both new entries claimed 71.08 against a published high of 71.07. Only one received an official value. Read the two public submission records and the [workflow status](https://github.com/proximity-prize/proximity-prize/actions/runs/51904670149) separately.
+On 26 December 2026 the highest accepted score rose from **71.08 to 71.09**. Both submissions below were accepted. All times are UTC.
+
+| Time | Event | Highest score published so far |
+| --- | --- | --- |
+| 10:09:37.561 | Meganpark980320 filed [`3982848c`](https://api.yukon.org/api/submissions/3982848c-a6f8-44b3-8c43-05025fd2f7e0) | 71.08 |
+| 10:22:04.957 | RKursatV filed [`41f6f0b2`](https://api.yukon.org/api/submissions/41f6f0b2-735e-4da7-863e-c6adae45636f) | 71.08 |
+| 12:29:27.970 | RKursatV’s score appeared | 71.09 |
+| 12:49:22.614 | Meganpark980320’s score appeared | 71.09 |
+| 12:49:31.152 | RKursatV’s promotion finished | 71.09 |
+| 12:49:33.589 | Meganpark980320’s promotion status settled as `superseded` | 71.09 |
+
+Meganpark980320 filed **12 min 27.396 s** earlier. RKursatV’s score appeared **19 min 54.644 s** earlier. The second score appeared 8.538 seconds before the first promotion finished. The two promotion completion timestamps are 2.437 seconds apart.
+
+For a historical comparison, use `scorePublishedAt` to find the highest published score and `promotionStatus` with `promotedSourceRef` to identify the promoted revision. Sorting by creation or score time alone cannot answer both questions. The timestamps do not reveal queue policy, the cause of the ordering or what would have happened after a different filing time.
+
+### Earlier comparison at 71.08 in edition 028
+
+Both entries in that comparison claimed 71.08 against a published high of 71.07. Only one received an official value. Read the two public submission records and the [workflow status](https://github.com/proximity-prize/proximity-prize/actions/runs/51904670149) separately.
 
 | 26 December UTC | Event | Highest published acceptance |
 | --- | --- | --- |

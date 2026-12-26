@@ -32,7 +32,7 @@ relations:
 
 **Fourteen predictions matched in a later source, full proof unjudged**
 
-**Edition 028** · The [accepted series](../results.md) reached 71.08 bits by 26 December at 08:53 UTC. This page describes the state at 69.87.
+**Edition 029** · The [accepted series](../results.md) reached 71.09 bits by 26 December at 14:02 UTC. This page describes the state at 69.87.
 
 Which individual scalar blocks can pay for ten fewer agreements? Compare the caps in the 69.87 submission with the ranks over the challenge field. Account for an existing witness before adding its replacement.
 

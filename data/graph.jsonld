@@ -234,7 +234,7 @@
           "@id": "urn:rc:sha256:1da8f86690b2e4000bdf56111df556611d825e9f2afe89848ee626e5f9766ad1"
         },
         {
-          "@id": "urn:rc:sha256:c9b3f6c08aa686925ed96ca890611e9197b38f658a93b65018eb872f4df81b86"
+          "@id": "urn:rc:sha256:2762bfa49f7fab0a0875fd2f9b859f0c725b22c89a37a2a53e88c00090e4fd5b"
         },
         {
           "@id": "urn:rc:sha256:a7bfc539ca1e85b0cb426a8f4f9b84320cb6287b08fbac065abb557e3a1eb25c"
@@ -243,7 +243,7 @@
           "@id": "urn:rc:sha256:1176de9add266f70093f81aef48bc0b55ca43c7490fa52a867de21d2f1e61b90"
         },
         {
-          "@id": "urn:rc:sha256:dfef7c40bdc9f22a53298eeb4cbb17ff73a8a72c097a06825ef8c4f90125c281"
+          "@id": "urn:rc:sha256:bbddbd370deff5e77a655ccbc54b65b17364b0242a1eaab9b23bb8ad42003a14"
         }
       ]
     },
@@ -645,7 +645,7 @@
           "@id": "urn:rc:sha256:1da8f86690b2e4000bdf56111df556611d825e9f2afe89848ee626e5f9766ad1"
         },
         {
-          "@id": "urn:rc:sha256:c9b3f6c08aa686925ed96ca890611e9197b38f658a93b65018eb872f4df81b86"
+          "@id": "urn:rc:sha256:2762bfa49f7fab0a0875fd2f9b859f0c725b22c89a37a2a53e88c00090e4fd5b"
         },
         {
           "@id": "urn:rc:sha256:a7bfc539ca1e85b0cb426a8f4f9b84320cb6287b08fbac065abb557e3a1eb25c"
@@ -790,7 +790,7 @@
           "@id": "urn:rc:sha256:1da8f86690b2e4000bdf56111df556611d825e9f2afe89848ee626e5f9766ad1"
         },
         {
-          "@id": "urn:rc:sha256:c9b3f6c08aa686925ed96ca890611e9197b38f658a93b65018eb872f4df81b86"
+          "@id": "urn:rc:sha256:2762bfa49f7fab0a0875fd2f9b859f0c725b22c89a37a2a53e88c00090e4fd5b"
         },
         {
           "@id": "urn:rc:sha256:803d6a5f96c43a988ede5019de58eb7ff16bf4619caeb6315cab7154013f8210"
@@ -1083,7 +1083,7 @@
           "@id": "urn:rc:sha256:1da8f86690b2e4000bdf56111df556611d825e9f2afe89848ee626e5f9766ad1"
         },
         {
-          "@id": "urn:rc:sha256:c9b3f6c08aa686925ed96ca890611e9197b38f658a93b65018eb872f4df81b86"
+          "@id": "urn:rc:sha256:2762bfa49f7fab0a0875fd2f9b859f0c725b22c89a37a2a53e88c00090e4fd5b"
         },
         {
           "@id": "urn:rc:sha256:a7bfc539ca1e85b0cb426a8f4f9b84320cb6287b08fbac065abb557e3a1eb25c"
@@ -1235,7 +1235,7 @@
           "@id": "urn:rc:sha256:80daddd0da391ba7a3ebce03c4df898289469bd308ab9ef7231dbb85446754cc"
         },
         {
-          "@id": "urn:rc:sha256:c9b3f6c08aa686925ed96ca890611e9197b38f658a93b65018eb872f4df81b86"
+          "@id": "urn:rc:sha256:2762bfa49f7fab0a0875fd2f9b859f0c725b22c89a37a2a53e88c00090e4fd5b"
         },
         {
           "@id": "urn:rc:sha256:a7bfc539ca1e85b0cb426a8f4f9b84320cb6287b08fbac065abb557e3a1eb25c"
@@ -1503,7 +1503,7 @@
           "@id": "urn:rc:sha256:e24f9fd4ed92f40150c5601ccc802c721f7232c696a5dbaaf4a4071dabce003c"
         },
         {
-          "@id": "urn:rc:sha256:c9b3f6c08aa686925ed96ca890611e9197b38f658a93b65018eb872f4df81b86"
+          "@id": "urn:rc:sha256:2762bfa49f7fab0a0875fd2f9b859f0c725b22c89a37a2a53e88c00090e4fd5b"
         },
         {
           "@id": "urn:rc:sha256:526f482f3bd0fe2bc77eba181fca61a39164bfa3ce680bb56bf537b588222204"
@@ -1524,13 +1524,13 @@
           "@id": "urn:rc:sha256:f1b034123084250fd7a0141053773600ec52f3755f4a6a02c140c53241028909"
         },
         {
-          "@id": "urn:rc:sha256:dfef7c40bdc9f22a53298eeb4cbb17ff73a8a72c097a06825ef8c4f90125c281"
+          "@id": "urn:rc:sha256:bbddbd370deff5e77a655ccbc54b65b17364b0242a1eaab9b23bb8ad42003a14"
         },
         {
           "@id": "urn:rc:sha256:37c459f20d9417d7261f5d0c92ac0e10839f5d68473fb236e0d79c2a045b663a"
         },
         {
-          "@id": "urn:rc:sha256:1a12e5f279580f397bc782598c511cbb9f5a6c6765a588b07110e949d98f9b42"
+          "@id": "urn:rc:sha256:b834eaf721ac4967f487bc72f2a58af0e5e382a5020b702bc13c0e2787992d89"
         }
       ]
     },
@@ -1806,13 +1806,13 @@
           "@id": "urn:rc:sha256:f1797f8cac2b5ac418ef03fbacf09e3c5a7c611f075abf7ad7a9aaa9c968877a"
         },
         {
-          "@id": "urn:rc:sha256:c9b3f6c08aa686925ed96ca890611e9197b38f658a93b65018eb872f4df81b86"
+          "@id": "urn:rc:sha256:2762bfa49f7fab0a0875fd2f9b859f0c725b22c89a37a2a53e88c00090e4fd5b"
         },
         {
-          "@id": "urn:rc:sha256:dfef7c40bdc9f22a53298eeb4cbb17ff73a8a72c097a06825ef8c4f90125c281"
+          "@id": "urn:rc:sha256:bbddbd370deff5e77a655ccbc54b65b17364b0242a1eaab9b23bb8ad42003a14"
         },
         {
-          "@id": "urn:rc:sha256:1a12e5f279580f397bc782598c511cbb9f5a6c6765a588b07110e949d98f9b42"
+          "@id": "urn:rc:sha256:b834eaf721ac4967f487bc72f2a58af0e5e382a5020b702bc13c0e2787992d89"
         }
       ]
     },
@@ -1983,7 +1983,7 @@
           "@id": "urn:rc:sha256:45fc023abd84675835d35037c2e1fdbf239974f5b639f1b93bcc22d83ea2d438"
         },
         {
-          "@id": "urn:rc:sha256:c9b3f6c08aa686925ed96ca890611e9197b38f658a93b65018eb872f4df81b86"
+          "@id": "urn:rc:sha256:2762bfa49f7fab0a0875fd2f9b859f0c725b22c89a37a2a53e88c00090e4fd5b"
         },
         {
           "@id": "urn:rc:sha256:5ddb7bf82238a7b6dd7540b8abb953f1893580130d512fede2e757e3c83633ca"
@@ -2081,10 +2081,10 @@
           "@id": "urn:rc:sha256:f1797f8cac2b5ac418ef03fbacf09e3c5a7c611f075abf7ad7a9aaa9c968877a"
         },
         {
-          "@id": "urn:rc:sha256:c9b3f6c08aa686925ed96ca890611e9197b38f658a93b65018eb872f4df81b86"
+          "@id": "urn:rc:sha256:2762bfa49f7fab0a0875fd2f9b859f0c725b22c89a37a2a53e88c00090e4fd5b"
         },
         {
-          "@id": "urn:rc:sha256:1a12e5f279580f397bc782598c511cbb9f5a6c6765a588b07110e949d98f9b42"
+          "@id": "urn:rc:sha256:b834eaf721ac4967f487bc72f2a58af0e5e382a5020b702bc13c0e2787992d89"
         }
       ]
     },
@@ -5962,7 +5962,7 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:dfef7c40bdc9f22a53298eeb4cbb17ff73a8a72c097a06825ef8c4f90125c281",
+      "@id": "urn:rc:sha256:bbddbd370deff5e77a655ccbc54b65b17364b0242a1eaab9b23bb8ad42003a14",
       "@type": "schema:Question",
       "dct:title": "Which blocks cover ten fewer agreements?",
       "dct:isVersionOf": {
@@ -6123,7 +6123,7 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:1a12e5f279580f397bc782598c511cbb9f5a6c6765a588b07110e949d98f9b42",
+      "@id": "urn:rc:sha256:b834eaf721ac4967f487bc72f2a58af0e5e382a5020b702bc13c0e2787992d89",
       "@type": "schema:Question",
       "dct:title": "Can ten blocks pay for nine fewer agreements?",
       "dct:isVersionOf": {
@@ -7266,7 +7266,7 @@
           "@id": "urn:rc:sha256:224a278d9f6d90934e28ea1fa95b290485b530e317ec4332b1af312806ff02d6"
         },
         {
-          "@id": "urn:rc:sha256:c9b3f6c08aa686925ed96ca890611e9197b38f658a93b65018eb872f4df81b86"
+          "@id": "urn:rc:sha256:2762bfa49f7fab0a0875fd2f9b859f0c725b22c89a37a2a53e88c00090e4fd5b"
         },
         {
           "@id": "urn:rc:sha256:a7bfc539ca1e85b0cb426a8f4f9b84320cb6287b08fbac065abb557e3a1eb25c"
@@ -7567,7 +7567,7 @@
           "@id": "urn:rc:sha256:9eb53526578e5064b28545f74fab549ffc41d187b4e40114b6bec7022bc29bb0"
         },
         {
-          "@id": "urn:rc:sha256:c9b3f6c08aa686925ed96ca890611e9197b38f658a93b65018eb872f4df81b86"
+          "@id": "urn:rc:sha256:2762bfa49f7fab0a0875fd2f9b859f0c725b22c89a37a2a53e88c00090e4fd5b"
         },
         {
           "@id": "urn:rc:sha256:a7bfc539ca1e85b0cb426a8f4f9b84320cb6287b08fbac065abb557e3a1eb25c"
@@ -8632,7 +8632,7 @@
           "@id": "urn:rc:sha256:9eb53526578e5064b28545f74fab549ffc41d187b4e40114b6bec7022bc29bb0"
         },
         {
-          "@id": "urn:rc:sha256:c9b3f6c08aa686925ed96ca890611e9197b38f658a93b65018eb872f4df81b86"
+          "@id": "urn:rc:sha256:2762bfa49f7fab0a0875fd2f9b859f0c725b22c89a37a2a53e88c00090e4fd5b"
         }
       ],
       "dct:references": [
@@ -8796,7 +8796,7 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:c9b3f6c08aa686925ed96ca890611e9197b38f658a93b65018eb872f4df81b86",
+      "@id": "urn:rc:sha256:2762bfa49f7fab0a0875fd2f9b859f0c725b22c89a37a2a53e88c00090e4fd5b",
       "@type": "schema:TechArticle",
       "dct:title": "How much slack is left after 26 kernel bounds?",
       "dct:isVersionOf": {
@@ -15125,6 +15125,80 @@
       ]
     },
     {
+      "@id": "https://github.com/proximity-prize/proximity-prize/tree/2e18fa684fb47db8b428420ff0f15dfa7a95ab0f/ProximityPrize/SubmissionLower",
+      "@type": "schema:SoftwareSourceCode",
+      "schema:programmingLanguage": "Lean",
+      "dct:identifier": "41f6f0b2-735e-4da7-863e-c6adae45636f",
+      "schema:version": "2e18fa684fb47db8b428420ff0f15dfa7a95ab0f",
+      "schema:author": {
+        "schema:name": "RKursatV"
+      },
+      "schema:additionalProperty": [
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "status",
+          "schema:value": "accepted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "promotion",
+          "schema:value": "promoted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "radius",
+          "schema:value": "517/1618"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "agreement",
+          "schema:value": 178382
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "scoreCentiBits",
+          "schema:value": 7109
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/proximity-prize/proximity-prize/tree/8a3bbde5bebbcff971e6eedfd8a71000237b1bba/ProximityPrize/SubmissionLower",
+      "@type": "schema:SoftwareSourceCode",
+      "schema:programmingLanguage": "Lean",
+      "dct:identifier": "3982848c-a6f8-44b3-8c43-05025fd2f7e0",
+      "schema:version": "8a3bbde5bebbcff971e6eedfd8a71000237b1bba",
+      "schema:author": {
+        "schema:name": "Meganpark980320"
+      },
+      "schema:additionalProperty": [
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "status",
+          "schema:value": "accepted"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "promotion",
+          "schema:value": "superseded"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "radius",
+          "schema:value": "517/1618"
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "agreement",
+          "schema:value": 178382
+        },
+        {
+          "@type": "schema:PropertyValue",
+          "schema:name": "scoreCentiBits",
+          "schema:value": 7109
+        }
+      ]
+    },
+    {
       "@id": "https://github.com/proximity-prize/proximity-prize/tree/aa139af1f6192630a004d5fe1846c6067a280aaa/ProximityPrize/SubmissionLower",
       "@type": "schema:SoftwareSourceCode",
       "schema:programmingLanguage": "Lean",
@@ -15441,7 +15515,7 @@
       }
     },
     {
-      "@id": "urn:rc:sha256:92955b1858204ef507443ce7c160d413b0f562616e8b545032acf5eb244252ee",
+      "@id": "urn:rc:sha256:6642548122f7bacc205b9481e797bcb8b72b3643f66170ad89879fa7b917e878",
       "@type": "schema:TechArticle",
       "dct:title": "Submissions refused before any run",
       "dct:isVersionOf": {
@@ -15449,7 +15523,7 @@
       }
     },
     {
-      "@id": "urn:rc:sha256:36add96caa70621ef7de29968d8f05fca166120f0f57937ce308f4c3c7ebb9a4",
+      "@id": "urn:rc:sha256:f9477397ffdbde6e7334926107cc81fbc6fc42ff5ca74a45a3b6e024f6004289",
       "@type": "schema:TechArticle",
       "dct:title": "Claims that did not clear the improvement rule",
       "dct:isVersionOf": {
@@ -15457,7 +15531,7 @@
       }
     },
     {
-      "@id": "urn:rc:sha256:6ce8277c9dee7dbf3c59e44c135bcd230025b0c633f6fc3277f4f9b31aed719c",
+      "@id": "urn:rc:sha256:e98d5f5aecd93815b42487059fafa3c4ec8e197fa0b1ddb16f00e4a3d2066808",
       "@type": "schema:TechArticle",
       "dct:title": "Verified scores that did not beat the best",
       "dct:isVersionOf": {
@@ -15465,7 +15539,7 @@
       }
     },
     {
-      "@id": "urn:rc:sha256:802689144bb178feee127b4816774866461d3ed4eb7b5bf4b47f9959c0ed298b",
+      "@id": "urn:rc:sha256:befec7e4f0b3cf746d0ee61d397e94f2f006fb3846567a49c2dc5f2599e2be1b",
       "@type": "schema:TechArticle",
       "dct:title": "Runs that failed at the verdict check",
       "dct:isVersionOf": {
@@ -15473,7 +15547,7 @@
       }
     },
     {
-      "@id": "urn:rc:sha256:ecee0c28dc1cc72725ee6434acc6360e789d90ce8f7cafe6d8cacf364d78d23d",
+      "@id": "urn:rc:sha256:4bfe6ec0757b435d329b08332a9237824aa986fc8912122afcb479c0b3af77cf",
       "@type": "schema:TechArticle",
       "dct:title": "Runs that failed while the independent verifier ran",
       "dct:isVersionOf": {
@@ -15481,7 +15555,7 @@
       }
     },
     {
-      "@id": "urn:rc:sha256:97322a7b58b17585fc5ca5456fabd2af77483952f6395925b1b049952e700844",
+      "@id": "urn:rc:sha256:5bcf94529d73b21951af559cc5038fbf282f352bbc86b2422866bdeb65471f71",
       "@type": "schema:TechArticle",
       "dct:title": "Runs that failed while writing the Yukon score",
       "dct:isVersionOf": {
@@ -15489,7 +15563,7 @@
       }
     },
     {
-      "@id": "urn:rc:sha256:28fbe9a4306b0140602b63d98dc6cf7f56d15a5248c06bfccb6c7af19fcb52a9",
+      "@id": "urn:rc:sha256:dfb98d9dcdd71e148e0694e541e45270765d9843c476615172eb1e7b137c9acc",
       "@type": "schema:TechArticle",
       "dct:title": "Runs that timed out or were stopped mid-run",
       "dct:isVersionOf": {
@@ -15497,7 +15571,7 @@
       }
     },
     {
-      "@id": "urn:rc:sha256:55be74046058d0ea0e85fa003f10e163c2c4e8ca8bcc178636c490f298770b4f",
+      "@id": "urn:rc:sha256:ecdd8ef8a8261bd92ba11ae8f6c314cb64d4a03898d638e9cbbcd7c0bba07ece",
       "@type": "schema:TechArticle",
       "dct:title": "Runs stopped by a GitHub or Yukon error",
       "dct:isVersionOf": {
@@ -15505,7 +15579,7 @@
       }
     },
     {
-      "@id": "urn:rc:sha256:27efa5da75eb6ff139046363d77541a7bc7a8ffdab476fa0d5ed9dca2f1ff21d",
+      "@id": "urn:rc:sha256:ed5744fe4f1baf4d0acca16a8a9f647149f195f854df1422ccfbb7812f9ee487",
       "@type": "schema:TechArticle",
       "dct:title": "Submissions their authors cancelled",
       "dct:isVersionOf": {

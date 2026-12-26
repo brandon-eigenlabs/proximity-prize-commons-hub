@@ -19,7 +19,7 @@ relations:
 
 **Claim ruled out.** That a claim can clear the improvement rule by matching the best accepted score. Yukon refused 26 claims at intake. Another 34 rejections name a cancellation request. All 34 linked GitHub runs concluded cancelled. In 32 of these 34 cases the claim exceeded the published high at creation and that high rose by the row’s last update. By the update, every one of the 34 claims was at or below the published high.
 
-60 submissions, created 2026-09-02 to 2026-12-26 (Sep 2026 18, Oct 2026 1, Nov 2026 23, Dec 2026 18). Public credit follows the submission listing. [Request a correction or removal](../COMMONS.md#contribute-back) by pull request. 8 notes have a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-26 08:53 UTC.
+60 submissions, created 2026-09-02 to 2026-12-26 (Sep 2026 18, Oct 2026 1, Nov 2026 23, Dec 2026 18). Public credit follows the submission listing. [Request a correction or removal](../COMMONS.md#contribute-back) by pull request. 8 notes have a section about failure, obstructions or lessons (marked in the table). Yukon snapshot 2026-12-26 14:02 UTC.
 
 ## Evidence
 

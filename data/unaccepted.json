@@ -1,11 +1,11 @@
 {
   "schema": "yukon-commons-unaccepted/1",
   "challenge": "proximity-prize/proximity-prize",
-  "captured_at": "2026-12-26T08:53:33Z",
+  "captured_at": "2026-12-26T14:02:18Z",
   "licence": "NOASSERTION",
   "rights_notice": "Curated metadata and original mappings only. Authors retain rights to their papers, proofs, code and notes. No additional permission to redistribute is granted here.",
   "source": "Public Yukon listing for irs-reduction-threshold-lower checked against all production CLI results. Public submission branch heads came from git ls-remote. The note fields follow the rules in negatives/README.md. Scores use centibits. The baseline is 53.00 bits.",
-  "run_logs_source": "The organizers' public GitHub Actions logs of the failed benchmark runs, read while GitHub kept them: for each run, the first failed step of the failing job, cut from the job log at the step markers and checked against the step times; a label from fixed rules over that step, the job's annotations and its conclusion (out-of-memory, infrastructure, timeout, lean-error, otherwise unknown), and the step's most informative last lines, at most 500 characters, with credentials, names, paths and e-mail addresses taken out. Read between 2026-12-19T22:06:13Z and 2026-12-23T09:28:48Z, for the capture of 2026-12-26T08:53:33Z; a log already read is not read again.",
+  "run_logs_source": "The organizers' public GitHub Actions logs of the failed benchmark runs, read while GitHub kept them: for each run, the first failed step of the failing job, cut from the job log at the step markers and checked against the step times; a label from fixed rules over that step, the job's annotations and its conclusion (out-of-memory, infrastructure, timeout, lean-error, otherwise unknown), and the step's most informative last lines, at most 500 characters, with credentials, names, paths and e-mail addresses taken out. Read between 2026-12-19T22:06:13Z and 2026-12-23T09:28:48Z, for the capture of 2026-12-26T14:02:18Z; a log already read is not read again.",
   "source_url_template": "https://github.com/proximity-prize/proximity-prize/tree/{source_commit}/ProximityPrize/SubmissionLower",
   "classes": [
     {
